@@ -1,7 +1,7 @@
 {
   "pilot": {
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-20",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-18",
     "initial_capital": 100000
   },
   "rules": {
@@ -34,6 +34,7 @@
     "sec_8k": 0.60,
     "alpaca_benzinga": 0.55,
     "prnewswire": 0.50,
+    "tavily": 0.50,
     "globenewswire": 0.50
   },
   "learning": {

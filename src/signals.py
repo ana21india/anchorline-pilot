@@ -89,6 +89,7 @@ def scan(ctx):
             screened.append(it)
         else:
             st["news_seen"][it["id"]] = iso()   # not tradable; don't look again
+            st["meta"]["screened_out"] = st["meta"].get("screened_out", 0) + 1
 
     def trust(it):
         return st["sources"].get(it["source_key"], {}).get("trust", 0.5)
@@ -135,6 +136,9 @@ def scan(ctx):
         except (TypeError, ValueError):
             conf = 0.0
         if not ev.get("actionable") or ev.get("direction") != "long" or ticker not in it["tickers"]:
+            ctx.decision({"ticker": ticker or it["tickers"][0], "confidence": conf, "score": None,
+                          "news": {k: it.get(k) for k in ("headline", "url", "source_key")}},
+                         "not selected by analyst: " + (str(ev.get("rationale") or "no clear catalyst")[:160]))
             continue
         t = trust(it)
         score = round(conf * (t / 0.5), 4)
@@ -159,6 +163,11 @@ def scan(ctx):
             best[c["ticker"]] = c
     ranked = sorted(best.values(), key=lambda c: c["score"], reverse=True)
     print(f"[scan] {len(evaluations)} evaluated, {len(ranked)} candidates above threshold")
+    st.setdefault("scans", []).append({
+        "at": iso(), "fetched": len(items), "new_items": len(fresh), "passed_screen": len(screened),
+        "evaluated": len(evaluations), "above_threshold": len(ranked),
+        "by_source": {k: sum(1 for i in items if i["source_key"] == k) for k in {i["source_key"] for i in items}}})
+    st["scans"] = st["scans"][-200:]
     return ranked
 
 

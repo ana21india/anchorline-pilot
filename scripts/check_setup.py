@@ -46,6 +46,10 @@ def main():
     step("sec 8-K", lambda: len(news.fetch_sec(since)))
     for k in news.RSS_FEEDS:
         step(k, lambda k=k: len(news.fetch_rss(k, since)))
+    if os.environ.get("TAVILY_API_KEY"):
+        step("tavily", lambda: len(news.fetch_tavily(since)))
+    else:
+        print("  --   tavily: TAVILY_API_KEY not set (optional)")
     print("LLM")
 
     def llm_test():

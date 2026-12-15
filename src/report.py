@@ -72,6 +72,21 @@ def build_report(ctx, account, positions):
         L.append(f"     News: {t['news']['headline']} — {t['news']['url']}")
     L.append("   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).")
     L.append("")
+    scans = [x for x in st.get("scans", []) if x["at"][:10] >= prev]
+    if scans:
+        L.append("3b) WHAT WAS CONSIDERED AND WHAT WAS NOT SELECTED")
+        L.append(f"   {len(scans)} news scans since {prev}: "
+                 f"{sum(x['new_items'] for x in scans)} new items read, "
+                 f"{sum(x['passed_screen'] for x in scans)} passed the price/liquidity screen, "
+                 f"{sum(x['evaluated'] for x in scans)} judged by the analyst, "
+                 f"{sum(x['above_threshold'] for x in scans)} above the quality threshold.")
+    skipped = [d for d in st["decisions"] if d["at"][:10] >= prev][-12:]
+    for d in reversed(skipped):
+        L.append(f"   NOT TRADED {d.get('ticker')}: {d['reason'][:170]}")
+        if d.get("url"):
+            L.append(f"     News: {d.get('headline') or ''} {d['url']}")
+    if scans or skipped:
+        L.append("")
     L.append("4) LEARNING — source trust")
     for k, v in sorted(st["sources"].items(), key=lambda kv: -kv[1]["trust"]):
         L.append(f"   {k}: {v['trust']:.2f} (prior {v['prior']:.2f}; {v['wins']}W/{v['losses']}L)")
