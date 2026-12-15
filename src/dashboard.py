@@ -124,7 +124,9 @@ def export(ctx, account, positions):
                         "items_read": sum(x["new_items"] for x in st.get("scans", [])),
                         "judged": sum(x["evaluated"] for x in st.get("scans", [])),
                         "above_threshold": sum(x["above_threshold"] for x in st.get("scans", [])),
-                        "traded": sum(1 for t in st["trades"] if t.get("entry", {}).get("order_id"))},
+                        "traded": sum(1 for t in st["trades"] if t.get("entry", {}).get("order_id")),
+                        "by_source": {k: sum(x.get("new_by_source", {}).get(k, 0) for x in st.get("scans", []))
+                                      for k in sorted({k for x in st.get("scans", []) for k in x.get("new_by_source", {})})}},
         "stakeholders": [
             {"id": "karthik", "name": "Karthik (Investment Head)", "email": "karthik@anchorline-demo.example"},
             {"id": "anand", "name": "Mr Anand (Owner)", "email": "anand@anchorline-demo.example"},

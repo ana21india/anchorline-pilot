@@ -174,6 +174,7 @@ def scan(ctx):
     st.setdefault("scans", []).append({
         "at": iso(), "fetched": len(items), "new_items": len(fresh), "passed_screen": len(screened),
         "evaluated": len(evaluations), "above_threshold": len(ranked),
+        "new_by_source": {k: sum(1 for i in fresh if i["source_key"] == k) for k in {i["source_key"] for i in fresh}},
         "by_source": {k: sum(1 for i in items if i["source_key"] == k) for k in {i["source_key"] for i in items}}})
     st["scans"] = st["scans"][-200:]
     if fresh:

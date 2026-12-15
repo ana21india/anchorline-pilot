@@ -53,7 +53,7 @@ nav{background:transparent;padding:0;display:flex;gap:4px;flex-wrap:wrap}
 nav button{background:transparent;color:#464c54;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}nav button:hover{background:#f3efe9}
 nav button.on{background:#1c2024;color:#fff;font-weight:500}
 .runbox{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:flex-end}
-.runbtn{background:#1c2024;color:#fff;border-radius:999px;padding:9px 18px;margin-left:0}
+.runbtn{white-space:nowrap;background:#1c2024;color:#fff;border-radius:999px;padding:9px 18px;margin-left:0}
 #runmsg{color:var(--muted);margin-left:0;max-width:340px}#lastrun{color:var(--muted)!important;opacity:1!important;margin:0!important;font-family:'Geist Mono',monospace;font-size:11px!important}
 .hero{max-width:1280px;margin:0 auto;padding:52px 28px 26px}
 .badge{display:inline-block;border:1px solid #f3b9a8;color:#d9553a;border-radius:10px;padding:8px 14px;font-size:13px;font-weight:600;background:#fff}
@@ -82,6 +82,11 @@ header.top{flex-wrap:nowrap}nav{margin-left:auto}.runbox{flex-wrap:nowrap}#lastr
 @media(max-width:900px){header.top{flex-wrap:wrap}.runbox{flex-wrap:wrap}}
 @media(max-width:700px){header.top{padding:10px 14px}nav{order:3;width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}nav button{white-space:nowrap;padding:7px 12px}.runbox{margin-left:auto}#lastrun,#runmsg{white-space:normal;max-width:48vw}.hero h1{font-size:40px}.badge{font-size:12px}.hero .sub{overflow-wrap:anywhere}table{display:block;overflow-x:auto}.chartbox{max-width:100%}html,body{overflow-x:hidden}}
 @media(max-width:720px){.hero{padding:34px 18px 18px}header.top{padding:10px 16px}#app.inner{padding:14px}main.frame{border-radius:22px;padding:8px;margin:6px 8px 24px}}
+.stage{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}.stage>summary{cursor:pointer;list-style:none;padding:4px 0}.stage>summary::-webkit-details-marker{display:none}.stage>summary::before{content:'▸';display:inline-block;width:16px;color:var(--muted)}.stage[open]>summary::before{content:'▾'}.cnt{background:#1c2024;color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;margin-left:6px}
+.ig{border-top:1px solid var(--line)}.ig>summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:center;padding:8px 0;font-size:13.5px}.ig>summary::-webkit-details-marker{display:none}.ig .t{color:var(--muted);font-family:'Geist Mono',monospace;font-size:11px;white-space:nowrap;min-width:92px}.ig .h{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ig .chip{white-space:nowrap}.igb{padding:0 0 10px 102px;font-size:13.5px}.igb p{margin:4px 0}
+.srcmix{padding:8px 0}.srow{display:grid;grid-template-columns:190px 1fr 60px;gap:10px;align-items:center;font-size:13px;padding:3px 0}.sbar{background:#f3efe9;border-radius:6px;height:10px}.sbar i{display:block;height:10px;border-radius:6px;background:#1c2024}.srow b{text-align:right}
+.igmore{margin:8px 0 2px}
+@media(max-width:700px){.igb{padding-left:0}.ig .t{display:none}.srow{grid-template-columns:110px 1fr 44px}}
 .step{padding:18px}.step .n{width:28px;height:28px;border-radius:50%;background:#1c2024;color:#fff;display:grid;place-items:center;font-size:13px;margin-bottom:10px}.step h3{font-family:'Petrona',Georgia,serif;font-size:19px;margin:0 0 6px}.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.rulecard{padding:18px}.rv{font-family:'Petrona',Georgia,serif;font-size:30px;font-weight:700}.rt{color:var(--muted);font-size:13px;margin-top:4px}
 .homecard{display:block;text-decoration:none;color:inherit;padding:20px}.homecard:hover{background:#faf8f5}.homecard h3{font-family:'Petrona',Georgia,serif;font-size:20px;margin:0 0 6px}.homecard p{color:var(--muted);margin:0 0 12px;font-size:14px}.homecard span{font-weight:600;font-size:14px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
@@ -205,25 +210,48 @@ function reportsBlock(){
   if(!D.reports.length)return '<span class="muted">No reports sent yet.</span>';
   return D.reports.map((r,i)=>`<details ${i===0?'open':''}><summary><b>${esc(r.session)}</b> · sent ${ist(r.sent_at)} · ${esc(r.subject)}</summary><pre>${esc(r.text)}</pre></details>`).join('');
 }
-let IG={stage:'All',q:''};
-function ignoredBlock(){
-  const T=D.scan_totals||{},C=D.decision_counts||{};
-  const stages=['All',...Object.keys(C)];
-  return `<p class="note">Since the start: <b>${(T.items_read||0).toLocaleString()}</b> new news items read in ${T.scans||0} scans · <b>${(T.judged||0).toLocaleString()}</b> judged by the analyst · <b>${T.above_threshold||0}</b> above the quality bar · <b>${T.traded||0}</b> actually traded. Everything else is listed below with the reason.</p>
-  <div class="filters" id="igf">${stages.map(s=>`<span class="chip ${IG.stage===s?'on':''}" data-s="${esc(s)}">${esc(s)}${s==='All'?'':' · '+C[s]}</span>`).join('')}<input id="igq" placeholder="Search ticker or headline" value="${esc(IG.q)}"></div>
-  <div id="igt">${ignoredRows()}</div>`;
+const SRC_NAMES={'alpaca_fiscal.ai':'Alpaca News','alpaca_benzinga':'Alpaca News (Benzinga)','sec_8k':'SEC 8-K filings','prnewswire':'PR Newswire','globenewswire':'GlobeNewswire','benzinga_rss':'Benzinga (RSS)','nasdaq_com':'Nasdaq.com','tavily':'Tavily web search'};
+const srcName=k=>SRC_NAMES[k]||k;
+let IG={q:'',open:new Set(['__traded']),shown:{}};
+function igSrcMix(){
+  let m=(D.scan_totals&&D.scan_totals.by_source)||{};
+  if(!Object.keys(m).length){m={};(D.decisions||[]).forEach(x=>{m[x.source||'?']=(m[x.source||'?']||0)+1});(D.trades||[]).forEach(t=>{const k=t.news&&t.news.source_key;if(k)m[k]=(m[k]||0)+1})}
+  const tot=Object.values(m).reduce((a,b)=>a+b,0)||1;
+  return `<div class="srcmix">${Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="srow"><span>${esc(srcName(k))}</span><div class="sbar"><i style="width:${Math.max(2,v/tot*100)}%"></i></div><b>${v.toLocaleString()}</b></div>`).join('')}</div>`;
 }
-function ignoredRows(){
-  let X=(D.decisions||[]).filter(x=>IG.stage==='All'||x.stage===IG.stage);
-  const q=IG.q.trim().toLowerCase();
-  if(q)X=X.filter(x=>((x.ticker||'')+' '+(x.headline||'')).toLowerCase().includes(q));
-  const n=X.length;X=X.slice(0,300);
-  if(!X.length)return '<span class="muted">Nothing here yet.</span>';
-  return `<table><tr><th>When</th><th>Stock</th><th>Stage</th><th>Why it was ignored</th><th>Score</th><th>News</th></tr>${X.map(x=>`<tr><td>${ist(x.at)}</td><td><b>${esc(x.ticker)}</b></td><td><span class="chip">${esc(x.stage)}</span></td><td>${esc(x.reason)}</td><td>${x.score==null?'—':Number(x.score).toFixed(2)}</td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc((x.headline||'').slice(0,100))}</a>`:''} <span class="muted">${esc(x.source||'')}</span></td></tr>`).join('')}</table>${n>300?`<p class="note">Showing the latest 300 of ${n}.</p>`:''}`;
+function ignoredBlock(){
+  const T=D.scan_totals||{};
+  return `<p class="note">Since the start: <b>${(T.items_read||0).toLocaleString()}</b> new news items read in ${T.scans||0} scans &rarr; <b>${(T.judged||0).toLocaleString()}</b> judged by the analyst &rarr; <b>${T.above_threshold||0}</b> above the quality bar &rarr; <b>${T.traded||0}</b> actually traded. Open a step below to see what was selected or ignored, and why.</p>
+  <details class="stage" id="igsrc"><summary><b>Where the news came from</b><span class="muted"> · by source</span></summary>${igSrcMix()}</details>
+  <div class="filters"><input id="igq" placeholder="Search ticker or headline" value="${esc(IG.q)}"></div>
+  <div id="igt">${igStages()}</div>`;
+}
+function igRow(x){
+  const q=(x.headline||'').slice(0,110);
+  return `<details class="ig"><summary><span class="t">${ist(x.at)}</span><b>${esc(x.ticker)}</b><span class="h">${esc(q)}</span><span class="chip">${x.score==null?'no score':'score '+Number(x.score).toFixed(2)}</span></summary>
+   <div class="igb"><p><b>Why:</b> ${esc(x.reason)}</p><p class="muted">Source: ${esc(srcName(x.source))}${x.confidence!=null?' · analyst confidence '+Number(x.confidence).toFixed(2):''}${x.url?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">open the story</a>`:''}</p></div></details>`;
+}
+function igStages(){
+  const q=IG.q.trim().toLowerCase(),match=x=>!q||((x.ticker||'')+' '+(x.headline||'')).toLowerCase().includes(q);
+  const groups=[];
+  const traded=(D.trades||[]).filter(t=>match({ticker:t.ticker,headline:t.news&&t.news.headline})).map(t=>({at:t.signal_at,ticker:t.ticker,headline:t.news&&t.news.headline,url:t.news&&t.news.url,source:t.news&&t.news.source_key,score:t.score,confidence:t.confidence,reason:'SELECTED: '+(t.rationale||'')}));
+  groups.push({id:'__traded',title:'Selected and traded',sub:'passed every check and was bought',rows:traded});
+  const C=D.decision_counts||{};
+  Object.keys(C).sort((a,b)=>(a.startsWith('Analyst')?0:1)-(b.startsWith('Analyst')?0:1)).forEach(k=>{
+    const sub=k.startsWith('Analyst')?'read by the AI, judged not worth a trade':k.startsWith('Screened')?'rejected by code before the AI saw it':'';
+    groups.push({id:k,title:k,sub,rows:(D.decisions||[]).filter(x=>x.stage===k&&match(x)),total:C[k]});
+  });
+  return groups.map(g=>{
+    const n=g.rows.length,sh=IG.shown[g.id]||10,open=IG.open.has(g.id)||(q&&n);
+    return `<details class="stage" data-g="${esc(g.id)}" ${open?'open':''}><summary><b>${esc(g.title)}</b> <span class="cnt">${q?n+' match':(g.total||n)}</span><span class="muted"> · ${esc(g.sub)}</span></summary>
+     ${n?g.rows.slice(0,sh).map(igRow).join('')+(n>sh?`<button class="mini igmore" data-g="${esc(g.id)}">Show 10 more (${n-sh} left)</button>`:''):'<span class="muted" style="padding:8px 0;display:block">Nothing here yet.</span>'}</details>`;
+  }).join('');
 }
 function wireIgnored(){
-  document.querySelectorAll('#igf .chip').forEach(c=>c.onclick=()=>{IG.stage=c.dataset.s;$('#igt').innerHTML=ignoredRows();document.querySelectorAll('#igf .chip').forEach(x=>x.classList.toggle('on',x.dataset.s===IG.stage))});
-  const q=$('#igq');if(q)q.oninput=()=>{IG.q=q.value;$('#igt').innerHTML=ignoredRows()};
+  const t=$('#igt');if(!t)return;
+  t.addEventListener('toggle',e=>{const g=e.target.dataset&&e.target.dataset.g;if(!g)return;e.target.open?IG.open.add(g):IG.open.delete(g)},true);
+  t.addEventListener('click',e=>{const b=e.target.closest('.igmore');if(!b)return;IG.shown[b.dataset.g]=(IG.shown[b.dataset.g]||10)+10;t.innerHTML=igStages()});
+  const q=$('#igq');if(q)q.oninput=()=>{IG.q=q.value;t.innerHTML=igStages()};
 }
 function alertsBlock(){
   const A=(D.alerts||[]).slice(0,40);

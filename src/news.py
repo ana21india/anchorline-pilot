@@ -25,6 +25,9 @@ RSS_FEEDS = {
         PRN + "health-latest-news/health-latest-news-list.rss",
         PRN + "technology-latest-news/technology-latest-news-list.rss",
         PRN + "energy-latest-news/energy-latest-news-list.rss"]),
+    "benzinga_rss": ("Benzinga (RSS)", ["https://www.benzinga.com/feed"]),
+    "nasdaq_com": ("Nasdaq.com", ["https://www.nasdaq.com/feed/rssoutbound?category=Stocks",
+                                  "https://www.nasdaq.com/feed/rssoutbound?category=Earnings"]),
     "globenewswire": ("GlobeNewswire", [
         "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/"
         "GlobeNewswire%20-%20News%20about%20Public%20Companies"]),
