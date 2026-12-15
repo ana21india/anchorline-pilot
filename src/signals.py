@@ -115,7 +115,7 @@ def scan(ctx):
         try:
             out = ctx.llm.json("signal_scan", system,
                                "Evaluate these items:\n" + json.dumps(payload, ensure_ascii=False),
-                               max_tokens=3000)
+                               max_tokens=8000)
         except Exception as e:  # noqa: BLE001
             ctx.log("llm:signal_scan", e)
             continue  # items stay unseen, retried next scan

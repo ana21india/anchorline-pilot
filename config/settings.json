@@ -52,7 +52,7 @@
       "gemini-2.5-flash": {"in": 0.30, "out": 2.50}
     },
     "max_items_per_scan": 40,
-    "batch_size": 10
+    "batch_size": 6
   },
   "schedule": {
     "report_minutes_before_open": 60,
