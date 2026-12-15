@@ -524,7 +524,7 @@
   {
    "id": "T0011",
    "ticker": "GRAL",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-15T19:45:19Z",
    "session_date": "2026-12-15",
    "news": {
@@ -553,12 +553,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0012",
    "ticker": "KGS",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-15T19:45:19Z",
    "session_date": "2026-12-15",
    "news": {
@@ -587,12 +588,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0013",
    "ticker": "AVEX",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-15T19:45:19Z",
    "session_date": "2026-12-15",
    "news": {
@@ -621,7 +623,8 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   }
  ],
  "decisions": [
@@ -4392,6 +4395,14 @@
    "positions": 7,
    "open": true,
    "spy": 690.67
+  },
+  {
+   "at": "2026-12-15T21:09:29Z",
+   "equity": 99499.37,
+   "cash": 70831.59,
+   "positions": 7,
+   "open": false,
+   "spy": 688.52
   }
  ],
  "news_seen": {
@@ -4870,7 +4881,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-15T19:44:08Z",
-  "last_tick_at": "2026-12-15T20:54:58Z",
+  "last_tick_at": "2026-12-15T21:09:29Z",
   "trade_seq": 13,
   "errors": [
    {
@@ -4929,7 +4940,14 @@
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 165
+  "screened_out": 165,
+  "digests": {
+   "2026-12-15": {
+    "sent_at": "2026-12-15T21:09:28Z",
+    "alerts": 16
+   }
+  },
+  "digest_upto": "2026-12-15T21:09:28Z"
  },
  "scans": [
   {

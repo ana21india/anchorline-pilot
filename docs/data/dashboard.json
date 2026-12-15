@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-15T20:54:58Z",
+ "generated_at": "2026-12-15T21:09:29Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99631.62,
+  "equity": 99499.37,
   "cash": 70831.59,
-  "cash_pct": 71.09,
-  "invested": 28800.03,
-  "return_pct": -0.368,
-  "pnl": -368.38,
-  "day_change_pct": -0.368,
+  "cash_pct": 71.19,
+  "invested": 28667.78,
+  "return_pct": -0.501,
+  "pnl": -500.63,
+  "day_change_pct": -0.501,
   "completed_trades": 1,
   "open_positions": 7,
   "win_rate": 0.0,
   "realized_pnl": -334.53,
   "target_trades": 20,
-  "market_open": true,
-  "session_date": "2026-12-15",
+  "market_open": false,
+  "session_date": "2026-12-16",
   "total_cost_usd": 0.1947
  },
  "positions": [
@@ -27,181 +27,67 @@
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.4839,
-   "value": 4053.8167,
-   "weight_pct": 4.07,
-   "pnl_pct": -0.31
+   "price": 11.49,
+   "value": 4055.97,
+   "weight_pct": 4.08,
+   "pnl_pct": -0.26
   },
   {
    "symbol": "DIS",
    "qty": 31.0,
    "avg_entry": 130.81,
-   "price": 129.64,
-   "value": 4018.84,
-   "weight_pct": 4.03,
-   "pnl_pct": -0.89
+   "price": 129.71,
+   "value": 4021.01,
+   "weight_pct": 4.04,
+   "pnl_pct": -0.84
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.41,
-   "value": 4049.21,
-   "weight_pct": 4.06,
-   "pnl_pct": -0.41
+   "price": 14.55,
+   "value": 4088.55,
+   "weight_pct": 4.11,
+   "pnl_pct": 0.55
   },
   {
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 152.08,
-   "value": 3954.08,
-   "weight_pct": 3.97,
-   "pnl_pct": 0.41
+   "price": 149.8249,
+   "value": 3895.4474,
+   "weight_pct": 3.92,
+   "pnl_pct": -1.08
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.945,
-   "value": 4114.335,
-   "weight_pct": 4.13,
-   "pnl_pct": 1.54
+   "price": 39.8452,
+   "value": 4104.0556,
+   "weight_pct": 4.12,
+   "pnl_pct": 1.28
   },
   {
    "symbol": "QURE",
    "qty": 225.0,
    "avg_entry": 20.52,
-   "price": 20.31,
-   "value": 4569.75,
-   "weight_pct": 4.59,
-   "pnl_pct": -1.02
+   "price": 20.03,
+   "value": 4506.75,
+   "weight_pct": 4.53,
+   "pnl_pct": -2.39
   },
   {
    "symbol": "STM",
    "qty": 100.0,
    "avg_entry": 40.3903,
-   "price": 40.4,
-   "value": 4040.0,
-   "weight_pct": 4.05,
-   "pnl_pct": 0.02
+   "price": 39.96,
+   "value": 3996.0,
+   "weight_pct": 4.02,
+   "pnl_pct": -1.06
   }
  ],
  "trades": [
-  {
-   "id": "T0013",
-   "ticker": "AVEX",
-   "status": "queued",
-   "signal_at": "2026-12-15T19:45:19Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.62,
-   "trust": 0.5,
-   "score": 0.62,
-   "event_type": "contract",
-   "sector": "Industrials",
-   "rationale": "AEVEX Corp. announced a strategic manufacturing partnership with Mississippi State University supported by a $37.3 million defense award for unmanned aircraft systems. The substantial government funding provides direct backing for manufacturing scale-up and expanded operational capacity over the near-to-medium term.",
-   "key_risk": "Execution risks and potential illiquidity or volatility associated with smaller defense contractors.",
-   "news": {
-    "id": "alp-144821042",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "AEVEX Corp. Partners with Mississippi State University for UAS Manufacturing",
-    "summary": "AEVEX Corp. has entered a collaboration with Mississippi State University's Advanced Composites Institute, supported by a $37.3 million Department of War award, to advance high-rate, low-cost manufacturing for unmanned aircraft systems.",
-    "url": "https://ayondo.com/en/bwr/US00835T1079/aevex-corp/aevex-announces-defense-backed-manufacturing-initiative-with-mississippi-state-university-20261215971276r1",
-    "published_at": "2026-12-15T19:04:04Z"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0012",
-   "ticker": "KGS",
-   "status": "queued",
-   "signal_at": "2026-12-15T19:45:19Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.65,
-   "trust": 0.5,
-   "score": 0.65,
-   "event_type": "other",
-   "sector": "Energy",
-   "rationale": "The Department of Justice officially declined to prosecute Kodiak Gas Services regarding potential Antiterrorism Act and IEEPA violations, concluding the matter with a manageable $2.4 million forfeiture. Removing this significant legal overhang reduces tail risk for the company and is likely to drive relief buying over the next 1-3 trading days. The tiny financial penalty makes this a net positive resolution relative to potential enforcement actions.",
-   "key_risk": "Broader energy sector volatility or prior market anticipation of a mild settlement could mute the price response.",
-   "news": {
-    "id": "alp-144819325",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "DOJ Declines to Prosecute Kodiak Gas Services, Inc. Following Voluntary Self-Disclosure",
-    "summary": "The Department of Justice has issued a declination to prosecute Kodiak Gas Services, Inc. regarding potential violations of the Antiterrorism Act and IEEPA, resolving the matter with a $2.4 million forfeiture.",
-    "url": "https://natlawreview.com/article/doj-declines-prosecute-kodiak-gas-services-first-corporate-resolution-combining",
-    "published_at": "2026-12-15T19:03:40Z"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0011",
-   "ticker": "GRAL",
-   "status": "queued",
-   "signal_at": "2026-12-15T19:45:19Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.85,
-   "trust": 0.5,
-   "score": 0.85,
-   "event_type": "approval",
-   "sector": "Healthcare",
-   "rationale": "The FDA granted premarket approval to GRAIL's Galleri test, making it the first approved multi-cancer detection test for roughly 100 cancer types. This major regulatory milestone validates the technology and significantly expands market adoption potential, driving strong buying interest over the 1-3 day horizon.",
-   "key_risk": "Uncertainty surrounding reimbursement timelines and commercial insurance coverage adoption.",
-   "news": {
-    "id": "alp-144819338",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test",
-    "summary": "The U.S. Food and Drug Administration has granted premarket approval to GRAIL's Galleri blood test, the first multi-cancer detection test designed to screen for approximately 100 cancer types and subtypes.",
-    "url": "https://www.prnewswire.com/news-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test-302968104.html",
-    "published_at": "2026-12-15T19:03:56Z"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
   {
    "id": "T0010",
    "ticker": "MRVL",
@@ -214,8 +100,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 16.12,
-   "return_pct": 0.41,
+   "pnl": -42.5126,
+   "return_pct": -1.08,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -399,8 +285,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -12.7433,
-   "return_pct": -0.31,
+   "pnl": -10.59,
+   "return_pct": -0.26,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -447,8 +333,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -16.86,
-   "return_pct": -0.41,
+   "pnl": 22.48,
+   "return_pct": 0.55,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -495,8 +381,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 0.97,
-   "return_pct": 0.02,
+   "pnl": -43.03,
+   "return_pct": -1.06,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -543,8 +429,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -47.25,
-   "return_pct": -1.02,
+   "pnl": -110.25,
+   "return_pct": -2.39,
    "confidence": 0.7,
    "trust": 0.5,
    "score": 0.7,
@@ -591,8 +477,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -36.27,
-   "return_pct": -0.89,
+   "pnl": -34.1,
+   "return_pct": -0.84,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -639,8 +525,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 62.185014,
-   "return_pct": 1.54,
+   "pnl": 51.905614,
+   "return_pct": 1.28,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -4333,8 +4219,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3816.4,
-   "pnl": -14.11
+   "value": 3811.33,
+   "pnl": -19.18
   },
   {
    "id": 2,
@@ -4343,8 +4229,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 8981.87,
-   "pnl": -33.21
+   "value": 8969.95,
+   "pnl": -45.13
   },
   {
    "id": 3,
@@ -4353,8 +4239,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8543.64,
-   "pnl": -31.59
+   "value": 8532.3,
+   "pnl": -42.93
   },
   {
    "id": 4,
@@ -4363,8 +4249,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11043.42,
-   "pnl": -40.83
+   "value": 11028.76,
+   "pnl": -55.49
   },
   {
    "id": 5,
@@ -4373,8 +4259,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5240.83,
-   "pnl": -19.38
+   "value": 5233.88,
+   "pnl": -26.33
   },
   {
    "id": 6,
@@ -4383,8 +4269,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5107.83,
-   "pnl": -18.89
+   "value": 5101.05,
+   "pnl": -25.67
   },
   {
    "id": 7,
@@ -4393,8 +4279,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9254.76,
-   "pnl": -34.22
+   "value": 9242.48,
+   "pnl": -46.5
   },
   {
    "id": 8,
@@ -4403,8 +4289,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8599.2,
-   "pnl": -31.79
+   "value": 8587.78,
+   "pnl": -43.21
   },
   {
    "id": 9,
@@ -4413,8 +4299,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5517.19,
-   "pnl": -20.4
+   "value": 5509.87,
+   "pnl": -27.72
   },
   {
    "id": 10,
@@ -4423,8 +4309,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8822.75,
-   "pnl": -32.62
+   "value": 8811.04,
+   "pnl": -44.33
   },
   {
    "id": 11,
@@ -4433,8 +4319,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6329.48,
-   "pnl": -23.4
+   "value": 6321.08,
+   "pnl": -31.8
   },
   {
    "id": 12,
@@ -4443,8 +4329,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9631.56,
-   "pnl": -35.61
+   "value": 9618.77,
+   "pnl": -48.4
   },
   {
    "id": 13,
@@ -4453,8 +4339,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3916.73,
-   "pnl": -14.48
+   "value": 3911.53,
+   "pnl": -19.68
   },
   {
    "id": 14,
@@ -4463,8 +4349,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4825.97,
-   "pnl": -17.84
+   "value": 4819.56,
+   "pnl": -24.25
   }
  ],
  "equity_curve": [
@@ -4617,6 +4503,11 @@
    "t": "2026-12-15T20:54:58Z",
    "equity": 99631.62,
    "spy": 690.67
+  },
+  {
+   "t": "2026-12-15T21:09:29Z",
+   "equity": 99499.37,
+   "spy": 688.52
   }
  ],
  "errors": [
