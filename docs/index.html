@@ -81,6 +81,7 @@ footer{max-width:1280px;margin:0 auto}
 header.top{flex-wrap:nowrap}nav{margin-left:auto}.runbox{flex-wrap:nowrap}#lastrun{white-space:nowrap}
 @media(max-width:900px){header.top{flex-wrap:wrap}.runbox{flex-wrap:wrap}}
 @media(max-width:720px){.hero{padding:34px 18px 18px}header.top{padding:10px 16px}#app.inner{padding:14px}main.frame{border-radius:22px;padding:8px;margin:6px 8px 24px}}
+.homecard{display:block;text-decoration:none;color:inherit;padding:20px}.homecard:hover{background:#faf8f5}.homecard h3{font-family:'Petrona',Georgia,serif;font-size:20px;margin:0 0 6px}.homecard p{color:var(--muted);margin:0 0 12px;font-size:14px}.homecard span{font-weight:600;font-size:14px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
@@ -88,13 +89,14 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 <header class="top">
   <div class="brand"><span class="logo">A</span><span class="word">Anchorline</span></div>
   <nav>
+    <button data-v="home">Home</button>
     <button data-v="karthik">Investment Head</button>
     <button data-v="family">Client Families</button>
     <button data-v="anand">Owner Summary</button>
   </nav>
   <div class="runbox"><button class="runbtn" id="runbtn" title="Starts one extra trading run now (the system also runs by itself every ~15 minutes)">▶ Run now</button><span id="runmsg"></span><div id="lastrun"></div></div>
 </header>
-<section class="hero">
+<section class="hero" id="hero">
   <span class="badge">Paper-trading pilot · 14–18 Dec 2026</span>
   <h1>Every trade, <span>explained.</span></h1>
   <p class="lead">An autonomous, news-driven pilot for 14 families. Safety rules enforced in code, a written reason and a news link behind every position.</p>
@@ -499,12 +501,21 @@ function bestWorst(){
   return `<table><tr><th>Stock</th><th>Return</th><th>P&L</th><th>News behind it</th></tr>${list.map(row).join('')}</table>`;
 }
 
+function viewHome(){
+  const S=D.summary,card=(v,t,d)=>`<a class="card homecard" href="#${v}"><h3>${t}</h3><p>${d}</p><span>Open →</span></a>`;
+  $('#app').innerHTML=`<div class="grid k4">${kpi('Portfolio value',money(S.equity),pct(S.return_pct)+' since start',cls(S.return_pct))}${kpi('Completed trades',S.completed_trades+' / '+S.target_trades,'open positions: '+S.open_positions)}${kpi('Cash',S.cash_pct+'%','no margin, no shorting')}${kpi('Market',S.market_open?'OPEN':'Closed','updates every 15 min')}</div>
+  <h2>Where to go</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+  ${card('karthik','Investment Head','Every trade, the news behind it, rules, decisions, ignored news and alerts.')}
+  ${card('family','Client Families','All 14 families, side-by-side comparison and per-family reports by email.')}
+  ${card('anand','Owner Summary','Headline results and the profit &amp; loss statement including running costs.')}</div>`;
+}
 function render(){
   destroyCharts();
-  const v=(location.hash.replace('#','').split('?')[0])||'karthik';
+  const v=(location.hash.replace('#','').split('?')[0])||'home';
+  $('#hero').style.display=v==='home'?'':'none';
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   if(!D){return}
-  ({karthik:viewKarthik,family:viewFamily,anand:viewAnand}[v]||viewKarthik)();
+  ({home:viewHome,karthik:viewKarthik,family:viewFamily,anand:viewAnand}[v]||viewHome)();
 }
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.v;render()});
 window.addEventListener('hashchange',render);
