@@ -122,7 +122,7 @@ and not acted on.
 ---
 
 ## Notes added in v2
-- **Pilot dates** are 15–20 Dec 2026 (`config/settings.json`). 19–20 Dec are a weekend, so entries happen 15–18 Dec; positions are then sold by their own 3-day deadlines (last: 22 Dec).
+- **Pilot dates** are 14–18 Dec 2026 (`config/settings.json`, per the case PDF). Positions opened late in the window are sold by their own 3-day deadlines (last: 22 Dec). Telegram and Tavily are optional extras; the system runs fully without them.
 - **Email security:** a rule-change email from Karthik's address is only obeyed if Gmail shows an authentication **pass** (DMARC/SPF/DKIM). A failed check is logged as a spoof; "no result" is logged as *unverified* and the system emails Karthik asking him to resend. To relax this, add a repository variable `REQUIRE_AUTH_PASS` = `0` (Settings → Secrets and variables → Actions → Variables).
 - **Gemini:** if the default model has been retired, the system automatically tries the fallback models in `settings.json`. Run **Setup check** to see which model works; token cost for unlisted models uses a default price.
 - **Daily report** is sent ~19:00 IST (60 minutes before the US open).

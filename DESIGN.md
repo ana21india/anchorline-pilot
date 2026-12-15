@@ -18,7 +18,7 @@ Family / Mr Anand views); offline simulation; README; "Setup check" workflow.
 **Out:** live trading, margin, shorting, options, crypto, pre/after-hours orders, logins per
 family, any guarantee of profit.
 
-**Pilot window:** trading days 15–20 Dec 2026. 19–20 Dec are a weekend, so new entries happen on
+**Pilot window:** trading days 14–18 Dec 2026 (per the case PDF; supersedes the 15–20 Dec in the typed brief). New entries happen on
 Tue 15, Wed 16, Thu 17 and Fri 18 Dec. The system keeps running afterwards until every position
 is sold by its own 3-day deadline (last possible sale: Tue 22 Dec).
 
@@ -59,7 +59,7 @@ contributions totalling $100,000. Mr Anand view: summary + why money is spread.
 
 | # | Finding | Proposed fix |
 |---|---|---|
-| G1 | `settings.json` pilot dates are 14–18 Dec; brief says 15–20 Dec. | Start 15 Dec, end 20 Dec. |
+| G1 | `settings.json` pilot dates are 14–18 Dec; brief said 15–20 Dec but the case PDF says 14–18 Dec. | Keep 14–18 Dec (PDF is authoritative). |
 | G2 | Old DESIGN.md named files that do not exist (`risk.py`, `execution.py`, `setup_account.py`) and said a 30-min exit window; code uses 45. | This document replaces it. |
 | G3 | Email auth: only an explicit `fail` is rejected; a mail with no auth header is trusted. A spoof of the authorised address could slip through. | Require an auth **pass** (DMARC, or SPF/DKIM aligned) before changing rules; otherwise log + ask for confirmation. (Needs your choice – see questions.) |
 | G4 | Bug: inbox mails are marked read BEFORE the LLM runs. If the LLM fails, the "retry next run" never happens and Karthik's change is lost. | Mark read only after successful processing. |
