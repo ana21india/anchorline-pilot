@@ -62,7 +62,8 @@ def fetch_alpaca(alpaca, since):
 def _cik_map():
     r = requests.get(SEC_TICKERS, headers={"User-Agent": SEC_UA}, timeout=20)
     r.raise_for_status()
-    return {int(v["cik_str"]): v["ticker"].upper() for v in r.json().values()}
+    return {int(v["cik_str"]): v["ticker"].upper() for v in r.json().values()
+            if re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", v["ticker"].upper())}   # drops preferreds like COF-PN
 
 
 def fetch_sec(since):

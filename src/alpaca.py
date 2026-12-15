@@ -84,9 +84,18 @@ class Alpaca:
         symbols = list(dict.fromkeys(symbols))
         for i in range(0, len(symbols), 50):
             chunk = symbols[i:i + 50]
-            data = self._req("GET", f"{DATA_URL}/v2/stocks/snapshots",
-                             params={"symbols": ",".join(chunk), "feed": "iex"})
-            out.update(data or {})
+            try:
+                data = self._req("GET", f"{DATA_URL}/v2/stocks/snapshots",
+                                 params={"symbols": ",".join(chunk), "feed": "iex"})
+                out.update(data or {})
+            except AlpacaError:
+                # one bad symbol must not kill the whole scan: retry one by one, skip the bad ones
+                for sym in chunk:
+                    try:
+                        out.update(self._req("GET", f"{DATA_URL}/v2/stocks/snapshots",
+                                             params={"symbols": sym, "feed": "iex"}) or {})
+                    except AlpacaError as e:
+                        print(f"[warn] snapshot skipped for {sym}: {e}")
         return out
 
     def daily_dollar_volume(self, symbols, start_iso, end_iso):
