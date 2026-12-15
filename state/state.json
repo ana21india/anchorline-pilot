@@ -2583,6 +2583,22 @@
    "losses": 0,
    "trades": 0,
    "history": []
+  },
+  "benzinga_rss": {
+   "trust": 0.5,
+   "prior": 0.5,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
+  },
+  "nasdaq_com": {
+   "trust": 0.45,
+   "prior": 0.45,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
   }
  },
  "rules": {
@@ -3032,6 +3048,14 @@
    "positions": 6,
    "open": true,
    "spy": 692.74
+  },
+  {
+   "at": "2026-12-15T18:41:36Z",
+   "equity": 100152.13,
+   "cash": 75104.08,
+   "positions": 6,
+   "open": true,
+   "spy": 692.05
   }
  ],
  "news_seen": {
@@ -3421,7 +3445,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-15T18:19:08Z",
-  "last_tick_at": "2026-12-15T18:33:18Z",
+  "last_tick_at": "2026-12-15T18:41:36Z",
   "trade_seq": 6,
   "errors": [
    {
