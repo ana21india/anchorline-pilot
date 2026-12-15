@@ -136,40 +136,58 @@ function lineChart(id,labels,data,label){
 }
 function curve(scale=1){const c=(D.equity_curve||[]);return{labels:c.map(p=>ist(p.t).replace(' IST','')),data:c.map(p=>+(p.equity*scale).toFixed(2))}}
 
+const KT_TABS=[['overview','Overview'],['trades','Trades'],['news','News &amp; decisions'],['rules','Rules &amp; emails'],['system','Reports &amp; system']];
+function ktTab(){const t=new URLSearchParams(location.hash.split('?')[1]||'').get('t');return KT_TABS.some(x=>x[0]===t)?t:'overview'}
 function viewKarthik(){
-  const S=D.summary;
+  const S=D.summary,tab=ktTab();
   const todayCost=(D.costs||[]).slice(-1)[0];
-  let h=`<div class="grid k4">
+  const sec=(t,sub,body)=>`<h2>${t}${sub?` <small>${sub}</small>`:''}</h2>${body}`;
+  const subtabs=`<div class="subtabs">${KT_TABS.map(([k,l])=>`<button class="${tab===k?'on':''}" data-kt="${k}">${l}</button>`).join('')}</div>`;
+  const kp=`<div class="grid k4">
    ${kpi('Portfolio value',money(S.equity),pct(S.return_pct)+' since start',cls(S.return_pct))}
    ${kpi('Cash',money(S.cash),S.cash_pct+'% of portfolio · no margin')}
    ${kpi('Completed trades',S.completed_trades+' / '+S.target_trades,'open positions: '+S.open_positions)}
    ${kpi('Win rate',S.win_rate==null?'—':S.win_rate+'%','realised P&L '+money(S.realized_pnl),cls(S.realized_pnl))}
-   ${kpi('Running cost',money(S.total_cost_usd),'latest day: '+money(todayCost?todayCost.total_usd:0))}
-  </div>
-  <h2>Portfolio value</h2><div class="card"><div class="chartbox"><canvas id="c1"></canvas></div></div>
-  <h2>Open positions <small>(cap ${D.rules.active.max_position_pct}% each)</small></h2><div class="card">${positionsTable()}</div>
-  <h2>Every trade and its reason <small>click a row for the news, rationale, risk checks and order IDs</small></h2><div class="card">${tradesTable()}</div>
-  <div class="grid two" style="margin-top:0">
-   <div><h2>Cost of running the system, per day</h2><div class="card">${costTable()}</div></div>
-   <div><h2>Source trust <small>(learning loop)</small></h2><div class="card">${sourceTable()}</div></div>
-  </div>
-  <h2>Pilot conditions in force</h2><div class="card">${rulesBlock()}</div>
-  <h2>Emails received and actions taken</h2><div class="card">${emailTable()}</div>
-  <h2>Daily reports sent</h2><div class="card">${reportsBlock()}</div>
-  <h2>Ignored news <small>everything the system read but did not trade, and why</small></h2><div class="card">${ignoredBlock()}</div>
-  <h2>Alerts <small>(same messages sent to Telegram and in the session digest email)</small></h2><div class="card">${alertsBlock()}</div>
-  ${(D.errors||[]).length?`<h2>System log (recent issues)</h2><div class="card"><pre>${esc(D.errors.map(e=>e.at+'  '+e.where+'  '+e.error).join('\n'))}</pre></div>`:''}`;
-  $('#app').innerHTML=h;const c=curve();lineChart('c1',c.labels,c.data,'Equity');
-  wireIgnored();
+   ${kpi('Running cost',cm(S.total_cost_usd),'latest day: '+cm(todayCost?todayCost.total_usd:0))}
+  </div>`;
+  let body='';
+  if(tab==='overview')body=kp+sec('Portfolio value','',`<div class="card"><div class="chartbox"><canvas id="c1"></canvas></div></div>`)
+    +sec('Open positions',`cap ${D.rules.active.max_position_pct}% each`,`<div class="card">${positionsTable()}</div>`)
+    +sec('Latest trades','the 5 most recent; see the Trades tab for all',`<div class="card">${tradesTable(5,true)}</div>`);
+  if(tab==='trades')body=sec('Every trade and its reason','click a row for the news, rationale, risk checks and order IDs',`<div class="card" id="trb">${tradesBlock()}</div>`);
+  if(tab==='news')body=sec('Ignored news','everything the system read, what was selected, what was not, and why',`<div class="card">${ignoredBlock()}</div>`)
+    +sec('Source trust','learning loop',`<div class="card">${sourceTable()}</div>`);
+  if(tab==='rules')body=sec('Pilot conditions in force','',`<div class="card">${rulesBlock()}</div>`)
+    +sec('Emails received and actions taken','',`<div class="card">${emailTable()}</div>`);
+  if(tab==='system')body=sec('Daily reports sent','newest first',`<div class="card">${reportsBlock()}</div>`)
+    +sec('Alerts','same messages as Telegram and the session digest email',`<div class="card">${alertsBlock()}</div>`)
+    +sec('Cost of running the system, per day','',`<div class="card">${costTable()}</div>`)
+    +((D.errors||[]).length?sec('System log','recent issues',`<div class="card"><pre>${esc(D.errors.map(e=>e.at+'  '+e.where+'  '+e.error).join('\n'))}</pre></div>`):'');
+  $('#app').innerHTML=subtabs+body;
+  document.querySelectorAll('[data-kt]').forEach(b=>b.onclick=()=>{location.hash='karthik?t='+b.dataset.kt});
+  if(tab==='overview'){const c=curve();lineChart('c1',c.labels,c.data,'Equity')}
+  if(tab==='news')wireIgnored();
+  wireTrades();
+}
+let TR={f:'All',n:15};
+function tradesBlock(){
+  const st=['All','Open','Closed','Other'],cnt=k=>D.trades.filter(t=>trGroup(t)===k||k==='All').length;
+  return `<div class="filters" id="trf">${st.map(k=>`<span class="chip ${TR.f===k?'on':''}" data-f="${k}">${k} · ${cnt(k)}</span>`).join('')}</div><div id="trt">${tradesTable(TR.n)}</div>`;
+}
+function trGroup(t){return ['open','exit_pending','entry_pending'].includes(t.status)?'Open':t.status==='closed'?'Closed':'Other'}
+function wireTrades(){
   document.querySelectorAll('tr.trade').forEach(r=>r.onclick=()=>{const d=document.getElementById('d-'+r.dataset.id);d.style.display=d.style.display==='none'?'':'none'});
+  document.querySelectorAll('#trf .chip').forEach(c=>c.onclick=()=>{TR.f=c.dataset.f;TR.n=15;$('#trb').innerHTML=tradesBlock();wireTrades()});
+  const m=document.getElementById('trmore');if(m)m.onclick=()=>{TR.n+=15;$('#trt').innerHTML=tradesTable(TR.n);wireTrades()};
 }
 function positionsTable(){
   if(!D.positions.length)return '<span class="muted">No open positions.</span>';
   return `<table><tr><th>Stock</th><th>Shares</th><th>Avg cost</th><th>Price</th><th>Value</th><th>Weight</th><th>P&L</th></tr>${D.positions.map(p=>`<tr><td><b>${esc(p.symbol)}</b></td><td>${p.qty}</td><td>${money(p.avg_entry)}</td><td>${money(p.price)}</td><td>${money(p.value)}</td><td>${p.weight_pct}%</td><td class="${cls(p.pnl_pct)}">${pct(p.pnl_pct)}</td></tr>`).join('')}</table>`;
 }
-function tradesTable(){
-  const T=D.trades.filter(t=>t.status!=='queued'||true);
-  if(!T.length)return '<span class="muted">No trades yet.</span>';
+function tradesTable(limit=15,latest=false){
+  let T=latest?D.trades.slice(-limit).reverse():D.trades.filter(t=>TR.f==='All'||trGroup(t)===TR.f).slice().reverse();
+  const total=T.length;T=T.slice(0,limit);
+  if(!T.length)return '<span class="muted">No trades here yet.</span>';
   return `<table><tr><th>ID</th><th>Stock</th><th>Status</th><th>Bought (session)</th><th>Shares</th><th>Entry</th><th>Exit</th><th>Return</th><th>Event</th><th>Score</th><th>Sell by</th></tr>${T.map(t=>`
    <tr class="trade" data-id="${t.id}"><td>${t.id}</td><td><b>${esc(t.ticker)}</b></td><td><span class="chip st-${t.status}">${t.status.replace('_',' ')}</span></td>
    <td>${esc(t.entry_session||'—')}</td><td>${t.qty??'—'}</td><td>${money(t.entry_price)}</td><td>${money(t.exit_price)}</td>
@@ -183,7 +201,7 @@ function tradesTable(){
     ${t.learning?`<b>Learning:</b> ${esc(t.learning)}<br>`:''}
     <b>Risk checks:</b><ul>${(t.risk_checks||[]).map(c=>'<li>'+esc(c)+'</li>').join('')}</ul>
     <span class="muted">Alpaca order IDs: ${esc((t.order_ids||[]).join(', ')||'—')} · client_order_id prefix anc-${t.id}</span>
-   </td></tr>`).join('')}</table>`;
+   </td></tr>`).join('')}</table>${(!latest&&total>limit)?`<button class="mini" id="trmore" style="margin-top:10px">Show 15 more (${total-limit} left)</button>`:''}`;
 }
 function costTable(){
   if(!(D.costs||[]).length)return '<span class="muted">No costs yet.</span>';
@@ -195,11 +213,13 @@ function sourceTable(){
   return `<table><tr><th>Source</th><th>Trust</th><th>Start</th><th>W / L</th></tr>${S.map(([k,v])=>`<tr><td>${esc(k)}</td><td><b>${v.trust.toFixed(2)}</b></td><td>${v.prior.toFixed(2)}</td><td>${v.wins} / ${v.losses}</td></tr>`).join('')}</table>
   <p class="note">After each closed trade the source's trust moves by 0.08 × tanh(return ÷ 3%). Score = LLM confidence × trust ÷ 0.5, so a source that keeps leading to losses needs ever stronger news to pass.</p>`;
 }
+const RULE_LABELS={trading_paused:['Trading paused','Stops all new buys'],max_position_pct:['Max per stock','% of the pool, hard cap'],entry_max_pct:['Max size of a new buy','% of the pool'],min_cash_pct:['Cash always kept','% of the pool'],max_hold_trading_days:['Longest hold','trading days'],stop_loss_pct:['Stop-loss','sell if down this %'],take_profit_pct:['Take-profit','sell if up this %'],max_new_trades_per_day:['Most new buys per day',''],max_open_positions:['Most open positions at once',''],min_score:['Minimum news score to trade','0 to 1'],banned_tickers:['Banned stocks',''],banned_sectors:['Banned sectors',''],allowed_tickers_only:['Only these stocks allowed','empty = all eligible'],disabled_sources:['Switched-off news sources',''],extra_guidance:['Extra guidance for the AI analyst','from Karthik']};
 function rulesBlock(){
-  const a=D.rules.active;const keys=['trading_paused','max_position_pct','entry_max_pct','min_cash_pct','max_hold_trading_days','stop_loss_pct','take_profit_pct','max_new_trades_per_day','max_open_positions','min_score','banned_tickers','banned_sectors','allowed_tickers_only','disabled_sources','extra_guidance'];
-  let h=`<table>${keys.map(k=>`<tr><td class="muted" style="width:240px">${k}</td><td>${esc(Array.isArray(a[k])?(a[k].join(', ')||'—'):(a[k]===''?'—':a[k]))}</td></tr>`).join('')}</table>`;
-  h+=`<h2 style="margin-top:16px">Changes received by email</h2>`;
-  h+=D.rules.changes.length?`<table><tr><th>When</th><th>Email</th><th>Change</th><th>Not applied</th></tr>${D.rules.changes.map(c=>`<tr><td>${ist(c.at)}</td><td>${esc(c.email_subject)}</td><td>${Object.entries(c.changes).map(([k,v])=>esc(k)+': '+esc(JSON.stringify(v.old))+' → '+esc(JSON.stringify(v.new))).join('<br>')}</td><td>${esc((c.refused||[]).join('; ')||'—')}</td></tr>`).join('')}</table>`:'<span class="muted">No changes yet — running on the original pilot rules.</span>';
+  const a=D.rules.active;
+  const cells=Object.entries(RULE_LABELS).map(([k,[l,u]])=>{let v=a[k];v=Array.isArray(v)?(v.join(', ')||'none'):(v===''||v==null?'none':(v===true?'Yes':v===false?'No':v));return `<div class="card rulecard"><div class="rt" style="margin:0 0 4px">${esc(l)}</div><div class="rv" style="font-size:22px;overflow-wrap:anywhere">${esc(v)}</div><div class="rt" style="font-size:12px">${esc(u)}</div></div>`}).join('');
+  let h=`<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(190px,1fr))">${cells}</div>`;
+  h+=`<h3 style="font-family:Petrona,Georgia,serif;font-size:19px;margin:20px 0 8px">Changes received by email</h3>`;
+  h+=D.rules.changes.length?`<table><tr><th>When</th><th>Email</th><th>Change</th><th>Not applied</th></tr>${D.rules.changes.map(c=>`<tr><td>${ist(c.at)}</td><td>${esc(c.email_subject)}</td><td>${Object.entries(c.changes).map(([k,v])=>esc((RULE_LABELS[k]||[k])[0])+': '+esc(JSON.stringify(v.old))+' → '+esc(JSON.stringify(v.new))).join('<br>')}</td><td>${esc((c.refused||[]).join('; ')||'—')}</td></tr>`).join('')}</table>`:'<span class="muted">No changes yet — running on the original pilot rules.</span>';
   return h;
 }
 function emailTable(){
@@ -256,7 +276,8 @@ function wireIgnored(){
 function alertsBlock(){
   const A=(D.alerts||[]).slice(0,40);
   if(!A.length)return '<span class="muted">No alerts yet.</span>';
-  return `<table>${A.map(a=>`<tr><td style="white-space:nowrap">${ist(a.at)}</td><td style="white-space:pre-wrap">${esc(a.text)}</td></tr>`).join('')}</table>`;
+  const row=a=>`<tr><td style="white-space:nowrap;vertical-align:top">${ist(a.at)}</td><td style="white-space:pre-wrap">${esc(a.text)}</td></tr>`;
+  return `<table>${A.slice(0,8).map(row).join('')}</table>${A.length>8?`<details class="stage"><summary>Older alerts <span class="cnt">${A.length-8}</span></summary><table>${A.slice(8).map(row).join('')}</table></details>`:''}`;
 }
 function decisionsTable(){
   const X=(D.decisions||[]).slice(0,40);
@@ -488,7 +509,7 @@ function pnlData(){
   (D.costs||[]).forEach(c=>{get(c.date).cost+=c.total_usd});
   return{S,init,llm,infra,cost,gross,net,closed,days:Object.values(day).filter(d=>d.date!=='unknown').sort((a,b)=>a.date<b.date?-1:1)};
 }
-const cm=x=>Math.abs(x)<1?'$'+Number(x).toFixed(4):money(x);
+function cm(x){return Math.abs(x)<1?'$'+Number(x).toFixed(4):money(x)}
 function pnlBlock(){
   const P=pnlData(),S=P.S,wins=P.closed.filter(t=>t.return_pct>0).length,n=P.closed.length;
   const row=(l,v,c='',b=false,note='')=>`<tr><td ${b?'style="font-weight:600"':''}>${l}${note?`<div class="muted" style="font-size:12px;font-weight:400">${note}</div>`:''}</td><td class="${c}" style="text-align:right;white-space:nowrap;${b?'font-weight:600':''}">${v}</td></tr>`;
