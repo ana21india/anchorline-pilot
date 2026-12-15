@@ -4,9 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anchorline Capital · News-Driven Pilot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Petrona:wght@600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
-:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2329;--muted:#6b737c;--line:#e4e2dc;--accent:#0f4c5c;--pos:#1a7f4b;--neg:#b23a3a;--chip:#eef3f4}
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2329;--muted:#6b737c;--line:#e4e2dc;--accent:#1c2024;--pos:#1a7f4b;--neg:#b23a3a;--chip:#eef3f4}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:14px}
 header{background:var(--accent);color:#fff;padding:18px 28px}
 header h1{margin:0;font-size:20px;font-weight:600;letter-spacing:.2px}header .sub{opacity:.8;font-size:13px;margin-top:4px}
@@ -39,23 +41,66 @@ select{font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--
 .chip.pick{cursor:pointer;border:1px solid var(--line);background:#fff}.chip.pick.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 dialog{border:0;border-radius:14px;padding:22px;width:min(460px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.25)}dialog::backdrop{background:rgba(0,0,0,.35)}
 dialog label{display:block;font-size:12px;color:var(--muted);margin:12px 0 4px}dialog select,dialog textarea{width:100%;font-size:14px;padding:8px;border-radius:8px;border:1px solid var(--line);font-family:inherit}
-@keyframes spin{to{transform:rotate(360deg)}}.spin{display:inline-block;width:12px;height:12px;border:2px solid #9db8bf;border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-2px;margin-right:6px}
+@keyframes spin{to{transform:rotate(360deg)}}.spin{display:inline-block;width:12px;height:12px;border:2px solid #d9d4cb;border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-2px;margin-right:6px}
+
+/* ===== v3 look: white canvas, ink type, serif headlines, pastel tags, pill controls ===== */
+:root{--bg:#fff;--card:#fff;--ink:#1c2024;--muted:#6f7680;--line:#ebe8e2;--accent:#1c2024;--pos:#1f9d63;--neg:#d1435b;--chip:#ceecf2;--beige:#f3efe9}
+body{font-family:'Geist',-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;background:#fff;color:var(--ink);-webkit-font-smoothing:antialiased}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 28px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}.logo{width:38px;height:38px;border-radius:50%;background:#1c2024;color:#f4d9c6;font-family:'Petrona',Georgia,serif;font-weight:700;display:grid;place-items:center;font-size:19px}
+.word{font-family:'Petrona',Georgia,serif;font-size:21px;font-weight:700;letter-spacing:-.01em}
+nav{background:transparent;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;color:#464c54;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}nav button:hover{background:#f3efe9}
+nav button.on{background:#1c2024;color:#fff;font-weight:500}
+.runbox{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.runbtn{background:#1c2024;color:#fff;border-radius:999px;padding:9px 18px;margin-left:0}
+#runmsg{color:var(--muted);margin-left:0;max-width:340px}#lastrun{color:var(--muted)!important;opacity:1!important;margin:0!important;font-family:'Geist Mono',monospace;font-size:11px!important}
+.hero{max-width:1280px;margin:0 auto;padding:52px 28px 26px}
+.badge{display:inline-block;border:1px solid #f3b9a8;color:#d9553a;border-radius:10px;padding:8px 14px;font-size:13px;font-weight:600;background:#fff}
+.hero h1{font-family:'Petrona',Georgia,serif;font-size:clamp(40px,7.2vw,76px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 14px;font-weight:700;color:var(--ink)}.hero h1 span{color:#b5b5b5}
+.lead{font-size:18px;line-height:1.5;color:#555c66;max-width:640px;margin:0 0 14px}
+.hero .sub{font-family:'Geist Mono',monospace;font-size:12px;color:var(--muted);opacity:1;margin:0}
+main.frame{background:var(--beige);border-radius:32px;padding:16px;max-width:1312px;margin:8px auto 40px;padding-top:16px}
+#app.inner{background:#fff;border-radius:20px;padding:24px;max-width:none;margin:0}
+.card{border:1px solid var(--line);border-radius:16px;box-shadow:none}
+h2{font-family:'Petrona',Georgia,serif;font-size:23px;font-weight:600;letter-spacing:-.015em;margin:30px 0 12px}h2 small{font-family:'Geist',sans-serif;font-size:12px}
+.kpi .l{font-size:11px;letter-spacing:.07em}.kpi .v{font-size:28px;font-weight:600;font-feature-settings:'tnum';letter-spacing:-.02em}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:500}td{font-feature-settings:'tnum'}
+tr.trade:hover{background:#faf8f5}
+.chip{border-radius:6px;background:#ceecf2;color:rgba(0,0,0,.75);font-size:11px;padding:3px 9px;font-weight:500}
+.st-open{background:#ceedc4}.st-closed{background:#e9e6df}.st-rejected,.st-cancelled{background:#eebfd3}.st-queued,.st-entry_pending,.st-exit_pending{background:#fbe0cb}
+.filters .chip{border-radius:999px;background:#f3efe9}.filters .chip.on{background:#1c2024;color:#fff}.chip.pick{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px}.chip.pick.on{background:#1c2024;color:#fff;border-color:#1c2024}
+.subtabs button{border-radius:999px;border:1px solid var(--line);font-family:inherit}.subtabs button.on{background:#1c2024;border-color:#1c2024}
+.banner{background:#fbf3ea;border:1px solid #f2dcc4;border-radius:14px}
+.mini{border-radius:999px;font-family:inherit}.mini.mail{border-color:#1c2024;color:#1c2024}
+.detail td{background:#faf8f5}pre{background:#faf8f5;border-radius:12px}
+select,input,textarea{font-family:inherit}
+footer{max-width:1280px;margin:0 auto}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.kpi .v{font-size:clamp(19px,2.1vw,27px);white-space:nowrap}.kpi{min-width:0}
+header.top{flex-wrap:nowrap}nav{margin-left:auto}.runbox{flex-wrap:nowrap}#lastrun{white-space:nowrap}
+@media(max-width:900px){header.top{flex-wrap:wrap}.runbox{flex-wrap:wrap}}
+@media(max-width:720px){.hero{padding:34px 18px 18px}header.top{padding:10px 16px}#app.inner{padding:14px}main.frame{border-radius:22px;padding:8px;margin:6px 8px 24px}}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
 <body>
-<header>
-  <div class="hdr"><div>
-  <h1>Anchorline Capital · News-Driven Paper-Trading Pilot</h1>
-  <div class="sub" id="sub">Loading…</div></div>
-  <div><button class="runbtn" id="runbtn" title="Starts one extra trading run now (the system also runs by itself every ~15 minutes)">▶ Run now</button><span id="runmsg"></span><div id="lastrun" style="font-size:12px;opacity:.9;margin:6px 0 0 14px;text-align:right"></div></div></div>
+<header class="top">
+  <div class="brand"><span class="logo">A</span><span class="word">Anchorline</span></div>
+  <nav>
+    <button data-v="karthik">Investment Head</button>
+    <button data-v="family">Client Families</button>
+    <button data-v="anand">Owner Summary</button>
+  </nav>
+  <div class="runbox"><button class="runbtn" id="runbtn" title="Starts one extra trading run now (the system also runs by itself every ~15 minutes)">▶ Run now</button><span id="runmsg"></span><div id="lastrun"></div></div>
 </header>
-<nav>
-  <button data-v="karthik">Investment Head — Karthik</button>
-  <button data-v="family">Client Family View</button>
-  <button data-v="anand">Owner Summary — Mr Anand</button>
-</nav>
-<main id="app"><div class="card">Loading data…</div></main>
+<section class="hero">
+  <span class="badge">Paper-trading pilot · 14–18 Dec 2026</span>
+  <h1>Every trade, <span>explained.</span></h1>
+  <p class="lead">An autonomous, news-driven pilot for 14 families. Safety rules enforced in code, a written reason and a news link behind every position.</p>
+  <div class="sub" id="sub">Loading…</div>
+</section>
+<main class="frame"><div id="app" class="inner"><div class="card">Loading data…</div></div></main>
 <dialog id="mailDlg"><h3 style="margin:0 0 4px">✉ Email this stakeholder</h3>
  <div class="note">Every email is delivered to the squad address <b>squad_1@pg27.mesaschool.co</b>. The chosen stakeholder is named in the subject; demo addresses are simulated and never mailed.</div>
  <label>Family</label><select id="mFam"></select>
@@ -77,7 +122,7 @@ function kpi(l,v,s,c=''){return `<div class="card kpi"><div class="l">${l}</div>
 function destroyCharts(){charts.forEach(c=>c.destroy());charts=[]}
 function lineChart(id,labels,data,label){
   if(!window.Chart)return;
-  charts.push(new Chart(document.getElementById(id),{type:'line',data:{labels,datasets:[{label,data,borderColor:'#0f4c5c',backgroundColor:'rgba(15,76,92,.08)',fill:true,pointRadius:0,tension:.2,borderWidth:2}]},
+  charts.push(new Chart(document.getElementById(id),{type:'line',data:{labels,datasets:[{label,data,borderColor:'#1c2024',backgroundColor:'rgba(28,32,36,.06)',fill:true,pointRadius:0,tension:.2,borderWidth:2}]},
   options:{animation:false,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money(c.parsed.y)}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#6b737c'},grid:{display:false}},y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US'),color:'#6b737c'},grid:{color:'#eeece6'}}}}}));
 }
 function curve(scale=1){const c=(D.equity_curve||[]);return{labels:c.map(p=>ist(p.t).replace(' IST','')),data:c.map(p=>+(p.equity*scale).toFixed(2))}}
@@ -201,7 +246,7 @@ function pctLine(id,labels,sets){
    options:{animation:false,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'}},scales:{x:{ticks:{maxTicksLimit:8,color:'#6b737c'},grid:{display:false}},y:{ticks:{callback:v=>v.toFixed(1),color:'#6b737c'},grid:{color:'#eeece6'}}}}}));
 }
 const FAM={tab:'overview',f:1,sel:[2,4],sort:'id',dir:1};
-const PAL=['#0f4c5c','#d97706','#7c3aed','#059669','#be123c'];
+const PAL=['#1c2024','#e0803a','#7c5cdb','#2fae78','#d6537f'];
 const EMAIL_URL='https://anchorline-pilot-lime.vercel.app/api/email',SQUAD='squad_1@pg27.mesaschool.co';
 const fshare=f=>f.contribution/D.pilot.initial_capital;
 const fval=f=>fshare(f)*D.summary.equity;
@@ -216,7 +261,7 @@ function readHash(){
 }
 function barChart(id,labels,data,colors,money_=true){
   if(!window.Chart)return;
-  charts.push(new Chart(document.getElementById(id),{type:'bar',data:{labels,datasets:[{data,backgroundColor:colors||'#0f4c5c',borderRadius:4}]},
+  charts.push(new Chart(document.getElementById(id),{type:'bar',data:{labels,datasets:[{data,backgroundColor:colors||'#1c2024',borderRadius:4}]},
    options:{animation:false,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money(c.parsed.y)}}},scales:{x:{ticks:{color:'#6b737c',maxRotation:60,minRotation:0},grid:{display:false}},y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US'),color:'#6b737c'},grid:{color:'#eeece6'}}}}}));
 }
 function multiLine(id,labels,sets){
@@ -326,14 +371,14 @@ function famCharts(){
     const F=sortRows(D.families);
     barChart('fo1',F.map(f=>f.name.replace('Family ','F')),F.map(f=>+fval(f).toFixed(2)));
     const pos=D.positions.map(p=>[p.symbol,p.value]);pos.push(['Cash',S.cash]);
-    if(window.Chart)charts.push(new Chart(document.getElementById('fo2'),{type:'doughnut',data:{labels:pos.map(x=>x[0]),datasets:[{data:pos.map(x=>x[1]),backgroundColor:['#0f4c5c','#d97706','#7c3aed','#059669','#be123c','#2563eb','#ca8a04','#0891b2','#9333ea','#65a30d','#dc2626','#475569','#a8a29e']}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'right'},tooltip:{callbacks:{label:x=>x.label+': '+money(x.parsed)}}}}}));
-    const bm=bench();if(bm)pctLine('fo4',bm.labels,[{label:'Anchorline pool',data:bm.pool,color:'#0f4c5c'},{label:'S&P 500 (SPY)',data:bm.spy,color:'#d97706'}]);
+    if(window.Chart)charts.push(new Chart(document.getElementById('fo2'),{type:'doughnut',data:{labels:pos.map(x=>x[0]),datasets:[{data:pos.map(x=>x[1]),backgroundColor:['#1c2024','#e0803a','#7c5cdb','#2fae78','#d6537f','#4a9fd8','#ca8a04','#0891b2','#9333ea','#65a30d','#dc2626','#475569','#a8a29e']}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'right'},tooltip:{callbacks:{label:x=>x.label+': '+money(x.parsed)}}}}}));
+    const bm=bench();if(bm)pctLine('fo4',bm.labels,[{label:'Anchorline pool',data:bm.pool,color:'#1c2024'},{label:'S&P 500 (SPY)',data:bm.spy,color:'#d97706'}]);
     else document.getElementById('fo4').parentNode.innerHTML='<span class="muted">The benchmark line fills in as the system records S&P 500 readings (from the next runs).</span>';
     barChart('fo3',F.map(f=>f.name.replace('Family ','F')),F.map(f=>+fgain(f).toFixed(2)),F.map(f=>fgain(f)>=0?'#1a7f4b':'#b23a3a'));
   }else if(FAM.tab==='compare'&&FAM.sel.length){
     const sel=FAM.sel.map(famById);
     multiLine('fc1',labels,sel.map(f=>({label:f.name,data:c.map(p=>+(p.equity*fshare(f)).toFixed(2))})));
-    if(window.Chart)charts.push(new Chart(document.getElementById('fc2'),{type:'bar',data:{labels:sel.map(f=>f.name),datasets:[{label:'Contributed',data:sel.map(f=>f.contribution),backgroundColor:'#9db8bf',borderRadius:4},{label:'Value today',data:sel.map(f=>+fval(f).toFixed(2)),backgroundColor:'#0f4c5c',borderRadius:4}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:x=>x.dataset.label+': '+money(x.parsed.y)}}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US')}}}}}));
+    if(window.Chart)charts.push(new Chart(document.getElementById('fc2'),{type:'bar',data:{labels:sel.map(f=>f.name),datasets:[{label:'Contributed',data:sel.map(f=>f.contribution),backgroundColor:'#d9d4cb',borderRadius:4},{label:'Value today',data:sel.map(f=>+fval(f).toFixed(2)),backgroundColor:'#1c2024',borderRadius:4}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:x=>x.dataset.label+': '+money(x.parsed.y)}}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US')}}}}}));
   }else if(FAM.tab==='detail'){
     const f=famById(FAM.f),sh=fshare(f);lineChart('fd1',labels,c.map(p=>+(p.equity*sh).toFixed(2)),f.name);
     const col=a=>a.map(x=>x[1]>=0?'#1a7f4b':'#b23a3a'),ps=profitBy(t=>t.ticker,sh),pc=profitBy(t=>t.sector,sh);
