@@ -547,17 +547,13 @@
    "prev_close": 98.13,
    "dollar_volume": 80930547.27,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.85 >= 0.55 (confidence 0.85 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $81M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0012",
@@ -585,17 +581,13 @@
    "prev_close": 41.965,
    "dollar_volume": 54300411.31714286,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $54M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0013",
@@ -623,17 +615,13 @@
    "prev_close": 16.85,
    "dollar_volume": 22389508.87,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.62 >= 0.55 (confidence 0.62 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $22M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   }
  ],
  "decisions": [
@@ -4372,6 +4360,14 @@
    "positions": 7,
    "open": true,
    "spy": 692.8
+  },
+  {
+   "at": "2026-12-15T20:12:27Z",
+   "equity": 99674.61,
+   "cash": 70831.59,
+   "positions": 7,
+   "open": true,
+   "spy": 693.44
   }
  ],
  "news_seen": {
@@ -4850,7 +4846,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-15T19:44:08Z",
-  "last_tick_at": "2026-12-15T19:58:17Z",
+  "last_tick_at": "2026-12-15T20:12:27Z",
   "trade_seq": 13,
   "errors": [
    {
