@@ -1,102 +1,219 @@
 {
- "generated_at": "2026-12-15T19:29:57Z",
+ "generated_at": "2026-12-15T19:45:19Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99761.9,
-  "cash": 64961.25,
-  "cash_pct": 65.12,
-  "invested": 34800.65,
-  "return_pct": -0.238,
-  "pnl": -238.1,
-  "day_change_pct": -0.238,
-  "completed_trades": 0,
-  "open_positions": 8,
-  "win_rate": null,
-  "realized_pnl": 0,
+  "equity": 99755.86,
+  "cash": 70831.59,
+  "cash_pct": 71.0,
+  "invested": 28924.27,
+  "return_pct": -0.244,
+  "pnl": -244.14,
+  "day_change_pct": -0.244,
+  "completed_trades": 1,
+  "open_positions": 7,
+  "win_rate": 0.0,
+  "realized_pnl": -334.53,
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-15",
-  "total_cost_usd": 0.166
+  "total_cost_usd": 0.1947
  },
  "positions": [
   {
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.545,
-   "value": 4075.385,
-   "weight_pct": 4.09,
-   "pnl_pct": 0.22
+   "price": 11.54,
+   "value": 4073.62,
+   "weight_pct": 4.08,
+   "pnl_pct": 0.17
   },
   {
    "symbol": "DIS",
    "qty": 31.0,
    "avg_entry": 130.81,
-   "price": 131.095,
-   "value": 4063.945,
+   "price": 130.93,
+   "value": 4058.83,
    "weight_pct": 4.07,
-   "pnl_pct": 0.22
-  },
-  {
-   "symbol": "GRAL",
-   "qty": 63.0,
-   "avg_entry": 98.49,
-   "price": 93.32,
-   "value": 5879.16,
-   "weight_pct": 5.89,
-   "pnl_pct": -5.25
+   "pnl_pct": 0.09
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.305,
-   "value": 4019.705,
-   "weight_pct": 4.03,
-   "pnl_pct": -1.14
+   "price": 14.36,
+   "value": 4035.16,
+   "weight_pct": 4.05,
+   "pnl_pct": -0.76
   },
   {
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 151.84,
-   "value": 3947.84,
-   "weight_pct": 3.96,
-   "pnl_pct": 0.25
+   "price": 151.45,
+   "value": 3937.7,
+   "weight_pct": 3.95,
+   "pnl_pct": -0.01
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.955,
-   "value": 4115.365,
+   "price": 39.985,
+   "value": 4118.455,
    "weight_pct": 4.13,
-   "pnl_pct": 1.56
+   "pnl_pct": 1.64
   },
   {
    "symbol": "QURE",
    "qty": 225.0,
    "avg_entry": 20.52,
-   "price": 20.69,
-   "value": 4655.25,
-   "weight_pct": 4.67,
-   "pnl_pct": 0.83
+   "price": 20.66,
+   "value": 4648.5,
+   "weight_pct": 4.66,
+   "pnl_pct": 0.68
   },
   {
    "symbol": "STM",
    "qty": 100.0,
    "avg_entry": 40.3903,
-   "price": 40.44,
-   "value": 4044.0,
-   "weight_pct": 4.05,
-   "pnl_pct": 0.12
+   "price": 40.52,
+   "value": 4052.0,
+   "weight_pct": 4.06,
+   "pnl_pct": 0.32
   }
  ],
  "trades": [
+  {
+   "id": "T0013",
+   "ticker": "AVEX",
+   "status": "queued",
+   "signal_at": "2026-12-15T19:45:19Z",
+   "entry_session": null,
+   "qty": null,
+   "entry_price": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": null,
+   "pnl": null,
+   "return_pct": null,
+   "confidence": 0.62,
+   "trust": 0.5,
+   "score": 0.62,
+   "event_type": "contract",
+   "sector": "Industrials",
+   "rationale": "AEVEX Corp. announced a strategic manufacturing partnership with Mississippi State University supported by a $37.3 million defense award for unmanned aircraft systems. The substantial government funding provides direct backing for manufacturing scale-up and expanded operational capacity over the near-to-medium term.",
+   "key_risk": "Execution risks and potential illiquidity or volatility associated with smaller defense contractors.",
+   "news": {
+    "id": "alp-144821042",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "AEVEX Corp. Partners with Mississippi State University for UAS Manufacturing",
+    "summary": "AEVEX Corp. has entered a collaboration with Mississippi State University's Advanced Composites Institute, supported by a $37.3 million Department of War award, to advance high-rate, low-cost manufacturing for unmanned aircraft systems.",
+    "url": "https://ayondo.com/en/bwr/US00835T1079/aevex-corp/aevex-announces-defense-backed-manufacturing-initiative-with-mississippi-state-university-20261215971276r1",
+    "published_at": "2026-12-15T19:04:04Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok quality score 0.62 >= 0.55 (confidence 0.62 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $22M >= $10M",
+    "FAIL daily entry limit 8 reached"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": []
+  },
+  {
+   "id": "T0012",
+   "ticker": "KGS",
+   "status": "queued",
+   "signal_at": "2026-12-15T19:45:19Z",
+   "entry_session": null,
+   "qty": null,
+   "entry_price": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": null,
+   "pnl": null,
+   "return_pct": null,
+   "confidence": 0.65,
+   "trust": 0.5,
+   "score": 0.65,
+   "event_type": "other",
+   "sector": "Energy",
+   "rationale": "The Department of Justice officially declined to prosecute Kodiak Gas Services regarding potential Antiterrorism Act and IEEPA violations, concluding the matter with a manageable $2.4 million forfeiture. Removing this significant legal overhang reduces tail risk for the company and is likely to drive relief buying over the next 1-3 trading days. The tiny financial penalty makes this a net positive resolution relative to potential enforcement actions.",
+   "key_risk": "Broader energy sector volatility or prior market anticipation of a mild settlement could mute the price response.",
+   "news": {
+    "id": "alp-144819325",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "DOJ Declines to Prosecute Kodiak Gas Services, Inc. Following Voluntary Self-Disclosure",
+    "summary": "The Department of Justice has issued a declination to prosecute Kodiak Gas Services, Inc. regarding potential violations of the Antiterrorism Act and IEEPA, resolving the matter with a $2.4 million forfeiture.",
+    "url": "https://natlawreview.com/article/doj-declines-prosecute-kodiak-gas-services-first-corporate-resolution-combining",
+    "published_at": "2026-12-15T19:03:40Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $54M >= $10M",
+    "FAIL daily entry limit 8 reached"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": []
+  },
+  {
+   "id": "T0011",
+   "ticker": "GRAL",
+   "status": "queued",
+   "signal_at": "2026-12-15T19:45:19Z",
+   "entry_session": null,
+   "qty": null,
+   "entry_price": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": null,
+   "pnl": null,
+   "return_pct": null,
+   "confidence": 0.85,
+   "trust": 0.5,
+   "score": 0.85,
+   "event_type": "approval",
+   "sector": "Healthcare",
+   "rationale": "The FDA granted premarket approval to GRAIL's Galleri test, making it the first approved multi-cancer detection test for roughly 100 cancer types. This major regulatory milestone validates the technology and significantly expands market adoption potential, driving strong buying interest over the 1-3 day horizon.",
+   "key_risk": "Uncertainty surrounding reimbursement timelines and commercial insurance coverage adoption.",
+   "news": {
+    "id": "alp-144819338",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test",
+    "summary": "The U.S. Food and Drug Administration has granted premarket approval to GRAIL's Galleri blood test, the first multi-cancer detection test designed to screen for approximately 100 cancer types and subtypes.",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test-302968104.html",
+    "published_at": "2026-12-15T19:03:56Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok quality score 0.85 >= 0.55 (confidence 0.85 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $81M >= $10M",
+    "FAIL daily entry limit 8 reached"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": []
+  },
   {
    "id": "T0010",
    "ticker": "MRVL",
@@ -109,8 +226,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 9.88,
-   "return_pct": 0.25,
+   "pnl": -0.26,
+   "return_pct": -0.01,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -236,17 +353,17 @@
   {
    "id": "T0007",
    "ticker": "GRAL",
-   "status": "exit_pending",
+   "status": "closed",
    "signal_at": "2026-12-15T19:03:04Z",
    "entry_session": "2026-12-15",
    "qty": 63.0,
    "entry_price": 98.49,
-   "exit_price": null,
+   "exit_price": 93.18,
    "exit_reason": "stop-loss hit (-5.2%)",
-   "closed_at": null,
+   "closed_at": "2026-12-15T19:44:08Z",
    "deadline": "2026-12-17",
-   "pnl": -325.71,
-   "return_pct": -5.25,
+   "pnl": -334.53,
+   "return_pct": -5.391,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -275,7 +392,7 @@
     "ok cash after order ~$68,902 (reserve $10,002, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source benzinga_rss trust 0.50 -> 0.42",
    "trims": [],
    "order_ids": [
     "db28dcbf-0721-4e24-8757-2e4eadd7e0bb",
@@ -294,8 +411,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 8.825,
-   "return_pct": 0.22,
+   "pnl": 7.06,
+   "return_pct": 0.17,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -342,8 +459,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -46.365,
-   "return_pct": -1.14,
+   "pnl": -30.91,
+   "return_pct": -0.76,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -390,8 +507,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 4.97,
-   "return_pct": 0.12,
+   "pnl": 12.97,
+   "return_pct": 0.32,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -438,8 +555,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 38.25,
-   "return_pct": 0.83,
+   "pnl": 31.5,
+   "return_pct": 0.68,
    "confidence": 0.7,
    "trust": 0.5,
    "score": 0.7,
@@ -486,8 +603,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 8.835,
-   "return_pct": 0.22,
+   "pnl": 3.72,
+   "return_pct": 0.09,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -534,8 +651,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 63.215014,
-   "return_pct": 1.56,
+   "pnl": 66.305014,
+   "return_pct": 1.64,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -568,6 +685,534 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "MAT",
+   "reason": "not selected by analyst: Inclusion in Newsweek's workplace culture list is a routine public relations accolade with no direct financial impact or near-term influence on Mattel's stock p",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Mattel Recognized in Newsweek's America's Greatest Workplaces for Culture & Belonging 2027",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421977/0/en/newsweek-names-america-s-greatest-workplaces-for-culture-belonging-2027.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "MUR",
+   "reason": "not selected by analyst: Goldman Sachs maintained a Hold rating and lowered its price target on Murphy Oil, which is a neutral to negative analyst action and not a long signal.",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Goldman Sachs Maintains Hold Rating on Murphy Oil and Lowers Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1007637108/goldman-sachs-maintains-murphy-oil-murus-with-hold-rating-cuts",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "LION",
+   "reason": "not selected by analyst: The broadcast announcement for a gala on Ebony TV is a routine media programming event that is immaterial to Lionsgate's total revenue and valuation. It does no",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "2026 Ebony Power 100 Gala to Air on Ebony TV by Lionsgate",
+   "url": "https://www.prnewswire.com/news-releases/2026-ebony-power-100-gala-hosted-by-tisha-campbell-to-air-sunday-january-17-exclusively-on-ebony-tv-by-lionsgate-302967996.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "MC",
+   "reason": "not selected by analyst: Moelis & Company served as financial adviser on an acquisition deal. Standard advisory role announcements are common business events for advisory firms and typi",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Moelis & Company Acts as Financial Adviser in Capricorn Acquisition",
+   "url": "https://www.investegate.co.uk/announcement/rns/capricorn-energy--cne/de-listing-and-cancellation-of-capricorn-shares/9925196",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "CNS",
+   "reason": "not selected by analyst: Cohen & Steers filed a routine Form 8.3 disclosure regarding its position in Prologis. Regulatory position updates are routine administrative filings that do no",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Cohen & Steers Capital Management Files Form 8.3 Disclosure Regarding Prologis, Inc.",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70391610-cohen-steers-capital-management-inc-form-8-3-prologis-inc-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "ESNT",
+   "reason": "not selected by analyst: UBS adjusted its price target on Essent Group to $66 from $63 while maintaining a Neutral rating. Minor target price tweaks with unchanged ratings are insuffici",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "UBS Adjusts Price Target on Essent Group to $66 From $63",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-essent-to-66-from-63-maintains-neutral-rating-ce7850dfd88ff02d",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "VSH",
+   "reason": "not selected by analyst: Vishay Intertechnology introduced a new high-precision thin film resistor product. Routine product announcements without quantified financial commitments or cus",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Vishay Intertechnology Introduces New High Precision Thin Film Wraparound Chip Resistor",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421932/0/en/vishay-intertechnology-thin-film-chip-resistor-combines-high-power-and-precision-enables-efficient-use-of-board-space.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "RHI",
+   "reason": "not selected by analyst: The analyst maintained a Sell rating and significantly lowered the price target from $56 to $30. This is a negative catalyst and does not meet the long-only cri",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Analyst Stephanie Moore Adjusts Price Target for Robert Half",
+   "url": "https://www.moomoo.com/hans/news/post/1007636980/jefferies-maintains-robert-half-rhius-with-sell-rating-cuts-target",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "ERAS",
+   "reason": "not selected by analyst: BofA Securities maintained a Neutral rating while modestly adjusting its price target from $20 to $22. Minor price target adjustments without a rating upgrade r",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "BofA Securities Adjusts Price Target on Erasca to $22",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/erasca-inc-bofa-securities-gibt-eine-neutrale-bewertung-ab-ce7850dfd88df52c",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "IOVA",
+   "reason": "not selected by analyst: Iovance is presenting poster data at an upcoming oncology medical conference. Routine poster presentations without specific top-line Phase 3 clinical wins rarel",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "Iovance Biotherapeutics Presents New Clinical Data at ESMO-IO 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421534/0/en/iovance-highlights-til-platform-and-next-generation-interleukin-2-il-2-approach-at-esmo-immuno-oncology-advanced-therapies-congress-2026.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "OTTR",
+   "reason": "not selected by analyst: The company announced a $1 million charitable donation to food insecurity organizations. Corporate philanthropy is a routine corporate responsibility event with",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Otter Tail Corporation Foundation Donates $1 Million to Combat Food Insecurity",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "SNEX",
+   "reason": "not selected by analyst: StoneX Payments partnered with South Korea's iM Bank to handle global cross-border payment infrastructure. While a positive operational win, single-bank partner",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "StoneX Payments Partners with South Korea's iM Bank for Cross-Border Payments",
+   "url": "https://cxp.asia/2026/12/15/im-bank-appoints-stonex-payments-to-expand-global-cross-border-payment-capabilities/",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "OGE",
+   "reason": "not selected by analyst: Morgan Stanley trimmed its price target on OGE Energy from $51 to $50 while maintaining an Equalweight rating. Minor target cuts on neutral ratings do not prese",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target on OGE Energy to $50 From $51",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-oge-energy-to-50-from-51-keeps-equalweight-rating-ce7850dfd88cfe26",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "OGS",
+   "reason": "not selected by analyst: Morgan Stanley slightly lowered its price target on ONE Gas from $85 to $84 while keeping an Equalweight rating. Minor price target adjustments with neutral rat",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target on ONE Gas to $84 From $85",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-one-gas-to-84-from-85-keeps-equalweight-rating-ce7850dfd88cf423",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "FUL",
+   "reason": "not selected by analyst: H.B. Fuller agreeing to a $75 million class action settlement represents a significant cash outlay and legal charge. While it removes legal uncertainty, a subst",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "H.B. Fuller Company Settles TEC Power Grout Class Action Lawsuit",
+   "url": "https://www.classaction.org/news/tec-power-grout-settlement-75m-deal-wraps-up-false-advertising-lawsuit",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "IDA",
+   "reason": "not selected by analyst: Morgan Stanley trimmed its price target on IDACORP from $155 to $151 while keeping an Overweight rating. A downward price target revision is not a catalyst for ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Morgan Stanley Adjusts IDACORP Price Target to $151",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-idacorp-price-target-to-151-from-155-maintains-overweight-rating-ce7850dfd88dff2d",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "DFTX",
+   "reason": "not selected by analyst: Employee inducement equity grants are routine administrative disclosures required by stock exchange rules. They provide no actionable market commentary or posit",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Definium Therapeutics Announces Employee Inducement Grants",
+   "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "AAOI",
+   "reason": "not selected by analyst: Market commentary speculating that Oracle's capex guidance could negatively impact Applied Optoelectronics is a negative/uncertain catalyst. Long-only positions",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Market Analysis Links Oracle's Capital Spending Guidance to Applied Optoelectronics Outlook",
+   "url": "https://news.futunn.com/post/1007436430/there-are-2-negatives-for-this-ai-stock-in-oracle",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "ACT",
+   "reason": "not selected by analyst: UBS maintained a Neutral rating while modestly increasing the price target from $42 to $45.50. Minor price target adjustments with a neutral rating rarely drive",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "UBS Adjusts Price Target on Enact to $45.50 From $42, Maintains Neutral Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-enact-to-45-50-from-42-maintains-neutral-rating-ce7850dfd88ff725",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "ULCC",
+   "reason": "not selected by analyst: The news is a general third-party industry study on airline ancillary fee structures. It presents no new corporate development, earnings update, or material fin",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "AirOnPrice Releases 2026 U.S. Airline Hidden Fee and DOT Cash Refund Study",
+   "url": "https://www.prlog.org/13190012-aironprice-publishes-2026-us-airline-hidden-fee-dot-cash-refund-study.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "UCB",
+   "reason": "not selected by analyst: United Community pledged $1 million to a local cancer hospital. Philanthropic donations represent corporate social responsibility outreach rather than a revenue",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "United Community Announces $1 Million Commitment to MUSC Cancer Hospital",
+   "url": "https://www.prnewswire.com/news-releases/united-community-and-its-foundation-commit-1-million-to-muscs-new-comprehensive-cancer-hospital-302968103.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "LIF",
+   "reason": "not selected by analyst: An insider filed a Form 144 notice declaring an intent to sell company stock. Insider sales are routine corporate filings and carry negative or neutral sentimen",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Life360, Inc. Insider Files Form 144",
+   "url": "https://www.streetinsider.com/SEC+Filings",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "RRR",
+   "reason": "not selected by analyst: Station Casinos reported stable business trends and qualitative revenue gains from property upgrades. Qualitative business updates without concrete financial me",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Station Casinos Reports Stable Business and Revenue Gains from Property Upgrades",
+   "url": "https://cdcgaming.com/gaming-companies-remain-optimistic-at-boston-conference/",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "CNO",
+   "reason": "not selected by analyst: RBC Capital initiated coverage on CNO Financial Group with an Outperform rating and a $61 price target. Routine analyst initiations without underlying operation",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "RBC Capital Markets Initiates Coverage on CNO Financial Group",
+   "url": "https://www.marketscreener.com/news/cno-financial-s-middle-income-focus-supports-growth-outlook-rbc-says-ce7850dfdb8af624",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "TROW",
+   "reason": "not selected by analyst: Deutsche Bank lowered its price target on T. Rowe Price from $106 to $97. A price target cut is negative to neutral and does not serve as a long catalyst.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Deutsche Bank Adjusts T. Rowe Price Group Price Target to $97 From $106",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-t-rowe-price-group-price-target-to-97-from-106-ce7850dfd881f72c",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "GPI",
+   "reason": "not selected by analyst: Group 1 Automotive appointed a new Vice President of AI and Enterprise Technology. Executive hires at the VP level are routine management actions that do not ma",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215da21235/group-1-automotive-appoints-mike-pandher-as-vice-president-ai-and-enterprise-technology",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "BOX",
+   "reason": "not selected by analyst: Box, Inc. announced a new product feature called Box Architect and highlighted market research recognition. Routine product feature releases without accompanyin",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Box, Inc. Unveils Box Architect and Receives Document AI Market Recognition",
+   "url": "https://www.prnewswire.com/news-releases/box-recognized-as-a-star-in-marketsandmarkets-360quadrants-platform-for-the-document-ai-market-302966875.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "TRNO",
+   "reason": "not selected by analyst: Barclays trimmed its price target on Terreno Realty from $69 to $68 while maintaining an Equal-Weight rating. A minor target cut provides no upward price cataly",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Barclays Adjusts Terreno Realty Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1007667086",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "FIZZ",
+   "reason": "not selected by analyst: National Beverage Corp. announced the 33rd anniversary of its philanthropic partnership with St. Jude Children's Research Hospital. Corporate social responsibil",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "National Beverage Corp. Commemorates 33rd Year of Partnership with St. Jude Children's Research Hospital",
+   "url": "https://www.businesswire.com/newsroom/industry/retail/food-beverage",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "MGEE",
+   "reason": "not selected by analyst: Morgan Stanley lowered its price target on MGE Energy from $76 to $74 while maintaining an Underweight rating. The price target reduction is a negative incremen",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target on MGE Energy to $74 From $76",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-mge-energy-to-74-from-76-keeps-underweight-rating-ce7850dfd88cf721",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "WOR",
+   "reason": "not selected by analyst: Worthington Enterprises declared a routine quarterly dividend of $0.20 per share. Standard recurring dividend announcements are fully anticipated by the market ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Worthington Enterprises Declares Quarterly Dividend",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896495/worthington-enterprises-declares-quarterly-dividend",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "DK",
+   "reason": "not selected by analyst: Morgan Stanley substantially lowered its price target on Delek US Holdings from $81 to $60. A downward target revision does not support a short-term long tradin",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Lowers Delek US Holdings Price Target",
+   "url": "https://www.moomoo.com/ja/news/post/1007662616",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "ADPT",
+   "reason": "not selected by analyst: An insider reported selling approximately $14.84 million worth of ADPT stock. Insider sales are generally neutral-to-negative events and do not serve as a catal",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Adaptive Biotechnologies Insider Reports Stock Sale",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-adaptive-biotechnologies-veraeusserte-aktien-im-wert-von-14-841-581-usd-wie-aus-einer-akt-ce7850dede8fff20",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "CAI",
+   "reason": "not selected by analyst: Bank of America maintained a Buy rating but significantly cut its price target from $38 to $22. Such a sharp reduction in target price is typically viewed negat",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BofA Adjusts Price Target on Caris Life Sciences to $22",
+   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-caris-life-sciences-to-22-from-38-keeps-buy-rating-ce7850dfd98cfe20",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "FCPT",
+   "reason": "not selected by analyst: Raymond James initiated or issued a Neutral rating on Four Corners Property Trust. Neutral ratings do not provide a strong buying catalyst or positive catalyst ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Raymond James Issues Neutral Rating for Four Corners Property Trust",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/four-corners-property-trust-inc-raymond-james-gibt-eine-neutrale-bewertung-ab-ce7850ded08efe25",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "FE",
+   "reason": "not selected by analyst: Morgan Stanley maintained its Overweight rating but lowered its price target from $55 to $53. A price target reduction is generally not a positive catalyst for ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Morgan Stanley Adjusts FirstEnergy Price Target to $53",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-firstenergy-price-target-to-53-from-55-maintains-overweight-rating-ce7850dfd88df027",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "ticker": "FE",
+   "reason": "not selected by analyst: The announcement is a routine holiday safety public relations release and contains no material financial information. It has no bearing on FirstEnergy's stock p",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "FirstEnergy Issues Holiday Electrical Safety Reminder",
+   "url": "https://www.prnewswire.com/news-releases/firstenergy-urges-families-to-keep-electrical-safety-in-play-this-holiday-season-302967109.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "KYTX",
+   "reason": "screened out: price $4.58 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Biotech Stocks with Important Catalysts Advancing Key Programs",
+   "url": "https://www.quantisnow.com/insight/biotech-stocks-with-important-catalysts-advancing-key-programs-6829211",
+   "source": "tavily",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "SOARW",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SOAR AI, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226056828/0001493152-26-056828-index.htm",
+   "source": "sec_8k",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "BHIC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BioScience Health Innovations, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1784440/000109690626001982/0001096906-26-001982-index.htm",
+   "source": "sec_8k",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "ZARE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Ares Real Estate Income Trust Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327978/000162828026079178/0001628280-26-079178-index.htm",
+   "source": "sec_8k",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "CCL.A",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "CCL Industries Inc. Declares Dividend and Sets Ex-Dividend Date",
+   "url": "https://www.moomoo.com/hans/news/post/1007567515/ccl-industries-inc-to-go-ex-dividend-on-december-16th",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "ALA",
+   "reason": "screened out: price $2.78 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "AltaGas Ltd. Declares Dividend for Shareholders",
+   "url": "https://www.moomoo.com/hans/news/post/1007567489/altagas-ltd-to-go-ex-dividend-on-december-16th-2026",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "ATRL",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "AtkinsR\u00e9alis Releases Economic Impact Assessment for CANDU Nuclear Technology Exports",
+   "url": "https://www.newswire.ca/news-releases/study-estimates-a-twin-unit-candu-export-project-would-add-33-8-billion-to-canada-s-gdp-855861828.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "FMCC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Gateless Integrates Self-Employed Income Calculations with Freddie Mac API",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421625/0/en/gateless-integrates-with-the-freddie-mac-income-calculator-api.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "TVK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "CIBC Raises Price Target for TerraVest Industries Inc.",
+   "url": "https://www.marketscreener.com/news/terravest-industries-price-target-raised-to-ca-157-at-cibc-ce7850dfd98dfe23",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "LCLN",
+   "reason": "screened out: average daily traded value $9.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Lincoln International Advises Singer Industrial on Acquisition by SunSource",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261215cg21171/sunsource-joins-forces-with-singer-industrial",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T19:44:25Z",
+   "ticker": "LCLN",
+   "reason": "screened out: average daily traded value $9.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Lincoln International Acts as Financial Advisor to Blackstone in SEDIVER Acquisition",
+   "url": "https://www.prnewswire.com/news-releases/maclean-power-systems-and-sediver-join-forces-to-expand-global-presence-and-strengthen-transmission-grid-solutions-offering-302968155.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-15T19:03:05Z",
    "ticker": "ORCL",
@@ -3408,21 +4053,23 @@
   }
  ],
  "decision_counts": {
-  "Analyst: no clear catalyst": 110,
-  "Screened out (price / liquidity)": 146,
+  "Analyst: no clear catalyst": 147,
+  "Screened out (price / liquidity)": 157,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 5,
-  "items_read": 329,
-  "judged": 119,
-  "above_threshold": 9,
+  "scans": 6,
+  "items_read": 486,
+  "judged": 159,
+  "above_threshold": 12,
   "traded": 8,
   "by_source": {
-   "benzinga_rss": 22,
-   "nasdaq_com": 5,
+   "alpaca_fiscal.ai": 148,
+   "benzinga_rss": 24,
+   "nasdaq_com": 7,
    "prnewswire": 5,
-   "tavily": 6
+   "sec_8k": 3,
+   "tavily": 8
   }
  },
  "stakeholders": [
@@ -3443,6 +4090,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-15T19:45:19Z",
+   "text": "NEWS SCAN: 157 new items read, 40 passed screening, 40 judged, 3 above the quality threshold.\n- BIG NEWS: GRAL score 0.85 - FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test (Alpaca News (Fiscal.Ai))\n- Candidate: KGS score 0.65 - DOJ Declines to Prosecute Kodiak Gas Services, Inc. Following Voluntary Self-Disclosure (Alpaca News (Fiscal.Ai))\n- Candidate: AVEX score 0.62 - AEVEX Corp. Partners with Mississippi State University for UAS Manufacturing (Alpaca News (Fiscal.Ai))"
+  },
+  {
+   "at": "2026-12-15T19:44:08Z",
+   "text": "TRADE CLOSED GRAL [T0007]: -5.39% ($-334.53). stop-loss hit (-5.2%). source benzinga_rss trust 0.50 -> 0.42"
+  },
   {
    "at": "2026-12-15T19:29:57Z",
    "text": "SELL ORDER GRAL [T0007]: 63 sh. Reason: stop-loss hit (-5.2%)"
@@ -3562,12 +4217,21 @@
    "history": []
   },
   "benzinga_rss": {
-   "trust": 0.5,
+   "trust": 0.4243,
    "prior": 0.5,
    "wins": 0,
-   "losses": 0,
-   "trades": 0,
-   "history": []
+   "losses": 1,
+   "trades": 1,
+   "history": [
+    {
+     "at": "2026-12-15T19:44:08Z",
+     "trade_id": "T0007",
+     "ticker": "GRAL",
+     "return_pct": -5.391,
+     "old": 0.5,
+     "new": 0.4243
+    }
+   ]
   },
   "nasdaq_com": {
    "trust": 0.45,
@@ -3656,20 +4320,20 @@
  "costs": [
   {
    "date": "2026-12-15",
-   "llm_usd": 0.166,
-   "calls": 35,
-   "tokens_in": 42644,
-   "tokens_out": 61284,
+   "llm_usd": 0.1947,
+   "calls": 42,
+   "tokens_in": 50459,
+   "tokens_out": 71812,
    "infra_usd": 0.0,
-   "total_usd": 0.166
+   "total_usd": 0.1947
   }
  ],
  "cost_by_purpose": {
   "signal_scan": {
-   "calls": 35,
-   "tokens_in": 42644,
-   "tokens_out": 61284,
-   "usd": 0.166001
+   "calls": 42,
+   "tokens_in": 50459,
+   "tokens_out": 71812,
+   "usd": 0.194665
   }
  },
  "llm_model": "gemini-3.5-flash",
@@ -3681,8 +4345,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3821.39,
-   "pnl": -9.12
+   "value": 3821.16,
+   "pnl": -9.35
   },
   {
    "id": 2,
@@ -3691,8 +4355,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 8993.62,
-   "pnl": -21.46
+   "value": 8993.07,
+   "pnl": -22.01
   },
   {
    "id": 3,
@@ -3701,8 +4365,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8554.81,
-   "pnl": -20.42
+   "value": 8554.29,
+   "pnl": -20.94
   },
   {
    "id": 4,
@@ -3711,8 +4375,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11057.86,
-   "pnl": -26.39
+   "value": 11057.19,
+   "pnl": -27.06
   },
   {
    "id": 5,
@@ -3721,8 +4385,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5247.69,
-   "pnl": -12.52
+   "value": 5247.37,
+   "pnl": -12.84
   },
   {
    "id": 6,
@@ -3731,8 +4395,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5114.51,
-   "pnl": -12.21
+   "value": 5114.2,
+   "pnl": -12.52
   },
   {
    "id": 7,
@@ -3741,8 +4405,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9266.86,
-   "pnl": -22.12
+   "value": 9266.3,
+   "pnl": -22.68
   },
   {
    "id": 8,
@@ -3751,8 +4415,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8610.44,
-   "pnl": -20.55
+   "value": 8609.92,
+   "pnl": -21.07
   },
   {
    "id": 9,
@@ -3761,8 +4425,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5524.4,
-   "pnl": -13.19
+   "value": 5524.07,
+   "pnl": -13.52
   },
   {
    "id": 10,
@@ -3771,8 +4435,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8834.29,
-   "pnl": -21.08
+   "value": 8833.75,
+   "pnl": -21.62
   },
   {
    "id": 11,
@@ -3781,8 +4445,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6337.75,
-   "pnl": -15.13
+   "value": 6337.37,
+   "pnl": -15.51
   },
   {
    "id": 12,
@@ -3791,8 +4455,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9644.15,
-   "pnl": -23.02
+   "value": 9643.57,
+   "pnl": -23.6
   },
   {
    "id": 13,
@@ -3801,8 +4465,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3921.85,
-   "pnl": -9.36
+   "value": 3921.61,
+   "pnl": -9.6
   },
   {
    "id": 14,
@@ -3811,8 +4475,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4832.28,
-   "pnl": -11.53
+   "value": 4831.98,
+   "pnl": -11.83
   }
  ],
  "equity_curve": [
@@ -3935,14 +4599,14 @@
    "t": "2026-12-15T19:29:57Z",
    "equity": 99761.9,
    "spy": 693.58
+  },
+  {
+   "t": "2026-12-15T19:45:19Z",
+   "equity": 99755.86,
+   "spy": 693.59
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-15T15:44:34Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
   {
    "at": "2026-12-15T15:44:34Z",
    "where": "scan",
@@ -3985,6 +4649,11 @@
   },
   {
    "at": "2026-12-15T19:01:45Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-15T19:44:15Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
