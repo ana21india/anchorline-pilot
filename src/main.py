@@ -77,6 +77,7 @@ def run_scan(ctx):
         return signals.scan(ctx)
     except Exception as e:  # noqa: BLE001
         ctx.log("scan", e)
+        ctx.state["meta"]["last_scan_at"] = None   # failed scan: try again on the next tick
         return []
 
 
