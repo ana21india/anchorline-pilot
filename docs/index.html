@@ -39,6 +39,7 @@ select{font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--
 .chip.pick{cursor:pointer;border:1px solid var(--line);background:#fff}.chip.pick.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 dialog{border:0;border-radius:14px;padding:22px;width:min(460px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.25)}dialog::backdrop{background:rgba(0,0,0,.35)}
 dialog label{display:block;font-size:12px;color:var(--muted);margin:12px 0 4px}dialog select,dialog textarea{width:100%;font-size:14px;padding:8px;border-radius:8px;border:1px solid var(--line);font-family:inherit}
+@keyframes spin{to{transform:rotate(360deg)}}.spin{display:inline-block;width:12px;height:12px;border:2px solid #9db8bf;border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-2px;margin-right:6px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
@@ -355,13 +356,32 @@ function openMail_(fid){
   $('#mNote').value='';$('#mMsg').textContent='';$('#mSend').disabled=false;$('#mailDlg').showModal();
 }
 async function sendMail(){
-  const b=$('#mSend'),m=$('#mMsg');b.disabled=true;m.textContent='Sending…';
+  const b=$('#mSend'),m=$('#mMsg');b.disabled=true;m.innerHTML='<span class="spin"></span>Sending your request…';
+  const t0=Date.now();
   try{
     const r=await fetch(EMAIL_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({family:+$('#mFam').value,stakeholder:$('#mWho').value,kind:$('#mKind').value,note:$('#mNote').value})});
-    const j=await r.json().catch(()=>({}));m.textContent=j.message||'Could not queue the email.';
-    if(r.status===501)m.textContent='Email service is not switched on yet.';
+    const j=await r.json().catch(()=>({}));
+    if(r.status===501){m.textContent='Email service is not switched on yet.';b.disabled=false;return}
+    if(!j.ok){m.textContent=j.message||'Could not queue the email.';setTimeout(()=>{b.disabled=false},5000);return}
+    await trackEmail(t0,m);
   }catch(e){m.textContent='Could not reach the email service.'}
-  setTimeout(()=>{b.disabled=false},8000);
+  b.disabled=false;
+}
+async function trackEmail(t0,m){
+  const url='https://api.github.com/repos/ana21india/anchorline-pilot/actions/workflows/send-email.yml/runs?per_page=3';
+  const sp='<span class="spin"></span>';
+  for(let i=0;i<45;i++){
+    const el=Math.round((Date.now()-t0)/1000);
+    try{
+      const j=await (await fetch(url)).json();
+      const run=(j.workflow_runs||[]).find(x=>new Date(x.created_at).getTime()>=t0-20000);
+      if(!run)m.innerHTML=sp+'Queued - waiting for the mail robot to start ('+el+'s)…';
+      else if(run.status!=='completed')m.innerHTML=sp+'In progress - building the report and sending ('+el+'s). Usually done within a minute.';
+      else{m.innerHTML=run.conclusion==='success'?'✅ Sent to <b>'+SQUAD+'</b> (took '+el+'s). Check the squad inbox.':'❌ The email could not be sent. See GitHub → Actions → Send family email.';return}
+    }catch(e){m.innerHTML=sp+'In progress ('+el+'s)…'}
+    await new Promise(r=>setTimeout(r,4000));
+  }
+  m.textContent='Still running - it should arrive shortly. Check the squad inbox.';
 }
 
 function viewAnand(){
