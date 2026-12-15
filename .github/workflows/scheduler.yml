@@ -1,0 +1,42 @@
+name: Scheduler
+
+# GitHub's own cron is often late or silent on new repositories, so this workflow is a reliable
+# heartbeat: it starts a "Pilot tick", waits 14 minutes, then starts itself again (a chain).
+# The cron line below only restarts the chain if it ever breaks. It stops by itself after the pilot.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: scheduler
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Stop after the pilot is over
+        id: stop
+        run: |
+          if [ "$(date -u +%F)" \> "2026-12-24" ]; then echo "pilot over, chain ends"; echo "done=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Start a Pilot tick now
+        if: steps.stop.outputs.done != '1'
+        run: |
+          for i in 1 2 3; do gh workflow run tick.yml && break; sleep 10; done
+      - name: Wait 14 minutes
+        if: steps.stop.outputs.done != '1'
+        run: sleep 840
+      - name: Start the next beat
+        if: steps.stop.outputs.done != '1'
+        run: |
+          for i in 1 2 3 4 5; do gh workflow run scheduler.yml && exit 0; sleep 15; done
+          exit 1
