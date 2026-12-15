@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-15T15:52:17Z",
+ "generated_at": "2026-12-15T16:11:26Z",
  "pilot": {
-  "start_date": "2026-12-15",
-  "end_date": "2026-12-20",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99999.89,
-  "cash": 96026.55,
-  "cash_pct": 96.03,
-  "invested": 3973.34,
-  "return_pct": -0.0,
-  "pnl": -0.11,
-  "day_change_pct": -0.0,
+  "equity": 100027.17,
+  "cash": 95947.85,
+  "cash_pct": 95.92,
+  "invested": 4079.32,
+  "return_pct": 0.027,
+  "pnl": 27.17,
+  "day_change_pct": 0.027,
   "completed_trades": 0,
-  "open_positions": 0,
+  "open_positions": 1,
   "win_rate": null,
   "realized_pnl": 0,
   "target_trades": 20,
@@ -25,29 +25,29 @@
  "positions": [
   {
    "symbol": "NVO",
-   "qty": 101.0,
-   "avg_entry": 39.341089,
-   "price": 39.34,
-   "value": 3973.34,
-   "weight_pct": 3.97,
-   "pnl_pct": -0.0
+   "qty": 103.0,
+   "avg_entry": 39.341262,
+   "price": 39.605,
+   "value": 4079.315,
+   "weight_pct": 4.08,
+   "pnl_pct": 0.67
   }
  ],
  "trades": [
   {
    "id": "T0001",
    "ticker": "NVO",
-   "status": "entry_pending",
+   "status": "open",
    "signal_at": "2026-12-15T15:52:11Z",
    "entry_session": "2026-12-15",
-   "qty": null,
-   "entry_price": null,
+   "qty": 103.0,
+   "entry_price": 39.341262,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-17",
+   "pnl": 27.165014,
+   "return_pct": 0.67,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -105,6 +105,14 @@
    "history": []
   },
   "globenewswire": {
+   "trust": 0.5,
+   "prior": 0.5,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
+  },
+  "tavily": {
    "trust": 0.5,
    "prior": 0.5,
    "wins": 0,
@@ -205,112 +213,112 @@
    "name": "Family 01",
    "contribution": 3830.51,
    "share_pct": 3.831,
-   "value": 3830.51,
-   "pnl": -0.0
+   "value": 3831.55,
+   "pnl": 1.04
   },
   {
    "id": 2,
    "name": "Family 02",
    "contribution": 9015.08,
    "share_pct": 9.015,
-   "value": 9015.07,
-   "pnl": -0.01
+   "value": 9017.53,
+   "pnl": 2.45
   },
   {
    "id": 3,
    "name": "Family 03",
    "contribution": 8575.23,
    "share_pct": 8.575,
-   "value": 8575.22,
-   "pnl": -0.01
+   "value": 8577.56,
+   "pnl": 2.33
   },
   {
    "id": 4,
    "name": "Family 04",
    "contribution": 11084.25,
    "share_pct": 11.084,
-   "value": 11084.24,
-   "pnl": -0.01
+   "value": 11087.26,
+   "pnl": 3.01
   },
   {
    "id": 5,
    "name": "Family 05",
    "contribution": 5260.21,
    "share_pct": 5.26,
-   "value": 5260.2,
-   "pnl": -0.01
+   "value": 5261.64,
+   "pnl": 1.43
   },
   {
    "id": 6,
    "name": "Family 06",
    "contribution": 5126.72,
    "share_pct": 5.127,
-   "value": 5126.71,
-   "pnl": -0.01
+   "value": 5128.11,
+   "pnl": 1.39
   },
   {
    "id": 7,
    "name": "Family 07",
    "contribution": 9288.98,
    "share_pct": 9.289,
-   "value": 9288.97,
-   "pnl": -0.01
+   "value": 9291.5,
+   "pnl": 2.52
   },
   {
    "id": 8,
    "name": "Family 08",
    "contribution": 8630.99,
    "share_pct": 8.631,
-   "value": 8630.98,
-   "pnl": -0.01
+   "value": 8633.34,
+   "pnl": 2.35
   },
   {
    "id": 9,
    "name": "Family 09",
    "contribution": 5537.59,
    "share_pct": 5.538,
-   "value": 5537.58,
-   "pnl": -0.01
+   "value": 5539.09,
+   "pnl": 1.5
   },
   {
    "id": 10,
    "name": "Family 10",
    "contribution": 8855.37,
    "share_pct": 8.855,
-   "value": 8855.36,
-   "pnl": -0.01
+   "value": 8857.78,
+   "pnl": 2.41
   },
   {
    "id": 11,
    "name": "Family 11",
    "contribution": 6352.88,
    "share_pct": 6.353,
-   "value": 6352.87,
-   "pnl": -0.01
+   "value": 6354.61,
+   "pnl": 1.73
   },
   {
    "id": 12,
    "name": "Family 12",
    "contribution": 9667.17,
    "share_pct": 9.667,
-   "value": 9667.16,
-   "pnl": -0.01
+   "value": 9669.8,
+   "pnl": 2.63
   },
   {
    "id": 13,
    "name": "Family 13",
    "contribution": 3931.21,
    "share_pct": 3.931,
-   "value": 3931.21,
-   "pnl": -0.0
+   "value": 3932.28,
+   "pnl": 1.07
   },
   {
    "id": 14,
    "name": "Family 14",
    "contribution": 4843.81,
    "share_pct": 4.844,
-   "value": 4843.8,
-   "pnl": -0.01
+   "value": 4845.13,
+   "pnl": 1.32
   }
  ],
  "equity_curve": [
@@ -329,6 +337,10 @@
   {
    "t": "2026-12-15T15:52:17Z",
    "equity": 99999.89
+  },
+  {
+   "t": "2026-12-15T16:11:26Z",
+   "equity": 100027.17
   }
  ],
  "errors": [
