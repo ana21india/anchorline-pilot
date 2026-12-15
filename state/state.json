@@ -319,6 +319,194 @@
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-17",
    "deadline_at_entry": "2026-12-17"
+  },
+  {
+   "id": "T0007",
+   "ticker": "GRAL",
+   "status": "open",
+   "created_at": "2026-12-15T19:03:04Z",
+   "session_date": "2026-12-15",
+   "news": {
+    "id": "benzinga_rss-6ba2794699272f92",
+    "source_key": "benzinga_rss",
+    "source_name": "Benzinga (RSS)",
+    "headline": "Grail Secures Historic FDA Approval For Galleri Cancer Blood Test, Eyes Volume Moat",
+    "summary": "The U.S. Food and Drug Administration (FDA) on Tuesday approved Grail Inc.\u2019s (NASDAQ:GRAL) Galleri, making it the first and only FDA-approved blood test designed to screen for multiple cancers through a single blood draw. Previously, Galleri was available only as a laboratory-developed test (LDT) without formal FDA approval. Alongside the regulatory milestone, the healthcare company immediately reduced the self-pay price of the test from $949 to $799 to expand patient access. Read Also: Grail Analyst Sees Massive Market Potential with Valuation Headwinds Galleri can screen for a signal from ap",
+    "url": "https://www.benzinga.com/news/fda/26/12/64173454/grail-secures-historic-fda-approval-for-galleri-cancer-blood-test-eyes-volume-moat",
+    "published_at": "2026-12-15T17:12:35Z"
+   },
+   "event_type": "approval",
+   "sector": "Healthcare",
+   "confidence": 0.85,
+   "trust": 0.5,
+   "score": 0.85,
+   "rationale": "Grail received formal FDA approval for its Galleri multi-cancer early detection blood test, transitioning it from a laboratory-developed test to a fully approved diagnostic. This major regulatory milestone provides strong institutional credibility and opens pathways for broader insurance reimbursement.",
+   "key_risk": "The self-pay price reduction from $949 to $799 may temporarily compress margins before volume expansion materializes.",
+   "price_at_signal": 97.63,
+   "prev_close": 98.13,
+   "dollar_volume": 77085479.17657144,
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 1.8 h old (max 20 h): Benzinga (RSS)",
+    "ok quality score 0.85 >= 0.55 (confidence 0.85 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $77M >= $10M",
+    "ok tradable on NASDAQ",
+    "ok price $98.45 >= $5",
+    "ok move since prev close +0.3%",
+    "ok size 6.2% of portfolio (cap 10.0%)",
+    "ok cash after order ~$68,902 (reserve $10,002, no margin)"
+   ],
+   "entry": {
+    "order_id": "db28dcbf-0721-4e24-8757-2e4eadd7e0bb",
+    "client_order_id": "anc-T0007-buy-20261215T190305Z",
+    "qty_ordered": 63,
+    "est_price": 98.45,
+    "submitted_at": "2026-12-15T19:03:05Z",
+    "session_date": "2026-12-15",
+    "qty_filled": 63.0,
+    "qty_held": 63.0,
+    "price": 98.49,
+    "filled_at": "2026-12-15T19:03:10.26825148Z"
+   },
+   "exit": {},
+   "trims": [],
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-17",
+   "deadline_at_entry": "2026-12-17"
+  },
+  {
+   "id": "T0008",
+   "ticker": "OCUL",
+   "status": "rejected",
+   "created_at": "2026-12-15T19:03:04Z",
+   "session_date": "2026-12-15",
+   "news": {
+    "id": "tav-f8eac49cf08aaf98",
+    "source_key": "tavily",
+    "source_name": "Tavily web news",
+    "headline": "Ocular Therapeutix Starts AXPAXLI FDA Submission After Fast Track ...",
+    "summary": "Ocular Therapeutix (NASDAQ:OCUL) has begun a rolling submission of its application for AXPAXLI in wet macular degeneration, with Chief Executive Pravin U.",
+    "url": "https://www.nasdaq.com/articles/ocular-therapeutix-starts-axpaxli-fda-submission-after-fast-track-designation",
+    "published_at": "2026-12-15T02:00:00Z"
+   },
+   "event_type": "approval",
+   "sector": "Healthcare",
+   "confidence": 0.72,
+   "trust": 0.5,
+   "score": 0.72,
+   "rationale": "Ocular Therapeutix has initiated a rolling NDA submission to the FDA for its key drug candidate AXPAXLI to treat wet macular degeneration. Moving this key pipeline candidate into the formal regulatory review process provides a clear positive catalyst over the next 1-3 trading days.",
+   "key_risk": "Rolling NDA submissions take months and regulatory approval is not guaranteed if clinical trial data or manufacturing standards face scrutiny.",
+   "price_at_signal": 5.865,
+   "prev_close": 5.22,
+   "dollar_volume": 19634259.689285714,
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 17.1 h old (max 20 h): Tavily web news",
+    "ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $20M >= $10M",
+    "ok tradable on NASDAQ",
+    "ok price $5.86 >= $5",
+    "FAIL already up 12.3% vs previous close (> 8.0%), news likely priced in"
+   ],
+   "entry": {},
+   "exit": {},
+   "trims": [],
+   "realized_pnl": 0.0,
+   "note": "Risk gate: already up 12.3% vs previous close (> 8.0%), news likely priced in"
+  },
+  {
+   "id": "T0009",
+   "ticker": "ORCL",
+   "status": "rejected",
+   "created_at": "2026-12-15T19:03:04Z",
+   "session_date": "2026-12-15",
+   "news": {
+    "id": "nasdaq_com-8671dcd3c1587705",
+    "source_key": "nasdaq_com",
+    "source_name": "Nasdaq.com",
+    "headline": "What Oracle (ORCL) Said on Its Q2 Earnings Call",
+    "summary": "The AI Boom Runs on Borrowed Money, and This Week Shows Whether the Bills Get PaidOracle (NYSE:ORCL) reported fiscal second-quarter revenue of $22 billion, up 38% year over year, as the company brought artificial intelligence computing capacity online earlier than expected. The s",
+    "url": "https://www.nasdaq.com/articles/what-oracle-orcl-said-its-q2-earnings-call",
+    "published_at": "2026-12-15T01:12:40Z"
+   },
+   "event_type": "earnings",
+   "sector": "Technology",
+   "confidence": 0.75,
+   "trust": 0.45,
+   "score": 0.675,
+   "rationale": "Oracle reported fiscal Q2 revenue of $22 billion, up 38% year-over-year, driven by bringing AI cloud computing capacity online ahead of schedule. The strong top-line acceleration demonstrates robust return on AI infrastructure investments, providing a clear upside driver.",
+   "key_risk": "High capital expenditure requirements to build out AI capacity could compress profit margins if utilization moderates.",
+   "price_at_signal": 109.42,
+   "prev_close": 98.56,
+   "dollar_volume": 4380258715.697143,
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 17.8 h old (max 20 h): Nasdaq.com",
+    "ok quality score 0.68 >= 0.55 (confidence 0.75 x source trust 0.45/0.50)",
+    "ok liquidity: avg daily traded value $4,380M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $109.22 >= $5",
+    "FAIL already up 10.8% vs previous close (> 8.0%), news likely priced in"
+   ],
+   "entry": {},
+   "exit": {},
+   "trims": [],
+   "realized_pnl": 0.0,
+   "note": "Risk gate: already up 10.8% vs previous close (> 8.0%), news likely priced in"
+  },
+  {
+   "id": "T0010",
+   "ticker": "MRVL",
+   "status": "open",
+   "created_at": "2026-12-15T19:03:04Z",
+   "session_date": "2026-12-15",
+   "news": {
+    "id": "benzinga_rss-a50b7647f6e040ad",
+    "source_key": "benzinga_rss",
+    "source_name": "Benzinga (RSS)",
+    "headline": "Why Is Marvell Technology Stock Surging Tuesday?",
+    "summary": "Marvell Technology Inc. (NASDAQ:MRVL) stock surged nearly 4% on Tuesday after Bank of America reportedly upgraded the chipmaker to Buy with a $200 price forecast. Renewed confidence in artificial intelligence infrastructure spending also supported investor sentiment after Oracle Corp. (NYSE:ORCL) said its AI infrastructure expansion was fully funded . The Nasdaq gained 0.51%, while the S&P 500 fell 0.21%. Technology led the broader market with a 0.58% gain. Marvell Gains on Wall Street Upgrade, AI Spending Optimism Bank of America\u2019s $200 price forecast implies roughly 31% upside from Marvell\u2019s",
+    "url": "https://www.benzinga.com/markets/tech/26/12/64173073/why-is-marvell-technology-stock-surging-tuesday-2",
+    "published_at": "2026-12-15T17:07:06Z"
+   },
+   "event_type": "upgrade",
+   "sector": "Technology",
+   "confidence": 0.65,
+   "trust": 0.5,
+   "score": 0.65,
+   "rationale": "Bank of America upgraded Marvell Technology to Buy with a $200 price target, representing substantial upside potential. The upgrade is bolstered by improving visibility in AI data center spending following positive commentary from key customer Oracle.",
+   "key_risk": "Intraday gains of nearly 4% leave the stock vulnerable to short-term profit-taking if tech market sentiment dips.",
+   "price_at_signal": 151.83,
+   "prev_close": 147.5,
+   "dollar_volume": 2775665808.1444287,
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 1.9 h old (max 20 h): Benzinga (RSS)",
+    "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $2,776M >= $10M",
+    "ok tradable on NASDAQ",
+    "ok price $151.31 >= $5",
+    "ok move since prev close +2.6%",
+    "ok size 3.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$64,968 (reserve $10,002, no margin)"
+   ],
+   "entry": {
+    "order_id": "ab8ae0e6-dadc-4876-b0eb-e406d013a10b",
+    "client_order_id": "anc-T0010-buy-20261215T190305Z",
+    "qty_ordered": 26,
+    "est_price": 151.31,
+    "submitted_at": "2026-12-15T19:03:05Z",
+    "session_date": "2026-12-15",
+    "qty_filled": 26.0,
+    "qty_held": 26.0,
+    "price": 151.46,
+    "filled_at": "2026-12-15T19:03:06.430142446Z"
+   },
+   "exit": {},
+   "trims": [],
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-17",
+   "deadline_at_entry": "2026-12-17"
   }
  ],
  "decisions": [
@@ -2541,6 +2729,366 @@
    "headline": "Strada Completes Migration of 150+ Customers to SAP S/4HANA Private Cloud",
    "url": "https://www.prnewswire.com/news-releases/strada-achieves-major-global-payroll-cloud-migration-milestone-transitioning-150-customers-to-sap-s4hana-private-cloud-302967734.html",
    "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "COFS",
+   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "ChoiceOne Bank Expands Into Oakland County With New Troy Branch",
+   "url": "https://www.prnewswire.com/news-releases/choiceone-bank-expands-into-oakland-county-with-new-troy-branch-302968237.html",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "TWN",
+   "reason": "screened out: average daily traded value $1.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "The Taiwan Fund, Inc. Declares Distributions",
+   "url": "https://www.prnewswire.com/news-releases/the-taiwan-fund-inc-declares-distributions-302968231.html",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "RZLV",
+   "reason": "screened out: price $1.22 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Rezolve AI Cuts Costs, Pushes Back Debt Deadlines",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64176572/rezolve-ai-cuts-costs-pushes-back-debt-deadlines",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "BZAI",
+   "reason": "screened out: price $0.24 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Why Is Blaize Stock Surging Tuesday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64168616/why-is-blaize-stock-surging-tuesday",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "KYTX",
+   "reason": "screened out: price $4.43 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Kyverna stock rises after FDA accepts BLA for stiff person syndrome",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kyverna-stock-rises-fda-accepts-172104000.html",
+   "source": "tavily"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "SCNX",
+   "reason": "screened out: price $1.76 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Scienture Holdings, Inc. Announces Approval of $5 Million",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421547/0/en/scienture-holdings-inc-announces-approval-of-5-million-share-repurchase-program.html",
+   "source": "tavily"
+  },
+  {
+   "at": "2026-12-15T19:01:57Z",
+   "ticker": "SCNX",
+   "reason": "screened out: price $1.76 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Scienture Holdings, Inc. Announces Approval of $5 Million Share ...",
+   "url": "https://www.biospace.com/press-releases/scienture-holdings-inc-announces-approval-of-5-million-share-repurchase-program",
+   "source": "tavily"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "NUE",
+   "reason": "not selected by analyst: Nucor announced an increase in its regular quarterly dividend to $0.58 per share. While dividend growth is positive, regular dividend hikes for long-time divide",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Nucor Announces Increase in Cash Dividend",
+   "url": "https://www.prnewswire.com/news-releases/nucor-announces-increase-in-cash-dividend-302968109.html",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "ORCL",
+   "reason": "not selected by analyst: This article is an opinion piece discussing ETF exposure options for Oracle following its recent earnings report. It presents no new corporate events, operation",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Oracle Stock Is Back in the AI Game: 4 ETFs Offer Exposure, But Are They Worth the Risk?",
+   "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64179570/oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "IMNM",
+   "reason": "not selected by analyst: The release is a litigation investigation notice regarding high rates of adverse events in preliminary clinical data. This is negative news with potential legal",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Immunome, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Immunome, Inc. (IMNM)",
+   "url": "https://www.prnewswire.com/news-releases/immunome-inc-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-immunome-inc-imnm-302968102.html",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "SNPS",
+   "reason": "not selected by analyst: Synopsys issued a routine press release detailing its planned exhibition topics for CES 2027. Trade show attendance announcements are promotional in nature and ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
+   "url": "https://www.prnewswire.com/news-releases/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027-302968232.html",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "LMND",
+   "reason": "not selected by analyst: Lemonade's co-founder disclosed a $1 million open-market purchase, which is a positive signal. However, the headline and text confirm the stock already surged o",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Lemonade Stock Rallies As Million-Dollar Insider Buy Signals Confidence",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64177550/lemonade-stock-rallies-as-million-dollar-insider-buy-signals-confidence",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "MSTR",
+   "reason": "not selected by analyst: An executive acknowledged over-issuing preferred shares as common stock hit multi-year lows. This signals potential capital structure missteps and represents ne",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Strategy Exec Says \u2018We Did Over-Issue STRC\u2019 as MSTR Hits Multi-Year Low",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64176291/strategy-exec-says-we-did-over-issue-strc-as-mstr-hits-multi-year-low",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "IREN",
+   "reason": "not selected by analyst: The article is a routine price recap discussing a modest bounce off 52-week lows amid broader AI data center financing concerns. There is no new contract, earni",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "What Is Going On With IREN Stock on Tuesday?",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64176196/what-is-going-on-with-iren-stock-on-tuesday",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "GM",
+   "reason": "not selected by analyst: General Motors announced an executive reshuffle amid competitive pressures in the EV segment, causing the stock to trade down. Executive leadership changes with",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "GM Reshuffles Leadership as Competition from Cheaper EVs Intensifies",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64176038/gm-reshuffles-leadership-as-competition-from-cheaper-evs-intensifies",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "BP",
+   "reason": "not selected by analyst: While BP plans to resume share buybacks, the stock is trading down due to a explicit warning of significantly lower Q4 oil trading results. The negative earning",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "BP Plans to Bring Back Billions in Buybacks, but Oil Trading Warning Spooks Investors",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64175128/bp-plans-to-bring-back-billions-in-buybacks-but-oil-trading-warning-spooks-investors",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "PANW",
+   "reason": "not selected by analyst: The article is an analysis of price volatility in Palo Alto Networks and its leveraged 2X ETF driven by margin concerns. There is no new material catalyst or he",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "Palo Alto\u2019s AI Push Fuels PALU Rebound, But Shrinking Margins Put 2X ETF Bulls to the Test",
+   "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64171371/palo-altos-ai-push-fuels-palu-rebound-but-shrinking-margins-put-2x-etf-bulls-to-the-test",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "CVX",
+   "reason": "not selected by analyst: The article describes routine stock price decline driven by lower crude oil market prices rather than a specific positive corporate event.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "What's Going On With Chevron Stock On Tuesday?",
+   "url": "https://www.benzinga.com/markets/large-cap/26/12/64168870/whats-going-on-with-chevron-stock-on-tuesday",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "PLTR",
+   "reason": "not selected by analyst: The expanded partnership with Zeta Global lacks specific financial metrics or revenue commitments required to drive sustained outperformance beyond initial intr",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Palantir Expands Zeta Partnership To Help Businesses Train and Own Their AI Models",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64168417/palantir-expands-zeta-partnership-to-help-businesses-train-and-own-their-ai-models",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "ORCL",
+   "reason": "not selected by analyst: This is a recap of commentary from Oracle's earnings call regarding existing GPU provisioning rather than a new standalone catalyst.",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "QUICK SPARK: Meta\u2019s Muse AI Has a 100,000-GPU Secret. Oracle Just Revealed It",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64167662/meta-muse-ai-oracle-gpus",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "META",
+   "reason": "not selected by analyst: This is a general market recap explaining Meta's intraday share price movement following Oracle earnings and analyst rating changes.",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "What's Going On With Meta Platforms Stock Tuesday?",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64166822/whats-going-on-with-meta-platforms-stock-tuesday-3",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "XOM",
+   "reason": "not selected by analyst: ExxonMobil stock is declining due to falling crude oil prices, offering no long catalyst for traders.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Why Is ExxonMobil Stock Falling Tuesday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64164688/why-is-exxonmobil-stock-falling-tuesday",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "AVGO",
+   "reason": "not selected by analyst: The piece recaps Broadcom's price movement in reaction to general market recovery and previously announced earnings results from earlier in the week.",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Why Is Broadcom Stock Gaining Tuesday?",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64162327/why-is-broadcom-stock-gaining-tuesday-3",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "V",
+   "reason": "not selected by analyst: Visa reported that its Tap to Phone technology surpassed 1 billion transactions in 2026. While it highlights strong operational growth in contactless payments, ",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "What's Going On With Visa Stock Tuesday?",
+   "url": "https://www.benzinga.com/markets/large-cap/26/12/64159552/whats-going-on-with-visa-stock-tuesday-2",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "VSAT",
+   "reason": "not selected by analyst: Viasat announced a multi-year partnership with the European Space Agency to develop low Earth orbit satellite technologies. Although strategically positive, the",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Viasat Deepens European Space Ties With New Satellite Connectivity Deal",
+   "url": "https://www.benzinga.com/news/space/26/12/64158789/viasat-deepens-european-space-ties-with-new-satellite-connectivity-deal",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "SPY",
+   "reason": "not selected by analyst: This article provides general macro pre-market commentary regarding stock index futures and US producer price inflation data. It does not contain any actionable",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: The article offers a backward-looking market recap analyzing Nvidia's past stock decline between October and December relative to the Nasdaq 100. It contains no",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Nvidia Lost Nearly Half Its Value. Why Didn\u2019t the Nasdaq 100 Follow?",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64156621/nvidia-nasdaq-100-divergence",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "GOOGL",
+   "reason": "not selected by analyst: This article discusses third-party web traffic data comparing ChatGPT, Google Gemini, and Meta. It represents general industry commentary rather than a concrete",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "ChatGPT Still Owns 56% Of AI Traffic. Google And Meta Want Something More Valuable",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64156274/chatgpt-ai-traffic-google-meta",
+   "source": "benzinga_rss"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "CNK",
+   "reason": "not selected by analyst: The commentary reviews past Q3 earnings beats and historical price moves in December for Cinemark and Aveanna Healthcare. It is a recap of old events rather tha",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "+107%, +54%: Earnings and upgrades have these new December AI picks climbing fast By Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/107-54-earnings-and-upgrades-have-these-new-december-ai-picks-climbing-fast-5086796",
+   "source": "tavily"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "VOYG",
+   "reason": "not selected by analyst: The article recaps an earnings call and guidance update from early November 2026, which is over a month old. It does not represent a new price-catalyzing event ",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "3 Things Investors Should Know about Voyager Technology's Q3 Earnings ...",
+   "url": "https://www.nasdaq.com/articles/3-things-investors-should-know-about-voyager-technologys-q3-earnings-call",
+   "source": "tavily"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "AZN",
+   "reason": "not selected by analyst: AstraZeneca is the acquiring entity offering over $10 billion in cash to acquire Rhythm Pharmaceuticals. Large acquisitions typically exert downward or neutral ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "AstraZeneca Bets Up to $11.3 Billion on Rhythm\u2019s Rare Disease Drugs",
+   "url": "https://www.nasdaq.com/articles/astrazeneca-bets-113-billion-rhythms-rare-disease-drugs",
+   "source": "nasdaq_com"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "LULU",
+   "reason": "not selected by analyst: The article is an analytical commentary on Lululemon exiting its footwear business by 2027 following past earnings results. It is an opinion/recap piece rather ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Lululemon Stock Is Near a 52-Week Low Heading Into a Pivotal Reset Year",
+   "url": "https://www.nasdaq.com/articles/lululemon-stock-near-52-week-low-heading-pivotal-reset-year",
+   "source": "nasdaq_com"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: This news item recaps a delayed quarterly 10-Q filing from Dec 9, 2026, accompanied by commentary on investor trust. This is old news and describes a negative g",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "NVIDIA\u2019s Earnings Aren\u2019t the Problem\u2014It\u2019s the Growing Cost of Lost Trust",
+   "url": "https://www.nasdaq.com/articles/nvidias-earnings-arent-problem-its-growing-cost-lost-trust",
+   "source": "nasdaq_com"
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "ticker": "PLAY",
+   "reason": "not selected by analyst: Dave & Buster's reported a decline in third-quarter comparable-store sales and adjusted earnings. Although food and beverage growth provided a modest revenue in",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "What Dave & Buster's Entertainment (PLAY) Said on Its Q3 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-dave-busters-entertainment-play-said-its-q3-earnings-call",
+   "source": "nasdaq_com"
+  },
+  {
+   "at": "2026-12-15T19:03:05Z",
+   "ticker": "OCUL",
+   "reason": "rejected by risk gate: already up 12.3% vs previous close (> 8.0%), news likely priced in",
+   "score": 0.72,
+   "confidence": 0.72,
+   "headline": "Ocular Therapeutix Starts AXPAXLI FDA Submission After Fast Track ...",
+   "url": "https://www.nasdaq.com/articles/ocular-therapeutix-starts-axpaxli-fda-submission-after-fast-track-designation",
+   "source": "tavily"
+  },
+  {
+   "at": "2026-12-15T19:03:05Z",
+   "ticker": "ORCL",
+   "reason": "rejected by risk gate: already up 10.8% vs previous close (> 8.0%), news likely priced in",
+   "score": 0.675,
+   "confidence": 0.75,
+   "headline": "What Oracle (ORCL) Said on Its Q2 Earnings Call",
+   "url": "https://www.nasdaq.com/articles/what-oracle-orcl-said-its-q2-earnings-call",
+   "source": "nasdaq_com"
   }
  ],
  "sources": {
@@ -2907,6 +3455,54 @@
    "tokens_in": 575,
    "tokens_out": 417,
    "usd": 0.001215
+  },
+  {
+   "at": "2026-12-15T19:02:13Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1650,
+   "tokens_out": 2519,
+   "usd": 0.006792
+  },
+  {
+   "at": "2026-12-15T19:02:25Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1782,
+   "tokens_out": 2036,
+   "usd": 0.005625
+  },
+  {
+   "at": "2026-12-15T19:02:33Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1866,
+   "tokens_out": 1335,
+   "usd": 0.003897
+  },
+  {
+   "at": "2026-12-15T19:02:43Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1915,
+   "tokens_out": 1865,
+   "usd": 0.005237
+  },
+  {
+   "at": "2026-12-15T19:02:59Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1364,
+   "tokens_out": 3290,
+   "usd": 0.008634
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 586,
+   "tokens_out": 735,
+   "usd": 0.002013
   }
  ],
  "snapshots": [
@@ -3064,6 +3660,14 @@
    "positions": 6,
    "open": true,
    "spy": 691.83
+  },
+  {
+   "at": "2026-12-15T19:03:11Z",
+   "equity": 100023.41,
+   "cash": 64961.25,
+   "positions": 8,
+   "open": true,
+   "spy": 691.455
   }
  ],
  "news_seen": {
@@ -3441,7 +4045,45 @@
   "alp-144723415": "2026-12-15T18:19:33Z",
   "alp-144723409": "2026-12-15T18:19:33Z",
   "alp-144723408": "2026-12-15T18:19:33Z",
-  "alp-144723407": "2026-12-15T18:19:36Z"
+  "alp-144723407": "2026-12-15T18:19:36Z",
+  "prnewswire-2a3e2a551e39f543": "2026-12-15T19:01:57Z",
+  "prnewswire-d8e84ea9b2a2560b": "2026-12-15T19:01:57Z",
+  "benzinga_rss-eff878f983b1eb7e": "2026-12-15T19:01:57Z",
+  "benzinga_rss-00a1cd22d8af9763": "2026-12-15T19:01:57Z",
+  "tav-9aea5152b4acff9b": "2026-12-15T19:01:57Z",
+  "tav-3d9321040281df11": "2026-12-15T19:01:57Z",
+  "tav-61b6133235b211d1": "2026-12-15T19:01:57Z",
+  "prnewswire-6a4988212a696a27": "2026-12-15T19:02:13Z",
+  "benzinga_rss-4534ceced14a5d31": "2026-12-15T19:02:13Z",
+  "prnewswire-0880f72e953f5998": "2026-12-15T19:02:13Z",
+  "prnewswire-b2da9865ede1341d": "2026-12-15T19:02:13Z",
+  "benzinga_rss-e205c55d61e6c9be": "2026-12-15T19:02:13Z",
+  "benzinga_rss-2bf81810e6d785c7": "2026-12-15T19:02:13Z",
+  "benzinga_rss-24d34a571645d404": "2026-12-15T19:02:25Z",
+  "benzinga_rss-33e4fd042b02b436": "2026-12-15T19:02:25Z",
+  "benzinga_rss-3a77292e5c05e98a": "2026-12-15T19:02:25Z",
+  "benzinga_rss-6ba2794699272f92": "2026-12-15T19:02:25Z",
+  "benzinga_rss-a50b7647f6e040ad": "2026-12-15T19:02:25Z",
+  "benzinga_rss-34972a776cfda3f0": "2026-12-15T19:02:25Z",
+  "benzinga_rss-4b967af071de9d08": "2026-12-15T19:02:33Z",
+  "benzinga_rss-a92e1aad5a24f5fa": "2026-12-15T19:02:33Z",
+  "benzinga_rss-8f1268247fb6fa58": "2026-12-15T19:02:33Z",
+  "benzinga_rss-c4bb843a0356906c": "2026-12-15T19:02:33Z",
+  "benzinga_rss-ed64c744029ad0aa": "2026-12-15T19:02:33Z",
+  "benzinga_rss-3de34e8b7a4dde9d": "2026-12-15T19:02:33Z",
+  "benzinga_rss-11bb24d67bcbb111": "2026-12-15T19:02:43Z",
+  "benzinga_rss-0dc9bc6bf9d63e6c": "2026-12-15T19:02:43Z",
+  "benzinga_rss-1ca1ed646c7e354a": "2026-12-15T19:02:43Z",
+  "benzinga_rss-dcf9cb754d654765": "2026-12-15T19:02:43Z",
+  "benzinga_rss-9f5c77464f5df928": "2026-12-15T19:02:43Z",
+  "tav-7a5f076e929ad313": "2026-12-15T19:02:43Z",
+  "tav-f8eac49cf08aaf98": "2026-12-15T19:02:59Z",
+  "tav-c83817814270eac8": "2026-12-15T19:02:59Z",
+  "nasdaq_com-90a229d550848306": "2026-12-15T19:02:59Z",
+  "nasdaq_com-f89cc74ee3146d5b": "2026-12-15T19:02:59Z",
+  "nasdaq_com-0943189b873d13a4": "2026-12-15T19:02:59Z",
+  "nasdaq_com-8671dcd3c1587705": "2026-12-15T19:02:59Z",
+  "nasdaq_com-d203dce779bf15f9": "2026-12-15T19:03:04Z"
  },
  "reports": {
   "2026-12-15": {
@@ -3452,9 +4094,9 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-15T18:19:08Z",
-  "last_tick_at": "2026-12-15T18:47:25Z",
-  "trade_seq": 6,
+  "last_scan_at": "2026-12-15T19:01:39Z",
+  "last_tick_at": "2026-12-15T19:03:11Z",
+  "trade_seq": 10,
   "errors": [
    {
     "at": "2026-12-15T15:44:34Z",
@@ -3500,9 +4142,14 @@
     "at": "2026-12-15T18:19:09Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-15T19:01:45Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 147
+  "screened_out": 154
  },
  "scans": [
   {
@@ -3556,6 +4203,28 @@
     "prnewswire": 5,
     "alpaca_fiscal.ai": 150
    }
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "fetched": 250,
+   "new_items": 38,
+   "passed_screen": 31,
+   "evaluated": 31,
+   "above_threshold": 4,
+   "new_by_source": {
+    "benzinga_rss": 22,
+    "tavily": 6,
+    "nasdaq_com": 5,
+    "prnewswire": 5
+   },
+   "by_source": {
+    "nasdaq_com": 5,
+    "alpaca_fiscal.ai": 150,
+    "prnewswire": 9,
+    "benzinga_rss": 22,
+    "tavily": 6,
+    "sec_8k": 58
+   }
   }
  ],
  "alerts": [
@@ -3602,6 +4271,34 @@
   {
    "at": "2026-12-15T18:19:42Z",
    "text": "BOUGHT CNH [T0006]: 353 sh at $11.52. Must be sold by close of 2026-12-17."
+  },
+  {
+   "at": "2026-12-15T19:03:04Z",
+   "text": "NEWS SCAN: 38 new items read, 31 passed screening, 31 judged, 4 above the quality threshold.\n- BIG NEWS: GRAL score 0.85 - Grail Secures Historic FDA Approval For Galleri Cancer Blood Test, Eyes Volume Moat (Benzinga (RSS))\n- Candidate: OCUL score 0.72 - Ocular Therapeutix Starts AXPAXLI FDA Submission After Fast Track ... (Tavily web news)\n- Candidate: ORCL score 0.68 - What Oracle (ORCL) Said on Its Q2 Earnings Call (Nasdaq.com)\n- Candidate: MRVL score 0.65 - Why Is Marvell Technology Stock Surging Tuesday? (Benzinga (RSS))"
+  },
+  {
+   "at": "2026-12-15T19:03:05Z",
+   "text": "BUY ORDER GRAL [T0007]: 63 sh at about $98.45. Checks: ok news event with link; ok news is 1.8 h old (max 20 h): Benzinga (RSS); ok quality score 0.85 >= 0.55 (confidence 0.85 x source trust 0.50/0.50); ok liquidity: avg daily traded value $77M >= $10M; ok tradable on NASDAQ; ok price $98.45 >= $5; ok move since prev close +0.3%; ok size 6.2% of portfolio (cap 10.0%); ok cash after order ~$68,902 (reserve $10,002, no margin)"
+  },
+  {
+   "at": "2026-12-15T19:03:05Z",
+   "text": "NOT BOUGHT OCUL [T0008]: risk gate - already up 12.3% vs previous close (> 8.0%), news likely priced in"
+  },
+  {
+   "at": "2026-12-15T19:03:05Z",
+   "text": "NOT BOUGHT ORCL [T0009]: risk gate - already up 10.8% vs previous close (> 8.0%), news likely priced in"
+  },
+  {
+   "at": "2026-12-15T19:03:05Z",
+   "text": "BUY ORDER MRVL [T0010]: 26 sh at about $151.31. Checks: ok news event with link; ok news is 1.9 h old (max 20 h): Benzinga (RSS); ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50); ok liquidity: avg daily traded value $2,776M >= $10M; ok tradable on NASDAQ; ok price $151.31 >= $5; ok move since prev close +2.6%; ok size 3.9% of portfolio (cap 10.0%); ok cash after order ~$64,968 (reserve $10,002, no margin)"
+  },
+  {
+   "at": "2026-12-15T19:03:11Z",
+   "text": "BOUGHT GRAL [T0007]: 63 sh at $98.49. Must be sold by close of 2026-12-17."
+  },
+  {
+   "at": "2026-12-15T19:03:11Z",
+   "text": "BOUGHT MRVL [T0010]: 26 sh at $151.46. Must be sold by close of 2026-12-17."
   }
  ]
 }
