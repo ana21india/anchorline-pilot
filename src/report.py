@@ -107,6 +107,15 @@ def build_report(ctx, account, positions):
                  f"{max(x['gap_minutes'] for x in missed)} min); exits and caps were re-checked on the next run.")
     if dash:
         L.append(f"Dashboard: {dash}")
+    extras = ["email rule-change agent (authenticated)", "learning loop on source trust",
+              "5 PR Newswire feeds + SEC 8-K + Alpaca News"]
+    if os.environ.get("TAVILY_API_KEY"):
+        extras.append("Tavily web-news search")
+    if getattr(ctx, "tg", None):
+        extras.append(f"Telegram alerts to the pilot operator with a "
+                      f"{ctx.settings.get('telegram', {}).get('veto_minutes', 10)}-minute human veto window "
+                      f"(trades still run automatically if nobody replies)")
+    L.append("Active features: " + "; ".join(extras) + ".")
     L.append("Paper trading only — no real money. Pre-market and after-hours trading are not part of this pilot.")
     text = "\n".join(L)
     body = "<pre style='font-family:Menlo,Consolas,monospace;font-size:13px;white-space:pre-wrap'>" + \
