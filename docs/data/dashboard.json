@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T17:36:46Z",
+ "generated_at": "2026-12-15T17:46:47Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100065.99,
+  "equity": 100108.0,
   "cash": 79170.64,
-  "cash_pct": 79.12,
-  "invested": 20895.35,
-  "return_pct": 0.066,
-  "pnl": 65.99,
-  "day_change_pct": 0.066,
+  "cash_pct": 79.09,
+  "invested": 20937.36,
+  "return_pct": 0.108,
+  "pnl": 108.0,
+  "day_change_pct": 0.108,
   "completed_trades": 0,
   "open_positions": 5,
   "win_rate": null,
@@ -20,53 +20,53 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-15",
-  "total_cost_usd": 0.1199
+  "total_cost_usd": 0.1225
  },
  "positions": [
   {
    "symbol": "DIS",
    "qty": 31.0,
    "avg_entry": 130.81,
-   "price": 130.895,
-   "value": 4057.745,
-   "weight_pct": 4.06,
-   "pnl_pct": 0.07
+   "price": 130.805,
+   "value": 4054.955,
+   "weight_pct": 4.05,
+   "pnl_pct": -0.0
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.495,
-   "value": 4073.095,
+   "price": 14.505,
+   "value": 4075.905,
    "weight_pct": 4.07,
-   "pnl_pct": 0.17
+   "pnl_pct": 0.24
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.585,
-   "value": 4077.255,
+   "price": 39.5791,
+   "value": 4076.6473,
    "weight_pct": 4.07,
-   "pnl_pct": 0.62
+   "pnl_pct": 0.6
   },
   {
    "symbol": "QURE",
    "qty": 225.0,
    "avg_entry": 20.52,
-   "price": 20.69,
-   "value": 4655.25,
-   "weight_pct": 4.65,
-   "pnl_pct": 0.83
+   "price": 20.88,
+   "value": 4698.0,
+   "weight_pct": 4.69,
+   "pnl_pct": 1.75
   },
   {
    "symbol": "STM",
    "qty": 100.0,
    "avg_entry": 40.3903,
-   "price": 40.32,
-   "value": 4032.0,
+   "price": 40.3185,
+   "value": 4031.85,
    "weight_pct": 4.03,
-   "pnl_pct": -0.17
+   "pnl_pct": -0.18
   }
  ],
  "trades": [
@@ -82,12 +82,13 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 7.025,
-   "return_pct": 0.17,
+   "pnl": 9.835,
+   "return_pct": 0.24,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
    "event_type": "approval",
+   "sector": "Healthcare",
    "rationale": "MoonLake announced the receipt of a formal FDA PDUFA date for sonelokimab along with the initiation of a new Phase 3 trial and commercial team hires. Confirmation of the regulatory timeline for its lead drug candidate provides positive validation for the biotech company. This regulatory milestone should support near-term buying interest over 1-3 days.",
    "key_risk": "The PDUFA date is far in the future (September 2027), and clinical trial execution risks remain.",
    "news": {
@@ -129,12 +130,13 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -7.03,
-   "return_pct": -0.17,
+   "pnl": -7.18,
+   "return_pct": -0.18,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
    "event_type": "upgrade",
+   "sector": "Technology",
    "rationale": "Bank of America designated STMicroelectronics as its top pick in the analog semiconductor sector, highlighting strategic positioning and room for margin improvement. High-conviction sector calls from major Wall Street firms often attract institutional buying over a 1-3 day horizon.",
    "key_risk": "Broader semiconductor sector sell-off or persistent weak demand in automotive and industrial end-markets.",
    "news": {
@@ -176,12 +178,13 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 38.25,
-   "return_pct": 0.83,
+   "pnl": 81.0,
+   "return_pct": 1.75,
    "confidence": 0.7,
    "trust": 0.5,
    "score": 0.7,
    "event_type": "approval",
+   "sector": "Healthcare",
    "rationale": "uniQure published long-term 36-month clinical efficacy and safety data for AMT-130 in The Lancet Neurology, a prestigious medical journal. Peer-reviewed validation of long-term data for a high-unmet-need disease like Huntington's strengthens the case for regulatory approval. This high-profile publication is likely to generate sustained bullish sentiment over the next 1-3 trading days.",
    "key_risk": "Biotech stocks face high volatility and regulatory filing uncertainties for gene therapies.",
    "news": {
@@ -223,12 +226,13 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 2.635,
-   "return_pct": 0.07,
+   "pnl": -0.155,
+   "return_pct": -0.0,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
    "event_type": "upgrade",
+   "sector": "Communication Services",
    "rationale": "BofA Securities significantly increased its price target on Walt Disney Company from $135 to $195 while maintaining a Buy rating. A dramatic 44% target increase from a major Wall Street bank provides strong institutional backing expected to push the stock higher over 1-3 trading days.",
    "key_risk": "Macroeconomic pressure on consumer spending in parks or streaming media competition.",
    "news": {
@@ -270,12 +274,13 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 25.105014,
-   "return_pct": 0.62,
+   "pnl": 24.497314,
+   "return_pct": 0.6,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
    "event_type": "approval",
+   "sector": "Healthcare",
    "rationale": "Novo Nordisk secured regulatory approval from Brazil's ANVISA for FREHEMGO to treat hemophilia A. This expands the drug's commercial footprint into a major Latin American market over the short to medium term.",
    "key_risk": "Hemophilia treatments represent a smaller portion of Novo Nordisk's revenue compared to its obesity and diabetes portfolio.",
    "news": {
@@ -303,6 +308,369 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-15T17:46:47Z",
+   "ticker": "YOU",
+   "reason": "not selected by analyst: This is a routine press release of a public survey conducted by YouGov regarding German public sentiment. Publishing market research surveys is standard busines",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "YouGov Survey Reports German Public Sentiment for 2027",
+   "url": "https://www.finanzen.at/nachrichten/aktien/umfrage-zu-2027-duestere-prognose-fuer-deutschland-hellere-fuer-sich-1036841429",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T17:46:47Z",
+   "ticker": "HAS",
+   "reason": "not selected by analyst: This disclosure outlines routine director share acquisition resulting from dividend reinvestment. Routine insider dividend reinvestments are immaterial events t",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Hays plc Director Shareholding Disclosure",
+   "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9926784",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T17:46:47Z",
+   "ticker": "TT",
+   "reason": "not selected by analyst: Goldman Sachs lowered its price target on Trane Technologies from $556 to $499. This represents a negative target adjustment rather than a positive catalyst.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Goldman Sachs Adjusts Price Target on Trane Technologies",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-trane-technologies-to-499-from-556-ce7850dfdb88f525",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T17:46:47Z",
+   "ticker": "AXP",
+   "reason": "not selected by analyst: The filing is a routine Regulation FD 8-K disclosure with no concrete financial details or material positive news announced. Generic SEC filings without specifi",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "AMERICAN EXPRESS CO filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/0000004962-26-000454-index.htm",
+   "source": "sec_8k",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "GWTI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "GREENWAY TECHNOLOGIES, INC. & SUBSIDIARIES filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1572386/000149315226056800/0001493152-26-056800-index.htm",
+   "source": "sec_8k",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "FATN",
+   "reason": "screened out: price $4.43 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Fatpipe Inc/UT filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1993400/000149315226056802/0001493152-26-056802-index.htm",
+   "source": "sec_8k",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "OBK",
+   "reason": "screened out: average daily traded value $7.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Origin Bancorp, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1516912/000151691226000072/0001516912-26-000072-index.htm",
+   "source": "sec_8k",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "CKN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Clarksons Securities Serves as Financial Advisor in SEACOR Marine Take-Private Transaction",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421197/0/en/seacor-marine-to-be-acquired-by-britoil-in-all-cash-transaction.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "VSVS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Vesuvius plc: Holding(s) in Company Notification",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70382674-vesuvius-plc-holding-s-in-company-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "RWS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "RWS Holdings plc Announces Board Departure",
+   "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/directorate-change/9925249",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "SAG",
+   "reason": "screened out: price $1.01 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "AB Dynamics plc Responds to Science Group plc Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/ab-dynamics--abdp/statement-following-science-group-plc-announcement/9922792",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "PTSB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BAWAG Maintains Commitment to Permanent TSB Acquisition with Proposed Special Dividend",
+   "url": "https://www.finanzen.at/nachrichten/aktien/bawag-bietet-ptsb-aktionaren-sonderdividende-bis-zu-0-06-euro-an-1036842188",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "DEBS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Debenhams Group Launches AI-Powered Shopping Assistant",
+   "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "CLIG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "City of London Investment Group PLC Announces Employee Benefit Trust Share Purchase",
+   "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/holding-s-in-company/9926383",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "FGP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "FirstGroup plc Announces Director/PDMR Shareholding",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394487-firstgroup-plc-director-pdmr-shareholding-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "WVIA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Winvia Entertainment to Sell Romanian Online Business to GTB Global Business",
+   "url": "https://g3newswire.com/category/sports-betting/",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "RKH",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Rockhopper Exploration Announces Allotment of 1,500,000 New Ordinary Shares",
+   "url": "https://www.investegate.co.uk/announcement/rns/rockhopper-exploration--rkh/exercise-of-options-total-voting-rights/9925210",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "TRB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Tribal Group plc Announces Change of Name to TRB Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/tribal-group--trb/change-of-name/9926897",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "MPE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "M.P. Evans Group PLC Announces Share Purchase for Cancellation",
+   "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/transaction-in-own-shares/9925193",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "TPK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Panmure Liberum Adjusts Travis Perkins 2027 Earnings Forecast",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/asktraders-com.htm",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "IMCR",
+   "reason": "screened out: average daily traded value $8.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Immunocore Presents Phase 1/2 Clinical Data for Brenetafusp at ESMO Immuno-Oncology 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421011/0/en/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a-02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentat.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "RZLV",
+   "reason": "screened out: price $1.25 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Rezolve AI Extends Monroe Capital Facility and Reports $42 Million in Annualized Cost Savings",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421520/0/en/rezolve-ai-extends-monroe-capital-facility-delivers-42-million-in-annualized-cost-savings-and-expects-no-further-capital-raise-to-fund-operations.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "AXIN",
+   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 Announce Form F-4 Submission and Business Combination Amendment",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421393/0/en/terra-quantum-advances-3-5-billion-transaction-and-accelerates-commercialization-of-its-quantum-technology-portfolio.html",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "GVR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Morgan Stanley Notifies Glenveagh Properties of Major Holdings Change",
+   "url": "https://uk.advfn.com/stock-market/share-news/Glenveagh-Properties-plc-Holdings-in-Company/99897085",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "GVR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Glenveagh Properties plc Announces Weekly Share Buyback Transaction",
+   "url": "https://direct.euronext.com/api/PublicAnnouncements/RISDocument/202612140200RNS_____UKDISCLO_20261214_0238H.xml.xmlc.xml.html?id=79a5178c-fcc5-49dd-86d2-3903e91a25dc",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "JDW",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "J D Wetherspoon plc Announces Total Voting Rights",
+   "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/total-voting-rights/9927074",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "VIC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Victorian Plumbing Group plc Announces Share Buyback Transaction",
+   "url": "https://www.investegate.co.uk/announcement/rns/victorian-plumbing-group--vic/transaction-in-own-shares/9925215",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "JUP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jupiter Fund Management plc: Director Shareholding Notification",
+   "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-shareholding/9927324",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "VCT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "JPMorgan Issues Neutral Rating for Victrex plc",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/victrex-plc-jpmorgan-gibt-neutrale-einschaetzung-ce7850dfd88bf524",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "VCT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Victrex plc Announces Transaction in Own Shares",
+   "url": "https://www.investegate.co.uk/announcement/rns/victrex-plc--vct/transaction-in-own-shares/9925174",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "NSCL",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Nscale Explored Reverse Merger with Ionic Digital",
+   "url": "https://www.moomoo.com/news/post/1007556076/energy-down-as-oil-wallows-near-lows-energy-roundup",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "OPT",
+   "reason": "screened out: price $3.30 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Berenberg Research Reaffirms Buy Rating for Optima Health PLC",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/optima-health-plc-berenberg-research-bekraeftigt-seine-kaufempfehlung-ce7850dfd888fe2d",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
+   "ticker": "SSPG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "RBC Capital Markets issues neutral rating on SSP Group plc",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-rbc-capital-markets-gibt-neutrale-bewertung-ab-ce7850dfd88bf526",
+   "source": "alpaca_fiscal.ai",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-15T17:09:14Z",
    "ticker": "ROP",
@@ -2032,17 +2400,38 @@
   }
  ],
  "decision_counts": {
-  "Analyst: no clear catalyst": 67,
-  "Screened out (price / liquidity)": 90
+  "Analyst: no clear catalyst": 71,
+  "Screened out (price / liquidity)": 119
  },
  "scan_totals": {
-  "scans": 2,
-  "items_read": 225,
-  "judged": 71,
+  "scans": 3,
+  "items_read": 258,
+  "judged": 75,
   "above_threshold": 4,
   "traded": 5
  },
+ "stakeholders": [
+  {
+   "id": "karthik",
+   "name": "Karthik (Investment Head)",
+   "email": "karthik@anchorline-demo.example"
+  },
+  {
+   "id": "anand",
+   "name": "Mr Anand (Owner)",
+   "email": "anand@anchorline-demo.example"
+  },
+  {
+   "id": "committee",
+   "name": "Investment Committee",
+   "email": "committee@anchorline-demo.example"
+  }
+ ],
  "alerts": [
+  {
+   "at": "2026-12-15T17:46:47Z",
+   "text": "NEWS SCAN: 33 new items read, 4 passed screening, 4 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-15T17:22:24Z",
    "text": "BOUGHT STM [T0004]: 100 sh at $40.39. Must be sold by close of 2026-12-17."
@@ -2192,12 +2581,12 @@
  "costs": [
   {
    "date": "2026-12-15",
-   "llm_usd": 0.1199,
-   "calls": 25,
-   "tokens_in": 29726,
-   "tokens_out": 44374,
+   "llm_usd": 0.1225,
+   "calls": 26,
+   "tokens_in": 30587,
+   "tokens_out": 45338,
    "infra_usd": 0.0,
-   "total_usd": 0.1199
+   "total_usd": 0.1225
   }
  ],
  "families": [
@@ -2205,167 +2594,213 @@
    "id": 1,
    "name": "Family 01",
    "contribution": 3830.51,
+   "contact_name": "Meenakshi Subramaniam",
+   "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3833.04,
-   "pnl": 2.53
+   "value": 3834.65,
+   "pnl": 4.14
   },
   {
    "id": 2,
    "name": "Family 02",
    "contribution": 9015.08,
+   "contact_name": "Rajan Pillai",
+   "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9021.03,
-   "pnl": 5.95
+   "value": 9024.82,
+   "pnl": 9.74
   },
   {
    "id": 3,
    "name": "Family 03",
    "contribution": 8575.23,
+   "contact_name": "Kavitha Raghunathan",
+   "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8580.89,
-   "pnl": 5.66
+   "value": 8584.49,
+   "pnl": 9.26
   },
   {
    "id": 4,
    "name": "Family 04",
    "contribution": 11084.25,
+   "contact_name": "Suresh Balakrishnan",
+   "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11091.56,
-   "pnl": 7.31
+   "value": 11096.22,
+   "pnl": 11.97
   },
   {
    "id": 5,
    "name": "Family 05",
    "contribution": 5260.21,
+   "contact_name": "Lakshmi Narayanan",
+   "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5263.68,
-   "pnl": 3.47
+   "value": 5265.89,
+   "pnl": 5.68
   },
   {
    "id": 6,
    "name": "Family 06",
    "contribution": 5126.72,
+   "contact_name": "Venkatesh Iyer",
+   "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5130.1,
-   "pnl": 3.38
+   "value": 5132.26,
+   "pnl": 5.54
   },
   {
    "id": 7,
    "name": "Family 07",
    "contribution": 9288.98,
+   "contact_name": "Anitha Chandran",
+   "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9295.11,
-   "pnl": 6.13
+   "value": 9299.01,
+   "pnl": 10.03
   },
   {
    "id": 8,
    "name": "Family 08",
    "contribution": 8630.99,
+   "contact_name": "Ramesh Gounder",
+   "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8636.69,
-   "pnl": 5.7
+   "value": 8640.31,
+   "pnl": 9.32
   },
   {
    "id": 9,
    "name": "Family 09",
    "contribution": 5537.59,
+   "contact_name": "Priya Sundaram",
+   "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5541.24,
-   "pnl": 3.65
+   "value": 5543.57,
+   "pnl": 5.98
   },
   {
    "id": 10,
    "name": "Family 10",
    "contribution": 8855.37,
+   "contact_name": "Mohan Krishnan",
+   "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8861.21,
-   "pnl": 5.84
+   "value": 8864.93,
+   "pnl": 9.56
   },
   {
    "id": 11,
    "name": "Family 11",
    "contribution": 6352.88,
+   "contact_name": "Deepa Natarajan",
+   "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6357.07,
-   "pnl": 4.19
+   "value": 6359.74,
+   "pnl": 6.86
   },
   {
    "id": 12,
    "name": "Family 12",
    "contribution": 9667.17,
+   "contact_name": "Senthil Murugan",
+   "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9673.55,
-   "pnl": 6.38
+   "value": 9677.61,
+   "pnl": 10.44
   },
   {
    "id": 13,
    "name": "Family 13",
    "contribution": 3931.21,
+   "contact_name": "Gayathri Rangan",
+   "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3933.8,
-   "pnl": 2.59
+   "value": 3935.46,
+   "pnl": 4.25
   },
   {
    "id": 14,
    "name": "Family 14",
    "contribution": 4843.81,
+   "contact_name": "Arun Kumaraswamy",
+   "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4847.01,
-   "pnl": 3.2
+   "value": 4849.04,
+   "pnl": 5.23
   }
  ],
  "equity_curve": [
   {
    "t": "2026-12-15T15:44:34Z",
-   "equity": 100000.0
+   "equity": 100000.0,
+   "spy": null
   },
   {
    "t": "2026-12-15T15:45:40Z",
-   "equity": 100000.0
+   "equity": 100000.0,
+   "spy": null
   },
   {
    "t": "2026-12-15T15:48:44Z",
-   "equity": 100000.0
+   "equity": 100000.0,
+   "spy": null
   },
   {
    "t": "2026-12-15T15:52:17Z",
-   "equity": 99999.89
+   "equity": 99999.89,
+   "spy": null
   },
   {
    "t": "2026-12-15T16:11:26Z",
-   "equity": 100027.17
+   "equity": 100027.17,
+   "spy": null
   },
   {
    "t": "2026-12-15T16:26:51Z",
-   "equity": 100027.65
+   "equity": 100027.65,
+   "spy": null
   },
   {
    "t": "2026-12-15T16:39:55Z",
-   "equity": 100027.25
+   "equity": 100027.25,
+   "spy": null
   },
   {
    "t": "2026-12-15T16:54:07Z",
-   "equity": 100049.86
+   "equity": 100049.86,
+   "spy": null
   },
   {
    "t": "2026-12-15T17:09:21Z",
-   "equity": 100046.78
+   "equity": 100046.78,
+   "spy": null
   },
   {
    "t": "2026-12-15T17:22:24Z",
-   "equity": 100052.99
+   "equity": 100052.99,
+   "spy": null
   },
   {
    "t": "2026-12-15T17:24:48Z",
-   "equity": 100060.91
+   "equity": 100060.91,
+   "spy": null
   },
   {
    "t": "2026-12-15T17:27:35Z",
-   "equity": 100051.75
+   "equity": 100051.75,
+   "spy": null
   },
   {
    "t": "2026-12-15T17:36:46Z",
-   "equity": 100065.99
+   "equity": 100065.99,
+   "spy": null
+  },
+  {
+   "t": "2026-12-15T17:46:47Z",
+   "equity": 100108.0,
+   "spy": 692.81
   }
  ],
  "errors": [
@@ -2401,6 +2836,11 @@
   },
   {
    "at": "2026-12-15T17:08:15Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-15T17:46:41Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
