@@ -18,7 +18,7 @@ module.exports = async (req, res) => {
     const j = await r.json();
     const last = (j.workflow_runs || [])[0];
     if (last && Date.now() - new Date(last.created_at).getTime() < 120000)
-      return res.status(200).json({ ok: true, message: "A run started less than 2 minutes ago - no need to start another." });
+      return res.status(200).json({ ok: true, message: "A run is already in progress or has just finished, so no new one was needed. Data refreshes within about 2 minutes. Press again after that for a fresh run." });
     const d = await gh("/actions/workflows/tick.yml/dispatches", { method: "POST", body: JSON.stringify({ ref: "main" }) });
     if (d.status !== 204) return res.status(502).json({ ok: false, message: "GitHub refused the request (" + d.status + ")." });
     return res.status(200).json({ ok: true, message: "Run started. The dashboard data refreshes in about 2 minutes." });
