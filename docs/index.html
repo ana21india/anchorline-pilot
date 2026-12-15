@@ -34,6 +34,11 @@ select{font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--
 .hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;align-items:center}.filters .chip{cursor:pointer;border:1px solid transparent}.filters .chip.on{background:var(--accent);color:#fff}
 .filters input{font-size:13px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);min-width:200px}
+.subtabs{display:flex;gap:6px;margin:6px 0 14px;flex-wrap:wrap}.subtabs button{background:#fff;border:1px solid var(--line);border-radius:20px;padding:7px 16px;font-size:13px;cursor:pointer}.subtabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.mini{background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:12px;cursor:pointer}.mini:hover{background:var(--chip)}.mini.mail{border-color:var(--accent);color:var(--accent);font-weight:600}
+.chip.pick{cursor:pointer;border:1px solid var(--line);background:#fff}.chip.pick.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+dialog{border:0;border-radius:14px;padding:22px;width:min(460px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.25)}dialog::backdrop{background:rgba(0,0,0,.35)}
+dialog label{display:block;font-size:12px;color:var(--muted);margin:12px 0 4px}dialog select,dialog textarea{width:100%;font-size:14px;padding:8px;border-radius:8px;border:1px solid var(--line);font-family:inherit}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
@@ -50,6 +55,14 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
   <button data-v="anand">Owner Summary — Mr Anand</button>
 </nav>
 <main id="app"><div class="card">Loading data…</div></main>
+<dialog id="mailDlg"><h3 style="margin:0 0 4px">✉ Email this stakeholder</h3>
+ <div class="note">Every email is delivered to the squad address <b>squad_1@pg27.mesaschool.co</b>. The chosen stakeholder is named in the subject; demo addresses are simulated and never mailed.</div>
+ <label>Family</label><select id="mFam"></select>
+ <label>Send to (stakeholder)</label><select id="mWho"></select>
+ <label>What to send</label><select id="mKind"><option value="holdings">Holdings report (with CSV attachment)</option><option value="performance">Performance summary with recent trades</option><option value="full">Full pack: holdings + trades + latest daily report</option></select>
+ <label>Optional note</label><textarea id="mNote" rows="2" maxlength="300" placeholder="e.g. Please review before the committee meeting"></textarea>
+ <div id="mMsg" class="note" style="min-height:20px;margin-top:10px"></div>
+ <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px"><button class="mini" onclick="$('#mailDlg').close()">Close</button><button class="runbtn" style="background:var(--accent);color:#fff;margin:0" id="mSend" onclick="sendMail()">Send</button></div></dialog>
 <footer>Paper trading on Alpaca with pretend money ($100,000). Regular US session only; no pre-market or after-hours trading. Learning exercise, not investment advice.</footer>
 <script>
 const $=s=>document.querySelector(s);
@@ -173,23 +186,149 @@ function decisionsTable(){
   return `<table><tr><th>When</th><th>Stock</th><th>Why not traded</th><th>News</th></tr>${X.map(x=>`<tr><td>${ist(x.at)}</td><td>${esc(x.ticker)}</td><td>${esc(x.reason)}</td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc((x.headline||'').slice(0,90))}</a>`:''}</td></tr>`).join('')}</table>`;
 }
 
+/* ================= Client families: overview, compare, detail, email ================= */
+const FAM={tab:'overview',f:1,sel:[2,4],sort:'id',dir:1};
+const PAL=['#0f4c5c','#d97706','#7c3aed','#059669','#be123c'];
+const EMAIL_URL='https://anchorline-pilot-lime.vercel.app/api/email',SQUAD='squad_1@pg27.mesaschool.co';
+const fshare=f=>f.contribution/D.pilot.initial_capital;
+const fval=f=>fshare(f)*D.summary.equity;
+const fgain=f=>fshare(f)*(D.summary.equity-D.pilot.initial_capital);
+const famById=id=>D.families.find(x=>x.id===+id)||D.families[0];
+function go(o){Object.assign(FAM,o);location.hash='family?t='+FAM.tab+'&f='+FAM.f+'&c='+FAM.sel.join(',')}
+function readHash(){
+  const p=new URLSearchParams(location.hash.split('?')[1]||'');
+  if(p.get('t'))FAM.tab=p.get('t');else if(p.get('f'))FAM.tab='detail';
+  if(p.get('f'))FAM.f=+p.get('f');
+  if(p.get('c'))FAM.sel=p.get('c').split(',').map(Number).filter(Boolean).slice(0,5);
+}
+function barChart(id,labels,data,colors,money_=true){
+  if(!window.Chart)return;
+  charts.push(new Chart(document.getElementById(id),{type:'bar',data:{labels,datasets:[{data,backgroundColor:colors||'#0f4c5c',borderRadius:4}]},
+   options:{animation:false,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money(c.parsed.y)}}},scales:{x:{ticks:{color:'#6b737c',maxRotation:60,minRotation:0},grid:{display:false}},y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US'),color:'#6b737c'},grid:{color:'#eeece6'}}}}}));
+}
+function multiLine(id,labels,sets){
+  if(!window.Chart)return;
+  charts.push(new Chart(document.getElementById(id),{type:'line',data:{labels,datasets:sets.map((s,i)=>({label:s.label,data:s.data,borderColor:PAL[i%5],backgroundColor:PAL[i%5],pointRadius:0,tension:.2,borderWidth:2}))},
+   options:{animation:false,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+money(c.parsed.y)}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#6b737c'},grid:{display:false}},y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US'),color:'#6b737c'},grid:{color:'#eeece6'}}}}}));
+}
+function famPicker(multi){
+  const on=id=>multi?FAM.sel.includes(id):FAM.f===id;
+  return `<div class="card"><div class="filters"><input id="fq" placeholder="Search family or contact name…" autocomplete="off">
+   <span class="muted">${multi?'Tick up to 5 families to compare':'Choose a family'}</span></div>
+   <div class="filters" id="fchips">${D.families.map(f=>`<span class="chip pick ${on(f.id)?'on':''}" data-n="${esc((f.name+' '+f.contact_name).toLowerCase())}" onclick="pick(${f.id},${multi})">${esc(f.name)}</span>`).join('')}</div></div>`;
+}
+function pick(id,multi){
+  if(!multi)return go({f:id});
+  let s=FAM.sel.slice();const i=s.indexOf(id);
+  if(i>=0)s.splice(i,1);else{if(s.length>=5)return;s.push(id)}
+  go({sel:s});
+}
+function famHeader(){
+  return `<div class="banner">Representative views for the client families' points of contact. All 14 families own <b>pro-rata shares of one pooled portfolio</b>, so every family earns the <b>same % return</b>; what differs is the size of the contribution, and therefore the dollar value and gain.</div>
+  <div class="subtabs">${[['overview','All families'],['compare','Compare families'],['detail','Family detail']].map(([k,l])=>`<button class="${FAM.tab===k?'on':''}" onclick="go({tab:'${k}'})">${l}</button>`).join('')}</div>`;
+}
 function viewFamily(){
-  const F=D.families;const sel=+(new URLSearchParams(location.hash.split('?')[1]||'').get('f')||1);
-  const f=F.find(x=>x.id===sel)||F[0];
-  const share=f.contribution/D.pilot.initial_capital;
-  $('#app').innerHTML=`<div class="banner">Representative view for one client family's point of contact. Each family owns a fixed share of the common pilot portfolio, in proportion to its contribution.</div>
-  <div class="card" style="margin-bottom:14px">Family: <select id="fam">${F.map(x=>`<option value="${x.id}" ${x.id===f.id?'selected':''}>${esc(x.name)}</option>`).join('')}</select></div>
-  <div class="grid k4">
-   ${kpi('Your contribution',money(f.contribution),'at pilot start')}
-   ${kpi('Value today',money(f.value),'',cls(f.pnl))}
-   ${kpi('Gain / loss',money(f.pnl),pct(D.summary.return_pct),cls(f.pnl))}
-   ${kpi('Your share of the portfolio',f.share_pct.toFixed(2)+'%','of '+money(D.summary.equity))}
+  readHash();const S=D.summary;let h=famHeader();
+  if(FAM.tab==='compare')h+=famCompare();else if(FAM.tab==='detail')h+=famDetail();else h+=famOverview();
+  $('#app').innerHTML=h;
+  const q=$('#fq');if(q)q.oninput=()=>document.querySelectorAll('#fchips .chip').forEach(c=>c.style.display=c.dataset.n.includes(q.value.trim().toLowerCase())?'':'none');
+  famCharts();
+}
+function sortRows(rows){
+  const k=FAM.sort,d=FAM.dir;
+  const g={id:f=>f.id,contact:f=>f.contact_name,contribution:f=>f.contribution,share:f=>f.contribution,value:fval,gain:fgain}[k]||(f=>f.id);
+  return rows.slice().sort((a,b)=>{const x=g(a),y=g(b);return (x>y?1:x<y?-1:0)*d});
+}
+function srt(k){FAM.dir=FAM.sort===k?-FAM.dir:1;FAM.sort=k;render()}
+function famOverview(){
+  const S=D.summary,F=D.families,tot=F.reduce((a,f)=>a+f.contribution,0);
+  const big=F.reduce((a,f)=>f.contribution>a.contribution?f:a),small=F.reduce((a,f)=>f.contribution<a.contribution?f:a);
+  const th=(k,l)=>`<th style="cursor:pointer" onclick="srt('${k}')">${l}${FAM.sort===k?(FAM.dir>0?' ▲':' ▼'):''}</th>`;
+  return `<div class="grid k4" style="margin-top:14px">
+   ${kpi('Pool value',money(S.equity),pct(S.return_pct)+' since start',cls(S.return_pct))}
+   ${kpi('Families',F.length,'contributions total '+money(tot))}
+   ${kpi('Largest share',esc(big.name),(fshare(big)*100).toFixed(2)+'% · '+money(big.contribution))}
+   ${kpi('Smallest share',esc(small.name),(fshare(small)*100).toFixed(2)+'% · '+money(small.contribution))}
   </div>
-  <h2>Value of your family's share</h2><div class="card"><div class="chartbox"><canvas id="c2"></canvas></div></div>
-  <h2>What your share is invested in now</h2><div class="card">${D.positions.length?`<table><tr><th>Stock</th><th>Your portion</th><th>P&L</th></tr>${D.positions.map(p=>`<tr><td><b>${esc(p.symbol)}</b></td><td>${money(p.value*share)}</td><td class="${cls(p.pnl_pct)}">${pct(p.pnl_pct)}</td></tr>`).join('')}<tr><td class="muted">Cash</td><td>${money(D.summary.cash*share)}</td><td></td></tr></table>`:`<span class="muted">Fully in cash right now (${money(D.summary.cash*share)}).</span>`}</div>
-  <p class="note">Rules protecting your money: no stock above ${D.rules.active.max_position_pct}% of the portfolio, at least ${D.rules.active.min_cash_pct}% kept in cash, no borrowing (margin), every trade based on a specific news event and sold within ${D.rules.active.max_hold_trading_days} trading days.</p>`;
-  $('#fam').onchange=e=>{location.hash='family?f='+e.target.value;render()};
-  const c=curve(share);lineChart('c2',c.labels,c.data,'Family value');
+  <h2>All 14 families in one place <small>click a column to sort</small></h2>
+  <div class="card"><table><tr>${th('id','Family')}${th('contact','Contact (demo)')}${th('contribution','Contributed')}${th('share','Share')}${th('value','Value today')}${th('gain','Gain / loss')}<th>Return</th><th></th></tr>
+   ${sortRows(F).map(f=>`<tr><td><b>${esc(f.name)}</b></td><td>${esc(f.contact_name)}<div class="muted" style="font-size:12px">${esc(f.contact_email)}</div></td>
+    <td>${money(f.contribution)}</td><td>${(fshare(f)*100).toFixed(2)}%</td><td>${money(fval(f))}</td><td class="${cls(fgain(f))}">${money(fgain(f))}</td><td class="${cls(S.return_pct)}">${pct(S.return_pct)}</td>
+    <td style="white-space:nowrap"><button class="mini" onclick="go({tab:'detail',f:${f.id}})">Open</button> <button class="mini" onclick="go({tab:'compare',sel:[${f.id}]})">Compare</button> <button class="mini mail" onclick="openMail(${f.id})">✉ Email</button></td></tr>`).join('')}
+   <tr><td><b>Total</b></td><td></td><td><b>${money(tot)}</b></td><td>100%</td><td><b>${money(S.equity)}</b></td><td class="${cls(S.pnl)}"><b>${money(S.pnl)}</b></td><td></td><td></td></tr></table></div>
+  <div class="grid two" style="margin-top:0"><div><h2>Value by family</h2><div class="card"><div class="chartbox"><canvas id="fo1"></canvas></div></div></div>
+   <div><h2>Where the pool is invested</h2><div class="card"><div class="chartbox"><canvas id="fo2"></canvas></div></div></div></div>
+  <h2>Gain / loss by family <small>identical % for everyone; bigger contribution = bigger dollar gain</small></h2><div class="card"><div class="chartbox"><canvas id="fo3"></canvas></div></div>
+  <p class="note">How real wealth managers report this: a pooled portfolio is usually split into per-client accounts with their own statements; performance is shown as time-weighted return against a benchmark, plus holdings, cost basis, realised vs unrealised gains, and a periodic review letter. Here each family's statement is its pro-rata slice.</p>`;
+}
+function famCompare(){
+  const S=D.summary,sel=FAM.sel.map(famById);
+  if(!sel.length)return famPicker(true)+'<div class="card muted">Pick at least one family above.</div>';
+  const th=sel.map((f,i)=>`<th style="color:${PAL[i%5]}">${esc(f.name)}</th>`).join('');
+  const row=(l,fn,c)=>`<tr><td class="muted">${l}</td>${sel.map(f=>`<td class="${c?cls(fn(f)):''}">${fn(f).toString().includes('<')?fn(f):fn(f)}</td>`).join('')}</tr>`;
+  const stocks=D.positions.map(p=>p.symbol);
+  return famPicker(true)+`
+  <h2>Side by side</h2><div class="card"><table><tr><th></th>${th}</tr>
+   ${row('Contact',f=>esc(f.contact_name))}${row('Contributed',f=>money(f.contribution))}${row('Share of pool',f=>(fshare(f)*100).toFixed(2)+'%')}
+   ${row('Value today',f=>money(fval(f)))}${row('Gain / loss',f=>money(fgain(f)),1)}${row('Return',f=>pct(S.return_pct),1)}
+   ${row('Cash portion',f=>money(S.cash*fshare(f)))}
+   ${stocks.map(s=>{const p=D.positions.find(x=>x.symbol===s);return row('Holds '+esc(s),f=>money(p.value*fshare(f)))}).join('')}
+   <tr><td></td>${sel.map(f=>`<td><button class="mini mail" onclick="openMail(${f.id})">✉ Email</button></td>`).join('')}</tr></table></div>
+  <div class="grid two" style="margin-top:0"><div><h2>Value over time</h2><div class="card"><div class="chartbox"><canvas id="fc1"></canvas></div></div></div>
+   <div><h2>Contributed vs value today</h2><div class="card"><div class="chartbox"><canvas id="fc2"></canvas></div></div></div></div>
+  <p class="note">The lines run in parallel by design: the pool is shared pro-rata, so the families differ in size, not in performance.</p>`;
+}
+function famDetail(){
+  const f=famById(FAM.f),sh=fshare(f),S=D.summary;
+  const T=D.trades.filter(t=>t.status==='open'||t.status==='closed'||t.status==='exit_pending');
+  return famPicker(false)+`<div class="grid k4">
+   ${kpi('Contributed',money(f.contribution),'at pilot start')}
+   ${kpi('Value today',money(fval(f)),'',cls(fgain(f)))}
+   ${kpi('Gain / loss',money(fgain(f)),pct(S.return_pct),cls(fgain(f)))}
+   ${kpi('Share of the pool',(sh*100).toFixed(2)+'%','of '+money(S.equity))}</div>
+  <div class="card" style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><b>${esc(f.name)}</b> · contact ${esc(f.contact_name)} <span class="muted">(${esc(f.contact_email)} - demo)</span></div>
+   <div><button class="mini mail" onclick="openMail(${f.id})">✉ Email this stakeholder</button> <button class="mini" onclick="dlCsv(${f.id})">⬇ Holdings CSV</button></div></div>
+  <h2>Value of this family's share</h2><div class="card"><div class="chartbox"><canvas id="fd1"></canvas></div></div>
+  <h2>What this family's money is invested in now</h2><div class="card">${D.positions.length?`<table><tr><th>Stock</th><th>Shares (portion)</th><th>Value</th><th>P&L</th></tr>${D.positions.map(p=>`<tr><td><b>${esc(p.symbol)}</b></td><td>${(p.qty*sh).toFixed(2)}</td><td>${money(p.value*sh)}</td><td class="${cls(p.pnl_pct)}">${pct(p.pnl_pct)}</td></tr>`).join('')}<tr><td class="muted">Cash</td><td></td><td>${money(S.cash*sh)}</td><td></td></tr></table>`:`<span class="muted">Fully in cash (${money(S.cash*sh)}).</span>`}</div>
+  <h2>Trades behind this family's result <small>with this family's portion</small></h2><div class="card">${T.length?`<table><tr><th>Stock</th><th>Status</th><th>News</th><th>Pool P&L</th><th>This family's portion</th></tr>${T.slice(0,25).map(t=>`<tr><td><b>${esc(t.ticker)}</b></td><td><span class="chip st-${t.status}">${t.status.replace('_',' ')}</span></td><td><a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline.slice(0,90))}</a></td><td class="${cls(t.pnl)}">${t.pnl==null?'—':money(t.pnl)}</td><td class="${cls(t.pnl)}">${t.pnl==null?'—':money(t.pnl*sh)}</td></tr>`).join('')}</table>`:'<span class="muted">No trades yet.</span>'}</div>
+  <p class="note">Rules protecting this money: no stock above ${D.rules.active.max_position_pct}% of the pool, at least ${D.rules.active.min_cash_pct}% kept in cash, no borrowing, every trade tied to a news event and sold within ${D.rules.active.max_hold_trading_days} trading days.</p>`;
+}
+function famCharts(){
+  const S=D.summary,c=D.equity_curve||[],labels=c.map(p=>ist(p.t).replace(' IST',''));
+  if(FAM.tab==='overview'){
+    const F=sortRows(D.families);
+    barChart('fo1',F.map(f=>f.name.replace('Family ','F')),F.map(f=>+fval(f).toFixed(2)));
+    const pos=D.positions.map(p=>[p.symbol,p.value]);pos.push(['Cash',S.cash]);
+    if(window.Chart)charts.push(new Chart(document.getElementById('fo2'),{type:'doughnut',data:{labels:pos.map(x=>x[0]),datasets:[{data:pos.map(x=>x[1]),backgroundColor:['#0f4c5c','#d97706','#7c3aed','#059669','#be123c','#2563eb','#ca8a04','#0891b2','#9333ea','#65a30d','#dc2626','#475569','#a8a29e']}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'right'},tooltip:{callbacks:{label:x=>x.label+': '+money(x.parsed)}}}}}));
+    barChart('fo3',F.map(f=>f.name.replace('Family ','F')),F.map(f=>+fgain(f).toFixed(2)),F.map(f=>fgain(f)>=0?'#1a7f4b':'#b23a3a'));
+  }else if(FAM.tab==='compare'&&FAM.sel.length){
+    const sel=FAM.sel.map(famById);
+    multiLine('fc1',labels,sel.map(f=>({label:f.name,data:c.map(p=>+(p.equity*fshare(f)).toFixed(2))})));
+    if(window.Chart)charts.push(new Chart(document.getElementById('fc2'),{type:'bar',data:{labels:sel.map(f=>f.name),datasets:[{label:'Contributed',data:sel.map(f=>f.contribution),backgroundColor:'#9db8bf',borderRadius:4},{label:'Value today',data:sel.map(f=>+fval(f).toFixed(2)),backgroundColor:'#0f4c5c',borderRadius:4}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:x=>x.dataset.label+': '+money(x.parsed.y)}}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US')}}}}}));
+  }else if(FAM.tab==='detail'){
+    const f=famById(FAM.f);lineChart('fd1',labels,c.map(p=>+(p.equity*fshare(f)).toFixed(2)),f.name);
+  }
+}
+function dlCsv(id){
+  const f=famById(id),sh=fshare(f);let r=[['type','symbol','family_shares','family_value_usd','pool_pnl_pct']];
+  D.positions.forEach(p=>r.push(['stock',p.symbol,(p.qty*sh).toFixed(4),(p.value*sh).toFixed(2),p.pnl_pct]));r.push(['cash','USD','',(D.summary.cash*sh).toFixed(2),'']);
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r.map(x=>x.join(',')).join('\n')],{type:'text/csv'}));a.download=f.name.replace(' ','_')+'_holdings.csv';a.click();
+}
+/* ---- email pop-up ---- */
+function openMail(fid){
+  const f=famById(fid);
+  $('#mFam').innerHTML=D.families.map(x=>`<option value="${x.id}" ${x.id===f.id?'selected':''}>${esc(x.name)}</option>`).join('');
+  $('#mWho').innerHTML=`<option value="family">${esc(f.name)} contact (${esc(f.contact_name)})</option>`+D.stakeholders.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('');
+  $('#mNote').value='';$('#mMsg').textContent='';$('#mSend').disabled=false;$('#mailDlg').showModal();
+}
+async function sendMail(){
+  const b=$('#mSend'),m=$('#mMsg');b.disabled=true;m.textContent='Sending…';
+  try{
+    const r=await fetch(EMAIL_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({family:+$('#mFam').value,stakeholder:$('#mWho').value,kind:$('#mKind').value,note:$('#mNote').value})});
+    const j=await r.json().catch(()=>({}));m.textContent=j.message||'Could not queue the email.';
+    if(r.status===501)m.textContent='Email service is not switched on yet.';
+  }catch(e){m.textContent='Could not reach the email service.'}
+  setTimeout(()=>{b.disabled=false},8000);
 }
 
 function viewAnand(){

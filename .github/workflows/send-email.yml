@@ -1,0 +1,32 @@
+name: Send family email
+
+on:
+  workflow_dispatch:
+    inputs:
+      family: {description: "Family number 1-14", required: true}
+      stakeholder: {description: "family | karthik | anand | committee", default: "family"}
+      kind: {description: "holdings | performance | full", default: "holdings"}
+      note: {description: "Optional note", default: ""}
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          REPORT_TO: ${{ vars.REPORT_TO || 'squad_1@pg27.mesaschool.co' }}
+          IN_FAMILY: ${{ inputs.family }}
+          IN_WHO: ${{ inputs.stakeholder }}
+          IN_KIND: ${{ inputs.kind }}
+          IN_NOTE: ${{ inputs.note }}
+        run: python -m scripts.send_family_email --family "$IN_FAMILY" --stakeholder "$IN_WHO" --kind "$IN_KIND" --note "$IN_NOTE"

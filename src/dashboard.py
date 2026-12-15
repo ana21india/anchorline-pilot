@@ -68,7 +68,7 @@ def export(ctx, account, positions):
             "return_pct": t.get("return_pct") if t["status"] == "closed" else
             (round(float(p["unrealized_plpc"]) * 100, 2) if p else None),
             "confidence": t["confidence"], "trust": t["trust"], "score": t["score"],
-            "event_type": t.get("event_type"), "rationale": t["rationale"], "key_risk": t.get("key_risk"),
+            "event_type": t.get("event_type"), "sector": t.get("sector"), "rationale": t["rationale"], "key_risk": t.get("key_risk"),
             "news": t["news"], "risk_checks": t.get("risk_checks", []), "note": t.get("note"),
             "learning": t.get("learning"), "trims": t.get("trims", []),
             "order_ids": [x for x in [t.get("entry", {}).get("order_id"), t.get("exit", {}).get("order_id")]
@@ -118,6 +118,10 @@ def export(ctx, account, positions):
                         "judged": sum(x["evaluated"] for x in st.get("scans", [])),
                         "above_threshold": sum(x["above_threshold"] for x in st.get("scans", [])),
                         "traded": sum(1 for t in st["trades"] if t.get("entry", {}).get("order_id"))},
+        "stakeholders": [
+            {"id": "karthik", "name": "Karthik (Investment Head)", "email": "karthik@anchorline-demo.example"},
+            {"id": "anand", "name": "Mr Anand (Owner)", "email": "anand@anchorline-demo.example"},
+            {"id": "committee", "name": "Investment Committee", "email": "committee@anchorline-demo.example"}],
         "alerts": list(reversed(st.get("alerts", [])[-80:])),
         "sources": {k: {kk: v[kk] for kk in ("trust", "prior", "wins", "losses", "trades")} |
                     {"history": v["history"][-30:]} for k, v in st["sources"].items()},

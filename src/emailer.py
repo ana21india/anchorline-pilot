@@ -21,8 +21,26 @@ class Mailbox:
         if not self.addr or not self.password:
             raise RuntimeError("EMAIL_ADDRESS / EMAIL_APP_PASSWORD not set")
 
-    def send(self, to, subject, text, html=None, in_reply_to=None):
-        msg = MIMEMultipart("alternative")
+    def send(self, to, subject, text, html=None, in_reply_to=None, attachments=None):
+        """attachments: list of (filename, bytes, mimetype)."""
+        alt = MIMEMultipart("alternative")
+        alt.attach(MIMEText(text, "plain", "utf-8"))
+        if html:
+            alt.attach(MIMEText(html, "html", "utf-8"))
+        if attachments:
+            from email.mime.base import MIMEBase
+            from email import encoders
+            msg = MIMEMultipart("mixed")
+            msg.attach(alt)
+            for fname, data, mime in attachments:
+                main, _, sub_ = mime.partition("/")
+                part = MIMEBase(main, sub_ or "octet-stream")
+                part.set_payload(data)
+                encoders.encode_base64(part)
+                part.add_header("Content-Disposition", "attachment", filename=fname)
+                msg.attach(part)
+        else:
+            msg = alt
         msg["From"] = formataddr(("Anchorline Pilot System", self.addr))
         msg["To"] = to
         msg["Subject"] = subject
@@ -30,9 +48,6 @@ class Mailbox:
         if in_reply_to:
             msg["In-Reply-To"] = in_reply_to
             msg["References"] = in_reply_to
-        msg.attach(MIMEText(text, "plain", "utf-8"))
-        if html:
-            msg.attach(MIMEText(html, "html", "utf-8"))
         with smtplib.SMTP_SSL(self.smtp_host, 465, context=ssl.create_default_context(), timeout=30) as s:
             s.login(self.addr, self.password)
             s.sendmail(self.addr, [to], msg.as_string())
