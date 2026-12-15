@@ -84,6 +84,13 @@ def export(ctx, account, positions):
         d["calls"] += 1
         d["tokens_in"] += c["tokens_in"]
         d["tokens_out"] += c["tokens_out"]
+    by_purpose = {}
+    for c in st["costs"]:
+        b = by_purpose.setdefault(c.get("purpose", "other"), {"calls": 0, "tokens_in": 0, "tokens_out": 0, "usd": 0.0})
+        b["calls"] += 1
+        b["tokens_in"] += c["tokens_in"]
+        b["tokens_out"] += c["tokens_out"]
+        b["usd"] = round(b["usd"] + c["usd"], 6)
     costs = [{"date": k, **{kk: (round(vv, 4) if isinstance(vv, float) else vv) for kk, vv in v.items()},
               "infra_usd": 0.0, "total_usd": round(v["llm_usd"], 4)} for k, v in sorted(cost_by_day.items())]
 
@@ -130,6 +137,8 @@ def export(ctx, account, positions):
         "reports": [{"session": k, "sent_at": v["sent_at"], "subject": v["subject"], "text": v.get("text", "")}
                     for k, v in sorted(st["reports"].items(), reverse=True)],
         "costs": costs,
+        "cost_by_purpose": by_purpose,
+        "llm_model": (st["costs"][-1]["model"] if st["costs"] else None),
         "families": fams,
         "equity_curve": curve,
         "errors": st["meta"]["errors"][-10:],

@@ -396,8 +396,55 @@ function viewAnand(){
   </div>
   <h2>How the portfolio is doing</h2><div class="card"><div class="chartbox"><canvas id="c3"></canvas></div></div>
   <h2>Best and worst completed trades</h2><div class="card">${bestWorst()}</div>
+  <h2 id="pnl">Profit &amp; loss statement <small>what the pool earned, what it cost to run, and what is left</small></h2>${pnlBlock()}
   <p class="note">The system spreads money across several news-driven trades (max ${D.rules.active.max_position_pct}% in any one stock) rather than putting everything into the day's hottest name — the committee's main concern is that one bad decision could wipe out the portfolio.</p>`;
-  const c=curve();lineChart('c3',c.labels,c.data,'Equity');
+  const c=curve();lineChart('c3',c.labels,c.data,'Equity');pnlChart();
+}
+function pnlData(){
+  const S=D.summary,init=D.pilot.initial_capital;
+  const llm=(D.costs||[]).reduce((a,c)=>a+c.llm_usd,0),infra=(D.costs||[]).reduce((a,c)=>a+(c.infra_usd||0),0);
+  const cost=llm+infra,gross=S.pnl,net=gross-cost,closed=D.trades.filter(t=>t.status==='closed');
+  const day={};
+  const get=k=>day[k]=day[k]||{date:k,closed:0,real:0,cost:0};
+  closed.forEach(t=>{const k=new Date(new Date(t.closed_at)-5*3600e3).toISOString().slice(0,10);const d=get(k);d.closed++;d.real+=t.pnl||0});
+  (D.costs||[]).forEach(c=>{get(c.date).cost+=c.total_usd});
+  return{S,init,llm,infra,cost,gross,net,closed,days:Object.values(day).filter(d=>d.date!=='unknown').sort((a,b)=>a.date<b.date?-1:1)};
+}
+const cm=x=>Math.abs(x)<1?'$'+Number(x).toFixed(4):money(x);
+function pnlBlock(){
+  const P=pnlData(),S=P.S,wins=P.closed.filter(t=>t.return_pct>0).length,n=P.closed.length;
+  const row=(l,v,c='',b=false,note='')=>`<tr><td ${b?'style="font-weight:600"':''}>${l}${note?`<div class="muted" style="font-size:12px;font-weight:400">${note}</div>`:''}</td><td class="${c}" style="text-align:right;white-space:nowrap;${b?'font-weight:600':''}">${v}</td></tr>`;
+  const ex=D.cost_by_purpose||{},names={signal_scan:'AI reading and scoring the news',email_triage:'AI reading Karthik\'s emails',setup_check:'Setup tests'};
+  const kp=`<div class="grid k4" style="margin-bottom:14px">
+   ${kpi('Gross trading P&L',money(P.gross),pct(P.gross/P.init*100)+' of capital',cls(P.gross))}
+   ${kpi('Running cost to date',cm(P.cost),(D.costs||[]).length?'avg '+cm(P.cost/(D.costs||[]).length)+' per trading day':'')}
+   ${kpi('Net after running cost',money(P.net),pct(P.net/P.init*100)+' of capital',cls(P.net))}
+   ${kpi('Cost per completed trade',n?cm(P.cost/n):'—',n+' completed so far')}</div>`;
+  const dayRows=P.days.length?`<table><tr><th>Session</th><th style="text-align:right">Trades closed</th><th style="text-align:right">Realised P&L</th><th style="text-align:right">Running cost</th><th style="text-align:right">Net</th></tr>${P.days.map(d=>`<tr><td>${d.date}</td><td style="text-align:right">${d.closed}</td><td style="text-align:right" class="${cls(d.real)}">${money(d.real)}</td><td style="text-align:right">${cm(d.cost)}</td><td style="text-align:right" class="${cls(d.real-d.cost)}">${money(d.real-d.cost)}</td></tr>`).join('')}
+   <tr><td><b>Total</b></td><td style="text-align:right"><b>${P.days.reduce((a,d)=>a+d.closed,0)}</b></td><td style="text-align:right"><b>${money(P.days.reduce((a,d)=>a+d.real,0))}</b></td><td style="text-align:right"><b>${cm(P.days.reduce((a,d)=>a+d.cost,0))}</b></td><td style="text-align:right"><b>${money(P.days.reduce((a,d)=>a+d.real-d.cost,0))}</b></td></tr></table>`:'<span class="muted">No sessions recorded yet.</span>';
+  return kp+`<div class="grid two" style="margin-top:0;grid-template-columns:1fr 1fr">
+   <div class="card"><table>
+    <tr><th colspan="2">INCOME STATEMENT (since start)</th></tr>
+    ${row('Realised profit on completed trades',money(S.realized_pnl),cls(S.realized_pnl),false,n+' completed · '+wins+' won / '+(n-wins)+' lost')}
+    ${row('Unrealised profit on open positions',money(S.pnl-S.realized_pnl),cls(S.pnl-S.realized_pnl),false,S.open_positions+' positions still open; not yet banked')}
+    ${row('Gross trading P&L',money(P.gross),cls(P.gross),true)}
+    <tr><th colspan="2" style="padding-top:14px">COST OF RUNNING THE SYSTEM</th></tr>
+    ${Object.entries(ex).map(([k,v])=>row(esc(names[k]||k),cm(v.usd),'',false,v.calls+' AI calls · '+(v.tokens_in+v.tokens_out).toLocaleString()+' tokens')).join('')||row('AI usage','$0.00')}
+    ${row('Hosting: GitHub Actions + Pages, Vercel','$0.00','',false,'free tiers')}
+    ${row('Broker (Alpaca paper), email (Gmail), news feeds, Telegram','$0.00','',false,'free; Alpaca charges no commission')}
+    ${row('Total running cost','-'+cm(P.cost),'neg',true)}
+    <tr><th colspan="2" style="padding-top:14px">BOTTOM LINE</th></tr>
+    ${row('Net P&amp;L after running cost',money(P.net),cls(P.net),true)}
+    ${row('Net return on $'+P.init.toLocaleString(),pct(P.net/P.init*100),cls(P.net),true)}
+    ${P.gross>0?row('Running cost as a share of gross profit',(P.cost/P.gross*100).toFixed(2)+'%','',false,'the lower the better'):''}
+   </table></div>
+   <div><div class="card"><div class="chartbox" style="height:230px"><canvas id="c4"></canvas></div></div><div class="card" style="margin-top:14px">${dayRows}</div></div></div>
+  <p class="note">How to read this: the paper account's $100,000 grows or shrinks with trading only; the AI usage cost is the real-world money that would leave the family office's pocket to run the tool, so it is shown separately and subtracted here. AI cost is estimated from tokens at list price${D.llm_model?' (model '+esc(D.llm_model)+')':''}. In a live set-up, broker commissions, data fees and taxes would appear here as well.</p>`;
+}
+function pnlChart(){
+  if(!window.Chart||!document.getElementById('c4'))return;const P=pnlData();if(!P.days.length)return;
+  charts.push(new Chart(document.getElementById('c4'),{type:'bar',data:{labels:P.days.map(d=>d.date),datasets:[{label:'Realised P&L',data:P.days.map(d=>+d.real.toFixed(2)),backgroundColor:P.days.map(d=>d.real>=0?'#1a7f4b':'#b23a3a'),borderRadius:4},{label:'Running cost',data:P.days.map(d=>+d.cost.toFixed(4)),backgroundColor:'#9aa3ab',borderRadius:4}]},
+   options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>c.dataset.label+': '+money(c.parsed.y)}}},scales:{y:{ticks:{callback:v=>'$'+v.toLocaleString('en-US')}}}}}));
 }
 function bestWorst(){
   const C=D.trades.filter(t=>t.status==='closed').sort((a,b)=>b.return_pct-a.return_pct);
