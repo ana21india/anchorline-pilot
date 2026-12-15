@@ -1,39 +1,95 @@
 {
- "generated_at": "2026-12-15T16:11:26Z",
+ "generated_at": "2026-12-15T16:26:51Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100027.17,
-  "cash": 95947.85,
-  "cash_pct": 95.92,
-  "invested": 4079.32,
-  "return_pct": 0.027,
-  "pnl": 27.17,
-  "day_change_pct": 0.027,
+  "equity": 100027.65,
+  "cash": 91892.74,
+  "cash_pct": 91.87,
+  "invested": 8134.91,
+  "return_pct": 0.028,
+  "pnl": 27.65,
+  "day_change_pct": 0.028,
   "completed_trades": 0,
-  "open_positions": 1,
+  "open_positions": 2,
   "win_rate": null,
   "realized_pnl": 0,
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-15",
-  "total_cost_usd": 0.0616
+  "total_cost_usd": 0.0921
  },
  "positions": [
+  {
+   "symbol": "DIS",
+   "qty": 31.0,
+   "avg_entry": 130.81,
+   "price": 130.7425,
+   "value": 4053.0175,
+   "weight_pct": 4.05,
+   "pnl_pct": -0.05
+  },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.605,
-   "value": 4079.315,
+   "price": 39.63,
+   "value": 4081.89,
    "weight_pct": 4.08,
-   "pnl_pct": 0.67
+   "pnl_pct": 0.73
   }
  ],
  "trades": [
+  {
+   "id": "T0002",
+   "ticker": "DIS",
+   "status": "open",
+   "signal_at": "2026-12-15T16:26:45Z",
+   "entry_session": "2026-12-15",
+   "qty": 31.0,
+   "entry_price": 130.81,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": "2026-12-17",
+   "pnl": -2.0925,
+   "return_pct": -0.05,
+   "confidence": 0.65,
+   "trust": 0.5,
+   "score": 0.65,
+   "event_type": "upgrade",
+   "rationale": "BofA Securities significantly increased its price target on Walt Disney Company from $135 to $195 while maintaining a Buy rating. A dramatic 44% target increase from a major Wall Street bank provides strong institutional backing expected to push the stock higher over 1-3 trading days.",
+   "key_risk": "Macroeconomic pressure on consumer spending in parks or streaming media competition.",
+   "news": {
+    "id": "alp-144552825",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "BofA Securities Raises Price Target on The Walt Disney Company",
+    "summary": "BofA Securities has increased its price target for The Walt Disney Company from $135 to $195 while maintaining a Buy rating.",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-walt-disney-to-195-from-135-maintains-buy-rating-ce7850dfdb8bff21",
+    "published_at": "2026-12-15T16:03:12Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $1,355M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $130.84 >= $5",
+    "ok move since prev close -1.0%",
+    "ok size 4.1% of portfolio (cap 10.0%)",
+    "ok cash after order ~$91,892 (reserve $10,003, no margin)"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": [
+    "5c9c019d-c002-401e-a6c0-e69a1feb41cc"
+   ]
+  },
   {
    "id": "T0001",
    "ticker": "NVO",
@@ -46,8 +102,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 27.165014,
-   "return_pct": 0.67,
+   "pnl": 29.740014,
+   "return_pct": 0.73,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -78,7 +134,398 @@
    ]
   }
  ],
- "decisions": [],
+ "decisions": [
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "MDT",
+   "reason": "not selected by analyst: Medtronic participated in a venture financing round for medical technology startup Nyra Medical. Minor venture investments of this scale are standard R&D extens",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Medtronic Participates in Financing Round for Nyra Medical",
+   "url": "https://www.prnewswire.com/news-releases/nyra-medical-closes-77-million-series-b-financing-to-advance-novel-mitral-valve-repair-technology-302967060.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "SPGI",
+   "reason": "not selected by analyst: Wells Fargo maintained its existing Buy rating and price target for S&P Global. A maintained rating without a price target raise or new material research thesis",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Wells Fargo Maintains Buy Rating on S&P Global",
+   "url": "https://www.moomoo.com/news/post/1007643431/wells-fargo-maintains-s-p-global-spgius-with-buy-rating",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "EQIX",
+   "reason": "not selected by analyst: Equinix is funding a clean energy pilot project in Singapore targeted for operation by 2028. This long-term research pilot is financially immaterial to Equinix'",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Equinix Supports Amogy Ammonia-to-Power Pilot in Singapore",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421485/0/en/amogy-to-pilot-ammonia-to-power-solution-in-singapore-supported-by-equinix-funding.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "CLBT",
+   "reason": "not selected by analyst: Cellebrite announced the creation of a non-profit foundation focused on charitable initiatives. This corporate social responsibility initiative has no direct im",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Cellebrite Launches the Cellebrite Foundation",
+   "url": "https://www.prnewswire.com/news-releases/cellebrite-launches-the-cellebrite-foundation-to-protect-children-honor-those-who-serve-and-be-a-catalyst-for-justice-302967225.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "BLK",
+   "reason": "not selected by analyst: BlackRock published routine macroeconomic research detailing a favorable outlook for emerging market bonds. Market research reports published by asset managers ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BlackRock Outlook on Emerging Market Bonds",
+   "url": "https://www.euro2day.gr/news/world/article/2384938/anakampsh-sta-omologa-ton-anadyomenon-agoron-vlepe.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "RY",
+   "reason": "not selected by analyst: RBC Capital Markets served as a lead manager on a $175 million private placement financing. Investment banking fee generation from small transactions is routine",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "RBC Capital Markets Acts as Joint Lead Manager for Southern Cross Gold's US$175 Million Private Placement",
+   "url": "https://www.newsfilecorp.com/release/328753/Southern-Cross-Gold-Announces-Upsize-of-Private-Placement-to-US175-Million",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "JPM",
+   "reason": "not selected by analyst: JPMorgan co-originated a $90.3 million commercial real estate loan in Miami. Co-originating routine commercial loans is standard operating business for JPMorgan",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "JPMorgan Chase Bank Co-Originates $90.3 Million Loan for Miami Office Campus",
+   "url": "https://www.prnewswire.com/news-releases/canyon-partners-real-estate-provides-90-3m-senior-loan-to-refinance-miami-office-campus-302967196.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "COP",
+   "reason": "not selected by analyst: ConocoPhillips is facing a congressional investigation into profits following geopolitically driven oil price movements. Congressional inquiries represent poten",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "ConocoPhillips and Other Major Oil Companies Under Investigation by US Lawmakers",
+   "url": "https://www.moomoo.com/th/news/post/1007635729/market-chatter-exxonmobil-warns-us-senators-windfall-tax-could-increase",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "GOOG",
+   "reason": "not selected by analyst: Google Cloud expanded its channel partnership with Ingram Micro for global AI adoption. While positive, partnership expansions without disclosed deal values are",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Alphabet's Google Cloud Expands Partnership With Ingram Micro for Global AI Adoption",
+   "url": "https://www.marketscreener.com/news/alphabet-s-google-cloud-expands-partnership-with-ingram-micro-for-global-ai-adoption-ce7850dfd88ff625",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "CSCO",
+   "reason": "not selected by analyst: Cisco announced a $9 million CAD investment in an AI research consortium and appointed a Chief AI Advisor. The financial commitment is negligible relative to Ci",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Cisco Establishes AI Research Consortium and Appoints Chief AI Advisor",
+   "url": "https://www.newswire.ca/news-releases/cisco-names-turing-award-winner-richard-sutton-to-lead-new-9m-agentic-ai-research-consortium-with-the-university-of-alberta-863695630.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "AXP",
+   "reason": "not selected by analyst: American Express agreed to pay $180 million to settle antitrust class action lawsuits over credit card fees. While resolving legal overhangs can clarify outlook",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "American Express Agrees to $180 Million Settlement in Antitrust Class Actions",
+   "url": "https://glenbrook.com/payments-news/all-payments-news/",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "AXP",
+   "reason": "not selected by analyst: American Express launched a business card in partnership with the National Society of Accountants. Niche co-branded card offerings represent routine business ex",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "American Express Partners with National Society of Accountants for New Business Card",
+   "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-national-society-of-accountants-launch-a-small-business-credit-card-302967508.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "CVS",
+   "reason": "not selected by analyst: CVS Health published a study regarding weather-based health outreach during extreme heat events. Academic and promotional healthcare studies carry no direct sho",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "CVS Health Releases Study on Weather-Based Patient Outreach",
+   "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-study-shows-weather-based-outreach-can-help-reach-vulnerable-pat-1553886",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "COST",
+   "reason": "not selected by analyst: Japanese haircare brand &honey launched a product set across Costco locations. Individual product additions are routine inventory updates and immaterial to Cost",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Japanese Haircare Brand &honey Launches New Product Set at Costco",
+   "url": "https://www.prnewswire.com/news-releases/japanese-haircare-brand-honeys-melty-moist-collection-debuts-at-costco-following-deep-moist-offering-302967982.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "COST",
+   "reason": "not selected by analyst: Daiwa Securities raised its price target on Costco to $1,010 from $950. Routine target price adjustments without an accompanying rating upgrade or major fundame",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Daiwa Securities Raises Costco Wholesale Price Target",
+   "url": "https://www.marketscreener.com/news/daiwa-securities-adjusts-costco-wholesale-price-target-to-1-010-from-950-ce7850dfdb89f225",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "LLY",
+   "reason": "not selected by analyst: Tampa General Hospital amended its lawsuit against Eli Lilly seeking $12 million in damages over 340B drug discounts. The ongoing legal dispute represents minor",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Tampa General Hospital Amends Lawsuit Against Eli Lilly Over 340B Discounts",
+   "url": "https://www.rava.com/noticias?ticker=LLY",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "TD",
+   "reason": "not selected by analyst: TD Bank economists published routine macro research on Canadian housing starts. General economic research publications do not constitute a microeconomic catalys",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "TD Bank Reports on Canadian Housing Starts for November 2026",
+   "url": "https://www.marketscreener.com/news/canada-s-housing-starts-rise-in-november-but-recovery-remains-weak-td-says-ce7850dfdb89f420",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "TXN",
+   "reason": "not selected by analyst: Texas Instruments scheduled a standard presentation at the upcoming CES conference. Routine conference participation announcements do not serve as short-term pr",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Texas Instruments to Present at CES 2027 Foundry Program",
+   "url": "http://www.airtimes.my/pr-newswire/?rkey=20261215MS19915&filter=15583",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "VLO",
+   "reason": "not selected by analyst: Morgan Stanley lowered its price target on Valero Energy significantly from $420 to $355. Under long-only guidelines, a target cut is not actionable for upside.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target for Valero Energy",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/valero-energy-corporation-morgan-stanley-gibt-neutrale-einschaetzung-ce7850dfd880f521",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "MRSH",
+   "reason": "not selected by analyst: Marsh & McLennan announced a cosmetic corporate name change to 'Marsh' to align with its primary brand. Name changes are administrative and do not impact fundam",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Marsh & McLennan Companies to Remove 'McLennan' from Legal Name",
+   "url": "https://www.marketscreener.com/news/marsh-to-drop-mclennan-from-legal-name-ce7850dfdb8af22c",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "VLO",
+   "reason": "not selected by analyst: RBC Capital Markets highlighted Valero Energy as well-positioned in the refining sector, but provided no explicit rating upgrade or material financial revision.",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "RBC Capital Markets Identifies Valero Energy as Well-Positioned in Refining Sector",
+   "url": "https://www.marketscreener.com/news/valero-energy-is-best-positioned-to-capture-refining-strength-rbc-capital-markets-says-ce7850dfdb8af72c",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "VRTX",
+   "reason": "not selected by analyst: Morgan Stanley slightly raised its price target for Vertex Pharmaceuticals from $660 to $664. This minor revision lacks sufficient conviction or material new da",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Morgan Stanley Adjusts Vertex Pharmaceuticals Price Target to $664",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-vertex-pharmaceuticals-price-target-to-664-from-660-ce7850dfd881f522",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "CEG",
+   "reason": "not selected by analyst: Morgan Stanley nudged its price target on Constellation Energy to $400 from $393 while maintaining an Overweight rating. This minor adjustment does not represen",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Morgan Stanley Adjusts Constellation Energy Price Target to $400",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-constellation-energy-pt-to-400-from-393-maintains-overweight-rating-ce7850dfd88cf723",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "REGN",
+   "reason": "not selected by analyst: Morgan Stanley raised its price target on Regeneron to $897 from $855. A minor target revision without new fundamental data or an upgraded rating is insufficien",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Morgan Stanley Adjusts Price Target for Regeneron Pharmaceuticals",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-regeneron-pharmaceuticals-to-897-from-855-ce7850dfdb89f422",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "KKR",
+   "reason": "not selected by analyst: Deutsche Bank trimmed its price target on KKR from $115 to $112. Downward target adjustments are non-actionable for long positions.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Deutsche Bank Adjusts Price Target on KKR to $112 From $115",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-kkr-to-112-from-115-ce7850dfd881f325",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "KKR",
+   "reason": "not selected by analyst: An executive appointment at a non-profit organization co-founded by a KKR executive is not a material catalyst for KKR stock.",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Ownership Works Appoints Libbi Lee to Lead European Expansion",
+   "url": "https://www.prnewswire.com/news-releases/ownership-works-appoints-former-mckinsey-partner-libbi-lee-to-lead-european-expansion-302962521.html",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "GILD",
+   "reason": "not selected by analyst: Morgan Stanley increased its price target on Gilead Sciences from $183 to $198. Routine price target adjustments without a formal rating upgrade or fresh fundam",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Morgan Stanley Adjusts Price Target on Gilead Sciences to $198 From $183",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-gilead-sciences-to-198-from-183-ce7850dfdb89f42c",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "HOOD",
+   "reason": "not selected by analyst: Deutsche Bank lowered its price target on Robinhood from $115 to $85. Price target cuts are bearish or neutral events and do not provide a long catalyst.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Deutsche Bank Adjusts Robinhood Markets Price Target to $85 From $115",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-robinhood-markets-price-target-to-85-from-115-ce7850dfd88efe22",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "MPC",
+   "reason": "not selected by analyst: Morgan Stanley lowered its price target on Marathon Petroleum substantially from $458 to $395. This is a negative analyst revision and not actionable for a long",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target on Marathon Petroleum",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marathon-petroleum-to-395-from-458-ce7850dfd88ffe20",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "ICE",
+   "reason": "not selected by analyst: Deutsche Bank raised its price target on Intercontinental Exchange from $192 to $203. A standalone price target raise by an analyst without a rating change is a",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Deutsche Bank Adjusts Price Target on Intercontinental Exchange to $203 From $192",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-intercontinental-exchange-to-203-from-192-ce7850dfd881f520",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "NEE",
+   "reason": "not selected by analyst: Morgan Stanley trimmed its price target on NextEra Energy from $117 to $115 while keeping an Overweight rating. A target price cut is negative to neutral and do",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts NextEra Energy Price Target to $115",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-nextera-energy-price-target-to-115-from-117-maintains-overweight-rating-ce7850dfd88cf325",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "SHW",
+   "reason": "not selected by analyst: Goldman Sachs raised its price target on Sherwin-Williams from $400 to $425. Standard price target adjustments without a formal rating upgrade generally lack th",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Goldman Sachs Adjusts Sherwin-Williams Price Target to $425 From $400",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-sherwin-williams-price-target-to-425-from-400-ce7850dfdb8bf52c",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "DASH",
+   "reason": "not selected by analyst: DoorDash and American Airlines announced a loyalty partnership allowing AAdvantage members to earn miles on food delivery. While positive for user engagement, m",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "DoorDash and American Airlines Announce Partnership for AAdvantage Miles",
+   "url": "https://www.marketscreener.com/news/doordash-american-airlines-sign-deal-allowing-aadvantage-members-to-earn-miles-on-deliveries-ce7850dfd881f624",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "PSX",
+   "reason": "not selected by analyst: Morgan Stanley lowered its price target on Phillips 66 from $290 to $270. A price target reduction is a bearish indicator and not actionable for a long trading ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target on Phillips 66",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-phillips-66-to-270-from-290-ce7850dfd881f621",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "SO",
+   "reason": "not selected by analyst: Morgan Stanley lowered its price target on Southern Company to $87 from $90 while keeping an Underweight rating. A bearish stance paired with a target cut offer",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Price Target on Southern Company",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-southern-company-to-87-from-90-keeps-underweight-rating-ce7850dfd88cf622",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "PH",
+   "reason": "not selected by analyst: Goldman Sachs trimmed its price target on Parker-Hannifin to $1,103 from $1,114. A reduced price target does not support a bullish trading decision.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Goldman Sachs Adjusts Price Target on Parker-Hannifin to $1,103 From $1,114",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-parker-hannifin-to-1-103-from-1-114-ce7850dfdb88f523",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "NOK",
+   "reason": "not selected by analyst: Nokia reportedly plans to cut 205 jobs in Finland as part of ongoing operational restructuring. While cost cuts can improve margins long-term, minor job reducti",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Nokia Reportedly Plans 205 Job Cuts in Finland",
+   "url": "https://www.marketscreener.com/news/nokia-reportedly-plans-205-job-cuts-in-finland-ce7850ded18bf521",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "NOK",
+   "reason": "not selected by analyst: Nokia announced general product energy efficiency initiatives and research updates. Routine operational announcements of this nature lack immediate financial ca",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Nokia Announces New Energy Efficiency Initiatives for Network Solutions",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70392279-nokia-is-helping-customers-improve-energy-efficiency-through-more-efficient-networks-200.htm",
+   "source": "alpaca_fiscal.ai"
+  },
+  {
+   "at": "2026-12-15T16:26:45Z",
+   "ticker": "SRE",
+   "reason": "not selected by analyst: Morgan Stanley lowered its price target on Sempra from $107 to $104. A lower price target is a negative re-rating indicator and does not serve as a long catalys",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Morgan Stanley Adjusts Sempra Price Target to $104 From $107",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-sempra-price-target-to-104-from-107-maintains-overweight-rating-ce7850dfd88dff24",
+   "source": "alpaca_fiscal.ai"
+  }
+ ],
  "sources": {
   "sec_8k": {
    "trust": 0.6,
@@ -199,12 +646,12 @@
  "costs": [
   {
    "date": "2026-12-15",
-   "llm_usd": 0.0616,
-   "calls": 12,
-   "tokens_in": 15792,
-   "tokens_out": 22733,
+   "llm_usd": 0.0921,
+   "calls": 19,
+   "tokens_in": 23410,
+   "tokens_out": 34029,
    "infra_usd": 0.0,
-   "total_usd": 0.0616
+   "total_usd": 0.0921
   }
  ],
  "families": [
@@ -213,112 +660,112 @@
    "name": "Family 01",
    "contribution": 3830.51,
    "share_pct": 3.831,
-   "value": 3831.55,
-   "pnl": 1.04
+   "value": 3831.57,
+   "pnl": 1.06
   },
   {
    "id": 2,
    "name": "Family 02",
    "contribution": 9015.08,
    "share_pct": 9.015,
-   "value": 9017.53,
-   "pnl": 2.45
+   "value": 9017.57,
+   "pnl": 2.49
   },
   {
    "id": 3,
    "name": "Family 03",
    "contribution": 8575.23,
    "share_pct": 8.575,
-   "value": 8577.56,
-   "pnl": 2.33
+   "value": 8577.6,
+   "pnl": 2.37
   },
   {
    "id": 4,
    "name": "Family 04",
    "contribution": 11084.25,
    "share_pct": 11.084,
-   "value": 11087.26,
-   "pnl": 3.01
+   "value": 11087.31,
+   "pnl": 3.06
   },
   {
    "id": 5,
    "name": "Family 05",
    "contribution": 5260.21,
    "share_pct": 5.26,
-   "value": 5261.64,
-   "pnl": 1.43
+   "value": 5261.66,
+   "pnl": 1.45
   },
   {
    "id": 6,
    "name": "Family 06",
    "contribution": 5126.72,
    "share_pct": 5.127,
-   "value": 5128.11,
-   "pnl": 1.39
+   "value": 5128.14,
+   "pnl": 1.42
   },
   {
    "id": 7,
    "name": "Family 07",
    "contribution": 9288.98,
    "share_pct": 9.289,
-   "value": 9291.5,
-   "pnl": 2.52
+   "value": 9291.55,
+   "pnl": 2.57
   },
   {
    "id": 8,
    "name": "Family 08",
    "contribution": 8630.99,
    "share_pct": 8.631,
-   "value": 8633.34,
-   "pnl": 2.35
+   "value": 8633.38,
+   "pnl": 2.39
   },
   {
    "id": 9,
    "name": "Family 09",
    "contribution": 5537.59,
    "share_pct": 5.538,
-   "value": 5539.09,
-   "pnl": 1.5
+   "value": 5539.12,
+   "pnl": 1.53
   },
   {
    "id": 10,
    "name": "Family 10",
    "contribution": 8855.37,
    "share_pct": 8.855,
-   "value": 8857.78,
-   "pnl": 2.41
+   "value": 8857.82,
+   "pnl": 2.45
   },
   {
    "id": 11,
    "name": "Family 11",
    "contribution": 6352.88,
    "share_pct": 6.353,
-   "value": 6354.61,
-   "pnl": 1.73
+   "value": 6354.64,
+   "pnl": 1.76
   },
   {
    "id": 12,
    "name": "Family 12",
    "contribution": 9667.17,
    "share_pct": 9.667,
-   "value": 9669.8,
-   "pnl": 2.63
+   "value": 9669.84,
+   "pnl": 2.67
   },
   {
    "id": 13,
    "name": "Family 13",
    "contribution": 3931.21,
    "share_pct": 3.931,
-   "value": 3932.28,
-   "pnl": 1.07
+   "value": 3932.3,
+   "pnl": 1.09
   },
   {
    "id": 14,
    "name": "Family 14",
    "contribution": 4843.81,
    "share_pct": 4.844,
-   "value": 4845.13,
-   "pnl": 1.32
+   "value": 4845.15,
+   "pnl": 1.34
   }
  ],
  "equity_curve": [
@@ -341,6 +788,10 @@
   {
    "t": "2026-12-15T16:11:26Z",
    "equity": 100027.17
+  },
+  {
+   "t": "2026-12-15T16:26:51Z",
+   "equity": 100027.65
   }
  ],
  "errors": [
@@ -366,6 +817,11 @@
   },
   {
    "at": "2026-12-15T15:51:04Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-15T16:25:37Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
