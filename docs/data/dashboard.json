@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T15:48:44Z",
+ "generated_at": "2026-12-15T15:52:17Z",
  "pilot": {
   "start_date": "2026-12-15",
   "end_date": "2026-12-20",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100000.0,
-  "cash": 100000.0,
-  "cash_pct": 100.0,
-  "invested": 0.0,
-  "return_pct": 0.0,
-  "pnl": 0.0,
-  "day_change_pct": 0.0,
+  "equity": 99999.89,
+  "cash": 96026.55,
+  "cash_pct": 96.03,
+  "invested": 3973.34,
+  "return_pct": -0.0,
+  "pnl": -0.11,
+  "day_change_pct": -0.0,
   "completed_trades": 0,
   "open_positions": 0,
   "win_rate": null,
@@ -20,10 +20,64 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-15",
-  "total_cost_usd": 0.0336
+  "total_cost_usd": 0.0616
  },
- "positions": [],
- "trades": [],
+ "positions": [
+  {
+   "symbol": "NVO",
+   "qty": 101.0,
+   "avg_entry": 39.341089,
+   "price": 39.34,
+   "value": 3973.34,
+   "weight_pct": 3.97,
+   "pnl_pct": -0.0
+  }
+ ],
+ "trades": [
+  {
+   "id": "T0001",
+   "ticker": "NVO",
+   "status": "entry_pending",
+   "signal_at": "2026-12-15T15:52:11Z",
+   "entry_session": "2026-12-15",
+   "qty": null,
+   "entry_price": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": null,
+   "pnl": null,
+   "return_pct": null,
+   "confidence": 0.65,
+   "trust": 0.5,
+   "score": 0.65,
+   "event_type": "approval",
+   "rationale": "Novo Nordisk secured regulatory approval from Brazil's ANVISA for FREHEMGO to treat hemophilia A. This expands the drug's commercial footprint into a major Latin American market over the short to medium term.",
+   "key_risk": "Hemophilia treatments represent a smaller portion of Novo Nordisk's revenue compared to its obesity and diabetes portfolio.",
+   "news": {
+    "id": "alp-144511224",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "Novo Nordisk Receives ANVISA Approval for FREHEMGO in Brazil",
+    "summary": "Novo Nordisk announced that Brazil's health regulatory agency, ANVISA, has approved the registration of FREHEMGO (denecimig) for the treatment of hemophilia A.",
+    "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/anvisa-aprova-frehemgotmdenecimigue-medicamento-da-novo-para-tratamento-de-pessoas-com-hemofilia-a-302967023.html",
+    "published_at": "2026-12-15T15:31:36Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NYSE",
+    "ok move since prev close -0.4%",
+    "ok size 4.1% of portfolio (cap 10.0%)",
+    "ok cash after order ~$95,948 (reserve $10,000, no margin)"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": [
+    "297557ae-2de9-4455-8fe8-8ba2cf0de720"
+   ]
+  }
+ ],
  "decisions": [],
  "sources": {
   "sec_8k": {
@@ -137,12 +191,12 @@
  "costs": [
   {
    "date": "2026-12-15",
-   "llm_usd": 0.0336,
-   "calls": 5,
-   "tokens_in": 8066,
-   "tokens_out": 12459,
+   "llm_usd": 0.0616,
+   "calls": 12,
+   "tokens_in": 15792,
+   "tokens_out": 22733,
    "infra_usd": 0.0,
-   "total_usd": 0.0336
+   "total_usd": 0.0616
   }
  ],
  "families": [
@@ -152,95 +206,95 @@
    "contribution": 3830.51,
    "share_pct": 3.831,
    "value": 3830.51,
-   "pnl": 0.0
+   "pnl": -0.0
   },
   {
    "id": 2,
    "name": "Family 02",
    "contribution": 9015.08,
    "share_pct": 9.015,
-   "value": 9015.08,
-   "pnl": 0.0
+   "value": 9015.07,
+   "pnl": -0.01
   },
   {
    "id": 3,
    "name": "Family 03",
    "contribution": 8575.23,
    "share_pct": 8.575,
-   "value": 8575.23,
-   "pnl": 0.0
+   "value": 8575.22,
+   "pnl": -0.01
   },
   {
    "id": 4,
    "name": "Family 04",
    "contribution": 11084.25,
    "share_pct": 11.084,
-   "value": 11084.25,
-   "pnl": 0.0
+   "value": 11084.24,
+   "pnl": -0.01
   },
   {
    "id": 5,
    "name": "Family 05",
    "contribution": 5260.21,
    "share_pct": 5.26,
-   "value": 5260.21,
-   "pnl": 0.0
+   "value": 5260.2,
+   "pnl": -0.01
   },
   {
    "id": 6,
    "name": "Family 06",
    "contribution": 5126.72,
    "share_pct": 5.127,
-   "value": 5126.72,
-   "pnl": 0.0
+   "value": 5126.71,
+   "pnl": -0.01
   },
   {
    "id": 7,
    "name": "Family 07",
    "contribution": 9288.98,
    "share_pct": 9.289,
-   "value": 9288.98,
-   "pnl": 0.0
+   "value": 9288.97,
+   "pnl": -0.01
   },
   {
    "id": 8,
    "name": "Family 08",
    "contribution": 8630.99,
    "share_pct": 8.631,
-   "value": 8630.99,
-   "pnl": 0.0
+   "value": 8630.98,
+   "pnl": -0.01
   },
   {
    "id": 9,
    "name": "Family 09",
    "contribution": 5537.59,
    "share_pct": 5.538,
-   "value": 5537.59,
-   "pnl": 0.0
+   "value": 5537.58,
+   "pnl": -0.01
   },
   {
    "id": 10,
    "name": "Family 10",
    "contribution": 8855.37,
    "share_pct": 8.855,
-   "value": 8855.37,
-   "pnl": 0.0
+   "value": 8855.36,
+   "pnl": -0.01
   },
   {
    "id": 11,
    "name": "Family 11",
    "contribution": 6352.88,
    "share_pct": 6.353,
-   "value": 6352.88,
-   "pnl": 0.0
+   "value": 6352.87,
+   "pnl": -0.01
   },
   {
    "id": 12,
    "name": "Family 12",
    "contribution": 9667.17,
    "share_pct": 9.667,
-   "value": 9667.17,
-   "pnl": 0.0
+   "value": 9667.16,
+   "pnl": -0.01
   },
   {
    "id": 13,
@@ -248,15 +302,15 @@
    "contribution": 3931.21,
    "share_pct": 3.931,
    "value": 3931.21,
-   "pnl": 0.0
+   "pnl": -0.0
   },
   {
    "id": 14,
    "name": "Family 14",
    "contribution": 4843.81,
    "share_pct": 4.844,
-   "value": 4843.81,
-   "pnl": 0.0
+   "value": 4843.8,
+   "pnl": -0.01
   }
  ],
  "equity_curve": [
@@ -271,6 +325,10 @@
   {
    "t": "2026-12-15T15:48:44Z",
    "equity": 100000.0
+  },
+  {
+   "t": "2026-12-15T15:52:17Z",
+   "equity": 99999.89
   }
  ],
  "errors": [
@@ -293,6 +351,11 @@
    "at": "2026-12-15T15:48:44Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: model gemini-3.5-flash returned no JSON (tokens out=2996): '{\"evaluations\":[{\"id\":\"sec-78c6d5d60d4fb6ed\",\"actionable\":false,\"ticker\":\"DAKT\",\"direction\":\"none\",\"event_type\":\"other\",\"sector\":\"Technology\",\"confide'"
+  },
+  {
+   "at": "2026-12-15T15:51:04Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
  ]
 }

@@ -1,6 +1,50 @@
 {
  "version": 1,
- "trades": [],
+ "trades": [
+  {
+   "id": "T0001",
+   "ticker": "NVO",
+   "status": "entry_pending",
+   "created_at": "2026-12-15T15:52:11Z",
+   "session_date": "2026-12-15",
+   "news": {
+    "id": "alp-144511224",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "Novo Nordisk Receives ANVISA Approval for FREHEMGO in Brazil",
+    "summary": "Novo Nordisk announced that Brazil's health regulatory agency, ANVISA, has approved the registration of FREHEMGO (denecimig) for the treatment of hemophilia A.",
+    "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/anvisa-aprova-frehemgotmdenecimigue-medicamento-da-novo-para-tratamento-de-pessoas-com-hemofilia-a-302967023.html",
+    "published_at": "2026-12-15T15:31:36Z"
+   },
+   "event_type": "approval",
+   "sector": "Healthcare",
+   "confidence": 0.65,
+   "trust": 0.5,
+   "score": 0.65,
+   "rationale": "Novo Nordisk secured regulatory approval from Brazil's ANVISA for FREHEMGO to treat hemophilia A. This expands the drug's commercial footprint into a major Latin American market over the short to medium term.",
+   "key_risk": "Hemophilia treatments represent a smaller portion of Novo Nordisk's revenue compared to its obesity and diabetes portfolio.",
+   "price_at_signal": 39.27,
+   "prev_close": 39.5,
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NYSE",
+    "ok move since prev close -0.4%",
+    "ok size 4.1% of portfolio (cap 10.0%)",
+    "ok cash after order ~$95,948 (reserve $10,000, no margin)"
+   ],
+   "entry": {
+    "order_id": "297557ae-2de9-4455-8fe8-8ba2cf0de720",
+    "client_order_id": "anc-T0001-buy-20261215T155211Z",
+    "qty_ordered": 103,
+    "est_price": 39.34,
+    "submitted_at": "2026-12-15T15:52:11Z",
+    "session_date": "2026-12-15"
+   },
+   "exit": {},
+   "trims": [],
+   "realized_pnl": 0.0
+  }
+ ],
  "decisions": [],
  "sources": {
   "sec_8k": {
@@ -150,6 +194,62 @@
    "tokens_in": 1648,
    "tokens_out": 2996,
    "usd": 0.007984
+  },
+  {
+   "at": "2026-12-15T15:51:14Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1221,
+   "tokens_out": 1606,
+   "usd": 0.004381
+  },
+  {
+   "at": "2026-12-15T15:51:26Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1137,
+   "tokens_out": 1793,
+   "usd": 0.004824
+  },
+  {
+   "at": "2026-12-15T15:51:34Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1144,
+   "tokens_out": 1383,
+   "usd": 0.003801
+  },
+  {
+   "at": "2026-12-15T15:51:45Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1122,
+   "tokens_out": 1529,
+   "usd": 0.004159
+  },
+  {
+   "at": "2026-12-15T15:51:57Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1106,
+   "tokens_out": 1727,
+   "usd": 0.004649
+  },
+  {
+   "at": "2026-12-15T15:52:04Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1119,
+   "tokens_out": 1194,
+   "usd": 0.003321
+  },
+  {
+   "at": "2026-12-15T15:52:11Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 877,
+   "tokens_out": 1042,
+   "usd": 0.002868
   }
  ],
  "snapshots": [
@@ -172,6 +272,13 @@
    "equity": 100000.0,
    "cash": 100000.0,
    "positions": 0,
+   "open": true
+  },
+  {
+   "at": "2026-12-15T15:52:17Z",
+   "equity": 99999.89,
+   "cash": 96026.55,
+   "positions": 1,
    "open": true
   }
  ],
@@ -275,7 +382,47 @@
   "sec-3bc2056fac80df84": "2026-12-15T15:47:59Z",
   "sec-f0506c9219b57402": "2026-12-15T15:47:59Z",
   "sec-5ad8c6076bf6ea99": "2026-12-15T15:47:59Z",
-  "sec-f9544b5e7f017dc0": "2026-12-15T15:47:59Z"
+  "sec-f9544b5e7f017dc0": "2026-12-15T15:47:59Z",
+  "sec-78c6d5d60d4fb6ed": "2026-12-15T15:51:14Z",
+  "sec-656e33705f0aa88d": "2026-12-15T15:51:14Z",
+  "sec-f5b5d3dd3f73d378": "2026-12-15T15:51:14Z",
+  "sec-15eb012890aa4406": "2026-12-15T15:51:14Z",
+  "prnewswire-c98878745e5c8af9": "2026-12-15T15:51:14Z",
+  "alp-144512516": "2026-12-15T15:51:14Z",
+  "alp-144511226": "2026-12-15T15:51:26Z",
+  "alp-144511224": "2026-12-15T15:51:26Z",
+  "alp-144438088": "2026-12-15T15:51:26Z",
+  "alp-144438087": "2026-12-15T15:51:26Z",
+  "alp-144438086": "2026-12-15T15:51:26Z",
+  "alp-144438085": "2026-12-15T15:51:26Z",
+  "alp-144438084": "2026-12-15T15:51:34Z",
+  "alp-144436805": "2026-12-15T15:51:34Z",
+  "alp-144436804": "2026-12-15T15:51:34Z",
+  "alp-144436803": "2026-12-15T15:51:34Z",
+  "alp-144436802": "2026-12-15T15:51:34Z",
+  "alp-144436801": "2026-12-15T15:51:34Z",
+  "alp-144436800": "2026-12-15T15:51:45Z",
+  "alp-144436799": "2026-12-15T15:51:45Z",
+  "alp-144436798": "2026-12-15T15:51:45Z",
+  "alp-144436797": "2026-12-15T15:51:45Z",
+  "alp-144436796": "2026-12-15T15:51:45Z",
+  "alp-144436795": "2026-12-15T15:51:45Z",
+  "alp-144436794": "2026-12-15T15:51:57Z",
+  "alp-144436792": "2026-12-15T15:51:57Z",
+  "alp-144436791": "2026-12-15T15:51:57Z",
+  "alp-144436790": "2026-12-15T15:51:57Z",
+  "alp-144436789": "2026-12-15T15:51:57Z",
+  "alp-144436788": "2026-12-15T15:51:57Z",
+  "alp-144436786": "2026-12-15T15:52:04Z",
+  "alp-144436785": "2026-12-15T15:52:04Z",
+  "alp-144436784": "2026-12-15T15:52:04Z",
+  "alp-144436783": "2026-12-15T15:52:04Z",
+  "alp-144436782": "2026-12-15T15:52:04Z",
+  "alp-144436781": "2026-12-15T15:52:04Z",
+  "alp-144436780": "2026-12-15T15:52:11Z",
+  "alp-144436779": "2026-12-15T15:52:11Z",
+  "alp-144436778": "2026-12-15T15:52:11Z",
+  "alp-144436777": "2026-12-15T15:52:11Z"
  },
  "reports": {
   "2026-12-15": {
@@ -286,9 +433,9 @@
   }
  },
  "meta": {
-  "last_scan_at": null,
-  "last_tick_at": "2026-12-15T15:48:44Z",
-  "trade_seq": 0,
+  "last_scan_at": "2026-12-15T15:51:03Z",
+  "last_tick_at": "2026-12-15T15:52:17Z",
+  "trade_seq": 1,
   "errors": [
    {
     "at": "2026-12-15T15:44:34Z",
@@ -309,6 +456,11 @@
     "at": "2026-12-15T15:48:44Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: model gemini-3.5-flash returned no JSON (tokens out=2996): '{\"evaluations\":[{\"id\":\"sec-78c6d5d60d4fb6ed\",\"actionable\":false,\"ticker\":\"DAKT\",\"direction\":\"none\",\"event_type\":\"other\",\"sector\":\"Technology\",\"confide'"
+   },
+   {
+    "at": "2026-12-15T15:51:04Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ]
  }
