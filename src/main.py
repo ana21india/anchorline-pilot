@@ -31,6 +31,7 @@ class Context:
 
     def notify(self, text):
         """Telegram alert. Never allowed to break a run."""
+        self.state.setdefault("alerts", []).append({"at": iso(), "text": text[:1500]})
         if not self.tg:
             return
         try:
@@ -62,8 +63,8 @@ def setup_clock(ctx):
     start = (datetime.strptime(p["start_date"], "%Y-%m-%d") - timedelta(days=20)).strftime("%Y-%m-%d")
     end = (datetime.strptime(p["end_date"], "%Y-%m-%d") + timedelta(days=25)).strftime("%Y-%m-%d")
     ctx.trading_days = [d["date"] for d in ctx.broker.calendar(start, end)]
-    et = nxt_close.tzinfo  # Alpaca returns times with the US/Eastern offset
-    ctx.session_date = (now if ctx.is_open else nxt_open).astimezone(et).date().isoformat()
+    ctx.et = nxt_close.tzinfo  # Alpaca returns times with the US/Eastern offset
+    ctx.session_date = (now if ctx.is_open else nxt_open).astimezone(ctx.et).date().isoformat()
     earlier = [d for d in ctx.trading_days if d < ctx.session_date]
     ctx.prev_session = earlier[-1] if earlier else ctx.session_date
 
@@ -152,12 +153,43 @@ def tick(ctx):
             if ctx.mail:
                 _safe_report(ctx, account, positions)
 
+    if ctx.mail:
+        _maybe_digest(ctx)
     account = ctx.broker.account()
     positions = ctx.broker.positions()
     st["snapshots"].append({"at": iso(), "equity": float(account["equity"]), "cash": float(account["cash"]),
                             "positions": len(positions), "open": ctx.is_open})
     st["meta"]["last_tick_at"] = iso()
     dashboard.export(ctx, account, positions)
+
+
+def _maybe_digest(ctx):
+    """After each session closes: email the squad everything that was alerted (trades, vetoes, rule changes)."""
+    st = ctx.state
+    local = ctx.now.astimezone(ctx.et)
+    day = local.date().isoformat()
+    if ctx.is_open or local.hour < 16 or day not in ctx.trading_days:
+        return
+    if day in st["meta"].setdefault("digests", {}) or not (ctx.settings["pilot"]["start_date"] <= day):
+        return
+    since = st["meta"].get("digest_upto", "")
+    new = [a for a in st["alerts"] if a["at"] > since]
+    key_alerts = [a for a in new if not a["text"].startswith("NEWS SCAN")]
+    scans = len(new) - len(key_alerts)
+    if not key_alerts:
+        st["meta"]["digests"][day] = {"sent_at": iso(), "alerts": 0}
+        return
+    body = [f"Anchorline pilot - alerts digest for the US session of {day}",
+            f"{len(key_alerts)} alerts and {scans} news-scan updates were raised (also sent live to the operator on Telegram).", ""]
+    body += [f"[{a['at'][11:16]} UTC] {a['text']}\n" for a in key_alerts[-60:]]
+    body.append("Full detail: dashboard, Investment Head view. Paper trading only.")
+    try:
+        ctx.mail.send(os.environ.get("REPORT_TO", "squad_1@pg27.mesaschool.co"),
+                      f"Anchorline alerts digest {day}: {len(key_alerts)} alerts", "\n".join(body))
+        st["meta"]["digests"][day] = {"sent_at": iso(), "alerts": len(key_alerts)}
+        st["meta"]["digest_upto"] = iso()
+    except Exception as e:  # noqa: BLE001
+        ctx.log("digest", e)
 
 
 def _safe_report(ctx, account, positions):

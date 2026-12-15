@@ -71,23 +71,30 @@ def scan(ctx):
     snaps = ctx.broker.snapshots(syms)
     end = now - timedelta(minutes=20)
     dvol = ctx.broker.daily_dollar_volume(syms, iso(end - timedelta(days=10)), iso(end))
-    ok = {}
+    ok, why = {}, {}
     for s in syms:
         price = snapshot_price(snaps.get(s))
         if not price or price < rules["min_price"]:
+            why[s] = ("no price data" if not price else f"price ${price:,.2f} is below the ${rules['min_price']:.0f} minimum")
             continue
         dv = dvol.get(s)
         if dv is None:
             dv = snapshot_dollar_volume(snaps.get(s)) * 30  # IEX is ~3% of consolidated volume
         if dv < rules["min_dollar_volume"]:
+            why[s] = (f"average daily traded value ${dv / 1e6:,.1f}M is below the "
+                      f"${rules['min_dollar_volume'] / 1e6:,.0f}M minimum (too thinly traded)")
             continue
         ok[s] = {"price": price, "prev_close": snapshot_prev_close(snaps.get(s)), "dollar_volume": dv}
     screened = []
     for it in fresh:
+        orig = list(it["tickers"])
         it["tickers"] = [t for t in it["tickers"] if t in ok]
         if it["tickers"]:
             screened.append(it)
         else:
+            ctx.decision({"ticker": orig[0], "confidence": None, "score": None,
+                          "news": {k: it.get(k) for k in ("headline", "url", "source_key")}},
+                         "screened out: " + why.get(orig[0], "not tradable"))
             st["news_seen"][it["id"]] = iso()   # not tradable; don't look again
             st["meta"]["screened_out"] = st["meta"].get("screened_out", 0) + 1
 

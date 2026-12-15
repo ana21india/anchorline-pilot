@@ -61,6 +61,7 @@ EMPTY_STATE = {
     "costs": [],             # one row per LLM call
     "snapshots": [],         # portfolio snapshots
     "news_seen": {},         # news id -> first seen time
+    "alerts": [],            # every Telegram/email alert (also used for the evening digest)
     "reports": {},           # session date -> {sent_at, subject}
     "meta": {"last_scan_at": None, "last_tick_at": None, "trade_seq": 0, "errors": []},
 }
@@ -83,7 +84,8 @@ def load_state(settings):
 
 def save_state(st):
     # keep the file bounded
-    st["decisions"] = st["decisions"][-400:]
+    st["decisions"] = st["decisions"][-1500:]
+    st["alerts"] = st.get("alerts", [])[-400:]
     st["costs"] = st["costs"][-3000:]
     st["meta"]["errors"] = st["meta"]["errors"][-50:]
     st["processed_message_ids"] = st["processed_message_ids"][-500:]

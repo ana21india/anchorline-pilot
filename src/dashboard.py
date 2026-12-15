@@ -16,6 +16,27 @@ def _et_date(ts):
     return (dt - timedelta(hours=5)).strftime("%Y-%m-%d")
 
 
+def stage_of(reason):
+    r = reason or ""
+    for prefix, label in (("screened out", "Screened out (price / liquidity)"),
+                          ("not selected by analyst", "Analyst: no clear catalyst"),
+                          ("skipped: score", "Below quality threshold"),
+                          ("rejected by risk gate", "Blocked by risk gate"),
+                          ("vetoed", "Vetoed on Telegram"),
+                          ("rejected: sector", "Banned by current rules")):
+        if r.startswith(prefix):
+            return label
+    return "Other"
+
+
+def decision_counts(decisions):
+    out = {}
+    for d in decisions:
+        k = stage_of(d["reason"])
+        out[k] = out.get(k, 0) + 1
+    return out
+
+
 def _mask(e):
     """Public dashboard: hide the local part of addresses other than the authorised one."""
     e = dict(e)
@@ -90,7 +111,14 @@ def export(ctx, account, positions):
                        "weight_pct": round(float(p["market_value"]) / equity * 100, 2),
                        "pnl_pct": round(float(p["unrealized_plpc"]) * 100, 2)} for p in positions],
         "trades": list(reversed(trades)),
-        "decisions": list(reversed(st["decisions"][-150:])),
+        "decisions": [{**d, "stage": stage_of(d["reason"])} for d in reversed(st["decisions"][-600:])],
+        "decision_counts": decision_counts(st["decisions"]),
+        "scan_totals": {"scans": len(st.get("scans", [])),
+                        "items_read": sum(x["new_items"] for x in st.get("scans", [])),
+                        "judged": sum(x["evaluated"] for x in st.get("scans", [])),
+                        "above_threshold": sum(x["above_threshold"] for x in st.get("scans", [])),
+                        "traded": sum(1 for t in st["trades"] if t.get("entry", {}).get("order_id"))},
+        "alerts": list(reversed(st.get("alerts", [])[-80:])),
         "sources": {k: {kk: v[kk] for kk in ("trust", "prior", "wins", "losses", "trades")} |
                     {"history": v["history"][-30:]} for k, v in st["sources"].items()},
         "rules": {"active": ctx.rules, "changes": st["rules"]["changes"]},

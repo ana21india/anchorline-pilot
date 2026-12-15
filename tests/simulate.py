@@ -333,6 +333,7 @@ def main():
     assert cats["Change to pilot conditions (no auth headers)"] == "unverified", cats
     assert cats["Change rules"] == "ignored", cats
     assert len({m["subject"] for m in mail.sent if "pilot" in m["subject"].lower()}) >= 4, "daily reports missing"
+    assert len([m for m in mail.sent if "alerts digest" in m["subject"]]) >= 3, "session alert digests missing"
     assert len(closed) >= 20, f"only {len(closed)} completed trades"
     # ---- Telegram: alerts + veto window
     assert vetoed, "no planned buy was announced on Telegram"

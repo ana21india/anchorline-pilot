@@ -29,13 +29,20 @@ a{color:var(--accent)}pre{white-space:pre-wrap;font-size:12px;background:#fbfbf8
 select{font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)}
 .banner{background:#fff8e6;border:1px solid #f0dca8;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:13px}
 .two{grid-template-columns:2fr 1fr}@media(max-width:900px){.two{grid-template-columns:1fr}main{padding:16px}}
+.runbtn{background:#fff;color:var(--accent);border:0;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer;margin-left:14px}
+.runbtn:disabled{opacity:.6;cursor:wait}#runmsg{font-size:12px;margin-left:10px;opacity:.9}
+.hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;align-items:center}.filters .chip{cursor:pointer;border:1px solid transparent}.filters .chip.on{background:var(--accent);color:#fff}
+.filters input{font-size:13px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);min-width:200px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
 <body>
 <header>
+  <div class="hdr"><div>
   <h1>Anchorline Capital · News-Driven Paper-Trading Pilot</h1>
-  <div class="sub" id="sub">Loading…</div>
+  <div class="sub" id="sub">Loading…</div></div>
+  <div><button class="runbtn" id="runbtn" title="Starts one extra trading run now (the system also runs by itself every ~15 minutes)">▶ Run now</button><span id="runmsg"></span></div></div>
 </header>
 <nav>
   <button data-v="karthik">Investment Head — Karthik</button>
@@ -81,9 +88,11 @@ function viewKarthik(){
   <h2>Pilot conditions in force</h2><div class="card">${rulesBlock()}</div>
   <h2>Emails received and actions taken</h2><div class="card">${emailTable()}</div>
   <h2>Daily reports sent</h2><div class="card">${reportsBlock()}</div>
-  <h2>Signals considered but not traded <small>(latest)</small></h2><div class="card">${decisionsTable()}</div>
+  <h2>Ignored news <small>everything the system read but did not trade, and why</small></h2><div class="card">${ignoredBlock()}</div>
+  <h2>Alerts <small>(same messages sent to Telegram and in the session digest email)</small></h2><div class="card">${alertsBlock()}</div>
   ${(D.errors||[]).length?`<h2>System log (recent issues)</h2><div class="card"><pre>${esc(D.errors.map(e=>e.at+'  '+e.where+'  '+e.error).join('\n'))}</pre></div>`:''}`;
   $('#app').innerHTML=h;const c=curve();lineChart('c1',c.labels,c.data,'Equity');
+  wireIgnored();
   document.querySelectorAll('tr.trade').forEach(r=>r.onclick=()=>{const d=document.getElementById('d-'+r.dataset.id);d.style.display=d.style.display==='none'?'':'none'});
 }
 function positionsTable(){
@@ -132,6 +141,31 @@ function emailTable(){
 function reportsBlock(){
   if(!D.reports.length)return '<span class="muted">No reports sent yet.</span>';
   return D.reports.map((r,i)=>`<details ${i===0?'open':''}><summary><b>${esc(r.session)}</b> · sent ${ist(r.sent_at)} · ${esc(r.subject)}</summary><pre>${esc(r.text)}</pre></details>`).join('');
+}
+let IG={stage:'All',q:''};
+function ignoredBlock(){
+  const T=D.scan_totals||{},C=D.decision_counts||{};
+  const stages=['All',...Object.keys(C)];
+  return `<p class="note">Since the start: <b>${(T.items_read||0).toLocaleString()}</b> new news items read in ${T.scans||0} scans · <b>${(T.judged||0).toLocaleString()}</b> judged by the analyst · <b>${T.above_threshold||0}</b> above the quality bar · <b>${T.traded||0}</b> actually traded. Everything else is listed below with the reason.</p>
+  <div class="filters" id="igf">${stages.map(s=>`<span class="chip ${IG.stage===s?'on':''}" data-s="${esc(s)}">${esc(s)}${s==='All'?'':' · '+C[s]}</span>`).join('')}<input id="igq" placeholder="Search ticker or headline" value="${esc(IG.q)}"></div>
+  <div id="igt">${ignoredRows()}</div>`;
+}
+function ignoredRows(){
+  let X=(D.decisions||[]).filter(x=>IG.stage==='All'||x.stage===IG.stage);
+  const q=IG.q.trim().toLowerCase();
+  if(q)X=X.filter(x=>((x.ticker||'')+' '+(x.headline||'')).toLowerCase().includes(q));
+  const n=X.length;X=X.slice(0,300);
+  if(!X.length)return '<span class="muted">Nothing here yet.</span>';
+  return `<table><tr><th>When</th><th>Stock</th><th>Stage</th><th>Why it was ignored</th><th>Score</th><th>News</th></tr>${X.map(x=>`<tr><td>${ist(x.at)}</td><td><b>${esc(x.ticker)}</b></td><td><span class="chip">${esc(x.stage)}</span></td><td>${esc(x.reason)}</td><td>${x.score==null?'—':Number(x.score).toFixed(2)}</td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc((x.headline||'').slice(0,100))}</a>`:''} <span class="muted">${esc(x.source||'')}</span></td></tr>`).join('')}</table>${n>300?`<p class="note">Showing the latest 300 of ${n}.</p>`:''}`;
+}
+function wireIgnored(){
+  document.querySelectorAll('#igf .chip').forEach(c=>c.onclick=()=>{IG.stage=c.dataset.s;$('#igt').innerHTML=ignoredRows();document.querySelectorAll('#igf .chip').forEach(x=>x.classList.toggle('on',x.dataset.s===IG.stage))});
+  const q=$('#igq');if(q)q.oninput=()=>{IG.q=q.value;$('#igt').innerHTML=ignoredRows()};
+}
+function alertsBlock(){
+  const A=(D.alerts||[]).slice(0,40);
+  if(!A.length)return '<span class="muted">No alerts yet.</span>';
+  return `<table>${A.map(a=>`<tr><td style="white-space:nowrap">${ist(a.at)}</td><td style="white-space:pre-wrap">${esc(a.text)}</td></tr>`).join('')}</table>`;
 }
 function decisionsTable(){
   const X=(D.decisions||[]).slice(0,40);
@@ -200,6 +234,16 @@ fetch(src+'?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r
   $('#app').innerHTML='<div class="card">The system has not published data yet. The first automatic run will fill this dashboard (runs every 15 minutes on US trading days from 17:30 IST).</div>';
   render();
 });
+const RUN_URL='https://anchorline-pilot-lime.vercel.app/api/run',ACTIONS_URL='https://github.com/ana21india/anchorline-pilot/actions/workflows/tick.yml';
+$('#runbtn').onclick=async()=>{
+  const b=$('#runbtn'),m=$('#runmsg');b.disabled=true;m.textContent='Starting a run…';
+  try{
+    const r=await fetch(RUN_URL,{method:'POST'});const j=await r.json().catch(()=>({}));
+    if(r.status===501){m.textContent='One-click run is not switched on yet - opening GitHub, press "Run workflow" there.';window.open(ACTIONS_URL,'_blank');}
+    else m.textContent=j.message||(j.ok?'Run started. Data refreshes in ~2 minutes.':'Could not start a run.');
+  }catch(e){m.textContent='Could not reach the run service - opening GitHub instead.';window.open(ACTIONS_URL,'_blank');}
+  setTimeout(()=>{b.disabled=false},20000);
+};
 setInterval(()=>location.reload(),5*60*1000);
 </script>
 </body>
