@@ -323,7 +323,7 @@
   {
    "id": "T0007",
    "ticker": "GRAL",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-15T19:03:04Z",
    "session_date": "2026-12-15",
    "news": {
@@ -368,7 +368,13 @@
     "price": 98.49,
     "filled_at": "2026-12-15T19:03:10.26825148Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "29c2bab5-2f0b-4719-b7ce-c13bc0d770a1",
+    "client_order_id": "anc-T0007-sell-20261215T192957Z",
+    "reason": "stop-loss hit (-5.2%)",
+    "submitted_at": "2026-12-15T19:29:57Z",
+    "qty": 63
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-17",
@@ -3676,6 +3682,14 @@
    "positions": 8,
    "open": true,
    "spy": 692.68
+  },
+  {
+   "at": "2026-12-15T19:29:57Z",
+   "equity": 99761.9,
+   "cash": 64961.25,
+   "positions": 8,
+   "open": true,
+   "spy": 693.58
   }
  ],
  "news_seen": {
@@ -4103,7 +4117,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-15T19:01:39Z",
-  "last_tick_at": "2026-12-15T19:15:47Z",
+  "last_tick_at": "2026-12-15T19:29:57Z",
   "trade_seq": 10,
   "errors": [
    {
@@ -4307,6 +4321,10 @@
   {
    "at": "2026-12-15T19:03:11Z",
    "text": "BOUGHT MRVL [T0010]: 26 sh at $151.46. Must be sold by close of 2026-12-17."
+  },
+  {
+   "at": "2026-12-15T19:29:57Z",
+   "text": "SELL ORDER GRAL [T0007]: 63 sh. Reason: stop-loss hit (-5.2%)"
   }
  ]
 }
