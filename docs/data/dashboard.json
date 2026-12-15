@@ -1,0 +1,270 @@
+{
+ "generated_at": "2026-12-15T15:44:34Z",
+ "pilot": {
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-20",
+  "initial_capital": 100000
+ },
+ "summary": {
+  "equity": 100000.0,
+  "cash": 100000.0,
+  "cash_pct": 100.0,
+  "invested": 0.0,
+  "return_pct": 0.0,
+  "pnl": 0.0,
+  "day_change_pct": 0.0,
+  "completed_trades": 0,
+  "open_positions": 0,
+  "win_rate": null,
+  "realized_pnl": 0,
+  "target_trades": 20,
+  "market_open": true,
+  "session_date": "2026-12-15",
+  "total_cost_usd": 0
+ },
+ "positions": [],
+ "trades": [],
+ "decisions": [],
+ "sources": {
+  "sec_8k": {
+   "trust": 0.6,
+   "prior": 0.6,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
+  },
+  "alpaca_benzinga": {
+   "trust": 0.55,
+   "prior": 0.55,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
+  },
+  "prnewswire": {
+   "trust": 0.5,
+   "prior": 0.5,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
+  },
+  "globenewswire": {
+   "trust": 0.5,
+   "prior": 0.5,
+   "wins": 0,
+   "losses": 0,
+   "trades": 0,
+   "history": []
+  }
+ },
+ "rules": {
+  "active": {
+   "trading_paused": false,
+   "max_position_pct": 10.0,
+   "entry_max_pct": 8.0,
+   "entry_min_pct": 3.0,
+   "trim_trigger_pct": 9.8,
+   "trim_to_pct": 9.0,
+   "min_cash_pct": 10.0,
+   "max_hold_trading_days": 3,
+   "stop_loss_pct": 4.0,
+   "take_profit_pct": 6.0,
+   "max_new_trades_per_day": 8,
+   "max_open_positions": 12,
+   "min_score": 0.55,
+   "max_news_age_hours": 20,
+   "min_price": 5.0,
+   "min_dollar_volume": 10000000,
+   "max_gap_pct": 8.0,
+   "no_entries_last_minutes": 60,
+   "exit_window_minutes": 45,
+   "banned_tickers": [],
+   "banned_sectors": [],
+   "allowed_tickers_only": [],
+   "disabled_sources": [],
+   "extra_guidance": ""
+  },
+  "changes": []
+ },
+ "emails": [
+  {
+   "received_at": "2026-12-15T15:44:31Z",
+   "from": "***@accounts.google.com",
+   "subject": "Security alert",
+   "date": "Tue, 15 Dec 2026 14:54:27 GMT",
+   "auth": "pass",
+   "category": "ignored",
+   "action": "Not from the authorised address; logged, not acted on."
+  },
+  {
+   "received_at": "2026-12-15T15:44:31Z",
+   "from": "***@accounts.google.com",
+   "subject": "Security alert",
+   "date": "Tue, 15 Dec 2026 14:53:53 GMT",
+   "auth": "pass",
+   "category": "ignored",
+   "action": "Not from the authorised address; logged, not acted on."
+  },
+  {
+   "received_at": "2026-12-15T15:44:31Z",
+   "from": "***@accounts.google.com",
+   "subject": "Security alert",
+   "date": "Tue, 15 Dec 2026 14:52:09 GMT",
+   "auth": "pass",
+   "category": "ignored",
+   "action": "Not from the authorised address; logged, not acted on."
+  },
+  {
+   "received_at": "2026-12-15T15:44:31Z",
+   "from": "***@google.com",
+   "subject": "\u2705 Finish setting up your Windows with Google",
+   "date": "Tue, 15 Dec 2026 06:51:05 -0800",
+   "auth": "pass",
+   "category": "ignored",
+   "action": "Not from the authorised address; logged, not acted on."
+  }
+ ],
+ "reports": [
+  {
+   "session": "2026-12-15",
+   "sent_at": "2026-12-15T15:44:33Z",
+   "subject": "Anchorline pilot 2026-12-15: 0 bought, 0 sold, 0 planned \u2014 value $100,000.00",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-15\n\nPortfolio value: $100,000.00  (+0.00% since start, +0.00% last session)\nCash: $100,000.00 (100.0%)  |  Completed trades: 0 (target \u2265 20), wins 0/0\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-14)\n   No trades were made in the last session.\n\n2) EARLIER TRADES STILL OPEN\n   None.\n\n3) PLAN FOR TODAY (2026-12-15) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   No new buys planned: report delayed; plan executed at the open. A trade without a good reason is worse than no trade.\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.60 (prior 0.60; 0W/0L)\n   alpaca_benzinga: 0.55 (prior 0.55; 0W/0L)\n   prnewswire: 0.50 (prior 0.50; 0W/0L)\n   globenewswire: 0.50 (prior 0.50; 0W/0L)\n\n5) EMAILS AND CONDITION CHANGES\n   Email from no-reply@google.com '\u2705 Finish setting up your Windows with Google': Not from the authorised address; logged, not acted on.\n   Email from no-reply@accounts.google.com 'Security alert': Not from the authorised address; logged, not acted on.\n   Email from no-reply@accounts.google.com 'Security alert': Not from the authorised address; logged, not acted on.\n   Email from no-reply@accounts.google.com 'Security alert': Not from the authorised address; logged, not acted on.\n\nRunning cost since 2026-12-14: $0.00 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=10.0, max_hold_trading_days=3, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  }
+ ],
+ "costs": [],
+ "families": [
+  {
+   "id": 1,
+   "name": "Family 01",
+   "contribution": 3830.51,
+   "share_pct": 3.831,
+   "value": 3830.51,
+   "pnl": 0.0
+  },
+  {
+   "id": 2,
+   "name": "Family 02",
+   "contribution": 9015.08,
+   "share_pct": 9.015,
+   "value": 9015.08,
+   "pnl": 0.0
+  },
+  {
+   "id": 3,
+   "name": "Family 03",
+   "contribution": 8575.23,
+   "share_pct": 8.575,
+   "value": 8575.23,
+   "pnl": 0.0
+  },
+  {
+   "id": 4,
+   "name": "Family 04",
+   "contribution": 11084.25,
+   "share_pct": 11.084,
+   "value": 11084.25,
+   "pnl": 0.0
+  },
+  {
+   "id": 5,
+   "name": "Family 05",
+   "contribution": 5260.21,
+   "share_pct": 5.26,
+   "value": 5260.21,
+   "pnl": 0.0
+  },
+  {
+   "id": 6,
+   "name": "Family 06",
+   "contribution": 5126.72,
+   "share_pct": 5.127,
+   "value": 5126.72,
+   "pnl": 0.0
+  },
+  {
+   "id": 7,
+   "name": "Family 07",
+   "contribution": 9288.98,
+   "share_pct": 9.289,
+   "value": 9288.98,
+   "pnl": 0.0
+  },
+  {
+   "id": 8,
+   "name": "Family 08",
+   "contribution": 8630.99,
+   "share_pct": 8.631,
+   "value": 8630.99,
+   "pnl": 0.0
+  },
+  {
+   "id": 9,
+   "name": "Family 09",
+   "contribution": 5537.59,
+   "share_pct": 5.538,
+   "value": 5537.59,
+   "pnl": 0.0
+  },
+  {
+   "id": 10,
+   "name": "Family 10",
+   "contribution": 8855.37,
+   "share_pct": 8.855,
+   "value": 8855.37,
+   "pnl": 0.0
+  },
+  {
+   "id": 11,
+   "name": "Family 11",
+   "contribution": 6352.88,
+   "share_pct": 6.353,
+   "value": 6352.88,
+   "pnl": 0.0
+  },
+  {
+   "id": 12,
+   "name": "Family 12",
+   "contribution": 9667.17,
+   "share_pct": 9.667,
+   "value": 9667.17,
+   "pnl": 0.0
+  },
+  {
+   "id": 13,
+   "name": "Family 13",
+   "contribution": 3931.21,
+   "share_pct": 3.931,
+   "value": 3931.21,
+   "pnl": 0.0
+  },
+  {
+   "id": 14,
+   "name": "Family 14",
+   "contribution": 4843.81,
+   "share_pct": 4.844,
+   "value": 4843.81,
+   "pnl": 0.0
+  }
+ ],
+ "equity_curve": [
+  {
+   "t": "2026-12-15T15:44:34Z",
+   "equity": 100000.0
+  }
+ ],
+ "errors": [
+  {
+   "at": "2026-12-15T15:44:34Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-15T15:44:34Z",
+   "where": "scan",
+   "error": "GET https://data.alpaca.markets/v2/stocks/snapshots -> 400: {\"message\":\"code=400, message=invalid symbol: COF-PN\"}\n"
+  }
+ ]
+}
