@@ -168,6 +168,13 @@ def scan(ctx):
         "evaluated": len(evaluations), "above_threshold": len(ranked),
         "by_source": {k: sum(1 for i in items if i["source_key"] == k) for k in {i["source_key"] for i in items}}})
     st["scans"] = st["scans"][-200:]
+    if fresh:
+        lines = [f"NEWS SCAN: {len(fresh)} new items read, {len(screened)} passed screening, "
+                 f"{len(evaluations)} judged, {len(ranked)} above the quality threshold."]
+        for c in ranked[:5]:
+            tag = "BIG NEWS" if c["score"] >= 0.75 else "Candidate"
+            lines.append(f"- {tag}: {c['ticker']} score {c['score']:.2f} - {c['news']['headline'][:110]} ({c['news']['source_name']})")
+        ctx.notify("\n".join(lines))
     return ranked
 
 

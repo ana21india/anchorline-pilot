@@ -58,6 +58,16 @@ def main():
         out = LLM(settings, st).json("setup_check", "Reply with JSON only.", 'Return {"ok": true}', 50)
         return f"{out} cost=${st['costs'][-1]['usd']:.6f}"
     ok &= step("llm call", llm_test)
+    print("Telegram")
+    if os.environ.get("TELEGRAM_BOT_TOKEN"):
+        def tg_test():
+            from src.telegram import Telegram
+            t = Telegram()
+            t.send("Anchorline pilot: Telegram alerts connected. Reply /stop <trade id> to veto a planned buy, /status for a summary.")
+            return "test message sent"
+        ok &= step("telegram", tg_test)
+    else:
+        print("  --   telegram: TELEGRAM_BOT_TOKEN not set (optional)")
     print("Email")
 
     def imap_test():

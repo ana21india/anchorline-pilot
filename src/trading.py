@@ -1,8 +1,9 @@
 """Risk gate, order execution, reconciliation with the broker, and the learning loop."""
 import math
+from datetime import timedelta
 
 from .alpaca import snapshot_price, snapshot_prev_close
-from .state import iso, next_trade_id
+from .state import iso, next_trade_id, now_utc
 
 ACTIVE = ("queued", "entry_pending", "open", "exit_pending")
 
@@ -69,6 +70,52 @@ def expire_stale_queue(ctx):
         if t["status"] == "queued" and t["session_date"] < ctx.session_date:
             t["status"] = "expired"
             t["note"] = "Queued signal not executed in its session; expired (news is now stale)."
+
+
+# ---------------------------------------------------------------- telegram: veto channel
+def process_telegram(ctx):
+    from .telegram import parse_command
+    st = ctx.state
+    try:
+        texts, nxt = ctx.tg.updates(st["meta"].get("tg_offset"))
+    except Exception as e:  # noqa: BLE001
+        ctx.log("telegram:poll", e)
+        return
+    st["meta"]["tg_offset"] = nxt
+    for text in texts:
+        cmd, tid = parse_command(text)
+        if cmd == "stop":
+            hit = [t for t in st["trades"] if t["status"] == "queued" and t.get("announced_at")
+                   and (tid is None or t["id"] == tid)]
+            for t in hit:
+                t["vetoed"] = True
+                t["note"] = "Vetoed by a human on Telegram before execution."
+            ctx.notify(f"Veto received: {', '.join(t['id'] + ' ' + t['ticker'] for t in hit)} will NOT be bought."
+                       if hit else "No pending planned buy to stop.")
+        elif cmd == "status":
+            snap = st["snapshots"][-1] if st["snapshots"] else {}
+            open_t = [t for t in st["trades"] if t["status"] in ("open", "exit_pending", "entry_pending")]
+            done = sum(1 for t in st["trades"] if t["status"] == "closed")
+            ctx.notify(f"Equity ${snap.get('equity', 0):,.2f}, cash ${snap.get('cash', 0):,.2f}. "
+                       f"Open: {', '.join(t['ticker'] for t in open_t) or 'none'}. Completed trades: {done}/20.")
+
+
+def announce_and_wait(ctx, t):
+    """True when the veto window has passed and the trade may proceed to the risk gate."""
+    if not ctx.tg:
+        return True
+    mins = int(ctx.settings.get("telegram", {}).get("veto_minutes", 10))
+    if not t.get("announced_at"):
+        t["announced_at"] = iso()
+        t["veto_until"] = iso(now_utc() + timedelta(minutes=mins))
+        n = t["news"]
+        ctx.notify(f"PLANNED BUY {t['ticker']} [{t['id']}] score {t['score']:.2f} "
+                   f"(confidence {t['confidence']:.2f}, source trust {t['trust']:.2f})\n"
+                   f"Why: {t['rationale']}\nNews: {n['headline']} ({n['source_name']}) {n['url']}\n"
+                   f"It will be bought automatically in about {mins} minutes (and only if the risk rules pass). "
+                   f"Reply /stop {t['id']} to veto.")
+        return False
+    return iso() >= t["veto_until"]
 
 
 # ---------------------------------------------------------------- risk gate
@@ -158,6 +205,12 @@ def execute_entries(ctx, extra_candidates=()):
     open_syms = {t["ticker"] for t in st["trades"] if t["status"] in ("entry_pending", "open", "exit_pending")}
     placed = 0
     for t in queued:
+        if t.get("vetoed"):
+            t["status"] = "rejected"
+            ctx.decision(t, "vetoed by a human on Telegram")
+            continue
+        if not announce_and_wait(ctx, t):
+            continue                      # inside the veto window: try again next tick
         qty, checks = check_and_size(ctx, t, account, open_syms)
         t["risk_checks"] = checks
         if qty < 1:
@@ -169,6 +222,7 @@ def execute_entries(ctx, extra_candidates=()):
             t["status"] = "rejected"
             t["note"] = "Risk gate: " + reason
             ctx.decision(t, "rejected by risk gate: " + reason)
+            ctx.notify(f"NOT BOUGHT {t['ticker']} [{t['id']}]: risk gate - {reason}")
             continue
         try:
             o = ctx.broker.submit_order(t["ticker"], qty, "buy", f"anc-{t['id']}-buy-{iso().replace(':', '').replace('-', '')}")
@@ -184,6 +238,8 @@ def execute_entries(ctx, extra_candidates=()):
         open_syms.add(t["ticker"])
         placed += 1
         print(f"[trade] BUY {qty} {t['ticker']} ({t['id']}) score={t['score']}")
+        ctx.notify(f"BUY ORDER {t['ticker']} [{t['id']}]: {qty} sh at about ${t['entry']['est_price']:.2f}. "
+                   f"Checks: " + "; ".join(c for c in checks if c.startswith('ok'))[:600])
     return placed
 
 
@@ -202,6 +258,7 @@ def submit_exit(ctx, t, reason, qty=None):
         t["exit"] = {"order_id": o.get("id"), "client_order_id": o.get("client_order_id"),
                      "reason": reason, "submitted_at": iso(), "qty": q}
         print(f"[trade] SELL {q} {t['ticker']} ({t['id']}): {reason}")
+        ctx.notify(f"SELL ORDER {t['ticker']} [{t['id']}]: {q} sh. Reason: {reason}")
     else:
         t["trims"].append({"order_id": o.get("id"), "qty": q, "reason": reason, "submitted_at": iso(),
                            "status": "pending"})
@@ -273,6 +330,8 @@ def reconcile(ctx):
                                            "filled_at": o.get("filled_at") or iso()})
                         t["deadline_date"] = deadline_date(ctx, t["entry"]["session_date"])
                         t["deadline_at_entry"] = t["deadline_date"]
+                        ctx.notify(f"BOUGHT {t['ticker']} [{t['id']}]: {q:g} sh at ${px:,.2f}. "
+                                   f"Must be sold by close of {t['deadline_date']}.")
                     else:
                         t["status"] = "cancelled"
                         t["note"] = f"Buy order {o['status']} without fill"
@@ -312,6 +371,8 @@ def close_trade(ctx, t):
     t["closed_at"] = iso()
     t["closed_session"] = ctx.session_date
     learn(ctx, t)
+    ctx.notify(f"TRADE CLOSED {t['ticker']} [{t['id']}]: {t['return_pct']:+.2f}% (${t['realized_pnl']:+,.2f}). "
+               f"{t.get('exit', {}).get('reason', '')}. {t.get('learning', '')}")
 
 
 # ---------------------------------------------------------------- learning loop

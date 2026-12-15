@@ -55,6 +55,7 @@
     "max_items_per_scan": 40,
     "batch_size": 6
   },
+  "telegram": {"veto_minutes": 10},
   "schedule": {
     "report_minutes_before_open": 60,
     "scan_interval_minutes": 30

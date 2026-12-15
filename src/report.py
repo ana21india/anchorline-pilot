@@ -125,4 +125,5 @@ def send_daily_report(ctx, account, positions):
     ctx.mail.send(to, subject, text, body)
     ctx.state["reports"][S] = {"sent_at": iso(), "subject": subject, "to": to, "text": text}
     print(f"[report] sent: {subject}")
+    ctx.notify("Daily report emailed: " + subject)
     return True

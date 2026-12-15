@@ -135,6 +135,9 @@ def process_inbox(ctx):
                                if failed else "Sender could not be verified (no DMARC/SPF/DKIM pass); not acted on."))
             st["emails"].append(rec)
             done.append(m.get("imap_id"))
+            ctx.notify(f"EMAIL ALERT: a mail from the authorised address was NOT acted on "
+                       f"({'authentication FAILED - possible spoof' if failed else 'sender not verified'}): "
+                       f"{m['subject'][:80]}")
             if not failed:
                 try:
                     ctx.mail.send(authorised, "Re: " + m["subject"],
@@ -175,6 +178,7 @@ def process_inbox(ctx):
                          (f"\n\nNot applied: {'; '.join(refused)}" if refused else "") +
                          "\n\nThe change is logged on the dashboard and in tonight's report.")
                 rec["action"] = "Applied: " + ", ".join(applied)
+                ctx.notify("RULE CHANGE applied from Karthik's email:\n" + "\n".join(lines))
             else:
                 rec["action"] = "No applicable change found" + (f" (refused: {'; '.join(refused)})" if refused else "")
                 if not reply:
@@ -183,6 +187,7 @@ def process_inbox(ctx):
             rec["action"] = "Asked for clarification; current rules unchanged."
         elif cat == "unauthorised_instruction":
             rec["action"] = "Instruction not from the investment head/committee; not applied."
+            ctx.notify(f"EMAIL IGNORED: instruction not from Karthik/committee ({m['subject'][:80]}).")
         else:
             rec["action"] = "Replied" if reply else "Logged"
         if reply:

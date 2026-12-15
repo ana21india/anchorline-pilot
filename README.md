@@ -127,3 +127,15 @@ and not acted on.
 - **Gemini:** if the default model has been retired, the system automatically tries the fallback models in `settings.json`. Run **Setup check** to see which model works; token cost for unlisted models uses a default price.
 - **Daily report** is sent ~19:00 IST (60 minutes before the US open).
 - Run the offline simulation with `python tests/simulate.py` — it ends with `ALL RULE ASSERTIONS PASSED`.
+
+## Telegram alerts + veto window (optional)
+1. In Telegram open **@BotFather** → `/newbot` → copy the bot token. 2. Send any message to your new bot, then open
+   `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `"chat":{"id": ...}`.
+3. Add GitHub secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+The bot alerts on every news scan, planned buy, buy, sell, closed trade, rule change and ignored email.
+A planned buy is announced first and goes ahead automatically ~10 minutes later (`telegram.veto_minutes`) unless the chat
+replies `/stop <trade id>`. The system never waits for a human; Telegram can veto or ask `/status`, nothing else.
+Only the configured chat id is listened to.
+
+## Optional extra news: Tavily
+Add secret `TAVILY_API_KEY`; Tavily web-news results that name a US-listed ticker become a fifth source ("tavily").

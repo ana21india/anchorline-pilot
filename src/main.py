@@ -10,8 +10,9 @@ from .state import iso, load_settings, load_state, log_error, now_utc, save_stat
 
 
 class Context:
-    def __init__(self, settings, state, broker, llm=None, mail=None, fetch_news=None):
+    def __init__(self, settings, state, broker, llm=None, mail=None, fetch_news=None, tg=None):
         self.settings, self.state, self.broker = settings, state, broker
+        self.tg = tg
         self.rules = state["rules"]["active"]
         self._llm, self.mail = llm, mail
         self.fetch_news = fetch_news or signals.default_fetch(self)
@@ -27,6 +28,15 @@ class Context:
 
     def log(self, where, err):
         log_error(self.state, where, err)
+
+    def notify(self, text):
+        """Telegram alert. Never allowed to break a run."""
+        if not self.tg:
+            return
+        try:
+            self.tg.send(text)
+        except Exception as e:  # noqa: BLE001
+            log_error(self.state, "telegram:send", e)
 
     def decision(self, item, reason):
         self.state["decisions"].append({"at": iso(), "ticker": item.get("ticker"), "reason": reason,
@@ -97,6 +107,8 @@ def tick(ctx):
 
     if ctx.mail:
         inbox.process_inbox(ctx)
+    if ctx.tg:
+        trading.process_telegram(ctx)
     trading.reconcile(ctx)
     account = ctx.broker.account()
     positions = ctx.broker.positions()
@@ -166,7 +178,14 @@ def main():
         mail = Mailbox()
     except Exception as e:  # noqa: BLE001
         log_error(st, "email:init", e)
-    ctx = Context(settings, st, broker, mail=mail)
+    tg = None
+    try:
+        from .telegram import Telegram
+        tg = Telegram()
+    except Exception as e:  # noqa: BLE001  (not configured = no alerts, system still runs)
+        if os.environ.get("TELEGRAM_BOT_TOKEN"):
+            log_error(st, "telegram:init", e)
+    ctx = Context(settings, st, broker, mail=mail, tg=tg)
     try:
         tick(ctx)
     except Exception as e:  # noqa: BLE001
