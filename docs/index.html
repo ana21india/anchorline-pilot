@@ -190,7 +190,7 @@ function render(){
 }
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.v;render()});
 window.addEventListener('hashchange',render);
-const src=new URLSearchParams(location.search).get('data')||'data/dashboard.json';
+const src=new URLSearchParams(location.search).get('data')||(location.hostname.endsWith('github.io')?'data/dashboard.json':'https://ana21india.github.io/anchorline-pilot/data/dashboard.json');
 fetch(src+'?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   D=d;
   $('#sub').textContent=`Pilot ${d.pilot.start_date} → ${d.pilot.end_date} · market ${d.summary.market_open?'OPEN':'closed'} · last update ${ist(d.generated_at)} · updates every 15 min`;
