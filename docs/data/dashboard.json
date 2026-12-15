@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T16:26:51Z",
+ "generated_at": "2026-12-15T16:39:55Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100027.65,
+  "equity": 100027.25,
   "cash": 91892.74,
   "cash_pct": 91.87,
-  "invested": 8134.91,
-  "return_pct": 0.028,
-  "pnl": 27.65,
-  "day_change_pct": 0.028,
+  "invested": 8134.51,
+  "return_pct": 0.027,
+  "pnl": 27.25,
+  "day_change_pct": 0.027,
   "completed_trades": 0,
   "open_positions": 2,
   "win_rate": null,
@@ -27,19 +27,19 @@
    "symbol": "DIS",
    "qty": 31.0,
    "avg_entry": 130.81,
-   "price": 130.7425,
-   "value": 4053.0175,
+   "price": 130.63,
+   "value": 4049.53,
    "weight_pct": 4.05,
-   "pnl_pct": -0.05
+   "pnl_pct": -0.14
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.63,
-   "value": 4081.89,
+   "price": 39.66,
+   "value": 4084.98,
    "weight_pct": 4.08,
-   "pnl_pct": 0.73
+   "pnl_pct": 0.81
   }
  ],
  "trades": [
@@ -55,8 +55,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -2.0925,
-   "return_pct": -0.05,
+   "pnl": -5.58,
+   "return_pct": -0.14,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -102,8 +102,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 29.740014,
-   "return_pct": 0.73,
+   "pnl": 32.830014,
+   "return_pct": 0.81,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -660,112 +660,112 @@
    "name": "Family 01",
    "contribution": 3830.51,
    "share_pct": 3.831,
-   "value": 3831.57,
-   "pnl": 1.06
+   "value": 3831.55,
+   "pnl": 1.04
   },
   {
    "id": 2,
    "name": "Family 02",
    "contribution": 9015.08,
    "share_pct": 9.015,
-   "value": 9017.57,
-   "pnl": 2.49
+   "value": 9017.54,
+   "pnl": 2.46
   },
   {
    "id": 3,
    "name": "Family 03",
    "contribution": 8575.23,
    "share_pct": 8.575,
-   "value": 8577.6,
-   "pnl": 2.37
+   "value": 8577.57,
+   "pnl": 2.34
   },
   {
    "id": 4,
    "name": "Family 04",
    "contribution": 11084.25,
    "share_pct": 11.084,
-   "value": 11087.31,
-   "pnl": 3.06
+   "value": 11087.27,
+   "pnl": 3.02
   },
   {
    "id": 5,
    "name": "Family 05",
    "contribution": 5260.21,
    "share_pct": 5.26,
-   "value": 5261.66,
-   "pnl": 1.45
+   "value": 5261.64,
+   "pnl": 1.43
   },
   {
    "id": 6,
    "name": "Family 06",
    "contribution": 5126.72,
    "share_pct": 5.127,
-   "value": 5128.14,
-   "pnl": 1.42
+   "value": 5128.12,
+   "pnl": 1.4
   },
   {
    "id": 7,
    "name": "Family 07",
    "contribution": 9288.98,
    "share_pct": 9.289,
-   "value": 9291.55,
-   "pnl": 2.57
+   "value": 9291.51,
+   "pnl": 2.53
   },
   {
    "id": 8,
    "name": "Family 08",
    "contribution": 8630.99,
    "share_pct": 8.631,
-   "value": 8633.38,
-   "pnl": 2.39
+   "value": 8633.34,
+   "pnl": 2.35
   },
   {
    "id": 9,
    "name": "Family 09",
    "contribution": 5537.59,
    "share_pct": 5.538,
-   "value": 5539.12,
-   "pnl": 1.53
+   "value": 5539.1,
+   "pnl": 1.51
   },
   {
    "id": 10,
    "name": "Family 10",
    "contribution": 8855.37,
    "share_pct": 8.855,
-   "value": 8857.82,
-   "pnl": 2.45
+   "value": 8857.78,
+   "pnl": 2.41
   },
   {
    "id": 11,
    "name": "Family 11",
    "contribution": 6352.88,
    "share_pct": 6.353,
-   "value": 6354.64,
-   "pnl": 1.76
+   "value": 6354.61,
+   "pnl": 1.73
   },
   {
    "id": 12,
    "name": "Family 12",
    "contribution": 9667.17,
    "share_pct": 9.667,
-   "value": 9669.84,
-   "pnl": 2.67
+   "value": 9669.8,
+   "pnl": 2.63
   },
   {
    "id": 13,
    "name": "Family 13",
    "contribution": 3931.21,
    "share_pct": 3.931,
-   "value": 3932.3,
-   "pnl": 1.09
+   "value": 3932.28,
+   "pnl": 1.07
   },
   {
    "id": 14,
    "name": "Family 14",
    "contribution": 4843.81,
    "share_pct": 4.844,
-   "value": 4845.15,
-   "pnl": 1.34
+   "value": 4845.13,
+   "pnl": 1.32
   }
  ],
  "equity_curve": [
@@ -792,6 +792,10 @@
   {
    "t": "2026-12-15T16:26:51Z",
    "equity": 100027.65
+  },
+  {
+   "t": "2026-12-15T16:39:55Z",
+   "equity": 100027.25
   }
  ],
  "errors": [
