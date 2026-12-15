@@ -1,0 +1,49 @@
+name: Pilot tick
+
+on:
+  schedule:
+    # Every 15 minutes, Mon-Fri, 12:00-21:45 UTC = 17:30-03:15 IST (covers pre-market + full US session)
+    - cron: "*/15 12-21 * * 1-5"
+    # Extra runs around the close so forced exits never miss the last 45 minutes
+    - cron: "7,22,37,52 20 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pilot-tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run one tick
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          REPORT_TO: ${{ vars.REPORT_TO || 'squad_1@pg27.mesaschool.co' }}
+          AUTHORISED_EMAIL: ${{ vars.AUTHORISED_EMAIL || 'squad_1@pg27.mesaschool.co' }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Anchorline Pilot student-project contact@example.com' }}
+        run: python -m src.main
+      - name: Save state and dashboard data
+        if: always()
+        run: |
+          git config user.name "anchorline-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state docs/data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "tick $(date -u +%Y-%m-%dT%H:%MZ)" -q
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

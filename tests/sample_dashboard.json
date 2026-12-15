@@ -1,0 +1,6221 @@
+{
+ "generated_at": "2026-12-23T21:45:00Z",
+ "pilot": {
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-18",
+  "initial_capital": 100000
+ },
+ "summary": {
+  "equity": 102555.34395322402,
+  "cash": 102555.34395322402,
+  "cash_pct": 100.0,
+  "invested": 0.0,
+  "return_pct": 2.555,
+  "pnl": 2555.34,
+  "day_change_pct": 0.0,
+  "completed_trades": 39,
+  "open_positions": 0,
+  "win_rate": 59.0,
+  "realized_pnl": 2555.35,
+  "target_trades": 20,
+  "market_open": false,
+  "session_date": "2026-12-24",
+  "total_cost_usd": 0.0964
+ },
+ "positions": [],
+ "trades": [
+  {
+   "id": "T0080",
+   "ticker": "PLTR",
+   "status": "closed",
+   "signal_at": "2026-12-18T17:30:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 10.0,
+   "entry_price": 390.4680016245864,
+   "exit_price": 406.5689360801531,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-21T20:15:00Z",
+   "deadline": "2026-12-21",
+   "pnl": 161.01,
+   "return_pct": 4.124,
+   "confidence": 0.98,
+   "trust": 0.6978,
+   "score": 1.3677,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for PLTR announces simulated event #337",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n337",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "PLTR announces simulated event #337",
+    "summary": "sim",
+    "url": "https://example.com/news/337",
+    "published_at": "2026-12-18T17:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +5.0%",
+    "ok size 3.8% of portfolio (cap 5.0%)",
+    "ok cash after order ~$55,726 (reserve $10,194, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.77 -> 0.84",
+   "trims": [],
+   "order_ids": [
+    "o71",
+    "o83"
+   ]
+  },
+  {
+   "id": "T0072",
+   "ticker": "BA",
+   "status": "closed",
+   "signal_at": "2026-12-18T14:30:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 19.0,
+   "entry_price": 191.8625918772489,
+   "exit_price": 187.89892434778338,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-21T20:15:00Z",
+   "deadline": "2026-12-21",
+   "pnl": -75.31,
+   "return_pct": -2.066,
+   "confidence": 0.6,
+   "trust": 0.6978,
+   "score": 0.8374,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for BA announces simulated event #306",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n306",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "BA announces simulated event #306",
+    "summary": "sim",
+    "url": "https://example.com/news/306",
+    "published_at": "2026-12-18T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.1%",
+    "ok size 3.6% of portfolio (cap 5.0%)",
+    "ok cash after order ~$59,792 (reserve $10,193, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.82 -> 0.77",
+   "trims": [],
+   "order_ids": [
+    "o68",
+    "o82"
+   ]
+  },
+  {
+   "id": "T0071",
+   "ticker": "AAPL",
+   "status": "closed",
+   "signal_at": "2026-12-18T14:30:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 25.0,
+   "entry_price": 156.42409365069065,
+   "exit_price": 167.03631614580132,
+   "exit_reason": "take-profit hit (+6.9%)",
+   "closed_at": "2026-12-21T17:45:00Z",
+   "deadline": "2026-12-21",
+   "pnl": 265.31,
+   "return_pct": 6.784,
+   "confidence": 0.7,
+   "trust": 0.7957,
+   "score": 1.114,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for AAPL announces simulated event #301",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n301",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "AAPL announces simulated event #301",
+    "summary": "sim",
+    "url": "https://example.com/news/301",
+    "published_at": "2026-12-18T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.5%",
+    "ok size 3.8% of portfolio (cap 5.0%)",
+    "ok cash after order ~$67,209 (reserve $10,193, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.75 -> 0.83",
+   "trims": [],
+   "order_ids": [
+    "o66",
+    "o78"
+   ]
+  },
+  {
+   "id": "T0070",
+   "ticker": "XOM",
+   "status": "closed",
+   "signal_at": "2026-12-18T14:30:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 21.0,
+   "entry_price": 187.51897288972697,
+   "exit_price": 186.4132896613474,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-21T20:15:00Z",
+   "deadline": "2026-12-21",
+   "pnl": -23.22,
+   "return_pct": -0.59,
+   "confidence": 0.76,
+   "trust": 0.7957,
+   "score": 1.2095,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for XOM announces simulated event #300",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n300",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "XOM announces simulated event #300",
+    "summary": "sim",
+    "url": "https://example.com/news/300",
+    "published_at": "2026-12-18T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.6%",
+    "ok size 3.9% of portfolio (cap 5.0%)",
+    "ok cash after order ~$71,116 (reserve $10,193, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.90 -> 0.88",
+   "trims": [],
+   "order_ids": [
+    "o65",
+    "o81"
+   ]
+  },
+  {
+   "id": "T0069",
+   "ticker": "SNOW",
+   "status": "closed",
+   "signal_at": "2026-12-18T14:30:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 23.0,
+   "entry_price": 172.79141055116494,
+   "exit_price": 181.8816729499186,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-21T20:15:00Z",
+   "deadline": "2026-12-21",
+   "pnl": 209.08,
+   "return_pct": 5.261,
+   "confidence": 0.98,
+   "trust": 0.6978,
+   "score": 1.3677,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for SNOW announces simulated event #304",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n304",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "SNOW announces simulated event #304",
+    "summary": "sim",
+    "url": "https://example.com/news/304",
+    "published_at": "2026-12-18T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.4%",
+    "ok size 3.9% of portfolio (cap 5.0%)",
+    "ok cash after order ~$75,050 (reserve $10,193, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.74 -> 0.82",
+   "trims": [],
+   "order_ids": [
+    "o64",
+    "o80"
+   ]
+  },
+  {
+   "id": "T0068",
+   "ticker": "CRM",
+   "status": "closed",
+   "signal_at": "2026-12-18T13:15:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 61.0,
+   "entry_price": 54.29243225898905,
+   "exit_price": 51.90315415470279,
+   "exit_reason": "stop-loss hit (-4.3%)",
+   "closed_at": "2026-12-18T19:30:00Z",
+   "deadline": "2026-12-21",
+   "pnl": -145.75,
+   "return_pct": -4.401,
+   "confidence": 0.63,
+   "trust": 0.5377,
+   "score": 0.6775,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for CRM announces simulated event #292",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n292",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "CRM announces simulated event #292",
+    "summary": "sim",
+    "url": "https://example.com/news/292",
+    "published_at": "2026-12-18T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.3%",
+    "ok size 3.2% of portfolio (cap 5.0%)",
+    "ok cash after order ~$56,484 (reserve $10,193, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.54 -> 0.47",
+   "trims": [],
+   "order_ids": [
+    "o69",
+    "o70"
+   ]
+  },
+  {
+   "id": "T0067",
+   "ticker": "MU",
+   "status": "closed",
+   "signal_at": "2026-12-18T13:15:00Z",
+   "entry_session": "2026-12-18",
+   "qty": 14.0,
+   "entry_price": 269.917944980508,
+   "exit_price": 286.6811594881152,
+   "exit_reason": "take-profit hit (+6.3%)",
+   "closed_at": "2026-12-21T20:15:00Z",
+   "deadline": "2026-12-21",
+   "pnl": 234.69,
+   "return_pct": 6.211,
+   "confidence": 0.61,
+   "trust": 0.7957,
+   "score": 0.9708,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for MU announces simulated event #293",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n293",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "MU announces simulated event #293",
+    "summary": "sim",
+    "url": "https://example.com/news/293",
+    "published_at": "2026-12-18T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.2%",
+    "ok size 3.7% of portfolio (cap 5.0%)",
+    "ok cash after order ~$63,434 (reserve $10,193, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.83 -> 0.90",
+   "trims": [],
+   "order_ids": [
+    "o67",
+    "o79"
+   ]
+  },
+  {
+   "id": "T0060",
+   "ticker": "UNH",
+   "status": "closed",
+   "signal_at": "2026-12-17T17:00:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 51.0,
+   "entry_price": 72.92880761349141,
+   "exit_price": 70.54115995793344,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-18T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": -121.77,
+   "return_pct": -3.274,
+   "confidence": 0.68,
+   "trust": 0.6527,
+   "score": 0.8877,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for UNH announces simulated event #254",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n254",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "UNH announces simulated event #254",
+    "summary": "sim",
+    "url": "https://example.com/news/254",
+    "published_at": "2026-12-17T17:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.5%",
+    "ok size 3.6% of portfolio (cap 5.0%)",
+    "ok cash after order ~$56,661 (reserve $10,184, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.81 -> 0.74",
+   "trims": [],
+   "order_ids": [
+    "o57",
+    "o77"
+   ]
+  },
+  {
+   "id": "T0059",
+   "ticker": "MU",
+   "status": "closed",
+   "signal_at": "2026-12-17T17:00:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 15.0,
+   "entry_price": 253.53529305642894,
+   "exit_price": 268.4882923029946,
+   "exit_reason": "take-profit hit (+6.0%)",
+   "closed_at": "2026-12-17T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": 224.29,
+   "return_pct": 5.898,
+   "confidence": 0.94,
+   "trust": 0.5621,
+   "score": 1.0567,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for MU announces simulated event #258",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n258",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "MU announces simulated event #258",
+    "summary": "sim",
+    "url": "https://example.com/news/258",
+    "published_at": "2026-12-17T17:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.9%",
+    "ok size 3.7% of portfolio (cap 5.0%)",
+    "ok cash after order ~$57,048 (reserve $10,173, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.55 -> 0.63",
+   "trims": [],
+   "order_ids": [
+    "o55",
+    "o63"
+   ]
+  },
+  {
+   "id": "T0058",
+   "ticker": "LLY",
+   "status": "closed",
+   "signal_at": "2026-12-17T17:00:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 11.0,
+   "entry_price": 345.00185369582493,
+   "exit_price": 357.7856877357608,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-18T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": 140.62,
+   "return_pct": 3.705,
+   "confidence": 0.96,
+   "trust": 0.5621,
+   "score": 1.0792,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for LLY announces simulated event #256",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n256",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "LLY announces simulated event #256",
+    "summary": "sim",
+    "url": "https://example.com/news/256",
+    "published_at": "2026-12-17T17:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +2.7%",
+    "ok size 3.7% of portfolio (cap 5.0%)",
+    "ok cash after order ~$60,847 (reserve $10,173, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.63 -> 0.70",
+   "trims": [],
+   "order_ids": [
+    "o54",
+    "o76"
+   ]
+  },
+  {
+   "id": "T0053",
+   "ticker": "TSLA",
+   "status": "closed",
+   "signal_at": "2026-12-17T16:00:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 114.0,
+   "entry_price": 35.06359861628013,
+   "exit_price": 34.40047476690619,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-18T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": -75.6,
+   "return_pct": -1.891,
+   "confidence": 0.92,
+   "trust": 0.7842,
+   "score": 1.4429,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for TSLA announces simulated event #241",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n241",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "TSLA announces simulated event #241",
+    "summary": "sim",
+    "url": "https://example.com/news/241",
+    "published_at": "2026-12-17T16:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.1%",
+    "ok size 3.9% of portfolio (cap 5.0%)",
+    "ok cash after order ~$57,399 (reserve $10,159, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.80 -> 0.75",
+   "trims": [],
+   "order_ids": [
+    "o51",
+    "o75"
+   ]
+  },
+  {
+   "id": "T0052",
+   "ticker": "DIS",
+   "status": "closed",
+   "signal_at": "2026-12-17T15:00:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 28.0,
+   "entry_price": 124.35498248976735,
+   "exit_price": 119.14210763217761,
+   "exit_reason": "stop-loss hit (-4.1%)",
+   "closed_at": "2026-12-17T18:45:00Z",
+   "deadline": "2026-12-18",
+   "pnl": -145.96,
+   "return_pct": -4.192,
+   "confidence": 0.69,
+   "trust": 0.5621,
+   "score": 0.7757,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for DIS announces simulated event #231",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n231",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "DIS announces simulated event #231",
+    "summary": "sim",
+    "url": "https://example.com/news/231",
+    "published_at": "2026-12-17T15:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +1.0%",
+    "ok size 3.4% of portfolio (cap 5.0%)",
+    "ok cash after order ~$61,400 (reserve $10,162, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.56 -> 0.49",
+   "trims": [],
+   "order_ids": [
+    "o50",
+    "o56"
+   ]
+  },
+  {
+   "id": "T0051",
+   "ticker": "MSFT",
+   "status": "closed",
+   "signal_at": "2026-12-17T15:00:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 49.0,
+   "entry_price": 81.29474978710462,
+   "exit_price": 82.79523473690149,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-18T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": 73.52,
+   "return_pct": 1.846,
+   "confidence": 0.9,
+   "trust": 0.6527,
+   "score": 1.1749,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for MSFT announces simulated event #229",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n229",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "MSFT announces simulated event #229",
+    "summary": "sim",
+    "url": "https://example.com/news/229",
+    "published_at": "2026-12-17T15:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.4%",
+    "ok size 3.9% of portfolio (cap 5.0%)",
+    "ok cash after order ~$64,879 (reserve $10,162, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.76 -> 0.81",
+   "trims": [],
+   "order_ids": [
+    "o49",
+    "o74"
+   ]
+  },
+  {
+   "id": "T0050",
+   "ticker": "NFLX",
+   "status": "closed",
+   "signal_at": "2026-12-17T14:30:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 16.0,
+   "entry_price": 242.8870815812679,
+   "exit_price": 251.64675091194502,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-18T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": 140.15,
+   "return_pct": 3.606,
+   "confidence": 0.93,
+   "trust": 0.6527,
+   "score": 1.214,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for NFLX announces simulated event #224",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n224",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "NFLX announces simulated event #224",
+    "summary": "sim",
+    "url": "https://example.com/news/224",
+    "published_at": "2026-12-17T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.0%",
+    "ok size 3.8% of portfolio (cap 5.0%)",
+    "ok cash after order ~$72,245 (reserve $10,174, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.70 -> 0.76",
+   "trims": [],
+   "order_ids": [
+    "o47",
+    "o73"
+   ]
+  },
+  {
+   "id": "T0049",
+   "ticker": "MRNA",
+   "status": "closed",
+   "signal_at": "2026-12-17T13:15:00Z",
+   "entry_session": "2026-12-17",
+   "qty": 14.0,
+   "entry_price": 241.64950683334376,
+   "exit_price": 240.82653033329268,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-18T20:15:00Z",
+   "deadline": "2026-12-18",
+   "pnl": -11.52,
+   "return_pct": -0.341,
+   "confidence": 0.67,
+   "trust": 0.5324,
+   "score": 0.7134,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for MRNA announces simulated event #221",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n221",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "MRNA announces simulated event #221",
+    "summary": "sim",
+    "url": "https://example.com/news/221",
+    "published_at": "2026-12-17T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.4%",
+    "ok size 3.3% of portfolio (cap 5.0%)",
+    "ok cash after order ~$68,865 (reserve $10,174, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.47 -> 0.46",
+   "trims": [],
+   "order_ids": [
+    "o48",
+    "o72"
+   ]
+  },
+  {
+   "id": "T0040",
+   "ticker": "ORCL",
+   "status": "closed",
+   "signal_at": "2026-12-16T16:30:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 83.0,
+   "entry_price": 48.573426397236496,
+   "exit_price": 50.147708765720715,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-17T20:15:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 130.67,
+   "return_pct": 3.241,
+   "confidence": 0.8,
+   "trust": 0.6665,
+   "score": 1.0664,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for ORCL announces simulated event #181",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n181",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "ORCL announces simulated event #181",
+    "summary": "sim",
+    "url": "https://example.com/news/181",
+    "published_at": "2026-12-16T16:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +1.7%",
+    "ok size 4.0% of portfolio (cap 5.0%)",
+    "ok cash after order ~$56,713 (reserve $10,181, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.73 -> 0.80",
+   "trims": [],
+   "order_ids": [
+    "o41",
+    "o62"
+   ]
+  },
+  {
+   "id": "T0039",
+   "ticker": "SHOP",
+   "status": "closed",
+   "signal_at": "2026-12-16T15:30:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 82.0,
+   "entry_price": 39.90083968061491,
+   "exit_price": 42.41849689679837,
+   "exit_reason": "take-profit hit (+6.4%)",
+   "closed_at": "2026-12-17T19:30:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 206.45,
+   "return_pct": 6.31,
+   "confidence": 0.79,
+   "trust": 0.4266,
+   "score": 0.674,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for SHOP announces simulated event #167",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n167",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "SHOP announces simulated event #167",
+    "summary": "sim",
+    "url": "https://example.com/news/167",
+    "published_at": "2026-12-16T15:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.2%",
+    "ok size 3.2% of portfolio (cap 5.0%)",
+    "ok cash after order ~$59,661 (reserve $10,149, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.46 -> 0.54",
+   "trims": [],
+   "order_ids": [
+    "o38",
+    "o58"
+   ]
+  },
+  {
+   "id": "T0038",
+   "ticker": "BA",
+   "status": "closed",
+   "signal_at": "2026-12-16T15:30:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 18.0,
+   "entry_price": 196.34964411941445,
+   "exit_price": 187.53171287484034,
+   "exit_reason": "stop-loss hit (-4.4%)",
+   "closed_at": "2026-12-17T17:00:00Z",
+   "deadline": "2026-12-17",
+   "pnl": -158.72,
+   "return_pct": -4.491,
+   "confidence": 0.93,
+   "trust": 0.4266,
+   "score": 0.7935,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for BA announces simulated event #170",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n170",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "BA announces simulated event #170",
+    "summary": "sim",
+    "url": "https://example.com/news/170",
+    "published_at": "2026-12-16T15:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +5.2%",
+    "ok size 3.5% of portfolio (cap 5.0%)",
+    "ok cash after order ~$66,268 (reserve $10,149, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.53 -> 0.46",
+   "trims": [],
+   "order_ids": [
+    "o36",
+    "o53"
+   ]
+  },
+  {
+   "id": "T0037",
+   "ticker": "PFE",
+   "status": "closed",
+   "signal_at": "2026-12-16T15:30:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 185.0,
+   "entry_price": 43.375261609749714,
+   "exit_price": 41.58606510857381,
+   "exit_reason": "stop-loss hit (-4.0%)",
+   "closed_at": "2026-12-17T17:00:00Z",
+   "deadline": "2026-12-17",
+   "pnl": -160.47,
+   "return_pct": -2.0,
+   "confidence": 0.98,
+   "trust": 0.6773,
+   "score": 1.3275,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for PFE announces simulated event #165",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n165",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "PFE announces simulated event #165",
+    "summary": "sim",
+    "url": "https://example.com/news/165",
+    "published_at": "2026-12-16T15:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.8%",
+    "ok size 7.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$38,296 (reserve $10,137, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.78 -> 0.74",
+   "trims": [
+    {
+     "order_id": "o33",
+     "qty": 92,
+     "reason": "trim: position 7.9% > 4.8%, back to 4.0%",
+     "submitted_at": "2026-12-16T16:00:00Z",
+     "status": "filled",
+     "filled_qty": 92.0,
+     "price": 43.43965901583922
+    }
+   ],
+   "order_ids": [
+    "o23",
+    "o52"
+   ]
+  },
+  {
+   "id": "T0036",
+   "ticker": "COST",
+   "status": "closed",
+   "signal_at": "2026-12-16T15:00:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 78.0,
+   "entry_price": 102.83795574516705,
+   "exit_price": 102.19840458533719,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-17T20:15:00Z",
+   "deadline": "2026-12-17",
+   "pnl": -16.38,
+   "return_pct": -0.204,
+   "confidence": 0.93,
+   "trust": 0.6773,
+   "score": 1.2598,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for COST announces simulated event #163",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n163",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "COST announces simulated event #163",
+    "summary": "sim",
+    "url": "https://example.com/news/163",
+    "published_at": "2026-12-16T15:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -1.3%",
+    "ok size 7.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$30,275 (reserve $10,132, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.74 -> 0.73",
+   "trims": [
+    {
+     "order_id": "o34",
+     "qty": 39,
+     "reason": "trim: position 7.9% > 4.8%, back to 4.0%",
+     "submitted_at": "2026-12-16T16:00:00Z",
+     "status": "filled",
+     "filled_qty": 39.0,
+     "price": 103.05752030378001
+    }
+   ],
+   "order_ids": [
+    "o24",
+    "o61"
+   ]
+  },
+  {
+   "id": "T0035",
+   "ticker": "JPM",
+   "status": "closed",
+   "signal_at": "2026-12-16T14:30:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 13.0,
+   "entry_price": 231.16121828701134,
+   "exit_price": 235.59021468080812,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-17T20:15:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 57.58,
+   "return_pct": 1.916,
+   "confidence": 0.5,
+   "trust": 0.5781,
+   "score": 0.5781,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for JPM announces simulated event #152",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n152",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "JPM announces simulated event #152",
+    "summary": "sim",
+    "url": "https://example.com/news/152",
+    "published_at": "2026-12-16T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +1.9%",
+    "ok size 3.0% of portfolio (cap 5.0%)",
+    "ok cash after order ~$56,659 (reserve $10,149, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.65 -> 0.70",
+   "trims": [],
+   "order_ids": [
+    "o39",
+    "o60"
+   ]
+  },
+  {
+   "id": "T0034",
+   "ticker": "META",
+   "status": "closed",
+   "signal_at": "2026-12-16T14:30:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 19.0,
+   "entry_price": 175.8938703558344,
+   "exit_price": 186.65925264494982,
+   "exit_reason": "take-profit hit (+6.2%)",
+   "closed_at": "2026-12-17T14:30:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 204.54,
+   "return_pct": 6.12,
+   "confidence": 0.56,
+   "trust": 0.6773,
+   "score": 0.7586,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for META announces simulated event #154",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n154",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "META announces simulated event #154",
+    "summary": "sim",
+    "url": "https://example.com/news/154",
+    "published_at": "2026-12-16T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.2%",
+    "ok size 3.3% of portfolio (cap 5.0%)",
+    "ok cash after order ~$62,929 (reserve $10,149, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.71 -> 0.78",
+   "trims": [],
+   "order_ids": [
+    "o37",
+    "o46"
+   ]
+  },
+  {
+   "id": "T0033",
+   "ticker": "INTC",
+   "status": "closed",
+   "signal_at": "2026-12-16T13:15:00Z",
+   "entry_session": "2026-12-16",
+   "qty": 9.0,
+   "entry_price": 392.9543305724401,
+   "exit_price": 405.14563538801434,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-17T20:15:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 109.72,
+   "return_pct": 3.102,
+   "confidence": 0.83,
+   "trust": 0.479,
+   "score": 0.7951,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for INTC announces simulated event #150",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n150",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "INTC announces simulated event #150",
+    "summary": "sim",
+    "url": "https://example.com/news/150",
+    "published_at": "2026-12-16T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.6%",
+    "ok size 3.5% of portfolio (cap 5.0%)",
+    "ok cash after order ~$69,799 (reserve $10,149, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.49 -> 0.55",
+   "trims": [],
+   "order_ids": [
+    "o35",
+    "o59"
+   ]
+  },
+  {
+   "id": "T0028",
+   "ticker": "DIS",
+   "status": "closed",
+   "signal_at": "2026-12-15T17:30:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 49.0,
+   "entry_price": 123.4828217163926,
+   "exit_price": 121.32573343863963,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-16T20:15:00Z",
+   "deadline": "2026-12-16",
+   "pnl": -83.68,
+   "return_pct": -1.383,
+   "confidence": 0.61,
+   "trust": 0.6773,
+   "score": 0.8263,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for DIS announces simulated event #118",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n118",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "DIS announces simulated event #118",
+    "summary": "sim",
+    "url": "https://example.com/news/118",
+    "published_at": "2026-12-15T17:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -3.1%",
+    "ok size 5.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$35,570 (reserve $10,167, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.74 -> 0.71",
+   "trims": [
+    {
+     "order_id": "o32",
+     "qty": 16,
+     "reason": "trim: position 5.9% > 4.8%, back to 4.0%",
+     "submitted_at": "2026-12-16T16:00:00Z",
+     "status": "filled",
+     "filled_qty": 16.0,
+     "price": 122.70176026676114
+    }
+   ],
+   "order_ids": [
+    "o20",
+    "o45"
+   ]
+  },
+  {
+   "id": "T0025",
+   "ticker": "NFLX",
+   "status": "closed",
+   "signal_at": "2026-12-15T16:30:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 18.0,
+   "entry_price": 263.488364276231,
+   "exit_price": 251.57478628975343,
+   "exit_reason": "stop-loss hit (-4.4%)",
+   "closed_at": "2026-12-16T16:00:00Z",
+   "deadline": "2026-12-16",
+   "pnl": -214.44,
+   "return_pct": -4.521,
+   "confidence": 0.74,
+   "trust": 0.479,
+   "score": 0.7089,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for NFLX announces simulated event #99",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n99",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "NFLX announces simulated event #99",
+    "summary": "sim",
+    "url": "https://example.com/news/99",
+    "published_at": "2026-12-15T16:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +1.0%",
+    "ok size 4.7% of portfolio (cap 10.0%)",
+    "ok cash after order ~$34,730 (reserve $10,051, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.56 -> 0.48",
+   "trims": [],
+   "order_ids": [
+    "o18",
+    "o29"
+   ]
+  },
+  {
+   "id": "T0024",
+   "ticker": "PLTR",
+   "status": "closed",
+   "signal_at": "2026-12-15T16:30:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 14.0,
+   "entry_price": 392.6520511904571,
+   "exit_price": 380.0233729804169,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-16T20:15:00Z",
+   "deadline": "2026-12-16",
+   "pnl": -171.51,
+   "return_pct": -3.12,
+   "confidence": 0.81,
+   "trust": 0.5,
+   "score": 0.81,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for PLTR announces simulated event #100",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n100",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "PLTR announces simulated event #100",
+    "summary": "sim",
+    "url": "https://example.com/news/100",
+    "published_at": "2026-12-15T16:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +3.4%",
+    "ok size 5.5% of portfolio (cap 10.0%)",
+    "ok cash after order ~$39,468 (reserve $10,051, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.71 -> 0.65",
+   "trims": [
+    {
+     "order_id": "o31",
+     "qty": 4,
+     "reason": "trim: position 5.3% > 4.8%, back to 4.0%",
+     "submitted_at": "2026-12-16T16:00:00Z",
+     "status": "filled",
+     "filled_qty": 4.0,
+     "price": 381.3469990986145
+    }
+   ],
+   "order_ids": [
+    "o17",
+    "o44"
+   ]
+  },
+  {
+   "id": "T0023",
+   "ticker": "XOM",
+   "status": "closed",
+   "signal_at": "2026-12-15T16:00:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 25.0,
+   "entry_price": 162.90773472209764,
+   "exit_price": 173.24153823346555,
+   "exit_reason": "take-profit hit (+6.4%)",
+   "closed_at": "2026-12-16T18:15:00Z",
+   "deadline": "2026-12-16",
+   "pnl": 258.35,
+   "return_pct": 6.343,
+   "confidence": 0.69,
+   "trust": 0.479,
+   "score": 0.661,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for XOM announces simulated event #92",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n92",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "XOM announces simulated event #92",
+    "summary": "sim",
+    "url": "https://example.com/news/92",
+    "published_at": "2026-12-15T16:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.1%",
+    "ok size 4.1% of portfolio (cap 10.0%)",
+    "ok cash after order ~$44,971 (reserve $10,028, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.48 -> 0.56",
+   "trims": [],
+   "order_ids": [
+    "o16",
+    "o42"
+   ]
+  },
+  {
+   "id": "T0022",
+   "ticker": "UNH",
+   "status": "closed",
+   "signal_at": "2026-12-15T16:00:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 117.0,
+   "entry_price": 67.89906116946922,
+   "exit_price": 71.91411567980781,
+   "exit_reason": "take-profit hit (+6.0%)",
+   "closed_at": "2026-12-16T17:30:00Z",
+   "deadline": "2026-12-16",
+   "pnl": 406.85,
+   "return_pct": 5.121,
+   "confidence": 0.94,
+   "trust": 0.6773,
+   "score": 1.2733,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for UNH announces simulated event #94",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n94",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "UNH announces simulated event #94",
+    "summary": "sim",
+    "url": "https://example.com/news/94",
+    "published_at": "2026-12-15T16:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.5%",
+    "ok size 7.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$49,040 (reserve $10,028, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.67 -> 0.74",
+   "trims": [
+    {
+     "order_id": "o30",
+     "qty": 60,
+     "reason": "trim: position 8.2% > 4.8%, back to 4.0%",
+     "submitted_at": "2026-12-16T16:00:00Z",
+     "status": "filled",
+     "filled_qty": 60.0,
+     "price": 70.86556016034201
+    }
+   ],
+   "order_ids": [
+    "o15",
+    "o40"
+   ]
+  },
+  {
+   "id": "T0021",
+   "ticker": "MRNA",
+   "status": "closed",
+   "signal_at": "2026-12-15T14:30:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 18.0,
+   "entry_price": 222.25549440147014,
+   "exit_price": 235.35700578168996,
+   "exit_reason": "take-profit hit (+6.0%)",
+   "closed_at": "2026-12-16T15:30:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 235.83,
+   "return_pct": 5.895,
+   "confidence": 0.77,
+   "trust": 0.4266,
+   "score": 0.657,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for MRNA announces simulated event #80",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n80",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "MRNA announces simulated event #80",
+    "summary": "sim",
+    "url": "https://example.com/news/80",
+    "published_at": "2026-12-15T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.5%",
+    "ok size 4.0% of portfolio (cap 10.0%)",
+    "ok cash after order ~$52,799 (reserve $9,963, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.43 -> 0.50",
+   "trims": [],
+   "order_ids": [
+    "o12",
+    "o22"
+   ]
+  },
+  {
+   "id": "T0020",
+   "ticker": "TSLA",
+   "status": "closed",
+   "signal_at": "2026-12-15T13:15:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 106.0,
+   "entry_price": 34.879865579660795,
+   "exit_price": 35.2493258980191,
+   "exit_reason": "holding limit: 2 trading days reached",
+   "closed_at": "2026-12-16T20:15:00Z",
+   "deadline": "2026-12-16",
+   "pnl": 39.16,
+   "return_pct": 1.059,
+   "confidence": 0.62,
+   "trust": 0.5,
+   "score": 0.62,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for TSLA announces simulated event #76",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n76",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "TSLA announces simulated event #76",
+    "summary": "sim",
+    "url": "https://example.com/news/76",
+    "published_at": "2026-12-15T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.8%",
+    "ok size 3.7% of portfolio (cap 10.0%)",
+    "ok cash after order ~$49,105 (reserve $9,963, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.69 -> 0.71",
+   "trims": [],
+   "order_ids": [
+    "o13",
+    "o43"
+   ]
+  },
+  {
+   "id": "T0019",
+   "ticker": "CRM",
+   "status": "closed",
+   "signal_at": "2026-12-15T13:15:00Z",
+   "entry_session": "2026-12-15",
+   "qty": 126.0,
+   "entry_price": 51.31342483012518,
+   "exit_price": 54.72451923630028,
+   "exit_reason": "take-profit hit (+6.8%)",
+   "closed_at": "2026-12-15T18:45:00Z",
+   "deadline": "2026-12-17",
+   "pnl": 429.8,
+   "return_pct": 6.648,
+   "confidence": 0.87,
+   "trust": 0.5,
+   "score": 0.87,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for CRM announces simulated event #74",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n74",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "CRM announces simulated event #74",
+    "summary": "sim",
+    "url": "https://example.com/news/74",
+    "published_at": "2026-12-15T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.3%",
+    "ok size 6.5% of portfolio (cap 10.0%)",
+    "ok cash after order ~$56,795 (reserve $9,963, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.50 -> 0.58",
+   "trims": [],
+   "order_ids": [
+    "o11",
+    "o19"
+   ]
+  },
+  {
+   "id": "T0008",
+   "ticker": "AAPL",
+   "status": "closed",
+   "signal_at": "2026-12-14T15:30:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 37.0,
+   "entry_price": 142.8253910962184,
+   "exit_price": 146.0748300369084,
+   "exit_reason": "past holding deadline, selling immediately",
+   "closed_at": "2026-12-16T16:00:00Z",
+   "deadline": "2026-12-15",
+   "pnl": 120.23,
+   "return_pct": 2.275,
+   "confidence": 0.77,
+   "trust": 0.5,
+   "score": 0.77,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for AAPL announces simulated event #22",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n22",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "AAPL announces simulated event #22",
+    "summary": "sim",
+    "url": "https://example.com/news/22",
+    "published_at": "2026-12-14T15:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.3%",
+    "ok size 5.3% of portfolio (cap 10.0%)",
+    "ok cash after order ~$48,253 (reserve $10,025, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.64 -> 0.69",
+   "trims": [],
+   "order_ids": [
+    "o8",
+    "o28"
+   ]
+  },
+  {
+   "id": "T0007",
+   "ticker": "CRM",
+   "status": "closed",
+   "signal_at": "2026-12-14T15:30:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 148.0,
+   "entry_price": 53.672263092552875,
+   "exit_price": 51.40371238727681,
+   "exit_reason": "stop-loss hit (-4.1%)",
+   "closed_at": "2026-12-14T18:30:00Z",
+   "deadline": "2026-12-16",
+   "pnl": -335.75,
+   "return_pct": -4.227,
+   "confidence": 0.95,
+   "trust": 0.55,
+   "score": 1.045,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for CRM announces simulated event #21",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n21",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "CRM announces simulated event #21",
+    "summary": "sim",
+    "url": "https://example.com/news/21",
+    "published_at": "2026-12-14T15:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -1.6%",
+    "ok size 7.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$53,533 (reserve $10,025, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.55 -> 0.48",
+   "trims": [],
+   "order_ids": [
+    "o7",
+    "o9"
+   ]
+  },
+  {
+   "id": "T0006",
+   "ticker": "BA",
+   "status": "closed",
+   "signal_at": "2026-12-14T15:00:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 34.0,
+   "entry_price": 179.88749899701958,
+   "exit_price": 191.5326368482277,
+   "exit_reason": "take-profit hit (+6.6%)",
+   "closed_at": "2026-12-16T15:15:00Z",
+   "deadline": "2026-12-16",
+   "pnl": 395.93,
+   "return_pct": 6.473,
+   "confidence": 0.77,
+   "trust": 0.55,
+   "score": 0.847,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for BA announces simulated event #14",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n14",
+    "source_key": "alpaca_benzinga",
+    "source_name": "alpaca_benzinga",
+    "headline": "BA announces simulated event #14",
+    "summary": "sim",
+    "url": "https://example.com/news/14",
+    "published_at": "2026-12-14T15:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.9%",
+    "ok size 6.1% of portfolio (cap 10.0%)",
+    "ok cash after order ~$61,489 (reserve $10,014, no margin)"
+   ],
+   "note": null,
+   "learning": "source alpaca_benzinga trust 0.48 -> 0.56",
+   "trims": [],
+   "order_ids": [
+    "o6",
+    "o21"
+   ]
+  },
+  {
+   "id": "T0005",
+   "ticker": "MSFT",
+   "status": "closed",
+   "signal_at": "2026-12-14T15:00:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 95.0,
+   "entry_price": 78.21909964995832,
+   "exit_price": 83.00380176333867,
+   "exit_reason": "take-profit hit (+6.2%)",
+   "closed_at": "2026-12-15T15:00:00Z",
+   "deadline": "2026-12-16",
+   "pnl": 454.55,
+   "return_pct": 6.117,
+   "confidence": 0.8,
+   "trust": 0.6,
+   "score": 0.96,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for MSFT announces simulated event #16",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n16",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "MSFT announces simulated event #16",
+    "summary": "sim",
+    "url": "https://example.com/news/16",
+    "published_at": "2026-12-14T15:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +1.1%",
+    "ok size 7.4% of portfolio (cap 10.0%)",
+    "ok cash after order ~$67,599 (reserve $10,014, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.60 -> 0.68",
+   "trims": [],
+   "order_ids": [
+    "o5",
+    "o14"
+   ]
+  },
+  {
+   "id": "T0004",
+   "ticker": "COST",
+   "status": "closed",
+   "signal_at": "2026-12-14T15:00:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 74.0,
+   "entry_price": 105.04510142285802,
+   "exit_price": 100.08636980783982,
+   "exit_reason": "stop-loss hit (-4.6%)",
+   "closed_at": "2026-12-14T20:30:00Z",
+   "deadline": "2026-12-16",
+   "pnl": -366.95,
+   "return_pct": -4.721,
+   "confidence": 0.99,
+   "trust": 0.5,
+   "score": 0.99,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for COST announces simulated event #15",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n15",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "COST announces simulated event #15",
+    "summary": "sim",
+    "url": "https://example.com/news/15",
+    "published_at": "2026-12-14T15:00:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.1%",
+    "ok size 7.8% of portfolio (cap 10.0%)",
+    "ok cash after order ~$75,023 (reserve $10,014, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.50 -> 0.43",
+   "trims": [],
+   "order_ids": [
+    "o4",
+    "o10"
+   ]
+  },
+  {
+   "id": "T0003",
+   "ticker": "SNOW",
+   "status": "closed",
+   "signal_at": "2026-12-14T14:30:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 22.0,
+   "entry_price": 173.76805746098924,
+   "exit_price": 175.74011260473728,
+   "exit_reason": "past holding deadline, selling immediately",
+   "closed_at": "2026-12-16T16:00:00Z",
+   "deadline": "2026-12-15",
+   "pnl": 43.39,
+   "return_pct": 1.135,
+   "confidence": 0.64,
+   "trust": 0.5,
+   "score": 0.64,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for SNOW announces simulated event #9",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n9",
+    "source_key": "globenewswire",
+    "source_name": "globenewswire",
+    "headline": "SNOW announces simulated event #9",
+    "summary": "sim",
+    "url": "https://example.com/news/9",
+    "published_at": "2026-12-14T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +1.7%",
+    "ok size 3.8% of portfolio (cap 10.0%)",
+    "ok cash after order ~$82,806 (reserve $10,000, no margin)"
+   ],
+   "note": null,
+   "learning": "source globenewswire trust 0.50 -> 0.53",
+   "trims": [],
+   "order_ids": [
+    "o3",
+    "o27"
+   ]
+  },
+  {
+   "id": "T0002",
+   "ticker": "ORCL",
+   "status": "closed",
+   "signal_at": "2026-12-14T14:30:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 118.0,
+   "entry_price": 46.457289028565604,
+   "exit_price": 47.754131096570134,
+   "exit_reason": "past holding deadline, selling immediately",
+   "closed_at": "2026-12-16T16:00:00Z",
+   "deadline": "2026-12-15",
+   "pnl": 153.03,
+   "return_pct": 2.792,
+   "confidence": 0.78,
+   "trust": 0.5,
+   "score": 0.78,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for ORCL announces simulated event #8",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n8",
+    "source_key": "prnewswire",
+    "source_name": "prnewswire",
+    "headline": "ORCL announces simulated event #8",
+    "summary": "sim",
+    "url": "https://example.com/news/8",
+    "published_at": "2026-12-14T14:30:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close -0.3%",
+    "ok size 5.5% of portfolio (cap 10.0%)",
+    "ok cash after order ~$86,625 (reserve $10,000, no margin)"
+   ],
+   "note": null,
+   "learning": "source prnewswire trust 0.58 -> 0.64",
+   "trims": [],
+   "order_ids": [
+    "o2",
+    "o26"
+   ]
+  },
+  {
+   "id": "T0001",
+   "ticker": "AMD",
+   "status": "closed",
+   "signal_at": "2026-12-14T13:15:00Z",
+   "entry_session": "2026-12-14",
+   "qty": 166.0,
+   "entry_price": 47.63080618109962,
+   "exit_price": 47.435830578988416,
+   "exit_reason": "past holding deadline, selling immediately",
+   "closed_at": "2026-12-16T16:00:00Z",
+   "deadline": "2026-12-15",
+   "pnl": -32.37,
+   "return_pct": -0.409,
+   "confidence": 0.93,
+   "trust": 0.6,
+   "score": 1.116,
+   "event_type": "earnings",
+   "rationale": "Simulated rationale for AMD announces simulated event #4",
+   "key_risk": "simulated",
+   "news": {
+    "id": "n4",
+    "source_key": "sec_8k",
+    "source_name": "sec_8k",
+    "headline": "AMD announces simulated event #4",
+    "summary": "sim",
+    "url": "https://example.com/news/4",
+    "published_at": "2026-12-14T13:15:00Z"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok tradable on NASDAQ",
+    "ok move since prev close +0.1%",
+    "ok size 7.9% of portfolio (cap 10.0%)",
+    "ok cash after order ~$92,101 (reserve $10,000, no margin)"
+   ],
+   "note": null,
+   "learning": "source sec_8k trust 0.68 -> 0.67",
+   "trims": [],
+   "order_ids": [
+    "o1",
+    "o25"
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "at": "2026-12-17T15:00:00Z",
+   "ticker": "META",
+   "reason": "skipped: score 0.49 below threshold 0.55",
+   "score": 0.4946,
+   "confidence": 0.44,
+   "headline": "META announces simulated event #226",
+   "url": "https://example.com/news/226",
+   "source": "alpaca_benzinga"
+  },
+  {
+   "at": "2026-12-16T18:30:00Z",
+   "ticker": "CRM",
+   "reason": "skipped: score 0.48 below threshold 0.55",
+   "score": 0.4792,
+   "confidence": 0.45,
+   "headline": "CRM announces simulated event #199",
+   "url": "https://example.com/news/199",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-16T16:00:00Z",
+   "ticker": "UBER",
+   "reason": "skipped: score 0.48 below threshold 0.55",
+   "score": 0.4834,
+   "confidence": 0.48,
+   "headline": "UBER announces simulated event #172",
+   "url": "https://example.com/news/172",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-16T15:00:00Z",
+   "ticker": "MU",
+   "reason": "skipped: score 0.49 below threshold 0.55",
+   "score": 0.4863,
+   "confidence": 0.57,
+   "headline": "MU announces simulated event #162",
+   "url": "https://example.com/news/162",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-16T14:30:00Z",
+   "ticker": "COST",
+   "reason": "skipped: score 0.54 below threshold 0.55",
+   "score": 0.5365,
+   "confidence": 0.56,
+   "headline": "COST announces simulated event #158",
+   "url": "https://example.com/news/158",
+   "source": "alpaca_benzinga"
+  },
+  {
+   "at": "2026-12-15T19:30:00Z",
+   "ticker": "SHOP",
+   "reason": "skipped: score 0.35 below threshold 0.55",
+   "score": 0.3498,
+   "confidence": 0.41,
+   "headline": "SHOP announces simulated event #148",
+   "url": "https://example.com/news/148",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-15T18:00:00Z",
+   "ticker": "UBER",
+   "reason": "skipped: score 0.40 below threshold 0.55",
+   "score": 0.4024,
+   "confidence": 0.42,
+   "headline": "UBER announces simulated event #127",
+   "url": "https://example.com/news/127",
+   "source": "alpaca_benzinga"
+  },
+  {
+   "at": "2026-12-15T18:00:00Z",
+   "ticker": "LLY",
+   "reason": "skipped: score 0.44 below threshold 0.55",
+   "score": 0.4407,
+   "confidence": 0.46,
+   "headline": "LLY announces simulated event #123",
+   "url": "https://example.com/news/123",
+   "source": "alpaca_benzinga"
+  },
+  {
+   "at": "2026-12-15T16:00:00Z",
+   "ticker": "UNH",
+   "reason": "skipped: score 0.50 below threshold 0.55",
+   "score": 0.5034,
+   "confidence": 0.59,
+   "headline": "UNH announces simulated event #95",
+   "url": "https://example.com/news/95",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-15T16:00:00Z",
+   "ticker": "SHOP",
+   "reason": "skipped: score 0.53 below threshold 0.55",
+   "score": 0.53,
+   "confidence": 0.53,
+   "headline": "SHOP announces simulated event #90",
+   "url": "https://example.com/news/90",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-15T15:30:00Z",
+   "ticker": "PLTR",
+   "reason": "skipped: score 0.48 below threshold 0.55",
+   "score": 0.4778,
+   "confidence": 0.56,
+   "headline": "PLTR announces simulated event #88",
+   "url": "https://example.com/news/88",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-15T15:30:00Z",
+   "ticker": "NVDA",
+   "reason": "skipped: score 0.50 below threshold 0.55",
+   "score": 0.5,
+   "confidence": 0.5,
+   "headline": "NVDA announces simulated event #89",
+   "url": "https://example.com/news/89",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-14T16:30:00Z",
+   "ticker": "UBER",
+   "reason": "skipped: score 0.47 below threshold 0.55",
+   "score": 0.47,
+   "confidence": 0.47,
+   "headline": "UBER announces simulated event #35",
+   "url": "https://example.com/news/35",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-14T16:00:00Z",
+   "ticker": "DIS",
+   "reason": "skipped: score 0.51 below threshold 0.55",
+   "score": 0.51,
+   "confidence": 0.51,
+   "headline": "DIS announces simulated event #31",
+   "url": "https://example.com/news/31",
+   "source": "prnewswire"
+  },
+  {
+   "at": "2026-12-14T16:00:00Z",
+   "ticker": "INTC",
+   "reason": "skipped: score 0.54 below threshold 0.55",
+   "score": 0.54,
+   "confidence": 0.54,
+   "headline": "INTC announces simulated event #29",
+   "url": "https://example.com/news/29",
+   "source": "globenewswire"
+  },
+  {
+   "at": "2026-12-14T15:30:00Z",
+   "ticker": "MRNA",
+   "reason": "skipped: score 0.53 below threshold 0.55",
+   "score": 0.528,
+   "confidence": 0.44,
+   "headline": "MRNA announces simulated event #19",
+   "url": "https://example.com/news/19",
+   "source": "sec_8k"
+  },
+  {
+   "at": "2026-12-14T15:00:00Z",
+   "ticker": "UNH",
+   "reason": "skipped: score 0.47 below threshold 0.55",
+   "score": 0.47,
+   "confidence": 0.47,
+   "headline": "UNH announces simulated event #12",
+   "url": "https://example.com/news/12",
+   "source": "globenewswire"
+  }
+ ],
+ "sources": {
+  "sec_8k": {
+   "trust": 0.8845,
+   "prior": 0.6,
+   "wins": 6,
+   "losses": 6,
+   "trades": 12,
+   "history": [
+    {
+     "at": "2026-12-15T15:00:00Z",
+     "trade_id": "T0005",
+     "ticker": "MSFT",
+     "return_pct": 6.117,
+     "old": 0.6,
+     "new": 0.6773
+    },
+    {
+     "at": "2026-12-16T16:00:00Z",
+     "trade_id": "T0001",
+     "ticker": "AMD",
+     "return_pct": -0.409,
+     "old": 0.6773,
+     "new": 0.6665
+    },
+    {
+     "at": "2026-12-16T17:30:00Z",
+     "trade_id": "T0022",
+     "ticker": "UNH",
+     "return_pct": 5.121,
+     "old": 0.6665,
+     "new": 0.7414
+    },
+    {
+     "at": "2026-12-16T20:15:00Z",
+     "trade_id": "T0028",
+     "ticker": "DIS",
+     "return_pct": -1.383,
+     "old": 0.7414,
+     "new": 0.7069
+    },
+    {
+     "at": "2026-12-17T14:30:00Z",
+     "trade_id": "T0034",
+     "ticker": "META",
+     "return_pct": 6.12,
+     "old": 0.7069,
+     "new": 0.7842
+    },
+    {
+     "at": "2026-12-17T17:00:00Z",
+     "trade_id": "T0037",
+     "ticker": "PFE",
+     "return_pct": -2.0,
+     "old": 0.7842,
+     "new": 0.7376
+    },
+    {
+     "at": "2026-12-17T20:15:00Z",
+     "trade_id": "T0036",
+     "ticker": "COST",
+     "return_pct": -0.204,
+     "old": 0.7376,
+     "new": 0.7322
+    },
+    {
+     "at": "2026-12-17T20:15:00Z",
+     "trade_id": "T0040",
+     "ticker": "ORCL",
+     "return_pct": 3.241,
+     "old": 0.7322,
+     "new": 0.7957
+    },
+    {
+     "at": "2026-12-18T20:15:00Z",
+     "trade_id": "T0053",
+     "ticker": "TSLA",
+     "return_pct": -1.891,
+     "old": 0.7957,
+     "new": 0.751
+    },
+    {
+     "at": "2026-12-21T17:45:00Z",
+     "trade_id": "T0071",
+     "ticker": "AAPL",
+     "return_pct": 6.784,
+     "old": 0.751,
+     "new": 0.8293
+    },
+    {
+     "at": "2026-12-21T20:15:00Z",
+     "trade_id": "T0067",
+     "ticker": "MU",
+     "return_pct": 6.211,
+     "old": 0.8293,
+     "new": 0.9
+    },
+    {
+     "at": "2026-12-21T20:15:00Z",
+     "trade_id": "T0070",
+     "ticker": "XOM",
+     "return_pct": -0.59,
+     "old": 0.9,
+     "new": 0.8845
+    }
+   ]
+  },
+  "alpaca_benzinga": {
+   "trust": 0.6977,
+   "prior": 0.55,
+   "wins": 5,
+   "losses": 3,
+   "trades": 8,
+   "history": [
+    {
+     "at": "2026-12-14T18:30:00Z",
+     "trade_id": "T0007",
+     "ticker": "CRM",
+     "return_pct": -4.227,
+     "old": 0.55,
+     "new": 0.479
+    },
+    {
+     "at": "2026-12-16T15:15:00Z",
+     "trade_id": "T0006",
+     "ticker": "BA",
+     "return_pct": 6.473,
+     "old": 0.479,
+     "new": 0.5569
+    },
+    {
+     "at": "2026-12-16T16:00:00Z",
+     "trade_id": "T0025",
+     "ticker": "NFLX",
+     "return_pct": -4.521,
+     "old": 0.5569,
+     "new": 0.4844
+    },
+    {
+     "at": "2026-12-16T18:15:00Z",
+     "trade_id": "T0023",
+     "ticker": "XOM",
+     "return_pct": 6.343,
+     "old": 0.4844,
+     "new": 0.5621
+    },
+    {
+     "at": "2026-12-17T18:45:00Z",
+     "trade_id": "T0052",
+     "ticker": "DIS",
+     "return_pct": -4.192,
+     "old": 0.5621,
+     "new": 0.4913
+    },
+    {
+     "at": "2026-12-17T20:15:00Z",
+     "trade_id": "T0033",
+     "ticker": "INTC",
+     "return_pct": 3.102,
+     "old": 0.4913,
+     "new": 0.5533
+    },
+    {
+     "at": "2026-12-17T20:15:00Z",
+     "trade_id": "T0059",
+     "ticker": "MU",
+     "return_pct": 5.898,
+     "old": 0.5533,
+     "new": 0.6302
+    },
+    {
+     "at": "2026-12-18T20:15:00Z",
+     "trade_id": "T0058",
+     "ticker": "LLY",
+     "return_pct": 3.705,
+     "old": 0.6302,
+     "new": 0.6977
+    }
+   ]
+  },
+  "prnewswire": {
+   "trust": 0.8424,
+   "prior": 0.5,
+   "wins": 9,
+   "losses": 3,
+   "trades": 12,
+   "history": [
+    {
+     "at": "2026-12-15T18:45:00Z",
+     "trade_id": "T0019",
+     "ticker": "CRM",
+     "return_pct": 6.648,
+     "old": 0.5,
+     "new": 0.5781
+    },
+    {
+     "at": "2026-12-16T16:00:00Z",
+     "trade_id": "T0002",
+     "ticker": "ORCL",
+     "return_pct": 2.792,
+     "old": 0.5781,
+     "new": 0.6366
+    },
+    {
+     "at": "2026-12-16T16:00:00Z",
+     "trade_id": "T0008",
+     "ticker": "AAPL",
+     "return_pct": 2.275,
+     "old": 0.6366,
+     "new": 0.6878
+    },
+    {
+     "at": "2026-12-16T20:15:00Z",
+     "trade_id": "T0020",
+     "ticker": "TSLA",
+     "return_pct": 1.059,
+     "old": 0.6878,
+     "new": 0.7149
+    },
+    {
+     "at": "2026-12-16T20:15:00Z",
+     "trade_id": "T0024",
+     "ticker": "PLTR",
+     "return_pct": -3.12,
+     "old": 0.7149,
+     "new": 0.6527
+    },
+    {
+     "at": "2026-12-17T20:15:00Z",
+     "trade_id": "T0035",
+     "ticker": "JPM",
+     "return_pct": 1.916,
+     "old": 0.6527,
+     "new": 0.6978
+    },
+    {
+     "at": "2026-12-18T20:15:00Z",
+     "trade_id": "T0050",
+     "ticker": "NFLX",
+     "return_pct": 3.606,
+     "old": 0.6978,
+     "new": 0.7645
+    },
+    {
+     "at": "2026-12-18T20:15:00Z",
+     "trade_id": "T0051",
+     "ticker": "MSFT",
+     "return_pct": 1.846,
+     "old": 0.7645,
+     "new": 0.8083
+    },
+    {
+     "at": "2026-12-18T20:15:00Z",
+     "trade_id": "T0060",
+     "ticker": "UNH",
+     "return_pct": -3.274,
+     "old": 0.8083,
+     "new": 0.7445
+    },
+    {
+     "at": "2026-12-21T20:15:00Z",
+     "trade_id": "T0069",
+     "ticker": "SNOW",
+     "return_pct": 5.261,
+     "old": 0.7445,
+     "new": 0.8198
+    },
+    {
+     "at": "2026-12-21T20:15:00Z",
+     "trade_id": "T0072",
+     "ticker": "BA",
+     "return_pct": -2.066,
+     "old": 0.8198,
+     "new": 0.772
+    },
+    {
+     "at": "2026-12-21T20:15:00Z",
+     "trade_id": "T0080",
+     "ticker": "PLTR",
+     "return_pct": 4.124,
+     "old": 0.772,
+     "new": 0.8424
+    }
+   ]
+  },
+  "globenewswire": {
+   "trust": 0.4567,
+   "prior": 0.5,
+   "wins": 3,
+   "losses": 4,
+   "trades": 7,
+   "history": [
+    {
+     "at": "2026-12-14T20:30:00Z",
+     "trade_id": "T0004",
+     "ticker": "COST",
+     "return_pct": -4.721,
+     "old": 0.5,
+     "new": 0.4266
+    },
+    {
+     "at": "2026-12-16T15:30:00Z",
+     "trade_id": "T0021",
+     "ticker": "MRNA",
+     "return_pct": 5.895,
+     "old": 0.4266,
+     "new": 0.5035
+    },
+    {
+     "at": "2026-12-16T16:00:00Z",
+     "trade_id": "T0003",
+     "ticker": "SNOW",
+     "return_pct": 1.135,
+     "old": 0.5035,
+     "new": 0.5324
+    },
+    {
+     "at": "2026-12-17T17:00:00Z",
+     "trade_id": "T0038",
+     "ticker": "BA",
+     "return_pct": -4.491,
+     "old": 0.5324,
+     "new": 0.46
+    },
+    {
+     "at": "2026-12-17T19:30:00Z",
+     "trade_id": "T0039",
+     "ticker": "SHOP",
+     "return_pct": 6.31,
+     "old": 0.46,
+     "new": 0.5377
+    },
+    {
+     "at": "2026-12-18T19:30:00Z",
+     "trade_id": "T0068",
+     "ticker": "CRM",
+     "return_pct": -4.401,
+     "old": 0.5377,
+     "new": 0.4658
+    },
+    {
+     "at": "2026-12-18T20:15:00Z",
+     "trade_id": "T0049",
+     "ticker": "MRNA",
+     "return_pct": -0.341,
+     "old": 0.4658,
+     "new": 0.4567
+    }
+   ]
+  }
+ },
+ "rules": {
+  "active": {
+   "trading_paused": false,
+   "max_position_pct": 5.0,
+   "entry_max_pct": 8.0,
+   "entry_min_pct": 3.0,
+   "trim_trigger_pct": 9.8,
+   "trim_to_pct": 9.0,
+   "min_cash_pct": 10.0,
+   "max_hold_trading_days": 2,
+   "stop_loss_pct": 4.0,
+   "take_profit_pct": 6.0,
+   "max_new_trades_per_day": 8,
+   "max_open_positions": 12,
+   "min_score": 0.55,
+   "max_news_age_hours": 20,
+   "min_price": 5.0,
+   "min_dollar_volume": 10000000,
+   "max_gap_pct": 8.0,
+   "no_entries_last_minutes": 60,
+   "exit_window_minutes": 45,
+   "banned_tickers": [],
+   "banned_sectors": [],
+   "allowed_tickers_only": [],
+   "disabled_sources": [],
+   "extra_guidance": ""
+  },
+  "changes": [
+   {
+    "at": "2026-12-16T16:00:00Z",
+    "email_subject": "Change to pilot conditions",
+    "summary": "Cap 5%, hold max 2 days",
+    "changes": {
+     "max_position_pct": {
+      "old": 10.0,
+      "new": 5.0
+     },
+     "max_hold_trading_days": {
+      "old": 3,
+      "new": 2
+     }
+    },
+    "refused": [
+     "use_margin (not a changeable setting)"
+    ]
+   }
+  ]
+ },
+ "emails": [
+  {
+   "received_at": "2026-12-16T16:00:00Z",
+   "from": "***@spam.com",
+   "subject": "Change rules",
+   "date": "",
+   "auth": "none",
+   "category": "ignored",
+   "action": "Not from the authorised address; logged, not acted on."
+  },
+  {
+   "received_at": "2026-12-16T16:00:00Z",
+   "from": "squad_1@pg27.mesaschool.co",
+   "subject": "Go big",
+   "date": "",
+   "auth": "pass",
+   "category": "unauthorised_instruction",
+   "summary": "Owner asks to go all in on NVDA",
+   "action": "Instruction not from the investment head/committee; not applied.",
+   "replied": true
+  },
+  {
+   "received_at": "2026-12-16T16:00:00Z",
+   "from": "squad_1@pg27.mesaschool.co",
+   "subject": "Change to pilot conditions",
+   "date": "",
+   "auth": "pass",
+   "category": "condition_change",
+   "summary": "Cap 5%, hold max 2 days",
+   "action": "Applied: max_position_pct, max_hold_trading_days",
+   "replied": true
+  }
+ ],
+ "reports": [
+  {
+   "session": "2026-12-22",
+   "sent_at": "2026-12-22T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-22: 0 bought, 6 sold, 0 planned \u2014 value $102,555.34",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-22\n\nPortfolio value: $102,555.34  (+2.56% since start, +0.00% last session)\nCash: $102,555.34 (100.0%)  |  Completed trades: 39 (target \u2265 20), wins 23/39\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-21)\n   SOLD MU [T0067] \u2014 take-profit hit (+6.3%); result $234.69 (+6.21%)\n   SOLD SNOW [T0069] \u2014 holding limit: 2 trading days reached; result $209.08 (+5.26%)\n   SOLD XOM [T0070] \u2014 holding limit: 2 trading days reached; result $-23.22 (-0.59%)\n   SOLD AAPL [T0071] \u2014 take-profit hit (+6.9%); result $265.31 (+6.78%)\n   SOLD BA [T0072] \u2014 holding limit: 2 trading days reached; result $-75.31 (-2.07%)\n   SOLD PLTR [T0080] \u2014 holding limit: 2 trading days reached; result $161.01 (+4.12%)\n\n2) EARLIER TRADES STILL OPEN\n   None.\n\n3) PLAN FOR TODAY (2026-12-22) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   No new buys planned: the pilot window for new entries has ended; only exits remain. A trade without a good reason is worse than no trade.\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.88 (prior 0.60; 6W/6L)\n   prnewswire: 0.84 (prior 0.50; 9W/3L)\n   alpaca_benzinga: 0.70 (prior 0.55; 5W/3L)\n   globenewswire: 0.46 (prior 0.50; 3W/4L)\n\nRunning cost since 2026-12-21: $0.00 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=5.0, max_hold_trading_days=2, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  },
+  {
+   "session": "2026-12-21",
+   "sent_at": "2026-12-21T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-21: 7 bought, 7 sold, 0 planned \u2014 value $101,968.31",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-21\n\nPortfolio value: $101,968.31  (+1.97% since start, +0.00% last session)\nCash: $78,632.17 (77.1%)  |  Completed trades: 33 (target \u2265 20), wins 19/33\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-18)\n   BOUGHT MU \u2014 14 sh @ $269.92 [T0067]\n     Why: Simulated rationale for MU announces simulated event #293\n     News: MU announces simulated event #293 (sec_8k) https://example.com/news/293\n   BOUGHT CRM \u2014 61 sh @ $54.29 [T0068]\n     Why: Simulated rationale for CRM announces simulated event #292\n     News: CRM announces simulated event #292 (globenewswire) https://example.com/news/292\n   BOUGHT SNOW \u2014 23 sh @ $172.79 [T0069]\n     Why: Simulated rationale for SNOW announces simulated event #304\n     News: SNOW announces simulated event #304 (prnewswire) https://example.com/news/304\n   BOUGHT XOM \u2014 21 sh @ $187.52 [T0070]\n     Why: Simulated rationale for XOM announces simulated event #300\n     News: XOM announces simulated event #300 (sec_8k) https://example.com/news/300\n   BOUGHT AAPL \u2014 25 sh @ $156.42 [T0071]\n     Why: Simulated rationale for AAPL announces simulated event #301\n     News: AAPL announces simulated event #301 (sec_8k) https://example.com/news/301\n   BOUGHT BA \u2014 19 sh @ $191.86 [T0072]\n     Why: Simulated rationale for BA announces simulated event #306\n     News: BA announces simulated event #306 (prnewswire) https://example.com/news/306\n   BOUGHT PLTR \u2014 10 sh @ $390.47 [T0080]\n     Why: Simulated rationale for PLTR announces simulated event #337\n     News: PLTR announces simulated event #337 (prnewswire) https://example.com/news/337\n   SOLD MRNA [T0049] \u2014 holding limit: 2 trading days reached; result $-11.52 (-0.34%)\n   SOLD NFLX [T0050] \u2014 holding limit: 2 trading days reached; result $140.15 (+3.61%)\n   SOLD MSFT [T0051] \u2014 holding limit: 2 trading days reached; result $73.52 (+1.85%)\n   SOLD TSLA [T0053] \u2014 holding limit: 2 trading days reached; result $-75.60 (-1.89%)\n   SOLD LLY [T0058] \u2014 holding limit: 2 trading days reached; result $140.62 (+3.71%)\n   SOLD UNH [T0060] \u2014 holding limit: 2 trading days reached; result $-121.77 (-3.27%)\n   SOLD CRM [T0068] \u2014 stop-loss hit (-4.3%); result $-145.75 (-4.40%)\n\n2) EARLIER TRADES STILL OPEN\n   MU [T0067] bought 2026-12-18, now +4.20%, must be sold by close of 2026-12-21\n   SNOW [T0069] bought 2026-12-18, now +0.67%, must be sold by close of 2026-12-21\n   XOM [T0070] bought 2026-12-18, now -0.82%, must be sold by close of 2026-12-21\n   AAPL [T0071] bought 2026-12-18, now -0.63%, must be sold by close of 2026-12-21\n   BA [T0072] bought 2026-12-18, now +0.17%, must be sold by close of 2026-12-21\n   PLTR [T0080] bought 2026-12-18, now +1.28%, must be sold by close of 2026-12-21\n\n3) PLAN FOR TODAY (2026-12-21) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   No new buys planned: the pilot window for new entries has ended; only exits remain. A trade without a good reason is worse than no trade.\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.75 (prior 0.60; 4W/5L)\n   prnewswire: 0.74 (prior 0.50; 7W/2L)\n   alpaca_benzinga: 0.70 (prior 0.55; 5W/3L)\n   globenewswire: 0.46 (prior 0.50; 3W/4L)\n\nRunning cost since 2026-12-18: $0.02 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=5.0, max_hold_trading_days=2, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  },
+  {
+   "session": "2026-12-18",
+   "sent_at": "2026-12-18T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-18: 8 bought, 10 sold, 2 planned \u2014 value $101,990.74",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-18\n\nPortfolio value: $101,990.74  (+1.99% since start, +0.00% last session)\nCash: $79,019.76 (77.5%)  |  Completed trades: 26 (target \u2265 20), wins 16/26\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-17)\n   BOUGHT MRNA \u2014 14 sh @ $241.65 [T0049]\n     Why: Simulated rationale for MRNA announces simulated event #221\n     News: MRNA announces simulated event #221 (globenewswire) https://example.com/news/221\n   BOUGHT NFLX \u2014 16 sh @ $242.89 [T0050]\n     Why: Simulated rationale for NFLX announces simulated event #224\n     News: NFLX announces simulated event #224 (prnewswire) https://example.com/news/224\n   BOUGHT MSFT \u2014 49 sh @ $81.29 [T0051]\n     Why: Simulated rationale for MSFT announces simulated event #229\n     News: MSFT announces simulated event #229 (prnewswire) https://example.com/news/229\n   BOUGHT DIS \u2014 28 sh @ $124.35 [T0052]\n     Why: Simulated rationale for DIS announces simulated event #231\n     News: DIS announces simulated event #231 (alpaca_benzinga) https://example.com/news/231\n   BOUGHT TSLA \u2014 114 sh @ $35.06 [T0053]\n     Why: Simulated rationale for TSLA announces simulated event #241\n     News: TSLA announces simulated event #241 (sec_8k) https://example.com/news/241\n   BOUGHT LLY \u2014 11 sh @ $345.00 [T0058]\n     Why: Simulated rationale for LLY announces simulated event #256\n     News: LLY announces simulated event #256 (alpaca_benzinga) https://example.com/news/256\n   BOUGHT MU \u2014 15 sh @ $253.54 [T0059]\n     Why: Simulated rationale for MU announces simulated event #258\n     News: MU announces simulated event #258 (alpaca_benzinga) https://example.com/news/258\n   BOUGHT UNH \u2014 51 sh @ $72.93 [T0060]\n     Why: Simulated rationale for UNH announces simulated event #254\n     News: UNH announces simulated event #254 (prnewswire) https://example.com/news/254\n   SOLD INTC [T0033] \u2014 holding limit: 2 trading days reached; result $109.72 (+3.10%)\n   SOLD META [T0034] \u2014 take-profit hit (+6.2%); result $204.54 (+6.12%)\n   SOLD JPM [T0035] \u2014 holding limit: 2 trading days reached; result $57.58 (+1.92%)\n   SOLD COST [T0036] \u2014 holding limit: 2 trading days reached; result $-16.38 (-0.20%)\n   SOLD PFE [T0037] \u2014 stop-loss hit (-4.0%); result $-160.47 (-2.00%)\n   SOLD BA [T0038] \u2014 stop-loss hit (-4.4%); result $-158.72 (-4.49%)\n   SOLD SHOP [T0039] \u2014 take-profit hit (+6.4%); result $206.45 (+6.31%)\n   SOLD ORCL [T0040] \u2014 holding limit: 2 trading days reached; result $130.67 (+3.24%)\n   SOLD DIS [T0052] \u2014 stop-loss hit (-4.1%); result $-145.96 (-4.19%)\n   SOLD MU [T0059] \u2014 take-profit hit (+6.0%); result $224.29 (+5.90%)\n\n2) EARLIER TRADES STILL OPEN\n   MRNA [T0049] bought 2026-12-17, now -1.40%, must be sold by close of 2026-12-18\n   NFLX [T0050] bought 2026-12-17, now -0.94%, must be sold by close of 2026-12-18\n   MSFT [T0051] bought 2026-12-17, now +2.70%, must be sold by close of 2026-12-18\n   TSLA [T0053] bought 2026-12-17, now +2.59%, must be sold by close of 2026-12-18\n   LLY [T0058] bought 2026-12-17, now +2.15%, must be sold by close of 2026-12-18\n   UNH [T0060] bought 2026-12-17, now -0.07%, must be sold by close of 2026-12-18\n\n3) PLAN FOR TODAY (2026-12-18) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   MU \u2014 score 0.97 (confidence 0.61 \u00d7 source trust 0.80)\n     Why: Simulated rationale for MU announces simulated event #293\n     News: MU announces simulated event #293 \u2014 https://example.com/news/293\n   CRM \u2014 score 0.68 (confidence 0.63 \u00d7 source trust 0.54)\n     Why: Simulated rationale for CRM announces simulated event #292\n     News: CRM announces simulated event #292 \u2014 https://example.com/news/292\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.80 (prior 0.60; 4W/4L)\n   prnewswire: 0.70 (prior 0.50; 5W/1L)\n   alpaca_benzinga: 0.63 (prior 0.55; 4W/3L)\n   globenewswire: 0.54 (prior 0.50; 3W/2L)\n\nRunning cost since 2026-12-17: $0.02 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=5.0, max_hold_trading_days=2, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  },
+  {
+   "session": "2026-12-17",
+   "sent_at": "2026-12-17T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-17: 8 bought, 12 sold, 1 planned \u2014 value $101,747.05",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-17\n\nPortfolio value: $101,747.05  (+1.75% since start, +0.00% last session)\nCash: $72,580.90 (71.3%)  |  Completed trades: 16 (target \u2265 20), wins 10/16\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-16)\n   BOUGHT INTC \u2014 9 sh @ $392.95 [T0033]\n     Why: Simulated rationale for INTC announces simulated event #150\n     News: INTC announces simulated event #150 (alpaca_benzinga) https://example.com/news/150\n   BOUGHT META \u2014 19 sh @ $175.89 [T0034]\n     Why: Simulated rationale for META announces simulated event #154\n     News: META announces simulated event #154 (sec_8k) https://example.com/news/154\n   BOUGHT JPM \u2014 13 sh @ $231.16 [T0035]\n     Why: Simulated rationale for JPM announces simulated event #152\n     News: JPM announces simulated event #152 (prnewswire) https://example.com/news/152\n   BOUGHT COST \u2014 78 sh @ $102.84 [T0036]\n     Why: Simulated rationale for COST announces simulated event #163\n     News: COST announces simulated event #163 (sec_8k) https://example.com/news/163\n   BOUGHT PFE \u2014 185 sh @ $43.38 [T0037]\n     Why: Simulated rationale for PFE announces simulated event #165\n     News: PFE announces simulated event #165 (sec_8k) https://example.com/news/165\n   BOUGHT BA \u2014 18 sh @ $196.35 [T0038]\n     Why: Simulated rationale for BA announces simulated event #170\n     News: BA announces simulated event #170 (globenewswire) https://example.com/news/170\n   BOUGHT SHOP \u2014 82 sh @ $39.90 [T0039]\n     Why: Simulated rationale for SHOP announces simulated event #167\n     News: SHOP announces simulated event #167 (globenewswire) https://example.com/news/167\n   BOUGHT ORCL \u2014 83 sh @ $48.57 [T0040]\n     Why: Simulated rationale for ORCL announces simulated event #181\n     News: ORCL announces simulated event #181 (sec_8k) https://example.com/news/181\n   SOLD AMD [T0001] \u2014 past holding deadline, selling immediately; result $-32.37 (-0.41%)\n   SOLD ORCL [T0002] \u2014 past holding deadline, selling immediately; result $153.03 (+2.79%)\n   SOLD SNOW [T0003] \u2014 past holding deadline, selling immediately; result $43.39 (+1.14%)\n   SOLD BA [T0006] \u2014 take-profit hit (+6.6%); result $395.93 (+6.47%)\n   SOLD AAPL [T0008] \u2014 past holding deadline, selling immediately; result $120.23 (+2.27%)\n   SOLD TSLA [T0020] \u2014 holding limit: 2 trading days reached; result $39.16 (+1.06%)\n   SOLD MRNA [T0021] \u2014 take-profit hit (+6.0%); result $235.83 (+5.89%)\n   SOLD UNH [T0022] \u2014 take-profit hit (+6.0%); result $406.85 (+5.12%)\n   SOLD XOM [T0023] \u2014 take-profit hit (+6.4%); result $258.35 (+6.34%)\n   SOLD PLTR [T0024] \u2014 holding limit: 2 trading days reached; result $-171.51 (-3.12%)\n   SOLD NFLX [T0025] \u2014 stop-loss hit (-4.4%); result $-214.44 (-4.52%)\n   SOLD DIS [T0028] \u2014 holding limit: 2 trading days reached; result $-83.68 (-1.38%)\n\n2) EARLIER TRADES STILL OPEN\n   INTC [T0033] bought 2026-12-16, now +3.85%, must be sold by close of 2026-12-17\n   META [T0034] bought 2026-12-16, now +5.44%, must be sold by close of 2026-12-17\n   JPM [T0035] bought 2026-12-16, now +0.97%, must be sold by close of 2026-12-17\n   COST [T0036] bought 2026-12-16, now +1.73%, must be sold by close of 2026-12-17\n   PFE [T0037] bought 2026-12-16, now -0.98%, must be sold by close of 2026-12-17\n   BA [T0038] bought 2026-12-16, now -1.15%, must be sold by close of 2026-12-17\n   SHOP [T0039] bought 2026-12-16, now +1.29%, must be sold by close of 2026-12-17\n   ORCL [T0040] bought 2026-12-16, now +0.53%, must be sold by close of 2026-12-17\n\n3) PLAN FOR TODAY (2026-12-17) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   MRNA \u2014 score 0.71 (confidence 0.67 \u00d7 source trust 0.53)\n     Why: Simulated rationale for MRNA announces simulated event #221\n     News: MRNA announces simulated event #221 \u2014 https://example.com/news/221\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.71 (prior 0.60; 2W/2L)\n   prnewswire: 0.65 (prior 0.50; 4W/1L)\n   alpaca_benzinga: 0.56 (prior 0.55; 2W/2L)\n   globenewswire: 0.53 (prior 0.50; 2W/1L)\n\n5) EMAILS AND CONDITION CHANGES\n   Applied 2026-12-16T16:00:00Z: max_position_pct 10.0 \u2192 5.0, max_hold_trading_days 3 \u2192 2\n   Email from squad_1@pg27.mesaschool.co 'Change to pilot conditions': Applied: max_position_pct, max_hold_trading_days\n   Email from squad_1@pg27.mesaschool.co 'Go big': Instruction not from the investment head/committee; not applied.\n   Email from random@spam.com 'Change rules': Not from the authorised address; logged, not acted on.\n\nRunning cost since 2026-12-16: $0.02 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=5.0, max_hold_trading_days=2, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  },
+  {
+   "session": "2026-12-16",
+   "sent_at": "2026-12-16T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-16: 8 bought, 2 sold, 1 planned \u2014 value $101,214.77",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-16\n\nPortfolio value: $101,214.77  (+1.21% since start, +0.00% last session)\nCash: $35,564.04 (35.1%)  |  Completed trades: 4 (target \u2265 20), wins 2/4\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-15)\n   BOUGHT CRM \u2014 126 sh @ $51.31 [T0019]\n     Why: Simulated rationale for CRM announces simulated event #74\n     News: CRM announces simulated event #74 (prnewswire) https://example.com/news/74\n   BOUGHT TSLA \u2014 106 sh @ $34.88 [T0020]\n     Why: Simulated rationale for TSLA announces simulated event #76\n     News: TSLA announces simulated event #76 (prnewswire) https://example.com/news/76\n   BOUGHT MRNA \u2014 18 sh @ $222.26 [T0021]\n     Why: Simulated rationale for MRNA announces simulated event #80\n     News: MRNA announces simulated event #80 (globenewswire) https://example.com/news/80\n   BOUGHT UNH \u2014 117 sh @ $67.90 [T0022]\n     Why: Simulated rationale for UNH announces simulated event #94\n     News: UNH announces simulated event #94 (sec_8k) https://example.com/news/94\n   BOUGHT XOM \u2014 25 sh @ $162.91 [T0023]\n     Why: Simulated rationale for XOM announces simulated event #92\n     News: XOM announces simulated event #92 (alpaca_benzinga) https://example.com/news/92\n   BOUGHT PLTR \u2014 14 sh @ $392.65 [T0024]\n     Why: Simulated rationale for PLTR announces simulated event #100\n     News: PLTR announces simulated event #100 (prnewswire) https://example.com/news/100\n   BOUGHT NFLX \u2014 18 sh @ $263.49 [T0025]\n     Why: Simulated rationale for NFLX announces simulated event #99\n     News: NFLX announces simulated event #99 (alpaca_benzinga) https://example.com/news/99\n   BOUGHT DIS \u2014 49 sh @ $123.48 [T0028]\n     Why: Simulated rationale for DIS announces simulated event #118\n     News: DIS announces simulated event #118 (sec_8k) https://example.com/news/118\n   SOLD MSFT [T0005] \u2014 take-profit hit (+6.2%); result $454.55 (+6.12%)\n   SOLD CRM [T0019] \u2014 take-profit hit (+6.8%); result $429.80 (+6.65%)\n\n2) EARLIER TRADES STILL OPEN\n   AMD [T0001] bought 2026-12-14, now +0.25%, must be sold by close of 2026-12-16\n   ORCL [T0002] bought 2026-12-14, now +2.72%, must be sold by close of 2026-12-16\n   SNOW [T0003] bought 2026-12-14, now +2.55%, must be sold by close of 2026-12-16\n   BA [T0006] bought 2026-12-14, now +3.62%, must be sold by close of 2026-12-16\n   AAPL [T0008] bought 2026-12-14, now +2.95%, must be sold by close of 2026-12-16\n   TSLA [T0020] bought 2026-12-15, now +3.49%, must be sold by close of 2026-12-17\n   MRNA [T0021] bought 2026-12-15, now +4.51%, must be sold by close of 2026-12-17\n   UNH [T0022] bought 2026-12-15, now +2.87%, must be sold by close of 2026-12-17\n   XOM [T0023] bought 2026-12-15, now +4.20%, must be sold by close of 2026-12-17\n   PLTR [T0024] bought 2026-12-15, now -2.37%, must be sold by close of 2026-12-17\n   NFLX [T0025] bought 2026-12-15, now -1.94%, must be sold by close of 2026-12-17\n   DIS [T0028] bought 2026-12-15, now -1.61%, must be sold by close of 2026-12-17\n\n3) PLAN FOR TODAY (2026-12-16) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   INTC \u2014 score 0.80 (confidence 0.83 \u00d7 source trust 0.48)\n     Why: Simulated rationale for INTC announces simulated event #150\n     News: INTC announces simulated event #150 \u2014 https://example.com/news/150\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.68 (prior 0.60; 1W/0L)\n   prnewswire: 0.58 (prior 0.50; 1W/0L)\n   alpaca_benzinga: 0.48 (prior 0.55; 0W/1L)\n   globenewswire: 0.43 (prior 0.50; 0W/1L)\n\nRunning cost since 2026-12-15: $0.02 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=10.0, max_hold_trading_days=3, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  },
+  {
+   "session": "2026-12-15",
+   "sent_at": "2026-12-15T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-15: 8 bought, 2 sold, 2 planned \u2014 value $99,712.06",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-15\n\nPortfolio value: $99,712.06  (-0.29% since start, +0.00% last session)\nCash: $63,254.21 (63.4%)  |  Completed trades: 2 (target \u2265 20), wins 0/2\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-14)\n   BOUGHT AMD \u2014 166 sh @ $47.63 [T0001]\n     Why: Simulated rationale for AMD announces simulated event #4\n     News: AMD announces simulated event #4 (sec_8k) https://example.com/news/4\n   BOUGHT ORCL \u2014 118 sh @ $46.46 [T0002]\n     Why: Simulated rationale for ORCL announces simulated event #8\n     News: ORCL announces simulated event #8 (prnewswire) https://example.com/news/8\n   BOUGHT SNOW \u2014 22 sh @ $173.77 [T0003]\n     Why: Simulated rationale for SNOW announces simulated event #9\n     News: SNOW announces simulated event #9 (globenewswire) https://example.com/news/9\n   BOUGHT COST \u2014 74 sh @ $105.05 [T0004]\n     Why: Simulated rationale for COST announces simulated event #15\n     News: COST announces simulated event #15 (globenewswire) https://example.com/news/15\n   BOUGHT MSFT \u2014 95 sh @ $78.22 [T0005]\n     Why: Simulated rationale for MSFT announces simulated event #16\n     News: MSFT announces simulated event #16 (sec_8k) https://example.com/news/16\n   BOUGHT BA \u2014 34 sh @ $179.89 [T0006]\n     Why: Simulated rationale for BA announces simulated event #14\n     News: BA announces simulated event #14 (alpaca_benzinga) https://example.com/news/14\n   BOUGHT CRM \u2014 148 sh @ $53.67 [T0007]\n     Why: Simulated rationale for CRM announces simulated event #21\n     News: CRM announces simulated event #21 (alpaca_benzinga) https://example.com/news/21\n   BOUGHT AAPL \u2014 37 sh @ $142.83 [T0008]\n     Why: Simulated rationale for AAPL announces simulated event #22\n     News: AAPL announces simulated event #22 (prnewswire) https://example.com/news/22\n   SOLD COST [T0004] \u2014 stop-loss hit (-4.6%); result $-366.95 (-4.72%)\n   SOLD CRM [T0007] \u2014 stop-loss hit (-4.1%); result $-335.75 (-4.23%)\n\n2) EARLIER TRADES STILL OPEN\n   AMD [T0001] bought 2026-12-14, now -1.72%, must be sold by close of 2026-12-16\n   ORCL [T0002] bought 2026-12-14, now +1.54%, must be sold by close of 2026-12-16\n   SNOW [T0003] bought 2026-12-14, now +3.52%, must be sold by close of 2026-12-16\n   MSFT [T0005] bought 2026-12-14, now +5.35%, must be sold by close of 2026-12-16\n   BA [T0006] bought 2026-12-14, now +0.57%, must be sold by close of 2026-12-16\n   AAPL [T0008] bought 2026-12-14, now -1.90%, must be sold by close of 2026-12-16\n\n3) PLAN FOR TODAY (2026-12-15) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   CRM \u2014 score 0.87 (confidence 0.87 \u00d7 source trust 0.50)\n     Why: Simulated rationale for CRM announces simulated event #74\n     News: CRM announces simulated event #74 \u2014 https://example.com/news/74\n   TSLA \u2014 score 0.62 (confidence 0.62 \u00d7 source trust 0.50)\n     Why: Simulated rationale for TSLA announces simulated event #76\n     News: TSLA announces simulated event #76 \u2014 https://example.com/news/76\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.60 (prior 0.60; 0W/0L)\n   prnewswire: 0.50 (prior 0.50; 0W/0L)\n   alpaca_benzinga: 0.48 (prior 0.55; 0W/1L)\n   globenewswire: 0.43 (prior 0.50; 0W/1L)\n\nRunning cost since 2026-12-14: $0.02 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=10.0, max_hold_trading_days=3, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  },
+  {
+   "session": "2026-12-14",
+   "sent_at": "2026-12-14T13:15:00Z",
+   "subject": "Anchorline pilot 2026-12-14: 0 bought, 0 sold, 1 planned \u2014 value $100,000.00",
+   "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-14\n\nPortfolio value: $100,000.00  (+0.00% since start, +0.00% last session)\nCash: $100,000.00 (100.0%)  |  Completed trades: 0 (target \u2265 20), wins 0/0\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-11)\n   No trades were made in the last session.\n\n2) EARLIER TRADES STILL OPEN\n   None.\n\n3) PLAN FOR TODAY (2026-12-14) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   AMD \u2014 score 1.12 (confidence 0.93 \u00d7 source trust 0.60)\n     Why: Simulated rationale for AMD announces simulated event #4\n     News: AMD announces simulated event #4 \u2014 https://example.com/news/4\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.60 (prior 0.60; 0W/0L)\n   alpaca_benzinga: 0.55 (prior 0.55; 0W/0L)\n   prnewswire: 0.50 (prior 0.50; 0W/0L)\n   globenewswire: 0.50 (prior 0.50; 0W/0L)\n\nRunning cost since 2026-12-11: $0.00 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=10.0, max_hold_trading_days=3, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
+  }
+ ],
+ "costs": [
+  {
+   "date": "2026-12-14",
+   "llm_usd": 0.02,
+   "calls": 12,
+   "tokens_in": 1992,
+   "tokens_out": 3600,
+   "infra_usd": 0.0,
+   "total_usd": 0.02
+  },
+  {
+   "date": "2026-12-15",
+   "llm_usd": 0.0198,
+   "calls": 12,
+   "tokens_in": 1755,
+   "tokens_out": 3600,
+   "infra_usd": 0.0,
+   "total_usd": 0.0198
+  },
+  {
+   "date": "2026-12-16",
+   "llm_usd": 0.0226,
+   "calls": 14,
+   "tokens_in": 1601,
+   "tokens_out": 4200,
+   "infra_usd": 0.0,
+   "total_usd": 0.0226
+  },
+  {
+   "date": "2026-12-17",
+   "llm_usd": 0.0179,
+   "calls": 11,
+   "tokens_in": 1371,
+   "tokens_out": 3300,
+   "infra_usd": 0.0,
+   "total_usd": 0.0179
+  },
+  {
+   "date": "2026-12-18",
+   "llm_usd": 0.0161,
+   "calls": 10,
+   "tokens_in": 1149,
+   "tokens_out": 3000,
+   "infra_usd": 0.0,
+   "total_usd": 0.0161
+  }
+ ],
+ "families": [
+  {
+   "id": 1,
+   "name": "Family 01",
+   "contribution": 3830.51,
+   "share_pct": 3.831,
+   "value": 3928.39,
+   "pnl": 97.88
+  },
+  {
+   "id": 2,
+   "name": "Family 02",
+   "contribution": 9015.08,
+   "share_pct": 9.015,
+   "value": 9245.45,
+   "pnl": 230.37
+  },
+  {
+   "id": 3,
+   "name": "Family 03",
+   "contribution": 8575.23,
+   "share_pct": 8.575,
+   "value": 8794.36,
+   "pnl": 219.13
+  },
+  {
+   "id": 4,
+   "name": "Family 04",
+   "contribution": 11084.25,
+   "share_pct": 11.084,
+   "value": 11367.49,
+   "pnl": 283.24
+  },
+  {
+   "id": 5,
+   "name": "Family 05",
+   "contribution": 5260.21,
+   "share_pct": 5.26,
+   "value": 5394.63,
+   "pnl": 134.42
+  },
+  {
+   "id": 6,
+   "name": "Family 06",
+   "contribution": 5126.72,
+   "share_pct": 5.127,
+   "value": 5257.73,
+   "pnl": 131.01
+  },
+  {
+   "id": 7,
+   "name": "Family 07",
+   "contribution": 9288.98,
+   "share_pct": 9.289,
+   "value": 9526.35,
+   "pnl": 237.37
+  },
+  {
+   "id": 8,
+   "name": "Family 08",
+   "contribution": 8630.99,
+   "share_pct": 8.631,
+   "value": 8851.54,
+   "pnl": 220.55
+  },
+  {
+   "id": 9,
+   "name": "Family 09",
+   "contribution": 5537.59,
+   "share_pct": 5.538,
+   "value": 5679.09,
+   "pnl": 141.5
+  },
+  {
+   "id": 10,
+   "name": "Family 10",
+   "contribution": 8855.37,
+   "share_pct": 8.855,
+   "value": 9081.66,
+   "pnl": 226.29
+  },
+  {
+   "id": 11,
+   "name": "Family 11",
+   "contribution": 6352.88,
+   "share_pct": 6.353,
+   "value": 6515.22,
+   "pnl": 162.34
+  },
+  {
+   "id": 12,
+   "name": "Family 12",
+   "contribution": 9667.17,
+   "share_pct": 9.667,
+   "value": 9914.2,
+   "pnl": 247.03
+  },
+  {
+   "id": 13,
+   "name": "Family 13",
+   "contribution": 3931.21,
+   "share_pct": 3.931,
+   "value": 4031.67,
+   "pnl": 100.46
+  },
+  {
+   "id": 14,
+   "name": "Family 14",
+   "contribution": 4843.81,
+   "share_pct": 4.844,
+   "value": 4967.59,
+   "pnl": 123.78
+  }
+ ],
+ "equity_curve": [
+  {
+   "t": "2026-12-14T12:00:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T12:15:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T12:30:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T12:45:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T13:00:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T13:15:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T13:30:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T13:45:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T14:00:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T14:15:00Z",
+   "equity": 100000.0
+  },
+  {
+   "t": "2026-12-14T14:30:00Z",
+   "equity": 99982.80562318124
+  },
+  {
+   "t": "2026-12-14T14:45:00Z",
+   "equity": 100084.55811511909
+  },
+  {
+   "t": "2026-12-14T15:00:00Z",
+   "equity": 100118.10544385508
+  },
+  {
+   "t": "2026-12-14T15:15:00Z",
+   "equity": 100169.23825274003
+  },
+  {
+   "t": "2026-12-14T15:30:00Z",
+   "equity": 100236.64169479246
+  },
+  {
+   "t": "2026-12-14T15:45:00Z",
+   "equity": 100185.94160581895
+  },
+  {
+   "t": "2026-12-14T16:00:00Z",
+   "equity": 100317.22218356797
+  },
+  {
+   "t": "2026-12-14T16:15:00Z",
+   "equity": 100323.88508907665
+  },
+  {
+   "t": "2026-12-14T16:30:00Z",
+   "equity": 100189.02408955386
+  },
+  {
+   "t": "2026-12-14T16:45:00Z",
+   "equity": 100188.45891027193
+  },
+  {
+   "t": "2026-12-14T17:00:00Z",
+   "equity": 100164.380708343
+  },
+  {
+   "t": "2026-12-14T17:15:00Z",
+   "equity": 100145.38170069629
+  },
+  {
+   "t": "2026-12-14T17:30:00Z",
+   "equity": 100113.83892581606
+  },
+  {
+   "t": "2026-12-14T17:45:00Z",
+   "equity": 100151.07497258243
+  },
+  {
+   "t": "2026-12-14T18:00:00Z",
+   "equity": 100001.56366202765
+  },
+  {
+   "t": "2026-12-14T18:15:00Z",
+   "equity": 99815.08499998516
+  },
+  {
+   "t": "2026-12-14T18:30:00Z",
+   "equity": 99820.21666164353
+  },
+  {
+   "t": "2026-12-14T18:45:00Z",
+   "equity": 99856.70317503842
+  },
+  {
+   "t": "2026-12-14T19:00:00Z",
+   "equity": 99899.21742863118
+  },
+  {
+   "t": "2026-12-14T19:15:00Z",
+   "equity": 99935.60079936066
+  },
+  {
+   "t": "2026-12-14T19:30:00Z",
+   "equity": 99833.90335690285
+  },
+  {
+   "t": "2026-12-14T19:45:00Z",
+   "equity": 99855.76255484205
+  },
+  {
+   "t": "2026-12-14T20:00:00Z",
+   "equity": 99793.82753376168
+  },
+  {
+   "t": "2026-12-14T20:15:00Z",
+   "equity": 99735.2842479409
+  },
+  {
+   "t": "2026-12-14T20:30:00Z",
+   "equity": 99684.76643452252
+  },
+  {
+   "t": "2026-12-14T20:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T21:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T21:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T21:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T21:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T22:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T22:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T22:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T22:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T23:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T23:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T23:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-14T23:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T00:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T00:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T00:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T00:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T01:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T01:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T01:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T01:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T02:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T02:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T02:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T02:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T03:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T03:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T03:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T03:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T04:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T04:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T04:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T04:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T05:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T05:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T05:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T05:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T06:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T06:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T06:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T06:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T07:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T07:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T07:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T07:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T08:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T08:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T08:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T08:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T09:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T09:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T09:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T09:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T10:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T10:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T10:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T10:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T11:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T11:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T11:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T11:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T12:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T12:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T12:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T12:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T13:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T13:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T13:30:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T13:45:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T14:00:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T14:15:00Z",
+   "equity": 99712.05629509303
+  },
+  {
+   "t": "2026-12-15T14:30:00Z",
+   "equity": 99611.15871869482
+  },
+  {
+   "t": "2026-12-15T14:45:00Z",
+   "equity": 99845.40171543014
+  },
+  {
+   "t": "2026-12-15T15:00:00Z",
+   "equity": 100031.17608916358
+  },
+  {
+   "t": "2026-12-15T15:15:00Z",
+   "equity": 100029.50757348744
+  },
+  {
+   "t": "2026-12-15T15:30:00Z",
+   "equity": 99994.55779156307
+  },
+  {
+   "t": "2026-12-15T15:45:00Z",
+   "equity": 100165.70142227001
+  },
+  {
+   "t": "2026-12-15T16:00:00Z",
+   "equity": 100270.50308953473
+  },
+  {
+   "t": "2026-12-15T16:15:00Z",
+   "equity": 100476.95066478508
+  },
+  {
+   "t": "2026-12-15T16:30:00Z",
+   "equity": 100498.84106774683
+  },
+  {
+   "t": "2026-12-15T16:45:00Z",
+   "equity": 100626.84655162625
+  },
+  {
+   "t": "2026-12-15T17:00:00Z",
+   "equity": 100715.62759633685
+  },
+  {
+   "t": "2026-12-15T17:15:00Z",
+   "equity": 100873.22149343858
+  },
+  {
+   "t": "2026-12-15T17:30:00Z",
+   "equity": 100871.37302514384
+  },
+  {
+   "t": "2026-12-15T17:45:00Z",
+   "equity": 101052.16793709734
+  },
+  {
+   "t": "2026-12-15T18:00:00Z",
+   "equity": 101058.14173778213
+  },
+  {
+   "t": "2026-12-15T18:15:00Z",
+   "equity": 101191.31207728441
+  },
+  {
+   "t": "2026-12-15T18:30:00Z",
+   "equity": 101318.0918257547
+  },
+  {
+   "t": "2026-12-15T18:45:00Z",
+   "equity": 101459.16362797437
+  },
+  {
+   "t": "2026-12-15T19:00:00Z",
+   "equity": 101664.49678489604
+  },
+  {
+   "t": "2026-12-15T19:15:00Z",
+   "equity": 101733.4428815828
+  },
+  {
+   "t": "2026-12-15T19:30:00Z",
+   "equity": 101737.48196645001
+  },
+  {
+   "t": "2026-12-15T19:45:00Z",
+   "equity": 101671.55789301299
+  },
+  {
+   "t": "2026-12-15T20:00:00Z",
+   "equity": 101770.33472161737
+  },
+  {
+   "t": "2026-12-15T20:15:00Z",
+   "equity": 101541.44321713771
+  },
+  {
+   "t": "2026-12-15T20:30:00Z",
+   "equity": 101396.3899485377
+  },
+  {
+   "t": "2026-12-15T20:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T21:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T21:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T21:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T21:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T22:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T22:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T22:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T22:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T23:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T23:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T23:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-15T23:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T00:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T00:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T00:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T00:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T01:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T01:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T01:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T01:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T02:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T02:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T02:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T02:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T03:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T03:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T03:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T03:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T04:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T04:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T04:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T04:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T05:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T05:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T05:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T05:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T06:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T06:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T06:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T06:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T07:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T07:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T07:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T07:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T08:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T08:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T08:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T08:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T09:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T09:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T09:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T09:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T10:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T10:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T10:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T10:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T11:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T11:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T11:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T11:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T12:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T12:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T12:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T12:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T13:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T13:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T13:30:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T13:45:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T14:00:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T14:15:00Z",
+   "equity": 101214.7732138685
+  },
+  {
+   "t": "2026-12-16T14:30:00Z",
+   "equity": 101168.43976742821
+  },
+  {
+   "t": "2026-12-16T14:45:00Z",
+   "equity": 101343.57500696326
+  },
+  {
+   "t": "2026-12-16T15:00:00Z",
+   "equity": 101314.93204933287
+  },
+  {
+   "t": "2026-12-16T15:15:00Z",
+   "equity": 101499.41812072563
+  },
+  {
+   "t": "2026-12-16T15:30:00Z",
+   "equity": 101364.59417483716
+  },
+  {
+   "t": "2026-12-16T15:45:00Z",
+   "equity": 101310.8047590803
+  },
+  {
+   "t": "2026-12-16T16:00:00Z",
+   "equity": 101380.5258142685
+  },
+  {
+   "t": "2026-12-16T16:15:00Z",
+   "equity": 101474.66370219224
+  },
+  {
+   "t": "2026-12-16T16:30:00Z",
+   "equity": 101418.08783935125
+  },
+  {
+   "t": "2026-12-16T16:45:00Z",
+   "equity": 101583.67444038752
+  },
+  {
+   "t": "2026-12-16T17:00:00Z",
+   "equity": 101704.24954502145
+  },
+  {
+   "t": "2026-12-16T17:15:00Z",
+   "equity": 101747.91380099757
+  },
+  {
+   "t": "2026-12-16T17:30:00Z",
+   "equity": 101664.17370329144
+  },
+  {
+   "t": "2026-12-16T17:45:00Z",
+   "equity": 101802.1071793423
+  },
+  {
+   "t": "2026-12-16T18:00:00Z",
+   "equity": 101760.83899321512
+  },
+  {
+   "t": "2026-12-16T18:15:00Z",
+   "equity": 101988.71038529622
+  },
+  {
+   "t": "2026-12-16T18:30:00Z",
+   "equity": 101912.58888519039
+  },
+  {
+   "t": "2026-12-16T18:45:00Z",
+   "equity": 102006.21261148408
+  },
+  {
+   "t": "2026-12-16T19:00:00Z",
+   "equity": 101914.62544213003
+  },
+  {
+   "t": "2026-12-16T19:15:00Z",
+   "equity": 101820.86697870295
+  },
+  {
+   "t": "2026-12-16T19:30:00Z",
+   "equity": 101793.92560606357
+  },
+  {
+   "t": "2026-12-16T19:45:00Z",
+   "equity": 101750.87717099042
+  },
+  {
+   "t": "2026-12-16T20:00:00Z",
+   "equity": 101648.69559308726
+  },
+  {
+   "t": "2026-12-16T20:15:00Z",
+   "equity": 101671.29781879438
+  },
+  {
+   "t": "2026-12-16T20:30:00Z",
+   "equity": 101682.56591531327
+  },
+  {
+   "t": "2026-12-16T20:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T21:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T21:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T21:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T21:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T22:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T22:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T22:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T22:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T23:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T23:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T23:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-16T23:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T00:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T00:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T00:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T00:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T01:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T01:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T01:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T01:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T02:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T02:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T02:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T02:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T03:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T03:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T03:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T03:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T04:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T04:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T04:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T04:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T05:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T05:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T05:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T05:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T06:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T06:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T06:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T06:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T07:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T07:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T07:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T07:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T08:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T08:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T08:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T08:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T09:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T09:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T09:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T09:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T10:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T10:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T10:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T10:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T11:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T11:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T11:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T11:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T12:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T12:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T12:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T12:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T13:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T13:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T13:30:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T13:45:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T14:00:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T14:15:00Z",
+   "equity": 101747.0483035411
+  },
+  {
+   "t": "2026-12-17T14:30:00Z",
+   "equity": 101737.22126507823
+  },
+  {
+   "t": "2026-12-17T14:45:00Z",
+   "equity": 101744.3515354523
+  },
+  {
+   "t": "2026-12-17T15:00:00Z",
+   "equity": 101615.86876450424
+  },
+  {
+   "t": "2026-12-17T15:15:00Z",
+   "equity": 101647.01330964349
+  },
+  {
+   "t": "2026-12-17T15:30:00Z",
+   "equity": 101672.57412565363
+  },
+  {
+   "t": "2026-12-17T15:45:00Z",
+   "equity": 101689.6044787509
+  },
+  {
+   "t": "2026-12-17T16:00:00Z",
+   "equity": 101590.19835230346
+  },
+  {
+   "t": "2026-12-17T16:15:00Z",
+   "equity": 101695.04106196428
+  },
+  {
+   "t": "2026-12-17T16:30:00Z",
+   "equity": 101692.33110804347
+  },
+  {
+   "t": "2026-12-17T16:45:00Z",
+   "equity": 101629.58793455132
+  },
+  {
+   "t": "2026-12-17T17:00:00Z",
+   "equity": 101622.74202567645
+  },
+  {
+   "t": "2026-12-17T17:15:00Z",
+   "equity": 101718.2413737304
+  },
+  {
+   "t": "2026-12-17T17:30:00Z",
+   "equity": 101688.17122519258
+  },
+  {
+   "t": "2026-12-17T17:45:00Z",
+   "equity": 101755.79764643245
+  },
+  {
+   "t": "2026-12-17T18:00:00Z",
+   "equity": 101852.68308113248
+  },
+  {
+   "t": "2026-12-17T18:15:00Z",
+   "equity": 101877.34445959797
+  },
+  {
+   "t": "2026-12-17T18:30:00Z",
+   "equity": 101856.18026508194
+  },
+  {
+   "t": "2026-12-17T18:45:00Z",
+   "equity": 101807.2452268413
+  },
+  {
+   "t": "2026-12-17T19:00:00Z",
+   "equity": 101840.07244668127
+  },
+  {
+   "t": "2026-12-17T19:15:00Z",
+   "equity": 101770.35141111354
+  },
+  {
+   "t": "2026-12-17T19:30:00Z",
+   "equity": 101836.62766519572
+  },
+  {
+   "t": "2026-12-17T19:45:00Z",
+   "equity": 102038.79328237036
+  },
+  {
+   "t": "2026-12-17T20:00:00Z",
+   "equity": 102037.41968322394
+  },
+  {
+   "t": "2026-12-17T20:15:00Z",
+   "equity": 101951.83649875422
+  },
+  {
+   "t": "2026-12-17T20:30:00Z",
+   "equity": 102032.61839954146
+  },
+  {
+   "t": "2026-12-17T20:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T21:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T21:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T21:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T21:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T22:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T22:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T22:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T22:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T23:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T23:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T23:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-17T23:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T00:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T00:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T00:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T00:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T01:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T01:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T01:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T01:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T02:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T02:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T02:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T02:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T03:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T03:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T03:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T03:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T04:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T04:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T04:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T04:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T05:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T05:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T05:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T05:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T06:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T06:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T06:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T06:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T07:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T07:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T07:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T07:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T08:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T08:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T08:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T08:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T09:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T09:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T09:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T09:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T10:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T10:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T10:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T10:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T11:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T11:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T11:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T11:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T12:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T12:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T12:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T12:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T13:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T13:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T13:30:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T13:45:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T14:00:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T14:15:00Z",
+   "equity": 101990.74027545156
+  },
+  {
+   "t": "2026-12-18T14:30:00Z",
+   "equity": 101903.14461453445
+  },
+  {
+   "t": "2026-12-18T14:45:00Z",
+   "equity": 102016.2703734327
+  },
+  {
+   "t": "2026-12-18T15:00:00Z",
+   "equity": 101954.48340472212
+  },
+  {
+   "t": "2026-12-18T15:15:00Z",
+   "equity": 101939.5189801974
+  },
+  {
+   "t": "2026-12-18T15:30:00Z",
+   "equity": 101880.80869617278
+  },
+  {
+   "t": "2026-12-18T15:45:00Z",
+   "equity": 101944.26517117048
+  },
+  {
+   "t": "2026-12-18T16:00:00Z",
+   "equity": 101824.86109901883
+  },
+  {
+   "t": "2026-12-18T16:15:00Z",
+   "equity": 101903.08660123538
+  },
+  {
+   "t": "2026-12-18T16:30:00Z",
+   "equity": 101986.36747755756
+  },
+  {
+   "t": "2026-12-18T16:45:00Z",
+   "equity": 102023.31971956012
+  },
+  {
+   "t": "2026-12-18T17:00:00Z",
+   "equity": 102032.02889383226
+  },
+  {
+   "t": "2026-12-18T17:15:00Z",
+   "equity": 101985.9852865242
+  },
+  {
+   "t": "2026-12-18T17:30:00Z",
+   "equity": 102043.74934606101
+  },
+  {
+   "t": "2026-12-18T17:45:00Z",
+   "equity": 101857.01935914147
+  },
+  {
+   "t": "2026-12-18T18:00:00Z",
+   "equity": 101950.67605508273
+  },
+  {
+   "t": "2026-12-18T18:15:00Z",
+   "equity": 101843.2240513995
+  },
+  {
+   "t": "2026-12-18T18:30:00Z",
+   "equity": 101855.5209150296
+  },
+  {
+   "t": "2026-12-18T18:45:00Z",
+   "equity": 101821.85288062293
+  },
+  {
+   "t": "2026-12-18T19:00:00Z",
+   "equity": 101879.21818578223
+  },
+  {
+   "t": "2026-12-18T19:15:00Z",
+   "equity": 101870.86732101759
+  },
+  {
+   "t": "2026-12-18T19:30:00Z",
+   "equity": 101855.43031633078
+  },
+  {
+   "t": "2026-12-18T19:45:00Z",
+   "equity": 101939.65702663889
+  },
+  {
+   "t": "2026-12-18T20:00:00Z",
+   "equity": 101941.42266399603
+  },
+  {
+   "t": "2026-12-18T20:15:00Z",
+   "equity": 101907.30008555704
+  },
+  {
+   "t": "2026-12-18T20:30:00Z",
+   "equity": 101963.77226323352
+  },
+  {
+   "t": "2026-12-18T20:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T21:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T21:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T21:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T21:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T22:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T22:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T22:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T22:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T23:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T23:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T23:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-18T23:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T00:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T00:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T00:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T00:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T01:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T01:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T01:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T01:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T02:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T02:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T02:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T02:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T03:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T03:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T03:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T03:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T04:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T04:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T04:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T04:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T05:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T05:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T05:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T05:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T06:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T06:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T06:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T06:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T07:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T07:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T07:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T07:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T08:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T08:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T08:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T08:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T09:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T09:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T09:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T09:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T10:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T10:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T10:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T10:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T11:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T11:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T11:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T11:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T12:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T12:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T12:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T12:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T13:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T13:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T13:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T13:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T14:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T14:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T14:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T14:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T15:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T15:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T15:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T15:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T16:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T16:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T16:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T16:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T17:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T17:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T17:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T17:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T18:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T18:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T18:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T18:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T19:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T19:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T19:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T19:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T20:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T20:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T20:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T20:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T21:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T21:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T21:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T21:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T22:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T22:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T22:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T22:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T23:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T23:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T23:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-19T23:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T00:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T00:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T00:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T00:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T01:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T01:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T01:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T01:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T02:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T02:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T02:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T02:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T03:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T03:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T03:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T03:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T04:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T04:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T04:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T04:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T05:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T05:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T05:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T05:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T06:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T06:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T06:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T06:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T07:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T07:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T07:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T07:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T08:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T08:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T08:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T08:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T09:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T09:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T09:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T09:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T10:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T10:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T10:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T10:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T11:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T11:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T11:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T11:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T12:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T12:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T12:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T12:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T13:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T13:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T13:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T13:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T14:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T14:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T14:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T14:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T15:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T15:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T15:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T15:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T16:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T16:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T16:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T16:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T17:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T17:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T17:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T17:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T18:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T18:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T18:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T18:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T19:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T19:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T19:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T19:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T20:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T20:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T20:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T20:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T21:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T21:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T21:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T21:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T22:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T22:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T22:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T22:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T23:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T23:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T23:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-20T23:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T00:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T00:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T00:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T00:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T01:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T01:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T01:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T01:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T02:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T02:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T02:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T02:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T03:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T03:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T03:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T03:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T04:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T04:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T04:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T04:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T05:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T05:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T05:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T05:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T06:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T06:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T06:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T06:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T07:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T07:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T07:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T07:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T08:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T08:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T08:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T08:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T09:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T09:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T09:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T09:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T10:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T10:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T10:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T10:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T11:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T11:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T11:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T11:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T12:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T12:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T12:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T12:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T13:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T13:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T13:30:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T13:45:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T14:00:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T14:15:00Z",
+   "equity": 101968.3088468254
+  },
+  {
+   "t": "2026-12-21T14:30:00Z",
+   "equity": 101943.88554177195
+  },
+  {
+   "t": "2026-12-21T14:45:00Z",
+   "equity": 101916.03317720963
+  },
+  {
+   "t": "2026-12-21T15:00:00Z",
+   "equity": 101851.72462473504
+  },
+  {
+   "t": "2026-12-21T15:15:00Z",
+   "equity": 101936.8259935492
+  },
+  {
+   "t": "2026-12-21T15:30:00Z",
+   "equity": 101960.27530686579
+  },
+  {
+   "t": "2026-12-21T15:45:00Z",
+   "equity": 102120.64106784308
+  },
+  {
+   "t": "2026-12-21T16:00:00Z",
+   "equity": 102182.52267560993
+  },
+  {
+   "t": "2026-12-21T16:15:00Z",
+   "equity": 102231.98367126982
+  },
+  {
+   "t": "2026-12-21T16:30:00Z",
+   "equity": 102180.71256720404
+  },
+  {
+   "t": "2026-12-21T16:45:00Z",
+   "equity": 102273.90186342323
+  },
+  {
+   "t": "2026-12-21T17:00:00Z",
+   "equity": 102280.14099880902
+  },
+  {
+   "t": "2026-12-21T17:15:00Z",
+   "equity": 102222.31965118935
+  },
+  {
+   "t": "2026-12-21T17:30:00Z",
+   "equity": 102242.91658516484
+  },
+  {
+   "t": "2026-12-21T17:45:00Z",
+   "equity": 102277.43119132612
+  },
+  {
+   "t": "2026-12-21T18:00:00Z",
+   "equity": 102289.95461395933
+  },
+  {
+   "t": "2026-12-21T18:15:00Z",
+   "equity": 102322.59215207609
+  },
+  {
+   "t": "2026-12-21T18:30:00Z",
+   "equity": 102327.91796877907
+  },
+  {
+   "t": "2026-12-21T18:45:00Z",
+   "equity": 102400.2487226942
+  },
+  {
+   "t": "2026-12-21T19:00:00Z",
+   "equity": 102463.2928851569
+  },
+  {
+   "t": "2026-12-21T19:15:00Z",
+   "equity": 102448.32871684013
+  },
+  {
+   "t": "2026-12-21T19:30:00Z",
+   "equity": 102540.24549828153
+  },
+  {
+   "t": "2026-12-21T19:45:00Z",
+   "equity": 102543.9306633708
+  },
+  {
+   "t": "2026-12-21T20:00:00Z",
+   "equity": 102512.18156423524
+  },
+  {
+   "t": "2026-12-21T20:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T20:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T20:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T21:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T21:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T21:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T21:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T22:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T22:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T22:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T22:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T23:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T23:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T23:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-21T23:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T00:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T00:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T00:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T00:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T01:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T01:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T01:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T01:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T02:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T02:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T02:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T02:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T03:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T03:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T03:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T03:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T04:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T04:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T04:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T04:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T05:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T05:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T05:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T05:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T06:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T06:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T06:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T06:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T07:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T07:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T07:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T07:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T08:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T08:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T08:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T08:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T09:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T09:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T09:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T09:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T10:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T10:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T10:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T10:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T11:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T11:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T11:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T11:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T12:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T12:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T12:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T12:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T13:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T13:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T13:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T13:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T14:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T14:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T14:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T14:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T15:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T15:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T15:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T15:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T16:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T16:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T16:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T16:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T17:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T17:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T17:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T17:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T18:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T18:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T18:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T18:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T19:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T19:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T19:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T19:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T20:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T20:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T20:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T20:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T21:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T21:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T21:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T21:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T22:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T22:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T22:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T22:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T23:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T23:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T23:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-22T23:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T00:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T00:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T00:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T00:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T01:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T01:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T01:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T01:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T02:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T02:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T02:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T02:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T03:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T03:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T03:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T03:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T04:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T04:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T04:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T04:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T05:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T05:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T05:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T05:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T06:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T06:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T06:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T06:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T07:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T07:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T07:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T07:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T08:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T08:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T08:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T08:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T09:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T09:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T09:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T09:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T10:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T10:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T10:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T10:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T11:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T11:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T11:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T11:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T12:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T12:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T12:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T12:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T13:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T13:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T13:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T13:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T14:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T14:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T14:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T14:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T15:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T15:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T15:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T15:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T16:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T16:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T16:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T16:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T17:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T17:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T17:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T17:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T18:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T18:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T18:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T18:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T19:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T19:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T19:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T19:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T20:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T20:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T20:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T20:45:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T21:00:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T21:15:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T21:30:00Z",
+   "equity": 102555.34395322402
+  },
+  {
+   "t": "2026-12-23T21:45:00Z",
+   "equity": 102555.34395322402
+  }
+ ],
+ "errors": []
+}

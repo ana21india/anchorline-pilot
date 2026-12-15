@@ -1,0 +1,105 @@
+"""Export the data file the static dashboard (docs/index.html) reads."""
+import os
+from collections import defaultdict
+from datetime import datetime, timedelta
+
+from .state import ROOT, iso, load_families, save_json
+
+OUT = os.environ.get("DASHBOARD_DATA", os.path.join(ROOT, "docs", "data", "dashboard.json"))
+
+
+def _et_date(ts):
+    try:
+        dt = datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ")
+    except (TypeError, ValueError):
+        return "unknown"
+    return (dt - timedelta(hours=5)).strftime("%Y-%m-%d")
+
+
+def _mask(e):
+    """Public dashboard: hide the local part of addresses other than the authorised one."""
+    e = dict(e)
+    auth = os.environ.get("AUTHORISED_EMAIL", "squad_1@pg27.mesaschool.co").lower()
+    if e.get("from") and e["from"] != auth and "@" in e["from"]:
+        e["from"] = "***@" + e["from"].split("@")[1]
+    return e
+
+
+def export(ctx, account, positions):
+    st, s = ctx.state, ctx.settings
+    init = s["pilot"]["initial_capital"]
+    equity = float(account["equity"])
+    cash = float(account["cash"])
+    pos = {p["symbol"]: p for p in positions}
+
+    trades = []
+    for t in st["trades"]:
+        if t["status"] in ("expired",):
+            continue
+        p = pos.get(t["ticker"]) if t["status"] in ("open", "exit_pending") else None
+        trades.append({
+            "id": t["id"], "ticker": t["ticker"], "status": t["status"],
+            "signal_at": t["created_at"], "entry_session": t.get("entry", {}).get("session_date"),
+            "qty": t.get("entry", {}).get("qty_filled"), "entry_price": t.get("entry", {}).get("price"),
+            "exit_price": t.get("exit", {}).get("price"), "exit_reason": t.get("exit", {}).get("reason"),
+            "closed_at": t.get("closed_at"), "deadline": t.get("deadline_date"),
+            "pnl": t.get("realized_pnl") if t["status"] == "closed" else (float(p["unrealized_pl"]) if p else None),
+            "return_pct": t.get("return_pct") if t["status"] == "closed" else
+            (round(float(p["unrealized_plpc"]) * 100, 2) if p else None),
+            "confidence": t["confidence"], "trust": t["trust"], "score": t["score"],
+            "event_type": t.get("event_type"), "rationale": t["rationale"], "key_risk": t.get("key_risk"),
+            "news": t["news"], "risk_checks": t.get("risk_checks", []), "note": t.get("note"),
+            "learning": t.get("learning"), "trims": t.get("trims", []),
+            "order_ids": [x for x in [t.get("entry", {}).get("order_id"), t.get("exit", {}).get("order_id")]
+                          + [tr.get("order_id") for tr in t.get("trims", [])] if x],
+        })
+    closed = [t for t in st["trades"] if t["status"] == "closed"]
+    wins = [t for t in closed if t["return_pct"] > 0]
+
+    cost_by_day = defaultdict(lambda: {"llm_usd": 0.0, "calls": 0, "tokens_in": 0, "tokens_out": 0})
+    for c in st["costs"]:
+        d = cost_by_day[_et_date(c["at"])]
+        d["llm_usd"] += c["usd"]
+        d["calls"] += 1
+        d["tokens_in"] += c["tokens_in"]
+        d["tokens_out"] += c["tokens_out"]
+    costs = [{"date": k, **{kk: (round(vv, 4) if isinstance(vv, float) else vv) for kk, vv in v.items()},
+              "infra_usd": 0.0, "total_usd": round(v["llm_usd"], 4)} for k, v in sorted(cost_by_day.items())]
+
+    fams = []
+    for f in load_families()["families"]:
+        share = f["contribution"] / init
+        fams.append({**f, "share_pct": round(share * 100, 3), "value": round(share * equity, 2),
+                     "pnl": round(share * (equity - init), 2)})
+
+    curve = [{"t": x["at"], "equity": x["equity"]} for x in st["snapshots"]]
+    data = {
+        "generated_at": iso(),
+        "pilot": s["pilot"],
+        "summary": {"equity": equity, "cash": cash, "cash_pct": round(cash / equity * 100, 2),
+                    "invested": round(equity - cash, 2), "return_pct": round((equity / init - 1) * 100, 3),
+                    "pnl": round(equity - init, 2),
+                    "day_change_pct": round((equity / float(account.get("last_equity") or equity) - 1) * 100, 3),
+                    "completed_trades": len(closed), "open_positions": sum(1 for t in st["trades"] if t["status"] in ("open", "exit_pending")),
+                    "win_rate": round(len(wins) / len(closed) * 100, 1) if closed else None,
+                    "realized_pnl": round(sum(t["realized_pnl"] for t in closed), 2),
+                    "target_trades": 20, "market_open": ctx.is_open, "session_date": ctx.session_date,
+                    "total_cost_usd": round(sum(c["usd"] for c in st["costs"]), 4)},
+        "positions": [{"symbol": p["symbol"], "qty": float(p["qty"]), "avg_entry": float(p["avg_entry_price"]),
+                       "price": float(p["current_price"]), "value": float(p["market_value"]),
+                       "weight_pct": round(float(p["market_value"]) / equity * 100, 2),
+                       "pnl_pct": round(float(p["unrealized_plpc"]) * 100, 2)} for p in positions],
+        "trades": list(reversed(trades)),
+        "decisions": list(reversed(st["decisions"][-150:])),
+        "sources": {k: {kk: v[kk] for kk in ("trust", "prior", "wins", "losses", "trades")} |
+                    {"history": v["history"][-30:]} for k, v in st["sources"].items()},
+        "rules": {"active": ctx.rules, "changes": st["rules"]["changes"]},
+        "emails": [_mask(e) for e in reversed(st["emails"][-50:])],
+        "reports": [{"session": k, "sent_at": v["sent_at"], "subject": v["subject"], "text": v.get("text", "")}
+                    for k, v in sorted(st["reports"].items(), reverse=True)],
+        "costs": costs,
+        "families": fams,
+        "equity_curve": curve,
+        "errors": st["meta"]["errors"][-10:],
+    }
+    save_json(OUT, data)

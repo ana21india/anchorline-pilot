@@ -1,0 +1,179 @@
+"""One 'tick' of the autonomous system. Run every ~15 minutes by GitHub Actions.
+Every tick is idempotent: it checks the market clock and saved state and does what is due."""
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+from . import dashboard, inbox, report, signals, trading
+from .state import iso, load_settings, load_state, log_error, now_utc, save_state
+
+
+class Context:
+    def __init__(self, settings, state, broker, llm=None, mail=None, fetch_news=None):
+        self.settings, self.state, self.broker = settings, state, broker
+        self.rules = state["rules"]["active"]
+        self._llm, self.mail = llm, mail
+        self.fetch_news = fetch_news or signals.default_fetch(self)
+        self.no_plan_reason = None
+        self.imap_since = datetime.strptime(settings["pilot"]["start_date"], "%Y-%m-%d").strftime("%d-%b-%Y")
+
+    @property
+    def llm(self):
+        if self._llm is None:
+            from .llm import LLM
+            self._llm = LLM(self.settings, self.state)
+        return self._llm
+
+    def log(self, where, err):
+        log_error(self.state, where, err)
+
+    def decision(self, item, reason):
+        self.state["decisions"].append({"at": iso(), "ticker": item.get("ticker"), "reason": reason,
+                                        "score": item.get("score"), "confidence": item.get("confidence"),
+                                        "headline": item.get("news", {}).get("headline"),
+                                        "url": item.get("news", {}).get("url"),
+                                        "source": item.get("news", {}).get("source_key")})
+
+
+def _parse(ts):
+    return datetime.fromisoformat(ts.replace("Z", "+00:00"))
+
+
+def setup_clock(ctx):
+    c = ctx.broker.clock()
+    now = _parse(c["timestamp"])
+    ctx.now = now
+    ctx.is_open = bool(c["is_open"])
+    nxt_open, nxt_close = _parse(c["next_open"]), _parse(c["next_close"])
+    ctx.minutes_to_close = (nxt_close - now).total_seconds() / 60 if ctx.is_open else 0
+    ctx.minutes_to_open = 0 if ctx.is_open else (nxt_open - now).total_seconds() / 60
+    p = ctx.settings["pilot"]
+    start = (datetime.strptime(p["start_date"], "%Y-%m-%d") - timedelta(days=20)).strftime("%Y-%m-%d")
+    end = (datetime.strptime(p["end_date"], "%Y-%m-%d") + timedelta(days=25)).strftime("%Y-%m-%d")
+    ctx.trading_days = [d["date"] for d in ctx.broker.calendar(start, end)]
+    et = nxt_close.tzinfo  # Alpaca returns times with the US/Eastern offset
+    ctx.session_date = (now if ctx.is_open else nxt_open).astimezone(et).date().isoformat()
+    earlier = [d for d in ctx.trading_days if d < ctx.session_date]
+    ctx.prev_session = earlier[-1] if earlier else ctx.session_date
+
+
+def in_window(ctx):
+    p = ctx.settings["pilot"]
+    return p["start_date"] <= ctx.session_date <= p["end_date"]
+
+
+def scan_due(ctx):
+    last = ctx.state["meta"].get("last_scan_at")
+    if not last:
+        return True
+    mins = (now_utc() - _parse(last)).total_seconds() / 60
+    return mins >= ctx.settings["schedule"]["scan_interval_minutes"]
+
+
+def run_scan(ctx):
+    ctx.state["meta"]["last_scan_at"] = iso()
+    try:
+        return signals.scan(ctx)
+    except Exception as e:  # noqa: BLE001
+        ctx.log("scan", e)
+        return []
+
+
+def tick(ctx):
+    st = ctx.state
+    setup_clock(ctx)
+    r = ctx.rules
+    print(f"[tick] {iso()} open={ctx.is_open} session={ctx.session_date} "
+          f"to_open={ctx.minutes_to_open:.0f}m to_close={ctx.minutes_to_close:.0f}m")
+    trading.expire_stale_queue(ctx)
+    last = st["meta"].get("last_tick_at")
+    if last and ctx.is_open:
+        gap = (ctx.now - _parse(last)).total_seconds() / 60
+        if gap > 40:   # GitHub cron can run late or skip runs; record it, catch-up logic below still applies
+            st["meta"].setdefault("missed_ticks", []).append(
+                {"at": iso(), "gap_minutes": round(gap), "session": ctx.session_date})
+
+    if ctx.mail:
+        inbox.process_inbox(ctx)
+    trading.reconcile(ctx)
+    account = ctx.broker.account()
+    positions = ctx.broker.positions()
+    has_open = any(t["status"] in ("open", "exit_pending", "entry_pending") for t in st["trades"])
+    can_enter = in_window(ctx) and not r.get("trading_paused")
+    # keep reporting while positions are open, plus one final report after the last exits
+    report_needed = in_window(ctx) or has_open or any(
+        t.get("closed_session") == ctx.prev_session for t in st["trades"])
+
+    if ctx.is_open:
+        trading.manage_exits(ctx, positions)
+        trading.enforce_caps(ctx, account, positions)
+        if r.get("close_all_positions") and not any(t["status"] in ("open", "entry_pending") for t in st["trades"]):
+            r["close_all_positions"] = False
+            st["rules"]["overrides"]["close_all_positions"] = False
+        if r.get("close_all_positions"):
+            can_enter = False
+        if ctx.mail and ctx.session_date not in st["reports"] and report_needed:
+            ctx.no_plan_reason = "report delayed; plan executed at the open"
+            _safe_report(ctx, account, positions)
+        extra = []
+        if can_enter and ctx.minutes_to_close > r["no_entries_last_minutes"] and scan_due(ctx):
+            extra = run_scan(ctx)
+        if can_enter:
+            placed = trading.execute_entries(ctx, extra)
+            if placed:
+                time.sleep(float(os.environ.get("FILL_WAIT_SECONDS", "6")))
+        trading.reconcile(ctx)
+    else:
+        due = ctx.minutes_to_open <= ctx.settings["schedule"]["report_minutes_before_open"]
+        if due and ctx.session_date not in st["reports"] and report_needed:
+            if can_enter:
+                cands = run_scan(ctx)
+                n = trading.queue_candidates(ctx, cands)
+                if not n:
+                    ctx.no_plan_reason = "no news item in the last scan passed the quality threshold"
+            elif r.get("trading_paused"):
+                ctx.no_plan_reason = "trading is paused under the current pilot conditions"
+            else:
+                ctx.no_plan_reason = "the pilot window for new entries has ended; only exits remain"
+            if ctx.mail:
+                _safe_report(ctx, account, positions)
+
+    account = ctx.broker.account()
+    positions = ctx.broker.positions()
+    st["snapshots"].append({"at": iso(), "equity": float(account["equity"]), "cash": float(account["cash"]),
+                            "positions": len(positions), "open": ctx.is_open})
+    st["meta"]["last_tick_at"] = iso()
+    dashboard.export(ctx, account, positions)
+
+
+def _safe_report(ctx, account, positions):
+    try:
+        report.send_daily_report(ctx, account, positions)
+    except Exception as e:  # noqa: BLE001
+        ctx.log("report", e)
+
+
+def main():
+    from .alpaca import Alpaca
+    settings = load_settings()
+    st = load_state(settings)
+    broker = Alpaca()
+    mail = None
+    try:
+        from .emailer import Mailbox
+        mail = Mailbox()
+    except Exception as e:  # noqa: BLE001
+        log_error(st, "email:init", e)
+    ctx = Context(settings, st, broker, mail=mail)
+    try:
+        tick(ctx)
+    except Exception as e:  # noqa: BLE001
+        log_error(st, "tick", e)
+        save_state(st)
+        raise
+    save_state(st)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

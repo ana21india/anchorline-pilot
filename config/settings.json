@@ -1,0 +1,62 @@
+{
+  "pilot": {
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-20",
+    "initial_capital": 100000
+  },
+  "rules": {
+    "trading_paused": false,
+    "max_position_pct": 10.0,
+    "entry_max_pct": 8.0,
+    "entry_min_pct": 3.0,
+    "trim_trigger_pct": 9.8,
+    "trim_to_pct": 9.0,
+    "min_cash_pct": 10.0,
+    "max_hold_trading_days": 3,
+    "stop_loss_pct": 4.0,
+    "take_profit_pct": 6.0,
+    "max_new_trades_per_day": 8,
+    "max_open_positions": 12,
+    "min_score": 0.55,
+    "max_news_age_hours": 20,
+    "min_price": 5.0,
+    "min_dollar_volume": 10000000,
+    "max_gap_pct": 8.0,
+    "no_entries_last_minutes": 60,
+    "exit_window_minutes": 45,
+    "banned_tickers": [],
+    "banned_sectors": [],
+    "allowed_tickers_only": [],
+    "disabled_sources": [],
+    "extra_guidance": ""
+  },
+  "source_priors": {
+    "sec_8k": 0.60,
+    "alpaca_benzinga": 0.55,
+    "prnewswire": 0.50,
+    "globenewswire": 0.50
+  },
+  "learning": {
+    "rate": 0.08,
+    "scale_pct": 3.0,
+    "min_trust": 0.10,
+    "max_trust": 0.90
+  },
+  "llm": {
+    "anthropic_model": "claude-haiku-4-5",
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_fallbacks": ["gemini-3.5-flash", "gemini-3.5-flash-lite"],
+    "default_price_per_mtok": {"in": 0.30, "out": 2.50},
+    "price_per_mtok": {
+      "claude-haiku-4-5": {"in": 1.0, "out": 5.0},
+      "gemini-2.5-flash": {"in": 0.30, "out": 2.50}
+    },
+    "max_items_per_scan": 40,
+    "batch_size": 10
+  },
+  "schedule": {
+    "report_minutes_before_open": 60,
+    "scan_interval_minutes": 30
+  },
+  "allowed_exchanges": ["NYSE", "NASDAQ", "ARCA", "AMEX", "BATS"]
+}

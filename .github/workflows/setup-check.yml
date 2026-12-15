@@ -1,0 +1,29 @@
+name: Setup check
+
+on:
+  workflow_dispatch:
+    inputs:
+      send_test_email:
+        description: "Send a test email to REPORT_TO"
+        type: boolean
+        default: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          REPORT_TO: ${{ vars.REPORT_TO || 'squad_1@pg27.mesaschool.co' }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Anchorline Pilot student-project contact@example.com' }}
+        run: python -m scripts.check_setup ${{ inputs.send_test_email && '--email' || '' }}

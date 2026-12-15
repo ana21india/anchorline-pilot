@@ -1,0 +1,330 @@
+"""Risk gate, order execution, reconciliation with the broker, and the learning loop."""
+import math
+
+from .alpaca import snapshot_price, snapshot_prev_close
+from .state import iso, next_trade_id
+
+ACTIVE = ("queued", "entry_pending", "open", "exit_pending")
+
+
+# ---------------------------------------------------------------- helpers
+def effective_caps(rules):
+    cap = float(rules["max_position_pct"])
+    return {
+        "cap": cap,
+        "entry_max": min(float(rules["entry_max_pct"]), cap - 1.0),
+        "entry_min": min(float(rules["entry_min_pct"]), cap - 1.5),
+        "trim_trigger": min(float(rules["trim_trigger_pct"]), cap - 0.2),
+        "trim_to": min(float(rules["trim_to_pct"]), cap - 1.0),
+    }
+
+
+def deadline_date(ctx, entry_date):
+    n = max(1, int(ctx.rules["max_hold_trading_days"]))
+    days = ctx.trading_days
+    if entry_date not in days:
+        later = [d for d in days if d >= entry_date]
+        if not later:
+            return entry_date
+        entry_date = later[0]
+    i = days.index(entry_date)
+    return days[min(i + n - 1, len(days) - 1)]
+
+
+def pending_buy_notional(st):
+    tot = 0.0
+    for t in st["trades"]:
+        if t["status"] == "entry_pending":
+            tot += t["entry"]["qty_ordered"] * t["entry"]["est_price"]
+    return tot
+
+
+def entries_today(ctx):
+    return sum(1 for t in ctx.state["trades"]
+               if t.get("entry", {}).get("session_date") == ctx.session_date
+               and t["status"] not in ("queued", "expired"))
+
+
+# ---------------------------------------------------------------- queueing (pre-market)
+def queue_candidates(ctx, candidates):
+    st = ctx.state
+    queued = {t["ticker"] for t in st["trades"] if t["status"] in ACTIVE}
+    n = 0
+    for c in candidates:
+        if c["ticker"] in queued:
+            continue
+        t = {"id": next_trade_id(st), "ticker": c["ticker"], "status": "queued",
+             "created_at": iso(), "session_date": ctx.session_date, **{k: c[k] for k in (
+                 "news", "event_type", "sector", "confidence", "trust", "score", "rationale", "key_risk",
+                 "price_at_signal", "prev_close")},
+             "risk_checks": [], "entry": {}, "exit": {}, "trims": [], "realized_pnl": 0.0}
+        st["trades"].append(t)
+        queued.add(c["ticker"])
+        n += 1
+    return n
+
+
+def expire_stale_queue(ctx):
+    for t in ctx.state["trades"]:
+        if t["status"] == "queued" and t["session_date"] < ctx.session_date:
+            t["status"] = "expired"
+            t["note"] = "Queued signal not executed in its session; expired (news is now stale)."
+
+
+# ---------------------------------------------------------------- risk gate
+def check_and_size(ctx, t, account, open_syms):
+    """Return (qty, checks) or (0, checks-with-failure). Every check is recorded."""
+    r, st = ctx.rules, ctx.state
+    caps = effective_caps(r)
+    checks = []
+
+    def fail(msg):
+        checks.append("FAIL " + msg)
+        return 0, checks
+
+    if r.get("trading_paused"):
+        return fail("trading paused by current pilot conditions")
+    if not (ctx.settings["pilot"]["start_date"] <= ctx.session_date <= ctx.settings["pilot"]["end_date"]):
+        return fail("outside pilot window, no new entries")
+    if ctx.minutes_to_close <= r["no_entries_last_minutes"]:
+        return fail(f"less than {r['no_entries_last_minutes']} min to close")
+    if not t.get("news", {}).get("url"):
+        return fail("no news link (rule: every trade needs a news event)")
+    checks.append("ok news event with link")
+    if entries_today(ctx) >= r["max_new_trades_per_day"]:
+        return fail(f"daily entry limit {r['max_new_trades_per_day']} reached")
+    if len(open_syms) >= r["max_open_positions"]:
+        return fail(f"max open positions {r['max_open_positions']} reached")
+    if t["ticker"] in open_syms:
+        return fail("already holding this stock")
+    if t["ticker"] in (r.get("banned_tickers") or []):
+        return fail("ticker banned by current rules")
+    allowed = r.get("allowed_tickers_only") or []
+    if allowed and t["ticker"] not in allowed:
+        return fail("ticker not in allowed list")
+    try:
+        asset = ctx.broker.asset(t["ticker"])
+    except Exception as e:  # noqa: BLE001
+        return fail(f"asset lookup failed: {e}")
+    if not asset.get("tradable") or asset.get("status") != "active":
+        return fail("asset not tradable")
+    if asset.get("exchange") not in ctx.settings["allowed_exchanges"]:
+        return fail(f"exchange {asset.get('exchange')} not allowed (no OTC)")
+    checks.append(f"ok tradable on {asset.get('exchange')}")
+
+    snap = ctx.broker.snapshots([t["ticker"]]).get(t["ticker"])
+    price = snapshot_price(snap)
+    prev = snapshot_prev_close(snap) or t.get("prev_close")
+    if not price or price < r["min_price"]:
+        return fail(f"price {price} below minimum {r['min_price']}")
+    if prev:
+        gap = (price / prev - 1) * 100
+        if gap > r["max_gap_pct"]:
+            return fail(f"already up {gap:.1f}% vs previous close (> {r['max_gap_pct']}%), news likely priced in")
+        checks.append(f"ok move since prev close {gap:+.1f}%")
+
+    equity = float(account["equity"])
+    cash = float(account["cash"])
+    span = max(1e-9, 1.0 - r["min_score"])
+    frac = max(0.0, min(1.0, (t["score"] - r["min_score"]) / span))
+    size_pct = caps["entry_min"] + (caps["entry_max"] - caps["entry_min"]) * frac
+    notional = equity * size_pct / 100
+    reserve = equity * r["min_cash_pct"] / 100
+    available = cash - pending_buy_notional(st) - reserve
+    if available <= 0:
+        return fail(f"cash reserve: available ${available:,.0f} after keeping {r['min_cash_pct']}% cash")
+    notional = min(notional, available / 1.01)
+    qty = math.floor(notional / (price * 1.01))
+    if qty < 1:
+        return fail("position too small after cash limits")
+    weight = qty * price / equity * 100
+    if weight > caps["cap"]:
+        return fail(f"would be {weight:.1f}% of portfolio (> {caps['cap']}%)")
+    checks.append(f"ok size {weight:.1f}% of portfolio (cap {caps['cap']}%)")
+    checks.append(f"ok cash after order ~${cash - pending_buy_notional(st) - qty * price:,.0f} "
+                  f"(reserve ${reserve:,.0f}, no margin)")
+    t["_price"] = price
+    return qty, checks
+
+
+def execute_entries(ctx, extra_candidates=()):
+    st = ctx.state
+    queue_candidates(ctx, extra_candidates)
+    queued = sorted([t for t in st["trades"] if t["status"] == "queued" and t["session_date"] == ctx.session_date],
+                    key=lambda t: t["score"], reverse=True)
+    if not queued:
+        return 0
+    account = ctx.broker.account()
+    open_syms = {t["ticker"] for t in st["trades"] if t["status"] in ("entry_pending", "open", "exit_pending")}
+    placed = 0
+    for t in queued:
+        qty, checks = check_and_size(ctx, t, account, open_syms)
+        t["risk_checks"] = checks
+        if qty < 1:
+            reason = checks[-1][5:] if checks else "risk check failed"
+            # temporary blocks (limits, time) keep it queued for a later tick this session
+            if any(k in reason for k in ("daily entry limit", "max open positions", "cash reserve", "min to close")):
+                t["last_block"] = reason
+                continue
+            t["status"] = "rejected"
+            t["note"] = "Risk gate: " + reason
+            ctx.decision(t, "rejected by risk gate: " + reason)
+            continue
+        try:
+            o = ctx.broker.submit_order(t["ticker"], qty, "buy", f"anc-{t['id']}-buy-{iso().replace(':', '').replace('-', '')}")
+        except Exception as e:  # noqa: BLE001
+            t["status"] = "rejected"
+            t["note"] = f"Order rejected by broker: {e}"
+            ctx.log("order:buy", e)
+            continue
+        t["status"] = "entry_pending"
+        t["entry"] = {"order_id": o.get("id"), "client_order_id": o.get("client_order_id"),
+                      "qty_ordered": qty, "est_price": t.pop("_price"), "submitted_at": iso(),
+                      "session_date": ctx.session_date}
+        open_syms.add(t["ticker"])
+        placed += 1
+        print(f"[trade] BUY {qty} {t['ticker']} ({t['id']}) score={t['score']}")
+    return placed
+
+
+# ---------------------------------------------------------------- exits
+def submit_exit(ctx, t, reason, qty=None):
+    q = int(qty or t["entry"]["qty_held"])
+    if q < 1:
+        return
+    try:
+        o = ctx.broker.submit_order(t["ticker"], q, "sell", f"anc-{t['id']}-sell-{iso().replace(':', '').replace('-', '')}")
+    except Exception as e:  # noqa: BLE001
+        ctx.log("order:sell", e)
+        return
+    if qty is None:
+        t["status"] = "exit_pending"
+        t["exit"] = {"order_id": o.get("id"), "client_order_id": o.get("client_order_id"),
+                     "reason": reason, "submitted_at": iso(), "qty": q}
+        print(f"[trade] SELL {q} {t['ticker']} ({t['id']}): {reason}")
+    else:
+        t["trims"].append({"order_id": o.get("id"), "qty": q, "reason": reason, "submitted_at": iso(),
+                           "status": "pending"})
+        t["trim_pending"] = True
+        print(f"[trade] TRIM {q} {t['ticker']} ({t['id']}): {reason}")
+
+
+def manage_exits(ctx, positions):
+    r = ctx.rules
+    pos = {p["symbol"]: p for p in positions}
+    for t in ctx.state["trades"]:
+        if t["status"] != "open" or t.get("trim_pending"):
+            continue
+        p = pos.get(t["ticker"])
+        if not p:
+            continue
+        plpc = float(p.get("unrealized_plpc") or 0) * 100
+        t["deadline_date"] = deadline_date(ctx, t["entry"]["session_date"])
+        if r.get("close_all_positions"):
+            submit_exit(ctx, t, "pilot conditions changed: close all positions")
+        elif t["ticker"] in (r.get("banned_tickers") or []):
+            submit_exit(ctx, t, "pilot conditions changed: ticker now banned")
+        elif plpc <= -r["stop_loss_pct"]:
+            submit_exit(ctx, t, f"stop-loss hit ({plpc:.1f}%)")
+        elif plpc >= r["take_profit_pct"]:
+            submit_exit(ctx, t, f"take-profit hit ({plpc:+.1f}%)")
+        elif ctx.session_date > t["deadline_date"]:
+            submit_exit(ctx, t, "past holding deadline, selling immediately")
+        elif ctx.session_date == t["deadline_date"] and ctx.minutes_to_close <= r["exit_window_minutes"]:
+            submit_exit(ctx, t, f"holding limit: {r['max_hold_trading_days']} trading days reached")
+
+
+def enforce_caps(ctx, account, positions):
+    caps = effective_caps(ctx.rules)
+    equity = float(account["equity"])
+    by_sym = {t["ticker"]: t for t in ctx.state["trades"] if t["status"] == "open"}
+    for p in positions:
+        t = by_sym.get(p["symbol"])
+        if not t or t.get("trim_pending"):
+            continue
+        mv, price = float(p["market_value"]), float(p["current_price"])
+        w = mv / equity * 100
+        if w > caps["trim_trigger"]:
+            q = math.ceil((mv - equity * caps["trim_to"] / 100) / price)
+            q = min(q, int(float(p["qty"])))
+            if q >= int(float(p["qty"])):
+                submit_exit(ctx, t, f"position {w:.1f}% of portfolio exceeds cap")
+            elif q >= 1:
+                submit_exit(ctx, t, f"trim: position {w:.1f}% > {caps['trim_trigger']}%, back to {caps['trim_to']}%", qty=q)
+
+
+# ---------------------------------------------------------------- reconciliation
+def _filled(o):
+    return float(o.get("filled_qty") or 0), float(o.get("filled_avg_price") or 0)
+
+
+def reconcile(ctx):
+    st = ctx.state
+    done = ("filled", "canceled", "expired", "rejected", "done_for_day")
+    for t in st["trades"]:
+        try:
+            if t["status"] == "entry_pending":
+                o = ctx.broker.order(t["entry"]["order_id"])
+                q, px = _filled(o)
+                if o["status"] in done or (q > 0 and o["status"] == "filled"):
+                    if q > 0:
+                        t["status"] = "open"
+                        t["entry"].update({"qty_filled": q, "qty_held": q, "price": px,
+                                           "filled_at": o.get("filled_at") or iso()})
+                        t["deadline_date"] = deadline_date(ctx, t["entry"]["session_date"])
+                        t["deadline_at_entry"] = t["deadline_date"]
+                    else:
+                        t["status"] = "cancelled"
+                        t["note"] = f"Buy order {o['status']} without fill"
+            if t.get("trim_pending"):
+                for tr in t["trims"]:
+                    if tr["status"] != "pending":
+                        continue
+                    o = ctx.broker.order(tr["order_id"])
+                    if o["status"] in done:
+                        q, px = _filled(o)
+                        tr.update({"status": "filled" if q else o["status"], "filled_qty": q, "price": px})
+                        if q:
+                            t["entry"]["qty_held"] -= q
+                            t["realized_pnl"] += (px - t["entry"]["price"]) * q
+                t["trim_pending"] = any(tr["status"] == "pending" for tr in t["trims"])
+            if t["status"] == "exit_pending":
+                o = ctx.broker.order(t["exit"]["order_id"])
+                q, px = _filled(o)
+                if o["status"] in done:
+                    if q > 0:
+                        t["realized_pnl"] += (px - t["entry"]["price"]) * q
+                        t["entry"]["qty_held"] -= q
+                        t["exit"].update({"price": px, "filled_qty": q, "filled_at": o.get("filled_at") or iso()})
+                    if t["entry"]["qty_held"] <= 0:
+                        close_trade(ctx, t)
+                    else:
+                        t["status"] = "open"   # unfilled / partial: retry next tick
+        except Exception as e:  # noqa: BLE001
+            ctx.log(f"reconcile:{t['id']}", e)
+
+
+def close_trade(ctx, t):
+    cost = t["entry"]["price"] * t["entry"]["qty_filled"]
+    t["status"] = "closed"
+    t["realized_pnl"] = round(t["realized_pnl"], 2)
+    t["return_pct"] = round(t["realized_pnl"] / cost * 100, 3) if cost else 0.0
+    t["closed_at"] = iso()
+    t["closed_session"] = ctx.session_date
+    learn(ctx, t)
+
+
+# ---------------------------------------------------------------- learning loop
+def learn(ctx, t):
+    cfg = ctx.settings["learning"]
+    key = t["news"]["source_key"]
+    src = ctx.state["sources"].setdefault(key, {"trust": 0.5, "prior": 0.5, "wins": 0, "losses": 0,
+                                                "trades": 0, "history": []})
+    old = src["trust"]
+    delta = cfg["rate"] * math.tanh(t["return_pct"] / cfg["scale_pct"])
+    src["trust"] = round(max(cfg["min_trust"], min(cfg["max_trust"], old + delta)), 4)
+    src["trades"] += 1
+    src["wins" if t["return_pct"] > 0 else "losses"] += 1
+    src["history"].append({"at": iso(), "trade_id": t["id"], "ticker": t["ticker"],
+                           "return_pct": t["return_pct"], "old": old, "new": src["trust"]})
+    t["learning"] = f"source {key} trust {old:.2f} -> {src['trust']:.2f}"
