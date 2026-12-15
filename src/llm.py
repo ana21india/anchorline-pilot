@@ -50,7 +50,7 @@ class LLM:
         for model in [self.model] + [m for m in self.fallbacks if m != self.model]:
             url = (f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
                    f"?key={os.environ['GEMINI_API_KEY']}")
-            gen = {"maxOutputTokens": max_tokens, "responseMimeType": "application/json", "temperature": 0.2}
+            gen = {"maxOutputTokens": max(max_tokens, 2048), "responseMimeType": "application/json", "temperature": 0.2}
             if "2.5" in model:
                 gen["thinkingConfig"] = {"thinkingBudget": 0}   # keep output tokens for the JSON answer
             r = requests.post(url, timeout=90, json={
@@ -76,7 +76,10 @@ class LLM:
             try:
                 text, tin, tout = self._call(system, user, max_tokens)
                 self._record(purpose, tin, tout)
-                return parse_json(text)
+                try:
+                    return parse_json(text)
+                except ValueError:
+                    raise ValueError(f"model {self.model} returned no JSON (tokens out={tout}): {text[:150]!r}")
             except (LLMError, ValueError, requests.RequestException) as e:
                 last = e
                 time.sleep(3)
