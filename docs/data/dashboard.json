@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T17:24:48Z",
+ "generated_at": "2026-12-15T17:27:35Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100060.91,
+  "equity": 100051.75,
   "cash": 79170.64,
-  "cash_pct": 79.12,
-  "invested": 20890.27,
-  "return_pct": 0.061,
-  "pnl": 60.91,
-  "day_change_pct": 0.061,
+  "cash_pct": 79.13,
+  "invested": 20881.11,
+  "return_pct": 0.052,
+  "pnl": 51.75,
+  "day_change_pct": 0.052,
   "completed_trades": 0,
   "open_positions": 5,
   "win_rate": null,
@@ -27,46 +27,46 @@
    "symbol": "DIS",
    "qty": 31.0,
    "avg_entry": 130.81,
-   "price": 130.93,
-   "value": 4058.83,
+   "price": 130.8899,
+   "value": 4057.5869,
    "weight_pct": 4.06,
-   "pnl_pct": 0.09
+   "pnl_pct": 0.06
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.55,
-   "value": 4088.55,
-   "weight_pct": 4.09,
-   "pnl_pct": 0.55
+   "price": 14.53,
+   "value": 4082.93,
+   "weight_pct": 4.08,
+   "pnl_pct": 0.41
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.63,
-   "value": 4081.89,
+   "price": 39.615,
+   "value": 4080.345,
    "weight_pct": 4.08,
-   "pnl_pct": 0.73
+   "pnl_pct": 0.7
   },
   {
    "symbol": "QURE",
    "qty": 225.0,
    "avg_entry": 20.52,
-   "price": 20.56,
-   "value": 4626.0,
+   "price": 20.55,
+   "value": 4623.75,
    "weight_pct": 4.62,
-   "pnl_pct": 0.19
+   "pnl_pct": 0.15
   },
   {
    "symbol": "STM",
    "qty": 100.0,
    "avg_entry": 40.3903,
-   "price": 40.35,
-   "value": 4035.0,
+   "price": 40.365,
+   "value": 4036.5,
    "weight_pct": 4.03,
-   "pnl_pct": -0.1
+   "pnl_pct": -0.06
   }
  ],
  "trades": [
@@ -82,8 +82,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 22.48,
-   "return_pct": 0.55,
+   "pnl": 16.86,
+   "return_pct": 0.41,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -129,8 +129,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -4.03,
-   "return_pct": -0.1,
+   "pnl": -2.53,
+   "return_pct": -0.06,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -176,8 +176,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 9.0,
-   "return_pct": 0.19,
+   "pnl": 6.75,
+   "return_pct": 0.15,
    "confidence": 0.7,
    "trust": 0.5,
    "score": 0.7,
@@ -223,8 +223,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 3.72,
-   "return_pct": 0.09,
+   "pnl": 2.4769,
+   "return_pct": 0.06,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -270,8 +270,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 29.740014,
-   "return_pct": 0.73,
+   "pnl": 28.195014,
+   "return_pct": 0.7,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -2206,112 +2206,112 @@
    "name": "Family 01",
    "contribution": 3830.51,
    "share_pct": 3.831,
-   "value": 3832.84,
-   "pnl": 2.33
+   "value": 3832.49,
+   "pnl": 1.98
   },
   {
    "id": 2,
    "name": "Family 02",
    "contribution": 9015.08,
    "share_pct": 9.015,
-   "value": 9020.57,
-   "pnl": 5.49
+   "value": 9019.75,
+   "pnl": 4.67
   },
   {
    "id": 3,
    "name": "Family 03",
    "contribution": 8575.23,
    "share_pct": 8.575,
-   "value": 8580.45,
-   "pnl": 5.22
+   "value": 8579.67,
+   "pnl": 4.44
   },
   {
    "id": 4,
    "name": "Family 04",
    "contribution": 11084.25,
    "share_pct": 11.084,
-   "value": 11091.0,
-   "pnl": 6.75
+   "value": 11089.99,
+   "pnl": 5.74
   },
   {
    "id": 5,
    "name": "Family 05",
    "contribution": 5260.21,
    "share_pct": 5.26,
-   "value": 5263.41,
-   "pnl": 3.2
+   "value": 5262.93,
+   "pnl": 2.72
   },
   {
    "id": 6,
    "name": "Family 06",
    "contribution": 5126.72,
    "share_pct": 5.127,
-   "value": 5129.84,
-   "pnl": 3.12
+   "value": 5129.37,
+   "pnl": 2.65
   },
   {
    "id": 7,
    "name": "Family 07",
    "contribution": 9288.98,
    "share_pct": 9.289,
-   "value": 9294.64,
-   "pnl": 5.66
+   "value": 9293.79,
+   "pnl": 4.81
   },
   {
    "id": 8,
    "name": "Family 08",
    "contribution": 8630.99,
    "share_pct": 8.631,
-   "value": 8636.25,
-   "pnl": 5.26
+   "value": 8635.46,
+   "pnl": 4.47
   },
   {
    "id": 9,
    "name": "Family 09",
    "contribution": 5537.59,
    "share_pct": 5.538,
-   "value": 5540.96,
-   "pnl": 3.37
+   "value": 5540.46,
+   "pnl": 2.87
   },
   {
    "id": 10,
    "name": "Family 10",
    "contribution": 8855.37,
    "share_pct": 8.855,
-   "value": 8860.76,
-   "pnl": 5.39
+   "value": 8859.95,
+   "pnl": 4.58
   },
   {
    "id": 11,
    "name": "Family 11",
    "contribution": 6352.88,
    "share_pct": 6.353,
-   "value": 6356.75,
-   "pnl": 3.87
+   "value": 6356.17,
+   "pnl": 3.29
   },
   {
    "id": 12,
    "name": "Family 12",
    "contribution": 9667.17,
    "share_pct": 9.667,
-   "value": 9673.06,
-   "pnl": 5.89
+   "value": 9672.17,
+   "pnl": 5.0
   },
   {
    "id": 13,
    "name": "Family 13",
    "contribution": 3931.21,
    "share_pct": 3.931,
-   "value": 3933.6,
-   "pnl": 2.39
+   "value": 3933.24,
+   "pnl": 2.03
   },
   {
    "id": 14,
    "name": "Family 14",
    "contribution": 4843.81,
    "share_pct": 4.844,
-   "value": 4846.76,
-   "pnl": 2.95
+   "value": 4846.32,
+   "pnl": 2.51
   }
  ],
  "equity_curve": [
@@ -2358,6 +2358,10 @@
   {
    "t": "2026-12-15T17:24:48Z",
    "equity": 100060.91
+  },
+  {
+   "t": "2026-12-15T17:27:35Z",
+   "equity": 100051.75
   }
  ],
  "errors": [
