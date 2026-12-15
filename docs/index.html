@@ -77,10 +77,12 @@ tr.trade:hover{background:#faf8f5}
 select,input,textarea{font-family:inherit}
 footer{max-width:1280px;margin:0 auto}
 .pos{color:var(--pos)}.neg{color:var(--neg)}
-.kpi .v{font-size:clamp(19px,2.1vw,27px);white-space:nowrap}.kpi{min-width:0}
+.kpi .v{font-size:clamp(19px,2.1vw,27px);overflow-wrap:anywhere}.kpi{min-width:0;overflow:hidden}
 header.top{flex-wrap:nowrap}nav{margin-left:auto}.runbox{flex-wrap:nowrap}#lastrun{white-space:nowrap}
 @media(max-width:900px){header.top{flex-wrap:wrap}.runbox{flex-wrap:wrap}}
+@media(max-width:700px){header.top{padding:10px 14px}nav{order:3;width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}nav button{white-space:nowrap;padding:7px 12px}.runbox{margin-left:auto}#lastrun,#runmsg{white-space:normal;max-width:48vw}.hero h1{font-size:40px}.badge{font-size:12px}.hero .sub{overflow-wrap:anywhere}table{display:block;overflow-x:auto}.chartbox{max-width:100%}html,body{overflow-x:hidden}}
 @media(max-width:720px){.hero{padding:34px 18px 18px}header.top{padding:10px 16px}#app.inner{padding:14px}main.frame{border-radius:22px;padding:8px;margin:6px 8px 24px}}
+.step{padding:18px}.step .n{width:28px;height:28px;border-radius:50%;background:#1c2024;color:#fff;display:grid;place-items:center;font-size:13px;margin-bottom:10px}.step h3{font-family:'Petrona',Georgia,serif;font-size:19px;margin:0 0 6px}.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.rulecard{padding:18px}.rv{font-family:'Petrona',Georgia,serif;font-size:30px;font-weight:700}.rt{color:var(--muted);font-size:13px;margin-top:4px}
 .homecard{display:block;text-decoration:none;color:inherit;padding:20px}.homecard:hover{background:#faf8f5}.homecard h3{font-family:'Petrona',Georgia,serif;font-size:20px;margin:0 0 6px}.homecard p{color:var(--muted);margin:0 0 12px;font-size:14px}.homecard span{font-weight:600;font-size:14px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
@@ -439,7 +441,8 @@ function viewAnand(){
    ${kpi('Last session',pct(S.day_change_pct),'',cls(S.day_change_pct))}
    ${kpi('Trades completed',S.completed_trades,'committee needs ≥ 20')}
    ${kpi('Win rate',S.win_rate==null?'—':S.win_rate+'%','')}
-   ${kpi('Invested / cash',money(S.invested)+' / '+money(S.cash),S.open_positions+' open positions')}
+   ${kpi('Invested',money(S.invested),S.open_positions+' open positions')}
+   ${kpi('Cash',money(S.cash),S.cash_pct+'% of portfolio')}
   </div>
   <h2>How the portfolio is doing</h2><div class="card"><div class="chartbox"><canvas id="c3"></canvas></div></div>
   <h2>Best and worst completed trades</h2><div class="card">${bestWorst()}</div>
@@ -502,12 +505,36 @@ function bestWorst(){
 }
 
 function viewHome(){
-  const S=D.summary,card=(v,t,d)=>`<a class="card homecard" href="#${v}"><h3>${t}</h3><p>${d}</p><span>Open →</span></a>`;
-  $('#app').innerHTML=`<div class="grid k4">${kpi('Portfolio value',money(S.equity),pct(S.return_pct)+' since start',cls(S.return_pct))}${kpi('Completed trades',S.completed_trades+' / '+S.target_trades,'open positions: '+S.open_positions)}${kpi('Cash',S.cash_pct+'%','no margin, no shorting')}${kpi('Market',S.market_open?'OPEN':'Closed','updates every 15 min')}</div>
-  <h2>Where to go</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-  ${card('karthik','Investment Head','Every trade, the news behind it, rules, decisions, ignored news and alerts.')}
-  ${card('family','Client Families','All 14 families, side-by-side comparison and per-family reports by email.')}
-  ${card('anand','Owner Summary','Headline results and the profit &amp; loss statement including running costs.')}</div>`;
+  const S=D.summary,R=D.rules.active,bm=bench();
+  const rel=bm?bm.pool.slice(-1)[0]-bm.spy.slice(-1)[0]:null,spyRet=bm?bm.spy.slice(-1)[0]-100:null,dd=maxDD(D.equity_curve||[]);
+  const step=(n,t,d)=>`<div class="card step"><div class="n">${n}</div><h3>${t}</h3><p>${d}</p></div>`;
+  const rule=(v,t)=>`<div class="card rulecard"><div class="rv">${v}</div><div class="rt">${t}</div></div>`;
+  $('#app').innerHTML=`
+  <div class="grid k4">
+   ${kpi('Return since start',pct(S.return_pct),money(S.equity)+' pool value',cls(S.return_pct))}
+   ${kpi('S&amp;P 500 (SPY), same period',spyRet==null?'collecting':pct(spyRet),'benchmark')}
+   ${kpi('Ahead / behind the S&amp;P',rel==null?'collecting':pct(rel),'percentage points',rel==null?'':cls(rel))}
+   ${kpi('Worst dip so far',dd.toFixed(2)+'%','peak-to-trough',dd<0?'neg':'')}
+  </div>
+  <h2>Our fund vs the S&amp;P 500 <small>both indexed to 100 at the first reading</small></h2>
+  <div class="card"><div class="chartbox"><canvas id="ho1"></canvas></div></div>
+  <h2>How the fund decides <small>every step is logged and visible</small></h2>
+  <div class="grid k4">
+   ${step('1','Read the news','Alpaca News, SEC 8-K filings and press wires are scanned all through the US session.')}
+   ${step('2','Score it','An AI reads each story and rates how likely it is to move the stock, weighted by how reliable the source has been.')}
+   ${step('3','Check the rules','Code, not the AI, checks price, liquidity, position size and cash before any order. No link to a news story means no trade.')}
+   ${step('4','Trade and explain','Buy, hold at most '+R.max_hold_trading_days+' trading days, sell, and write down why. Every order is traceable.')}
+  </div>
+  <h2>Guardrails <small>enforced in code, not left to the AI</small></h2>
+  <div class="grid k4">
+   ${rule(R.max_position_pct+'%','maximum in any one stock')}
+   ${rule(R.max_hold_trading_days+' days','longest we hold a position')}
+   ${rule(R.min_cash_pct+'%','always kept in cash')}
+   ${rule('No debt','no margin, no short selling')}
+  </div>
+  <p class="note">Paper trading on Alpaca with pretend money. Pool value, comparison and trade results all update automatically every ~15 minutes during US trading days.</p>`;
+  if(bm)pctLine('ho1',bm.labels,[{label:'Anchorline fund',data:bm.pool,color:'#1c2024'},{label:'S&P 500 (SPY)',data:bm.spy,color:'#e0803a'}]);
+  else document.getElementById('ho1').parentNode.innerHTML='<span class="muted">The S&amp;P comparison fills in as the system records market readings on each run.</span>';
 }
 function render(){
   destroyCharts();
