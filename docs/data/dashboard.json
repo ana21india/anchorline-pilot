@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:45:40Z",
+ "generated_at": "2026-12-15T15:48:44Z",
  "pilot": {
   "start_date": "2026-12-15",
   "end_date": "2026-12-20",
@@ -20,7 +20,7 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-15",
-  "total_cost_usd": 0
+  "total_cost_usd": 0.0336
  },
  "positions": [],
  "trades": [],
@@ -134,7 +134,17 @@
    "text": "Anchorline pilot \u2014 daily report for the US session of 2026-12-15\n\nPortfolio value: $100,000.00  (+0.00% since start, +0.00% last session)\nCash: $100,000.00 (100.0%)  |  Completed trades: 0 (target \u2265 20), wins 0/0\n\n1) WHAT WAS DONE IN THE LAST SESSION (2026-12-14)\n   No trades were made in the last session.\n\n2) EARLIER TRADES STILL OPEN\n   None.\n\n3) PLAN FOR TODAY (2026-12-15) \u2014 orders go in only after the 9:30 ET open (20:00 IST)\n   No new buys planned: report delayed; plan executed at the open. A trade without a good reason is worse than no trade.\n   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).\n\n4) LEARNING \u2014 source trust\n   sec_8k: 0.60 (prior 0.60; 0W/0L)\n   alpaca_benzinga: 0.55 (prior 0.55; 0W/0L)\n   prnewswire: 0.50 (prior 0.50; 0W/0L)\n   globenewswire: 0.50 (prior 0.50; 0W/0L)\n\n5) EMAILS AND CONDITION CHANGES\n   Email from no-reply@google.com '\u2705 Finish setting up your Windows with Google': Not from the authorised address; logged, not acted on.\n   Email from no-reply@accounts.google.com 'Security alert': Not from the authorised address; logged, not acted on.\n   Email from no-reply@accounts.google.com 'Security alert': Not from the authorised address; logged, not acted on.\n   Email from no-reply@accounts.google.com 'Security alert': Not from the authorised address; logged, not acted on.\n\nRunning cost since 2026-12-14: $0.00 (LLM); hosting, broker and email are free tiers.\nRules in force: max_position_pct=10.0, max_hold_trading_days=3, min_cash_pct=10.0, stop_loss_pct=4.0, take_profit_pct=6.0, trading_paused=False\nPaper trading only \u2014 no real money. Pre-market and after-hours trading are not part of this pilot."
   }
  ],
- "costs": [],
+ "costs": [
+  {
+   "date": "2026-12-15",
+   "llm_usd": 0.0336,
+   "calls": 5,
+   "tokens_in": 8066,
+   "tokens_out": 12459,
+   "infra_usd": 0.0,
+   "total_usd": 0.0336
+  }
+ ],
  "families": [
   {
    "id": 1,
@@ -257,6 +267,10 @@
   {
    "t": "2026-12-15T15:45:40Z",
    "equity": 100000.0
+  },
+  {
+   "t": "2026-12-15T15:48:44Z",
+   "equity": 100000.0
   }
  ],
  "errors": [
@@ -269,6 +283,16 @@
    "at": "2026-12-15T15:44:34Z",
    "where": "scan",
    "error": "GET https://data.alpaca.markets/v2/stocks/snapshots -> 400: {\"message\":\"code=400, message=invalid symbol: COF-PN\"}\n"
+  },
+  {
+   "at": "2026-12-15T15:47:21Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-15T15:48:44Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: model gemini-3.5-flash returned no JSON (tokens out=2996): '{\"evaluations\":[{\"id\":\"sec-78c6d5d60d4fb6ed\",\"actionable\":false,\"ticker\":\"DAKT\",\"direction\":\"none\",\"event_type\":\"other\",\"sector\":\"Technology\",\"confide'"
   }
  ]
 }
