@@ -42,7 +42,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
   <div class="hdr"><div>
   <h1>Anchorline Capital · News-Driven Paper-Trading Pilot</h1>
   <div class="sub" id="sub">Loading…</div></div>
-  <div><button class="runbtn" id="runbtn" title="Starts one extra trading run now (the system also runs by itself every ~15 minutes)">▶ Run now</button><span id="runmsg"></span></div></div>
+  <div><button class="runbtn" id="runbtn" title="Starts one extra trading run now (the system also runs by itself every ~15 minutes)">▶ Run now</button><span id="runmsg"></span><div id="lastrun" style="font-size:12px;opacity:.9;margin:6px 0 0 14px;text-align:right"></div></div></div>
 </header>
 <nav>
   <button data-v="karthik">Investment Head — Karthik</button>
@@ -228,12 +228,17 @@ const src=new URLSearchParams(location.search).get('data')||(location.hostname.e
 fetch(src+'?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   D=d;
   $('#sub').textContent=`Pilot ${d.pilot.start_date} → ${d.pilot.end_date} · market ${d.summary.market_open?'OPEN':'closed'} · last update ${ist(d.generated_at)} · updates every 15 min`;
-  render();
+  render();showLast();
 }).catch(()=>{
   $('#sub').textContent='Waiting for the first scheduled run';
   $('#app').innerHTML='<div class="card">The system has not published data yet. The first automatic run will fill this dashboard (runs every 15 minutes on US trading days from 17:30 IST).</div>';
   render();
 });
+function showLast(){
+  if(!D)return;const t=new Date(D.generated_at),m=Math.max(0,Math.round((Date.now()-t)/60000));
+  $('#lastrun').textContent='Last run: '+ist(D.generated_at)+' ('+(m<1?'just now':m<90?m+' min ago':Math.round(m/60)+' h ago')+')';
+}
+setInterval(showLast,30000);
 const RUN_URL='https://anchorline-pilot-lime.vercel.app/api/run',ACTIONS_URL='https://github.com/ana21india/anchorline-pilot/actions/workflows/tick.yml';
 $('#runbtn').onclick=async()=>{
   const b=$('#runbtn'),m=$('#runmsg');b.disabled=true;m.textContent='Starting a run…';
