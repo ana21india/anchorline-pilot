@@ -57,7 +57,7 @@ def queue_candidates(ctx, candidates):
         t = {"id": next_trade_id(st), "ticker": c["ticker"], "status": "queued",
              "created_at": iso(), "session_date": ctx.session_date, **{k: c[k] for k in (
                  "news", "event_type", "sector", "confidence", "trust", "score", "rationale", "key_risk",
-                 "price_at_signal", "prev_close")},
+                 "price_at_signal", "prev_close", "dollar_volume")},
              "risk_checks": [], "entry": {}, "exit": {}, "trims": [], "realized_pnl": 0.0}
         st["trades"].append(t)
         queued.add(c["ticker"])
@@ -138,6 +138,16 @@ def check_and_size(ctx, t, account, open_syms):
     if not t.get("news", {}).get("url"):
         return fail("no news link (rule: every trade needs a news event)")
     checks.append("ok news event with link")
+    try:
+        from datetime import datetime
+        age = (now_utc() - datetime.fromisoformat(t["news"]["published_at"].replace("Z", "+00:00"))).total_seconds() / 3600
+        checks.append(f"ok news is {age:.1f} h old (max {r['max_news_age_hours']} h): {t['news']['source_name']}")
+    except (KeyError, ValueError, TypeError):
+        pass
+    checks.append(f"ok quality score {t['score']:.2f} >= {r['min_score']} "
+                  f"(confidence {t['confidence']:.2f} x source trust {t['trust']:.2f}/0.50)")
+    if t.get("dollar_volume"):
+        checks.append(f"ok liquidity: avg daily traded value ${t['dollar_volume'] / 1e6:,.0f}M >= ${r['min_dollar_volume'] / 1e6:,.0f}M")
     if entries_today(ctx) >= r["max_new_trades_per_day"]:
         return fail(f"daily entry limit {r['max_new_trades_per_day']} reached")
     if len(open_syms) >= r["max_open_positions"]:
@@ -164,6 +174,7 @@ def check_and_size(ctx, t, account, open_syms):
     prev = snapshot_prev_close(snap) or t.get("prev_close")
     if not price or price < r["min_price"]:
         return fail(f"price {price} below minimum {r['min_price']}")
+    checks.append(f"ok price ${price:,.2f} >= ${r['min_price']:.0f}")
     if prev:
         gap = (price / prev - 1) * 100
         if gap > r["max_gap_pct"]:

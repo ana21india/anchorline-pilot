@@ -148,6 +148,7 @@ def scan(ctx):
                 "confidence": conf, "trust": round(t, 4), "score": score,
                 "rationale": str(ev.get("rationale", ""))[:800], "key_risk": str(ev.get("key_risk", ""))[:300],
                 "price_at_signal": ok[ticker]["price"], "prev_close": ok[ticker]["prev_close"],
+                "dollar_volume": ok[ticker]["dollar_volume"],
                 "found_at": iso()}
         sector_banned = any(b.lower() in cand["sector"].lower() for b in rules.get("banned_sectors") or [] if b)
         if sector_banned:
