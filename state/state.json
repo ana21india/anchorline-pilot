@@ -548,7 +548,7 @@
    "dollar_volume": 80930547.27,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.85 >= 0.55 (confidence 0.85 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $81M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -586,7 +586,7 @@
    "dollar_volume": 54300411.31714286,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $54M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -624,7 +624,7 @@
    "dollar_volume": 22389508.87,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.62 >= 0.55 (confidence 0.62 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $22M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4364,6 +4364,14 @@
    "positions": 7,
    "open": true,
    "spy": 693.59
+  },
+  {
+   "at": "2026-12-15T19:58:17Z",
+   "equity": 99705.24,
+   "cash": 70831.59,
+   "positions": 7,
+   "open": true,
+   "spy": 692.8
   }
  ],
  "news_seen": {
@@ -4842,7 +4850,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-15T19:44:08Z",
-  "last_tick_at": "2026-12-15T19:45:19Z",
+  "last_tick_at": "2026-12-15T19:58:17Z",
   "trade_seq": 13,
   "errors": [
    {
