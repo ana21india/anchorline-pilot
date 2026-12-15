@@ -40,6 +40,7 @@ class FakeBroker:
         self.cash = 100000.0
         self.pos = {}      # sym -> [qty, avg]
         self.px = {s: rng.uniform(20, 400) for s in UNIVERSE}
+        self.px["SPY"] = 500.0
         self.prev = dict(self.px)
         self.orders = {}
         self.last_equity = 100000.0

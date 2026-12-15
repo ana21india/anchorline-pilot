@@ -187,6 +187,18 @@ function decisionsTable(){
 }
 
 /* ================= Client families: overview, compare, detail, email ================= */
+function normalise(d){
+  d.families.forEach(f=>{f.contact_name=f.contact_name||('Contact of '+f.name);f.contact_email=f.contact_email||('family'+String(f.id).padStart(2,'0')+'@anchorline-demo.example')});
+  d.stakeholders=d.stakeholders||[{id:'karthik',name:'Karthik (Investment Head)',email:'karthik@anchorline-demo.example'},{id:'anand',name:'Mr Anand (Owner)',email:'anand@anchorline-demo.example'},{id:'committee',name:'Investment Committee',email:'committee@anchorline-demo.example'}];
+  return d}
+function maxDD(c){let pk=0,dd=0;c.forEach(p=>{pk=Math.max(pk,p.equity);if(pk)dd=Math.min(dd,p.equity/pk-1)});return dd*100}
+function bench(){const c=(D.equity_curve||[]).filter(p=>p.spy);if(c.length<2)return null;const e0=c[0].equity,s0=c[0].spy;return{labels:c.map(p=>ist(p.t).replace(' IST','')),pool:c.map(p=>+(p.equity/e0*100).toFixed(3)),spy:c.map(p=>+(p.spy/s0*100).toFixed(3))}}
+function profitBy(key,sh){const m={};D.trades.forEach(t=>{if(t.pnl==null||!['open','closed','exit_pending'].includes(t.status))return;const k=key(t)||'Unknown';m[k]=(m[k]||0)+t.pnl*sh});return Object.entries(m).sort((a,b)=>b[1]-a[1])}
+function pctLine(id,labels,sets){
+  if(!window.Chart)return;
+  charts.push(new Chart(document.getElementById(id),{type:'line',data:{labels,datasets:sets.map((s,i)=>({label:s.label,data:s.data,borderColor:s.color,backgroundColor:s.color,pointRadius:0,tension:.2,borderWidth:2}))},
+   options:{animation:false,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom'}},scales:{x:{ticks:{maxTicksLimit:8,color:'#6b737c'},grid:{display:false}},y:{ticks:{callback:v=>v.toFixed(1),color:'#6b737c'},grid:{color:'#eeece6'}}}}}));
+}
 const FAM={tab:'overview',f:1,sel:[2,4],sort:'id',dir:1};
 const PAL=['#0f4c5c','#d97706','#7c3aed','#059669','#be123c'];
 const EMAIL_URL='https://anchorline-pilot-lime.vercel.app/api/email',SQUAD='squad_1@pg27.mesaschool.co';
@@ -250,6 +262,12 @@ function famOverview(){
    ${kpi('Largest share',esc(big.name),(fshare(big)*100).toFixed(2)+'% · '+money(big.contribution))}
    ${kpi('Smallest share',esc(small.name),(fshare(small)*100).toFixed(2)+'% · '+money(small.contribution))}
   </div>
+  ${(()=>{const b=bench(),dd=maxDD(D.equity_curve||[]),big=D.positions.slice().sort((x,y)=>y.weight_pct-x.weight_pct)[0];
+    const rel=b?(b.pool.slice(-1)[0]-b.spy.slice(-1)[0]):null;
+    return `<div class="grid k4" style="margin-top:14px">${kpi('Max drawdown',dd.toFixed(2)+'%','worst peak-to-trough fall of the pool',dd<0?'neg':'')}
+     ${kpi('Largest position',big?esc(big.symbol)+' '+big.weight_pct+'%':'none','cap '+D.rules.active.max_position_pct+'% per stock')}
+     ${kpi('Cash',S.cash_pct+'%','minimum kept '+D.rules.active.min_cash_pct+'%')}
+     ${kpi('Pool vs S&P 500',rel==null?'collecting data':pct(rel),'same period, SPY as the benchmark',rel==null?'':cls(rel))}</div>`})()}
   <h2>All 14 families in one place <small>click a column to sort</small></h2>
   <div class="card"><table><tr>${th('id','Family')}${th('contact','Contact (demo)')}${th('contribution','Contributed')}${th('share','Share')}${th('value','Value today')}${th('gain','Gain / loss')}<th>Return</th><th></th></tr>
    ${sortRows(F).map(f=>`<tr><td><b>${esc(f.name)}</b></td><td>${esc(f.contact_name)}<div class="muted" style="font-size:12px">${esc(f.contact_email)}</div></td>
@@ -258,6 +276,7 @@ function famOverview(){
    <tr><td><b>Total</b></td><td></td><td><b>${money(tot)}</b></td><td>100%</td><td><b>${money(S.equity)}</b></td><td class="${cls(S.pnl)}"><b>${money(S.pnl)}</b></td><td></td><td></td></tr></table></div>
   <div class="grid two" style="margin-top:0"><div><h2>Value by family</h2><div class="card"><div class="chartbox"><canvas id="fo1"></canvas></div></div></div>
    <div><h2>Where the pool is invested</h2><div class="card"><div class="chartbox"><canvas id="fo2"></canvas></div></div></div></div>
+  <h2>Pool vs S&P 500 <small>both indexed to 100 at the first reading</small></h2><div class="card"><div class="chartbox"><canvas id="fo4"></canvas></div></div>
   <h2>Gain / loss by family <small>identical % for everyone; bigger contribution = bigger dollar gain</small></h2><div class="card"><div class="chartbox"><canvas id="fo3"></canvas></div></div>
   <p class="note">How real wealth managers report this: a pooled portfolio is usually split into per-client accounts with their own statements; performance is shown as time-weighted return against a benchmark, plus holdings, cost basis, realised vs unrealised gains, and a periodic review letter. Here each family's statement is its pro-rata slice.</p>`;
 }
@@ -288,7 +307,14 @@ function famDetail(){
    ${kpi('Share of the pool',(sh*100).toFixed(2)+'%','of '+money(S.equity))}</div>
   <div class="card" style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><b>${esc(f.name)}</b> · contact ${esc(f.contact_name)} <span class="muted">(${esc(f.contact_email)} - demo)</span></div>
    <div><button class="mini mail" onclick="openMail(${f.id})">✉ Email this stakeholder</button> <button class="mini" onclick="dlCsv(${f.id})">⬇ Holdings CSV</button></div></div>
+  ${(()=>{const big=D.positions.slice().sort((x,y)=>y.weight_pct-x.weight_pct)[0],dd=maxDD(D.equity_curve||[]);
+    return `<div class="grid k4" style="margin-top:14px">${kpi('Max drawdown',dd.toFixed(2)+'%','of the pool since start',dd<0?'neg':'')}
+     ${kpi('Largest position',big?esc(big.symbol)+' '+big.weight_pct+'%':'none','of the pool')}
+     ${kpi('Cash',S.cash_pct+'%',money(S.cash*sh)+' of this family')}
+     ${kpi('Open positions',D.positions.length,'max '+D.rules.active.max_open_positions)}</div>`})()}
   <h2>Value of this family's share</h2><div class="card"><div class="chartbox"><canvas id="fd1"></canvas></div></div>
+  <div class="grid two" style="margin-top:0;grid-template-columns:1fr 1fr"><div><h2>Profit by stock <small>this family's portion</small></h2><div class="card"><div class="chartbox"><canvas id="fd2"></canvas></div></div></div>
+   <div><h2>Profit by sector</h2><div class="card"><div class="chartbox"><canvas id="fd3"></canvas></div></div></div></div>
   <h2>What this family's money is invested in now</h2><div class="card">${D.positions.length?`<table><tr><th>Stock</th><th>Shares (portion)</th><th>Value</th><th>P&L</th></tr>${D.positions.map(p=>`<tr><td><b>${esc(p.symbol)}</b></td><td>${(p.qty*sh).toFixed(2)}</td><td>${money(p.value*sh)}</td><td class="${cls(p.pnl_pct)}">${pct(p.pnl_pct)}</td></tr>`).join('')}<tr><td class="muted">Cash</td><td></td><td>${money(S.cash*sh)}</td><td></td></tr></table>`:`<span class="muted">Fully in cash (${money(S.cash*sh)}).</span>`}</div>
   <h2>Trades behind this family's result <small>with this family's portion</small></h2><div class="card">${T.length?`<table><tr><th>Stock</th><th>Status</th><th>News</th><th>Pool P&L</th><th>This family's portion</th></tr>${T.slice(0,25).map(t=>`<tr><td><b>${esc(t.ticker)}</b></td><td><span class="chip st-${t.status}">${t.status.replace('_',' ')}</span></td><td><a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline.slice(0,90))}</a></td><td class="${cls(t.pnl)}">${t.pnl==null?'—':money(t.pnl)}</td><td class="${cls(t.pnl)}">${t.pnl==null?'—':money(t.pnl*sh)}</td></tr>`).join('')}</table>`:'<span class="muted">No trades yet.</span>'}</div>
   <p class="note">Rules protecting this money: no stock above ${D.rules.active.max_position_pct}% of the pool, at least ${D.rules.active.min_cash_pct}% kept in cash, no borrowing, every trade tied to a news event and sold within ${D.rules.active.max_hold_trading_days} trading days.</p>`;
@@ -300,13 +326,17 @@ function famCharts(){
     barChart('fo1',F.map(f=>f.name.replace('Family ','F')),F.map(f=>+fval(f).toFixed(2)));
     const pos=D.positions.map(p=>[p.symbol,p.value]);pos.push(['Cash',S.cash]);
     if(window.Chart)charts.push(new Chart(document.getElementById('fo2'),{type:'doughnut',data:{labels:pos.map(x=>x[0]),datasets:[{data:pos.map(x=>x[1]),backgroundColor:['#0f4c5c','#d97706','#7c3aed','#059669','#be123c','#2563eb','#ca8a04','#0891b2','#9333ea','#65a30d','#dc2626','#475569','#a8a29e']}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'right'},tooltip:{callbacks:{label:x=>x.label+': '+money(x.parsed)}}}}}));
+    const bm=bench();if(bm)pctLine('fo4',bm.labels,[{label:'Anchorline pool',data:bm.pool,color:'#0f4c5c'},{label:'S&P 500 (SPY)',data:bm.spy,color:'#d97706'}]);
+    else document.getElementById('fo4').parentNode.innerHTML='<span class="muted">The benchmark line fills in as the system records S&P 500 readings (from the next runs).</span>';
     barChart('fo3',F.map(f=>f.name.replace('Family ','F')),F.map(f=>+fgain(f).toFixed(2)),F.map(f=>fgain(f)>=0?'#1a7f4b':'#b23a3a'));
   }else if(FAM.tab==='compare'&&FAM.sel.length){
     const sel=FAM.sel.map(famById);
     multiLine('fc1',labels,sel.map(f=>({label:f.name,data:c.map(p=>+(p.equity*fshare(f)).toFixed(2))})));
     if(window.Chart)charts.push(new Chart(document.getElementById('fc2'),{type:'bar',data:{labels:sel.map(f=>f.name),datasets:[{label:'Contributed',data:sel.map(f=>f.contribution),backgroundColor:'#9db8bf',borderRadius:4},{label:'Value today',data:sel.map(f=>+fval(f).toFixed(2)),backgroundColor:'#0f4c5c',borderRadius:4}]},options:{animation:false,maintainAspectRatio:false,plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:x=>x.dataset.label+': '+money(x.parsed.y)}}},scales:{y:{ticks:{callback:v=>'$'+Math.round(v).toLocaleString('en-US')}}}}}));
   }else if(FAM.tab==='detail'){
-    const f=famById(FAM.f);lineChart('fd1',labels,c.map(p=>+(p.equity*fshare(f)).toFixed(2)),f.name);
+    const f=famById(FAM.f),sh=fshare(f);lineChart('fd1',labels,c.map(p=>+(p.equity*sh).toFixed(2)),f.name);
+    const col=a=>a.map(x=>x[1]>=0?'#1a7f4b':'#b23a3a'),ps=profitBy(t=>t.ticker,sh),pc=profitBy(t=>t.sector,sh);
+    barChart('fd2',ps.map(x=>x[0]),ps.map(x=>+x[1].toFixed(2)),col(ps));barChart('fd3',pc.map(x=>x[0]),pc.map(x=>+x[1].toFixed(2)),col(pc));
   }
 }
 function dlCsv(id){
@@ -316,6 +346,9 @@ function dlCsv(id){
 }
 /* ---- email pop-up ---- */
 function openMail(fid){
+  try{ openMail_(fid) }catch(e){ alert('Could not open the email pop-up: '+e.message) }
+}
+function openMail_(fid){
   const f=famById(fid);
   $('#mFam').innerHTML=D.families.map(x=>`<option value="${x.id}" ${x.id===f.id?'selected':''}>${esc(x.name)}</option>`).join('');
   $('#mWho').innerHTML=`<option value="family">${esc(f.name)} contact (${esc(f.contact_name)})</option>`+D.stakeholders.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('');
@@ -365,7 +398,7 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=
 window.addEventListener('hashchange',render);
 const src=new URLSearchParams(location.search).get('data')||(location.hostname.endsWith('github.io')?'data/dashboard.json':'https://ana21india.github.io/anchorline-pilot/data/dashboard.json');
 fetch(src+'?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  D=d;
+  D=normalise(d);
   $('#sub').textContent=`Pilot ${d.pilot.start_date} → ${d.pilot.end_date} · market ${d.summary.market_open?'OPEN':'closed'} · last update ${ist(d.generated_at)} · updates every 15 min`;
   render();showLast();
 }).catch(()=>{

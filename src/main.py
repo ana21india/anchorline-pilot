@@ -6,6 +6,7 @@ import time
 from datetime import datetime, timedelta, timezone
 
 from . import dashboard, inbox, report, signals, trading
+from .alpaca import snapshot_price
 from .state import iso, load_settings, load_state, log_error, now_utc, save_state
 
 
@@ -157,8 +158,13 @@ def tick(ctx):
         _maybe_digest(ctx)
     account = ctx.broker.account()
     positions = ctx.broker.positions()
+    spy = None
+    try:   # S&P 500 proxy for the dashboard's benchmark line; must never break a run
+        spy = snapshot_price(ctx.broker.snapshots(["SPY"]).get("SPY"))
+    except Exception as e:  # noqa: BLE001
+        ctx.log("benchmark", e)
     st["snapshots"].append({"at": iso(), "equity": float(account["equity"]), "cash": float(account["cash"]),
-                            "positions": len(positions), "open": ctx.is_open})
+                            "positions": len(positions), "open": ctx.is_open, "spy": spy})
     st["meta"]["last_tick_at"] = iso()
     dashboard.export(ctx, account, positions)
 

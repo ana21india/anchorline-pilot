@@ -93,7 +93,7 @@ def export(ctx, account, positions):
         fams.append({**f, "share_pct": round(share * 100, 3), "value": round(share * equity, 2),
                      "pnl": round(share * (equity - init), 2)})
 
-    curve = [{"t": x["at"], "equity": x["equity"]} for x in st["snapshots"]]
+    curve = [{"t": x["at"], "equity": x["equity"], "spy": x.get("spy")} for x in st["snapshots"]]
     data = {
         "generated_at": iso(),
         "pilot": s["pilot"],
