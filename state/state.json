@@ -1164,17 +1164,13 @@
    "prev_close": 52.5,
    "dollar_volume": 26388367.758750003,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $26M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0023",
@@ -1204,17 +1200,13 @@
    "prev_close": 13.515,
    "dollar_volume": 97427557.53,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $97M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0024",
@@ -1244,17 +1236,13 @@
    "prev_close": 42.34,
    "dollar_volume": 71324011.515,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 4.3 h old (max 20 h): Benzinga (RSS)",
-    "ok quality score 0.68 >= 0.55 (confidence 0.80 x source trust 0.42/0.50)",
-    "ok liquidity: avg daily traded value $71M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0025",
@@ -1283,17 +1271,13 @@
    "prev_close": 37.665,
    "dollar_volume": 54175711.765,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $54M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0026",
@@ -1323,17 +1307,13 @@
    "prev_close": 327.665,
    "dollar_volume": 12014761242.343124,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.60 >= 0.55 (confidence 0.60 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $12,015M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0027",
@@ -1363,17 +1343,13 @@
    "prev_close": 237.8,
    "dollar_volume": 357754698.70125,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.6 h old (max 20 h): Nasdaq.com",
-    "ok quality score 0.75 >= 0.55 (confidence 0.83 x source trust 0.45/0.50)",
-    "ok liquidity: avg daily traded value $358M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0028",
@@ -1403,17 +1379,13 @@
    "prev_close": 9.18,
    "dollar_volume": 454886862.846875,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Benzinga (RSS)",
-    "ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50)",
-    "ok liquidity: avg daily traded value $455M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0029",
@@ -1443,17 +1415,13 @@
    "prev_close": 319.14,
    "dollar_volume": 136270977.3025,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Nasdaq.com",
-    "ok quality score 0.68 >= 0.55 (confidence 0.75 x source trust 0.45/0.50)",
-    "ok liquidity: avg daily traded value $136M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0030",
@@ -1483,17 +1451,13 @@
    "prev_close": 54.165,
    "dollar_volume": 18254630.3717125,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Nasdaq.com",
-    "ok quality score 0.65 >= 0.55 (confidence 0.72 x source trust 0.45/0.50)",
-    "ok liquidity: avg daily traded value $18M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0031",
@@ -1523,17 +1487,13 @@
    "prev_close": 53.39,
    "dollar_volume": 148275222.3925,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 2.2 h old (max 20 h): Benzinga (RSS)",
-    "ok quality score 0.64 >= 0.55 (confidence 0.75 x source trust 0.42/0.50)",
-    "ok liquidity: avg daily traded value $148M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0032",
@@ -1563,17 +1523,13 @@
    "prev_close": 39.975,
    "dollar_volume": 327123152.31125,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.6 h old (max 20 h): Nasdaq.com",
-    "ok quality score 0.70 >= 0.55 (confidence 0.78 x source trust 0.45/0.50)",
-    "ok liquidity: avg daily traded value $327M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0033",
@@ -1603,17 +1559,13 @@
    "prev_close": 99.16,
    "dollar_volume": 99424388.87375,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.65 >= 0.55 (confidence 0.75 x source trust 0.43/0.50)",
-    "ok liquidity: avg daily traded value $99M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   }
  ],
  "decisions": [
@@ -14464,6 +14416,14 @@
    "positions": 10,
    "open": true,
    "spy": 696.66
+  },
+  {
+   "at": "2026-12-16T20:04:30Z",
+   "equity": 99969.21,
+   "cash": 62751.29,
+   "positions": 10,
+   "open": true,
+   "spy": 698.19
   }
  ],
  "news_seen": {
@@ -15674,7 +15634,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-16T19:36:06Z",
-  "last_tick_at": "2026-12-16T19:50:17Z",
+  "last_tick_at": "2026-12-16T20:04:30Z",
   "trade_seq": 33,
   "errors": [
    {
