@@ -136,8 +136,6 @@ function lineChart(id,labels,data,label){
 }
 function curve(scale=1){const c=(D.equity_curve||[]);return{labels:c.map(p=>ist(p.t).replace(' IST','')),data:c.map(p=>+(p.equity*scale).toFixed(2))}}
 
-const ST_LABEL={queued:'planned buy',entry_pending:'buying…',open:'holding',exit_pending:'selling…',closed:'sold',rejected:'not bought',cancelled:'not bought',expired:'not bought'};
-const stLabel=s=>ST_LABEL[s]||s.replace('_',' ');
 const KT_TABS=[['overview','Overview'],['trades','Trades'],['news','News &amp; decisions'],['rules','Rules &amp; emails'],['system','Reports &amp; system']];
 function ktTab(){const t=new URLSearchParams(location.hash.split('?')[1]||'').get('t');return KT_TABS.some(x=>x[0]===t)?t:'overview'}
 function viewKarthik(){
@@ -175,10 +173,10 @@ function viewKarthik(){
 }
 let TR={f:'All',n:15};
 function tradesBlock(){
-  const st=['All','Holding','Sold','Not bought'],cnt=k=>D.trades.filter(t=>trGroup(t)===k||k==='All').length;
-  return `<p class="note"><b>holding</b> = already bought, we own the shares and are waiting to sell · <b>sold</b> = bought and then sold, the trade is complete · <b>not bought</b> = planned but blocked by a safety check · <b>planned buy</b> / <b>buying…</b> / <b>selling…</b> = an order is on its way.</p><div class="filters" id="trf">${st.map(k=>`<span class="chip ${TR.f===k?'on':''}" data-f="${k}">${k} · ${cnt(k)}</span>`).join('')}</div><div id="trt">${tradesTable(TR.n)}</div>`;
+  const st=['All','Open','Closed','Other'],cnt=k=>D.trades.filter(t=>trGroup(t)===k||k==='All').length;
+  return `<div class="filters" id="trf">${st.map(k=>`<span class="chip ${TR.f===k?'on':''}" data-f="${k}">${k} · ${cnt(k)}</span>`).join('')}</div><div id="trt">${tradesTable(TR.n)}</div>`;
 }
-function trGroup(t){return ['open','exit_pending','entry_pending','queued'].includes(t.status)?'Holding':t.status==='closed'?'Sold':'Not bought'}
+function trGroup(t){return ['open','exit_pending','entry_pending'].includes(t.status)?'Open':t.status==='closed'?'Closed':'Other'}
 function wireTrades(){
   document.querySelectorAll('tr.trade').forEach(r=>r.onclick=()=>{const d=document.getElementById('d-'+r.dataset.id);d.style.display=d.style.display==='none'?'':'none'});
   document.querySelectorAll('#trf .chip').forEach(c=>c.onclick=()=>{TR.f=c.dataset.f;TR.n=15;$('#trb').innerHTML=tradesBlock();wireTrades()});
@@ -193,7 +191,7 @@ function tradesTable(limit=15,latest=false){
   const total=T.length;T=T.slice(0,limit);
   if(!T.length)return '<span class="muted">No trades here yet.</span>';
   return `<table><tr><th>ID</th><th>Stock</th><th>Status</th><th>Bought (session)</th><th>Shares</th><th>Entry</th><th>Exit</th><th>Return</th><th>Event</th><th>Score</th><th>Sell by</th></tr>${T.map(t=>`
-   <tr class="trade" data-id="${t.id}"><td>${t.id}</td><td><b>${esc(t.ticker)}</b></td><td><span class="chip st-${t.status}">${stLabel(t.status)}</span>${(t.status==='rejected'||t.status==='cancelled'||t.status==='expired')&&t.note?`<div class="muted" style="font-size:12px;margin-top:4px;max-width:260px;white-space:normal">${esc(t.note.replace(/^Risk gate: /,'Not bought: '))}</div>`:''}</td>
+   <tr class="trade" data-id="${t.id}"><td>${t.id}</td><td><b>${esc(t.ticker)}</b></td><td><span class="chip st-${t.status}">${t.status.replace('_',' ')}</span>${(t.status==='rejected'||t.status==='cancelled'||t.status==='expired')&&t.note?`<div class="muted" style="font-size:12px;margin-top:4px;max-width:260px;white-space:normal">${esc(t.note)}</div>`:''}</td>
    <td>${esc(t.entry_session||'—')}</td><td>${t.qty??'—'}</td><td>${money(t.entry_price)}</td><td>${money(t.exit_price)}</td>
    <td class="${cls(t.return_pct)}">${pct(t.return_pct)}</td><td>${esc(t.event_type||'')}</td><td>${t.score?.toFixed(2)}</td><td>${esc(t.deadline||'—')}</td></tr>
    <tr class="detail" id="d-${t.id}" style="display:none"><td colspan="11">
