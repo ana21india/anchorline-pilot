@@ -57,6 +57,9 @@ class ScriptedBroker:
                  "market_value": str(q * self.px[s]), "unrealized_pl": "0", "unrealized_plpc": "0"}
                 for s, q in self.pos.items() if q]
 
+    def daily_dollar_volume(self, syms, start, end):
+        return {s: 5e8 for s in syms}
+
     def asset(self, s):
         return {"tradable": True, "status": "active", "exchange": "NASDAQ"}
 
@@ -436,3 +439,95 @@ def test_F_news_about_a_stock_we_do_not_hold_is_ignored_without_error():
     ctx._llm = _LLM({"evaluations": []})
     trading.exit_on_news(ctx)
     assert ctx.state["trades"][0]["status"] == "open"
+
+
+# ---------------------------------------------------------------- G: dead links, future dates, old datelines
+from src import news as news_mod  # noqa: E402
+
+
+class _Resp:
+    def __init__(self, code):
+        self.status_code = code
+
+
+def _checker(code=None, exc=None):
+    def f(url, **kw):
+        if exc:
+            raise exc
+        return _Resp(code)
+    return f
+
+
+def _item(**kw):
+    now = state_mod.now_utc()
+    it = {"id": "g1", "headline": "AAA wins contract", "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ AAA wins.",
+          "url": "https://example.com/a", "published_at": state_mod.iso(now - timedelta(hours=1))}
+    it.update(kw)
+    return it
+
+
+def test_G_control_good_item_passes():
+    ok, why = news_mod.validate_item(_item(), state_mod.now_utc(), 20, _checker(200))
+    assert ok, why
+
+
+def test_G_dead_link_rejected():
+    for code in (404, 410):
+        ok, why = news_mod.validate_item(_item(), state_mod.now_utc(), 20, _checker(code))
+        assert not ok and "link" in why.lower(), (code, why)
+
+
+def test_G_unreachable_host_is_dead():
+    import requests
+    ok, why = news_mod.validate_item(_item(), state_mod.now_utc(), 20, _checker(exc=requests.ConnectionError("dns")))
+    assert not ok and "link" in why.lower()
+
+
+def test_G_blocked_or_throttled_is_could_not_check_not_dead():
+    for code in (401, 403, 429):
+        ok, why = news_mod.validate_item(_item(), state_mod.now_utc(), 20, _checker(code))
+        assert ok and "could not check" in why.lower(), (code, ok, why)
+
+
+def test_G_timeout_is_could_not_check_not_dead():
+    import requests
+    ok, why = news_mod.validate_item(_item(), state_mod.now_utc(), 20, _checker(exc=requests.Timeout("slow")))
+    assert ok and "could not check" in why.lower()
+
+
+def test_G_future_publish_time_rejected():
+    now = state_mod.now_utc()
+    ok, why = news_mod.validate_item(_item(published_at=state_mod.iso(now + timedelta(hours=6))), now, 20, _checker(200))
+    assert not ok and "future" in why.lower()
+
+
+def test_G_small_clock_skew_is_fine():
+    now = state_mod.now_utc()
+    ok, _ = news_mod.validate_item(_item(published_at=state_mod.iso(now + timedelta(minutes=2))), now, 20, _checker(200))
+    assert ok
+
+
+def test_G_old_dateline_rejected_even_if_publish_time_is_fresh():
+    now = datetime(2026, 12, 16, 15, 0, tzinfo=timezone.utc)
+    it = _item(summary="NEW YORK, Nov. 3, 2026 /PRNewswire/ -- AAA wins contract.",
+               published_at=state_mod.iso(now - timedelta(hours=1)))
+    ok, why = news_mod.validate_item(it, now, 20, _checker(200))
+    assert not ok and "dateline" in why.lower(), why
+
+
+def test_G_rejected_items_are_not_queued_and_the_reason_is_recorded():
+    from src import signals
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    now = state_mod.now_utc()
+    bad = {"id": "bad", "source_key": "alpaca_benzinga", "source_name": "A", "headline": "AAA soars on deal",
+           "summary": "s", "url": "https://example.com/dead", "published_at": state_mod.iso(now - timedelta(hours=1)),
+           "tickers": ["AAA"], "category": "announcement"}
+    ctx.fetch_news = lambda r: [bad]
+    ctx.check_url = _checker(404)
+    ctx._llm = _LLM({"evaluations": [{"id": "bad", "actionable": True, "ticker": "AAA", "direction": "long",
+                                      "confidence": 0.95, "sector": "Technology", "event_type": "contract",
+                                      "rationale": "r", "key_risk": "k"}]})
+    out = signals.scan(ctx)
+    assert out == [], out
+    assert any("link" in d["reason"].lower() for d in ctx.state["decisions"]), ctx.state["decisions"]

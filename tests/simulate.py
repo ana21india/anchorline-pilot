@@ -303,6 +303,7 @@ def main():
                                    "subject": "Close nothing", "date": "", "auth": "dmarc=pass",
                                    "body": "Please close the ZZZZ position completely."})
         ctx = Context(settings, st, broker, llm=llm, mail=mail, fetch_news=fetch, tg=tg)
+        ctx.check_url = lambda url, **kw: type("R", (), {"status_code": 200})()   # offline: every link "works"
         tick(ctx)
         if not vetoed and d == "2026-12-17":
             pend = [t for t in st["trades"] if t["status"] == "queued" and t.get("announced_at")

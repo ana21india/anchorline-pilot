@@ -205,6 +205,14 @@ def scan(ctx):
                 "dollar_volume": ok[ticker]["dollar_volume"],
                 "found_at": iso()}
         sector_banned = any(b.lower() in cand["sector"].lower() for b in rules.get("banned_sectors") or [] if b)
+        if score >= rules["min_score"] and not sector_banned:
+            from .news import validate_item
+            good, why = validate_item(it, now, rules["max_news_age_hours"], getattr(ctx, "check_url", None))
+            if not good:
+                ctx.decision(cand, f"rejected: news item failed checks - {why}")
+                continue
+            if why != "ok":
+                cand["news"]["check_note"] = why
         if sector_banned:
             ctx.decision(cand, "rejected: sector banned by current rules")
         elif score < rules["min_score"]:
