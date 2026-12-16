@@ -120,7 +120,7 @@
   {
    "id": "T0003",
    "ticker": "QURE",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-15T17:09:14Z",
    "session_date": "2026-12-15",
    "news": {
@@ -161,7 +161,7 @@
     "submitted_at": "2026-12-15T17:09:15Z",
     "session_date": "2026-12-15",
     "qty_filled": 225.0,
-    "qty_held": 225.0,
+    "qty_held": 0.0,
     "price": 20.52,
     "filled_at": "2026-12-15T17:09:15.706417916Z"
    },
@@ -170,13 +170,20 @@
     "client_order_id": "anc-s-QURE-T0003-1",
     "reason": "stop-loss hit (-4.6%)",
     "submitted_at": "2026-12-16T17:42:45Z",
-    "qty": 225
+    "qty": 225,
+    "price": 19.54,
+    "filled_qty": 225.0,
+    "filled_at": "2026-12-16T17:42:48.992842152Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -220.5,
    "deadline_date": "2026-12-17",
    "deadline_at_entry": "2026-12-17",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -4.776,
+   "closed_at": "2026-12-16T17:56:58Z",
+   "closed_session": "2026-12-16",
+   "learning": "source alpaca_fiscal.ai trust 0.50 -> 0.43"
   },
   {
    "id": "T0004",
@@ -1158,7 +1165,7 @@
    "dollar_volume": 26388367.758750003,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $26M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1198,7 +1205,7 @@
    "dollar_volume": 97427557.53,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $97M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1238,7 +1245,7 @@
    "dollar_volume": 71324011.515,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.68 >= 0.55 (confidence 0.80 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $71M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1277,7 +1284,7 @@
    "dollar_volume": 54175711.765,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $54M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1317,7 +1324,7 @@
    "dollar_volume": 12014761242.343124,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.60 >= 0.55 (confidence 0.60 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $12,015M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1357,7 +1364,7 @@
    "dollar_volume": 357754698.70125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.5 h old (max 20 h): Nasdaq.com",
+    "ok news is 1.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.75 >= 0.55 (confidence 0.83 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $358M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1397,7 +1404,7 @@
    "dollar_volume": 454886862.846875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.2 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $455M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -10574,11 +10581,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.5041,
+   "trust": 0.4305,
    "prior": 0.5,
    "wins": 2,
-   "losses": 2,
-   "trades": 4,
+   "losses": 3,
+   "trades": 5,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -10611,6 +10618,14 @@
      "return_pct": 5.843,
      "old": 0.4273,
      "new": 0.5041
+    },
+    {
+     "at": "2026-12-16T17:56:58Z",
+     "trade_id": "T0003",
+     "ticker": "QURE",
+     "return_pct": -4.776,
+     "old": 0.5041,
+     "new": 0.4305
     }
    ]
   }
@@ -12400,6 +12415,14 @@
    "positions": 11,
    "open": true,
    "spy": 693.05
+  },
+  {
+   "at": "2026-12-16T17:56:59Z",
+   "equity": 99618.88,
+   "cash": 62751.29,
+   "positions": 10,
+   "open": true,
+   "spy": 693.615
   }
  ],
  "news_seen": {
@@ -13453,7 +13476,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-16T17:28:37Z",
-  "last_tick_at": "2026-12-16T17:42:46Z",
+  "last_tick_at": "2026-12-16T17:56:59Z",
   "trade_seq": 28,
   "errors": [
    {
@@ -14050,6 +14073,10 @@
   {
    "at": "2026-12-16T17:42:45Z",
    "text": "SELL ORDER QURE [T0003]: 225 sh. Reason: stop-loss hit (-4.6%)"
+  },
+  {
+   "at": "2026-12-16T17:56:58Z",
+   "text": "TRADE CLOSED QURE [T0003]: -4.78% ($-220.50). stop-loss hit (-4.6%). source alpaca_fiscal.ai trust 0.50 -> 0.43"
   }
  ],
  "macro": [
