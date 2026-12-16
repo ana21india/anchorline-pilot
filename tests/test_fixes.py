@@ -268,3 +268,78 @@ def test_C_position_with_no_matching_trade_is_alerted_once_and_sold():
     assert b.pos["AAA"] > 0, "a matched position was touched"
     alerts = [a for a in ctx.state["alerts"] if "BBB" in a["text"]]
     assert len(alerts) == 1, alerts
+
+
+# ---------------------------------------------------------------- D: sector bans
+def test_D_queued_buy_in_a_banned_sector_is_dropped():
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    ok = queue_trade(ctx, "AAA", "n-ok", sector="Technology")
+    ban = queue_trade(ctx, "BBB", "n-ban", sector="Energy & Oil")
+    ctx.rules["banned_sectors"] = ["energy"]
+    trading.execute_entries(ctx)
+    assert ban["status"] == "rejected" and "sector" in ban["note"].lower(), (ban["status"], ban.get("note"))
+    assert not b.pos.get("BBB")
+    assert ok["status"] == "entry_pending" and b.pos["AAA"] > 0       # control: other sectors still trade
+
+
+def test_D_held_stock_in_a_banned_sector_is_sold():
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    held = queue_trade(ctx, "AAA", "n1", sector="Energy")
+    other = queue_trade(ctx, "BBB", "n2", sector="Technology")
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    ctx.rules["banned_sectors"] = ["Energy"]
+    trading.manage_exits(ctx, b.positions())
+    trading.reconcile(ctx)
+    assert held["status"] == "closed" and not b.pos.get("AAA"), held["status"]
+    assert "sector" in held["exit"]["reason"].lower()
+    assert other["status"] == "open" and b.pos["BBB"] > 0
+
+
+class _Mail:
+    addr = "bot@example.com"
+
+    def __init__(self, msgs):
+        self.msgs, self.sent = msgs, []
+
+    def fetch_unseen(self, since_date=None):
+        out, self.msgs = self.msgs, []
+        return out
+
+    def mark_seen(self, ids):
+        pass
+
+    def send(self, to, subject, text, **kw):
+        self.sent.append({"to": to, "subject": subject, "text": text})
+
+
+class _LLM:
+    def __init__(self, out):
+        self.out = out
+
+    def json(self, purpose, system, user, max_tokens=0):
+        return self.out
+
+
+def _msg(body, mid="<m1>", subject="Change", frm="squad_1@pg27.mesaschool.co"):
+    return {"message_id": mid, "from_addr": frm, "from_name": "Karthik", "subject": subject, "date": "", "body": body,
+            "auth": "dmarc=pass", "imap_id": "1"}
+
+
+def test_D_email_reply_says_what_the_sector_ban_will_do():
+    from src import inbox
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    queue_trade(ctx, "AAA", "n1", sector="Energy")
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    queue_trade(ctx, "BBB", "n2", sector="Energy services")
+    ctx.mail = _Mail([_msg("No more energy stocks please.")])
+    ctx._llm = _LLM({"category": "condition_change", "changes": {"banned_sectors": ["Energy"]}, "unsupported": [],
+                     "summary": "ban energy", "reply": ""})
+    inbox.process_inbox(ctx)
+    text = ctx.mail.sent[0]["text"]
+    assert "AAA" in text and "sell" in text.lower(), text
+    assert "BBB" in text and "drop" in text.lower(), text

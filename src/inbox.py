@@ -220,6 +220,15 @@ def process_inbox(ctx):
                 lines = [f"- {k}: {current_val} -> {v['new']}" for k, v in change["changes"].items()
                          for current_val in [v['old']]]
                 lines = [l for l in lines if not l.startswith("- close_positions")]
+                if "banned_sectors" in applied:
+                    from .trading import sector_banned
+                    new_rules = {"banned_sectors": applied["banned_sectors"]}
+                    sell = [t["ticker"] for t in st["trades"] if t["status"] == "open" and sector_banned(new_rules, t.get("sector"))]
+                    drop = [t["ticker"] for t in st["trades"] if t["status"] == "queued" and sector_banned(new_rules, t.get("sector"))]
+                    if sell:
+                        lines.append(f"  Because of the sector ban I will sell: {', '.join(sell)} (at the next run while the market is open).")
+                    if drop:
+                        lines.append(f"  Planned buys I will drop: {', '.join(drop)}.")
                 when = ("It applies from this run onwards." if ctx.is_open else
                         "It applies from the next run; new entries resume at the next US open.")
                 reply = ("Received and applied.\n"

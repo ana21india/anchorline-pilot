@@ -50,6 +50,14 @@ def _submit(ctx, sym, qty, side, cid):
         raise
 
 
+def sector_banned(rules, sector):
+    """The ban that applies to this sector, if any (case-insensitive substring, same rule the scan uses)."""
+    for b in rules.get("banned_sectors") or []:
+        if b and str(b).lower() in str(sector or "").lower():
+            return b
+    return None
+
+
 def buy_cid(t):
     """Same stock + same news story = same id, so a replayed run can never place a second buy."""
     import hashlib
@@ -201,6 +209,9 @@ def check_and_size(ctx, t, account, open_syms):
         return fail("already holding this stock")
     if t["ticker"] in (r.get("banned_tickers") or []):
         return fail("ticker banned by current rules")
+    hit = sector_banned(r, t.get("sector"))
+    if hit:
+        return fail(f"sector banned by current rules ({hit})")
     allowed = r.get("allowed_tickers_only") or []
     if allowed and t["ticker"] not in allowed:
         return fail("ticker not in allowed list")
@@ -348,6 +359,8 @@ def manage_exits(ctx, positions):
             submit_exit(ctx, t, "pilot conditions changed: close all positions")
         elif t["ticker"] in (r.get("banned_tickers") or []):
             submit_exit(ctx, t, "pilot conditions changed: ticker now banned")
+        elif sector_banned(r, t.get("sector")):
+            submit_exit(ctx, t, f"pilot conditions changed: sector now banned ({sector_banned(r, t.get('sector'))})")
         elif plpc <= -r["stop_loss_pct"]:
             submit_exit(ctx, t, f"stop-loss hit ({plpc:.1f}%)")
         elif plpc >= r["take_profit_pct"]:
