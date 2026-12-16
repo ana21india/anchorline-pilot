@@ -37,6 +37,11 @@ def decision_counts(decisions):
     return out
 
 
+def _pct(part, whole):
+    """part as a % of whole; 0 when whole is 0 (an empty account must not crash the export)."""
+    return part / whole * 100 if whole else 0.0
+
+
 def _mask(e):
     """Public dashboard: hide the local part of addresses other than the authorised one."""
     e = dict(e)
@@ -110,10 +115,10 @@ def export(ctx, account, positions):
     data = {
         "generated_at": iso(),
         "pilot": s["pilot"],
-        "summary": {"equity": equity, "cash": cash, "cash_pct": round(cash / equity * 100, 2),
+        "summary": {"equity": equity, "cash": cash, "cash_pct": round(_pct(cash, equity), 2),
                     "invested": round(equity - cash, 2), "return_pct": round((equity / init - 1) * 100, 3),
                     "pnl": round(equity - init, 2),
-                    "day_change_pct": round((equity / float(account.get("last_equity") or equity) - 1) * 100, 3),
+                    "day_change_pct": round(_pct(equity - float(account.get("last_equity") or 0), float(account.get("last_equity") or 0)), 3),
                     "completed_trades": len(closed), "open_positions": sum(1 for t in st["trades"] if t["status"] in ("open", "exit_pending")),
                     "win_rate": round(len(wins) / len(closed) * 100, 1) if closed else None,
                     "realized_pnl": round(sum(t["realized_pnl"] for t in closed), 2),
@@ -121,7 +126,7 @@ def export(ctx, account, positions):
                     "total_cost_usd": round(sum(c["usd"] for c in st["costs"]), 4)},
         "positions": [{"symbol": p["symbol"], "qty": float(p["qty"]), "avg_entry": float(p["avg_entry_price"]),
                        "price": float(p["current_price"]), "value": float(p["market_value"]),
-                       "weight_pct": round(float(p["market_value"]) / equity * 100, 2),
+                       "weight_pct": round(_pct(float(p["market_value"]), equity), 2),
                        "pnl_pct": round(float(p["unrealized_plpc"]) * 100, 2)} for p in positions],
         "trades": list(reversed(trades)),
         "decisions": [{**d, "stage": stage_of(d["reason"])} for d in reversed(st["decisions"][-600:])],

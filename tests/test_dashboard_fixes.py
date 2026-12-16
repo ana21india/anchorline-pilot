@@ -87,3 +87,17 @@ def test_zero_return_not_scored():
 def test_normal_loss_still_scored():
     before, after = _learn(-5.0, "stop-loss hit (-5.0%)")
     assert after["trust"] < before["trust"] and after["losses"] == before["losses"] + 1
+
+
+@pytest.mark.parametrize("eq,last", [("0", "0"), ("0", "100000"), ("100000", "0")])
+def test_zero_equity_does_not_crash(out_file, eq, last):
+    b = ScriptedBroker()
+    ctx = make_ctx(b, session="2026-12-17")
+    acct = {"equity": eq, "cash": eq, "last_equity": last}
+    pos = [{"symbol": "AAA", "qty": "0", "avg_entry_price": "50", "current_price": "50", "market_value": "0",
+            "unrealized_pl": "0", "unrealized_plpc": "0"}]
+    dashboard.export(ctx, acct, pos)
+    d = json.loads(out_file.read_text())
+    assert d["summary"]["cash_pct"] == 0 or float(eq) > 0
+    assert d["positions"][0]["weight_pct"] == 0 or float(eq) > 0
+    report.build_report(ctx, acct, pos)
