@@ -343,3 +343,41 @@ def test_D_email_reply_says_what_the_sector_ban_will_do():
     text = ctx.mail.sent[0]["text"]
     assert "AAA" in text and "sell" in text.lower(), text
     assert "BBB" in text and "drop" in text.lower(), text
+
+
+# ---------------------------------------------------------------- E: one trade per news event
+def _cand(ticker, news_id, headline, source="alpaca_benzinga"):
+    return {"ticker": ticker, "news": {"id": news_id, "source_key": source, "source_name": source, "headline": headline,
+                                       "summary": "x", "url": f"https://example.com/{news_id}",
+                                       "published_at": state_mod.iso(), "category": "announcement"},
+            "event_type": "contract", "sector": "Technology", "confidence": 0.8, "trust": 0.5, "score": 0.8,
+            "rationale": "r", "key_risk": "k", "price_at_signal": 50.0, "prev_close": 50.0, "dollar_volume": 5e8}
+
+
+def test_E_same_event_from_another_publisher_is_one_trade():
+    ctx = make_ctx(ScriptedBroker())
+    n = trading.queue_candidates(ctx, [_cand("AAA", "a1", "AAA wins $2 billion defence contract"),
+                                       _cand("AAA", "b1", "AAA Wins $2 Billion Defence Contract, Shares Jump", "nasdaq_com")])
+    assert n == 1 and len(ctx.state["trades"]) == 1
+    assert any("same news event" in d["reason"] for d in ctx.state["decisions"])
+
+
+def test_E_same_event_after_the_first_trade_was_sold_is_not_traded_again():
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    trading.queue_candidates(ctx, [_cand("AAA", "a1", "AAA wins $2 billion defence contract")])
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    trading.submit_exit(ctx, ctx.state["trades"][0], "deadline")
+    trading.reconcile(ctx)
+    assert ctx.state["trades"][0]["status"] == "closed"
+    n = trading.queue_candidates(ctx, [_cand("AAA", "c1", "Why AAA stock jumped today: $2 billion defence contract", "tavily")])
+    assert n == 0, "a closed trade's news event was traded a second time"
+
+
+def test_E_a_genuinely_different_event_for_the_same_stock_is_still_allowed():
+    ctx = make_ctx(ScriptedBroker())
+    trading.queue_candidates(ctx, [_cand("AAA", "a1", "AAA wins $2 billion defence contract")])
+    ctx.state["trades"][0]["status"] = "closed"
+    n = trading.queue_candidates(ctx, [_cand("AAA", "d1", "AAA receives FDA approval for new inhaler")])
+    assert n == 1

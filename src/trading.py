@@ -100,11 +100,42 @@ def entries_today(ctx):
 
 
 # ---------------------------------------------------------------- queueing (pre-market)
+_STOP = set("the a an and or of to in on for with as at by from is are was were its it this that has have after "
+            "will new says said stock stocks shares share why how what today jump jumped jumps surge surges rally "
+            "rallies falls announces announced announce reports report".split())
+
+
+def event_tokens(headline):
+    import re
+    return {w for w in re.findall(r"[a-z0-9$%.]+", str(headline).lower().replace(",", "")) if len(w) > 2 and w not in _STOP}
+
+
+def same_event(ticker, tok_a, tok_b):
+    a, b = tok_a - {ticker.lower()}, tok_b - {ticker.lower()}
+    common = a & b
+    return len(common) >= 3 and len(common) / max(1, min(len(a), len(b))) >= 0.6
+
+
+def already_traded_event(st, c, days=5):
+    """A trade (open or already sold) exists for this stock on what is clearly the same news story."""
+    tok = event_tokens(c["news"]["headline"])
+    for t in st["trades"]:
+        if t["ticker"] != c["ticker"] or t["status"] in ("rejected", "expired", "cancelled"):
+            continue
+        if t["news"].get("id") == c["news"].get("id") or same_event(c["ticker"], tok, event_tokens(t["news"]["headline"])):
+            return t
+    return None
+
+
 def queue_candidates(ctx, candidates):
     st = ctx.state
     queued = {t["ticker"] for t in st["trades"] if t["status"] in ACTIVE}
     n = 0
     for c in candidates:
+        dup = already_traded_event(st, c)
+        if dup:
+            ctx.decision(c, f"skipped: same news event already traded as {dup['id']} (another publisher or after its sale)")
+            continue
         if c["ticker"] in queued:
             continue
         t = {"id": next_trade_id(st), "ticker": c["ticker"], "status": "queued",
