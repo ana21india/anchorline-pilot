@@ -29,7 +29,8 @@ def deadline_date(ctx, entry_date):
             return entry_date
         entry_date = later[0]
     i = days.index(entry_date)
-    return days[min(i + n - 1, len(days) - 1)]
+    # never later than the last pilot day: positions must be flat when the pilot ends
+    return min(days[min(i + n - 1, len(days) - 1)], ctx.settings["pilot"]["end_date"])
 
 
 def pending_buy_notional(st):
