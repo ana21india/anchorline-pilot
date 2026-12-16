@@ -48,6 +48,7 @@ class ScriptedBroker:
         self.lose_reply = set()          # sides whose reply is lost after the broker accepted the order
         self.reject_before_accept = set()
         self.submits = []
+        self.partial, self.cancelled = {}, []
 
     def account(self):
         eq = self.cash + sum(q * self.px[s] for s, q in self.pos.items())
@@ -80,7 +81,13 @@ class ScriptedBroker:
         p = self.px[sym]
         self.pos[sym] = self.pos.get(sym, 0) + (qty if side == "buy" else -qty)
         self.cash += -qty * p if side == "buy" else qty * p
-        o = {"id": oid, "client_order_id": cid, "symbol": sym, "side": side, "status": "filled", "filled_qty": str(qty),
+        status = "filled"
+        if side == "buy" and sym in self.partial:                 # fills only part, the rest keeps working
+            fq = self.partial[sym]
+            self.pos[sym] += fq - qty
+            self.cash += (qty - fq) * p
+            qty, status = fq, "partially_filled"
+        o = {"id": oid, "client_order_id": cid, "symbol": sym, "side": side, "status": status, "filled_qty": str(qty),
              "filled_avg_price": str(p), "filled_at": state_mod.iso()}
         self.orders[oid] = o
         self.by_cid[cid] = o
@@ -90,6 +97,12 @@ class ScriptedBroker:
 
     def order(self, oid):
         return self.orders[oid]
+
+    def cancel_order(self, oid):
+        o = self.orders[oid]
+        if o["status"] == "partially_filled":
+            o["status"] = "canceled"
+        self.cancelled.append(oid)
 
     def order_by_client_id(self, cid):
         return self.by_cid.get(cid)
@@ -719,3 +732,60 @@ def test_J_limited_value_equal_to_current_still_explained():
     inbox.process_inbox(ctx)
     text = ctx.mail.sent[0]["text"]
     assert "35" in text and "20" in text and "limit" in text.lower(), text
+
+
+# ---------------------------------------------------------------- K: part-filled buys
+def _partial_setup(fill=30):
+    b = ScriptedBroker()
+    b.partial["AAA"] = fill
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    return b, ctx, t
+
+
+def test_K_part_filled_buy_is_left_alone_for_the_first_minutes():
+    with _Clock() as clk:
+        b, ctx, t = _partial_setup()
+        clk.advance(5)
+        trading.reconcile(ctx)
+        assert t["status"] == "entry_pending" and not b.cancelled
+
+
+def test_K_rest_of_part_filled_buy_cancelled_after_10_minutes_and_shares_managed():
+    with _Clock() as clk:
+        b, ctx, t = _partial_setup(30)
+        clk.advance(11)
+        trading.reconcile(ctx)
+        assert b.cancelled, "the unfilled rest of the order was not cancelled"
+        assert t["status"] == "open" and t["entry"]["qty_held"] == 30 == b.pos["AAA"], (t["status"], t["entry"])
+        assert t["deadline_date"] and t["entry"].get("partial") is True
+        trading.submit_exit(ctx, t, "deadline")       # the 30 shares are managed like any position: sold in full
+        trading.reconcile(ctx)
+        assert t["status"] == "closed" and not b.pos.get("AAA")
+
+
+def test_K_cancel_that_loses_the_race_to_a_full_fill_is_handled():
+    with _Clock() as clk:
+        b, ctx, t = _partial_setup(30)
+        clk.advance(11)
+
+        def cancel_fails(oid):
+            o = b.orders[oid]
+            o["status"], o["filled_qty"] = "filled", "75"          # filled completely just before the cancel
+            b.pos["AAA"], b.cash = 75, b.cash - 45 * 50
+            raise RuntimeError("422 order already filled")
+        b.cancel_order = cancel_fails
+        trading.reconcile(ctx)
+        assert t["status"] == "open" and t["entry"]["qty_held"] == 75 == b.pos["AAA"]
+
+
+def test_K_control_full_fill_is_unaffected_by_the_ten_minute_rule():
+    with _Clock() as clk:
+        b = ScriptedBroker()
+        ctx = make_ctx(b)
+        t = queue_trade(ctx)
+        trading.execute_entries(ctx)
+        clk.advance(11)
+        trading.reconcile(ctx)
+        assert t["status"] == "open"      # control: a normal full fill is unaffected by the 10-minute rule

@@ -70,6 +70,11 @@ def sell_cid(t):
     return f"anc-s-{t['ticker']}-{t['id']}-{t.get('sell_n', 0) + 1}"
 
 
+def _minutes_since(ts):
+    from datetime import datetime
+    return (now_utc() - datetime.fromisoformat(ts.replace("Z", "+00:00"))).total_seconds() / 60
+
+
 def _fetch_order(ctx, rec):
     """Current state of an order we sent, by broker id or (when the reply was lost) by client id."""
     if rec.get("order_id"):
@@ -436,6 +441,19 @@ def reconcile(ctx):
             if t["status"] == "entry_pending":
                 o = _fetch_order(ctx, t["entry"])
                 q, px = _filled(o)
+                if q > 0 and o["status"] not in done and o.get("id") and _minutes_since(t["entry"]["submitted_at"]) >= 10:
+                    # part-filled for 10 minutes: stop waiting for the rest, keep and manage what we own
+                    try:
+                        ctx.broker.cancel_order(o["id"])
+                    except Exception as e:  # noqa: BLE001
+                        ctx.log(f"cancel-rest:{t['id']}", e)      # e.g. it just filled completely; re-read below
+                    o = _fetch_order(ctx, t["entry"])
+                    q, px = _filled(o)
+                    if o["status"] in done:
+                        t["entry"]["partial"] = q < t["entry"].get("qty_ordered", q)
+                        if t["entry"]["partial"]:
+                            ctx.notify(f"PART FILL {t['ticker']} [{t['id']}]: {q:g} of {t['entry'].get('qty_ordered')} sh "
+                                       "bought; the rest of the order was cancelled after 10 minutes.")
                 if o["status"] in done or (q > 0 and o["status"] == "filled"):
                     if q > 0:
                         t["status"] = "open"
