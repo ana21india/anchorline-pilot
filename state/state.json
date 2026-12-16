@@ -1000,7 +1000,7 @@
   {
    "id": "T0020",
    "ticker": "SPHR",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-16T16:06:43Z",
    "session_date": "2026-12-16",
    "news": {
@@ -1042,7 +1042,7 @@
     "submitted_at": "2026-12-16T16:06:43Z",
     "session_date": "2026-12-16",
     "qty_filled": 26.0,
-    "qty_held": 26.0,
+    "qty_held": 0.0,
     "price": 136.91,
     "filled_at": "2026-12-16T16:06:43.926802211Z"
    },
@@ -1051,13 +1051,20 @@
     "client_order_id": "anc-s-SPHR-T0020-1",
     "reason": "take-profit hit (+6.0%)",
     "submitted_at": "2026-12-16T17:00:16Z",
-    "qty": 26
+    "qty": 26,
+    "price": 144.91,
+    "filled_qty": 26.0,
+    "filled_at": "2026-12-16T17:00:17.232692803Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 208.0,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 5.843,
+   "closed_at": "2026-12-16T17:14:33Z",
+   "closed_session": "2026-12-16",
+   "learning": "source alpaca_fiscal.ai trust 0.43 -> 0.50"
   },
   {
    "id": "T0021",
@@ -1144,7 +1151,7 @@
    "dollar_volume": 26388367.758750003,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $26M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1184,7 +1191,7 @@
    "dollar_volume": 97427557.53,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $97M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1224,7 +1231,7 @@
    "dollar_volume": 71324011.515,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.4 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.7 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.68 >= 0.55 (confidence 0.80 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $71M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1263,7 +1270,7 @@
    "dollar_volume": 54175711.765,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $54M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1303,7 +1310,7 @@
    "dollar_volume": 12014761242.343124,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.60 >= 0.55 (confidence 0.60 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $12,015M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1343,7 +1350,7 @@
    "dollar_volume": 357754698.70125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.8 h old (max 20 h): Nasdaq.com",
+    "ok news is 1.0 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.75 >= 0.55 (confidence 0.83 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $358M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1383,7 +1390,7 @@
    "dollar_volume": 454886862.846875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.5 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 0.7 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $455M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -9911,11 +9918,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4273,
+   "trust": 0.5041,
    "prior": 0.5,
-   "wins": 1,
+   "wins": 2,
    "losses": 2,
-   "trades": 3,
+   "trades": 4,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -9940,6 +9947,14 @@
      "return_pct": -5.839,
      "old": 0.5041,
      "new": 0.4273
+    },
+    {
+     "at": "2026-12-16T17:14:33Z",
+     "trade_id": "T0020",
+     "ticker": "SPHR",
+     "return_pct": 5.843,
+     "old": 0.4273,
+     "new": 0.5041
     }
    ]
   }
@@ -11681,6 +11696,14 @@
    "positions": 11,
    "open": true,
    "spy": 692.25
+  },
+  {
+   "at": "2026-12-16T17:14:34Z",
+   "equity": 99649.17,
+   "cash": 58354.79,
+   "positions": 11,
+   "open": true,
+   "spy": 692.915
   }
  ],
  "news_seen": {
@@ -12675,7 +12698,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-16T16:46:02Z",
-  "last_tick_at": "2026-12-16T17:00:18Z",
+  "last_tick_at": "2026-12-16T17:14:34Z",
   "trade_seq": 28,
   "errors": [
    {
@@ -13224,6 +13247,10 @@
   {
    "at": "2026-12-16T17:00:16Z",
    "text": "SELL ORDER SPHR [T0020]: 26 sh. Reason: take-profit hit (+6.0%)"
+  },
+  {
+   "at": "2026-12-16T17:14:33Z",
+   "text": "TRADE CLOSED SPHR [T0020]: +5.84% ($+208.00). take-profit hit (+6.0%). source alpaca_fiscal.ai trust 0.43 -> 0.50"
   }
  ],
  "macro": [
