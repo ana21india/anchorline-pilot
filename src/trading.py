@@ -474,6 +474,67 @@ def reconcile(ctx):
             ctx.log(f"reconcile:{t['id']}", e)
 
 
+HELD_NEWS_SYSTEM = """You protect a cautious long-only paper portfolio. Each item is NEW news about a stock we currently
+hold, which we bought on positive news. Decide if the news is clearly NEGATIVE and material enough that we should sell
+now instead of waiting (guidance cut, fraud/probe, CEO exit, offering/dilution, product failure, downgrade with cause,
+lawsuit, halted trading, deal collapse). Routine, neutral or positive news: exit=false.
+Return JSON only: {"evaluations":[{"id":"<item id>","exit":true|false,"reason":"<one short sentence>"}]}"""
+
+
+def exit_on_news(ctx):
+    """Read fresh news about the stocks we hold; sell early if it is clearly bad. Checked at the normal scan pace."""
+    st = ctx.state
+    open_t = [t for t in st["trades"] if t["status"] == "open"]
+    if not open_t:
+        return
+    last = st["meta"].get("last_held_news_at")
+    if last:
+        from datetime import datetime
+        age = (now_utc() - datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() / 60
+        if age < ctx.settings["schedule"]["scan_interval_minutes"]:
+            return
+    st["meta"]["last_held_news_at"] = iso()
+    try:
+        items = ctx.fetch_news(ctx.rules)
+    except Exception as e:  # noqa: BLE001
+        ctx.log("held-news:fetch", e)
+        st["meta"]["last_held_news_at"] = last
+        return
+    seen = st.setdefault("held_news_seen", {})
+    by_t = {t["ticker"]: t for t in open_t}
+    todo = []
+    for it in items:
+        if not it.get("url") or it["id"] in seen:
+            continue
+        for tk in it.get("tickers") or []:
+            t = by_t.get(tk)
+            since = (t.get("entry") or {}).get("submitted_at") or t["created_at"]
+            if t and it["id"] != t["news"].get("id") and str(it.get("published_at", "")) >= since:
+                todo.append((t, it))
+                break
+    if not todo:
+        return
+    import json
+    payload = [{"id": it["id"], "ticker": t["ticker"], "published_at": it.get("published_at"),
+                "headline": it["headline"], "summary": it.get("summary", "")} for t, it in todo]
+    try:
+        out = ctx.llm.json("held_news_review", HELD_NEWS_SYSTEM, "Items:\n" + json.dumps(payload, ensure_ascii=False),
+                           max_tokens=2000)
+    except Exception as e:  # noqa: BLE001
+        ctx.log("llm:held_news_review", e)
+        return                                   # not marked seen: tried again next time
+    for t, it in todo:
+        seen[it["id"]] = iso()
+    for ev in (out.get("evaluations") if isinstance(out, dict) else out) or []:
+        match = next(((t, it) for t, it in todo if it["id"] == str(ev.get("id"))), None)
+        if match and ev.get("exit") and match[0]["status"] == "open":
+            t, it = match
+            ctx.notify(f"ADVERSE NEWS on held {t['ticker']}: {it['headline'][:120]}. Selling early.")
+            submit_exit(ctx, t, f"adverse news: {it['headline'][:100]} ({str(ev.get('reason', ''))[:120]})")
+    if len(seen) > 1500:
+        st["held_news_seen"] = dict(sorted(seen.items(), key=lambda kv: kv[1])[-1000:])
+
+
 def reconcile_positions(ctx, positions):
     """Every share at the broker must belong to a trade we know. A position with no matching trade (lost state, a
     manual order, a lost reply we could not resolve) is reported once a day and sold, so it can never sit unmanaged."""

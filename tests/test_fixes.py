@@ -381,3 +381,50 @@ def test_E_a_genuinely_different_event_for_the_same_stock_is_still_allowed():
     ctx.state["trades"][0]["status"] = "closed"
     n = trading.queue_candidates(ctx, [_cand("AAA", "d1", "AAA receives FDA approval for new inhaler")])
     assert n == 1
+
+
+# ---------------------------------------------------------------- F: news on held stocks -> early exit
+def _news_item(ticker, nid, headline, url=None):
+    return {"id": nid, "source_key": "alpaca_benzinga", "source_name": "Alpaca", "headline": headline, "summary": "s",
+            "url": url or f"https://example.com/{nid}", "published_at": state_mod.iso(), "tickers": [ticker],
+            "category": "announcement"}
+
+
+def _open_aaa():
+    from src import signals
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    queue_trade(ctx, "AAA", "n1")
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    assert ctx.state["trades"][0]["status"] == "open"
+    return ctx, b, signals
+
+
+def test_F_bad_news_on_a_held_stock_triggers_an_early_sale():
+    ctx, b, signals = _open_aaa()
+    ctx.fetch_news = lambda r: [_news_item("AAA", "bad1", "AAA CEO resigns amid accounting probe")]
+    ctx._llm = _LLM({"evaluations": [{"id": "bad1", "exit": True, "reason": "accounting probe and CEO exit"}]})
+    trading.exit_on_news(ctx)
+    trading.reconcile(ctx)
+    t = ctx.state["trades"][0]
+    assert t["status"] == "closed" and "adverse news" in t["exit"]["reason"], (t["status"], t.get("exit"))
+    assert not b.pos.get("AAA")
+
+
+def test_F_harmless_news_on_a_held_stock_changes_nothing():
+    ctx, b, signals = _open_aaa()
+    ctx.fetch_news = lambda r: [_news_item("AAA", "ok1", "AAA to present at industry conference")]
+    ctx._llm = _LLM({"evaluations": [{"id": "ok1", "exit": False, "reason": ""}]})
+    trading.exit_on_news(ctx)
+    assert ctx.state["trades"][0]["status"] == "open" and b.pos["AAA"] > 0
+
+
+def test_F_old_news_from_before_the_purchase_is_ignored():
+    ctx, b, signals = _open_aaa()
+    old = _news_item("AAA", "old1", "AAA faces lawsuit")
+    old["published_at"] = state_mod.iso(state_mod.now_utc() - timedelta(hours=5))
+    ctx.fetch_news = lambda r: [old]
+    ctx._llm = _LLM({"evaluations": [{"id": "old1", "exit": True, "reason": "x"}]})
+    trading.exit_on_news(ctx)
+    assert ctx.state["trades"][0]["status"] == "open"

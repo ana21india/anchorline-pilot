@@ -122,6 +122,7 @@ def tick(ctx):
         t.get("closed_session") == ctx.prev_session for t in st["trades"])
 
     if ctx.is_open:
+        trading.exit_on_news(ctx)
         trading.manage_exits(ctx, positions)
         trading.enforce_caps(ctx, account, positions)
         cp = r.get("close_positions") or []
