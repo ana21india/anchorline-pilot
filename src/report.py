@@ -114,7 +114,8 @@ def build_report(ctx, account, positions):
     if dash:
         L.append(f"Dashboard: {dash}")
     extras = ["email rule-change agent (authenticated)", "learning loop on source trust",
-              "5 PR Newswire feeds + SEC 8-K + Alpaca News"]
+              "news from Alpaca News, SEC 8-K filings, SEC Form 4 insider buys, PR Newswire, Benzinga and "
+              "Nasdaq feeds, and Federal Reserve releases"]
     if os.environ.get("TAVILY_API_KEY"):
         extras.append("Tavily web-news search")
     if getattr(ctx, "tg", None):

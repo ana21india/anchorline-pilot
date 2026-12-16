@@ -841,3 +841,50 @@ def test_chaos_week_every_hard_rule_holds():
         runs = list(ex.map(_chaos, (7, 3, 11)))
     for r in runs:
         assert "CHAOS WEEK PASSED" in r.stdout, "\n".join(l for l in r.stdout.splitlines() if "FAIL" in l) + r.stderr[-500:]
+
+
+# ---------------------------------------------------------------- coverage: every source reaches the analyst
+class _RecLLM:
+    def __init__(self):
+        self.seen = []
+
+    def json(self, purpose, system, user, max_tokens=0):
+        items = json.loads(user.split("\n", 1)[1])
+        self.seen += [it["id"] for it in items]
+        return {"evaluations": []}
+
+
+def _scan_with(items):
+    from src import signals
+    ctx = make_ctx(ScriptedBroker())
+    ctx.fetch_news = lambda r: items
+    ctx.check_url = _checker(200)
+    ctx._llm = _RecLLM()
+    signals.scan(ctx)
+    return ctx, ctx._llm.seen
+
+
+def _it(i, src, summary="s", tk="AAA", minutes_ago=30):
+    return {"id": i, "source_key": src, "source_name": src, "headline": f"{tk} item {i}", "summary": summary,
+            "url": f"https://example.com/{i}", "published_at": state_mod.iso(state_mod.now_utc() - timedelta(minutes=minutes_ago)),
+            "tickers": [tk], "category": "announcement"}
+
+
+def test_coverage_company_news_is_not_crowded_out_by_filings():
+    filings = [_it(f"sec{i}", "sec_8k", "Item 8.01: Other Events", minutes_ago=5) for i in range(150)]
+    news = [_it(f"alp{i}", "alpaca_benzinga", minutes_ago=60) for i in range(10)] + \
+           [_it(f"rss{i}", "benzinga_rss", minutes_ago=60) for i in range(10)]
+    ctx, seen = _scan_with(filings + news)
+    missing = [i["id"] for i in news if i["id"] not in seen]
+    assert not missing, f"{len(missing)} company-news items never reached the analyst"
+    assert any(s.startswith("sec") for s in seen)                  # control: filings still get slots
+
+
+def test_coverage_routine_only_filings_skip_the_analyst():
+    routine = [_it(f"r{i}", "sec_8k", "Item 5.07: Submission of Matters to a Vote of Security Holders; "
+                                       "Item 9.01: Financial Statements and Exhibits") for i in range(5)]
+    material = [_it("m1", "sec_8k", "Item 2.02: Results of Operations and Financial Condition; Item 9.01: Financial Statements")]
+    ctx, seen = _scan_with(routine + material)
+    assert "m1" in seen, "a results filing must still be judged"
+    assert not [s for s in seen if s.startswith("r")], f"routine filings were sent to the analyst: {seen}"
+    assert all(r["id"] in ctx.state["news_seen"] for r in routine)  # not re-screened every scan

@@ -57,7 +57,7 @@
       "claude-haiku-4-5": {"in": 1.0, "out": 5.0},
       "gemini-2.5-flash": {"in": 0.30, "out": 2.50}
     },
-    "max_items_per_scan": 40,
+    "max_items_per_scan": 80,
     "batch_size": 6
   },
   "telegram": {"veto_minutes": 10},
