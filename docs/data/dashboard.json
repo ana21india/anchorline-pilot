@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-16T20:52:17Z",
+ "generated_at": "2026-12-16T21:01:11Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99787.91,
+  "equity": 99683.01,
   "cash": 62751.29,
-  "cash_pct": 62.88,
-  "invested": 37036.62,
-  "return_pct": -0.212,
-  "pnl": -212.09,
-  "day_change_pct": 0.377,
+  "cash_pct": 62.95,
+  "invested": 36931.72,
+  "return_pct": -0.317,
+  "pnl": -316.99,
+  "day_change_pct": 0.272,
   "completed_trades": 6,
   "open_positions": 10,
   "win_rate": 33.3,
   "realized_pnl": -435.01,
   "target_trades": 20,
-  "market_open": true,
-  "session_date": "2026-12-16",
+  "market_open": false,
+  "session_date": "2026-12-17",
   "total_cost_usd": 0.5215
  },
  "positions": [
@@ -36,10 +36,10 @@
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 26.01,
-   "value": 3641.4,
-   "weight_pct": 3.65,
-   "pnl_pct": 0.04
+   "price": 26.07,
+   "value": 3649.8,
+   "weight_pct": 3.66,
+   "pnl_pct": 0.27
   },
   {
    "symbol": "CRTO",
@@ -54,546 +54,67 @@
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 110.845,
-   "value": 3103.66,
+   "price": 110.8,
+   "value": 3102.4,
    "weight_pct": 3.11,
-   "pnl_pct": 1.9
+   "pnl_pct": 1.86
   },
   {
    "symbol": "GEV",
    "qty": 4.0,
    "avg_entry": 755.94,
-   "price": 766.265,
-   "value": 3065.06,
-   "weight_pct": 3.07,
-   "pnl_pct": 1.37
+   "price": 767.07,
+   "value": 3068.28,
+   "weight_pct": 3.08,
+   "pnl_pct": 1.47
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.02,
-   "value": 3939.62,
-   "weight_pct": 3.95,
-   "pnl_pct": -3.11
+   "price": 13.965,
+   "value": 3924.165,
+   "weight_pct": 3.94,
+   "pnl_pct": -3.49
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 134.415,
-   "value": 3494.79,
+   "price": 134.17,
+   "value": 3488.42,
    "weight_pct": 3.5,
-   "pnl_pct": -0.57
+   "pnl_pct": -0.75
   },
   {
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 160.365,
-   "value": 4169.49,
-   "weight_pct": 4.18,
-   "pnl_pct": 5.88
+   "price": 158.21,
+   "value": 4113.46,
+   "weight_pct": 4.13,
+   "pnl_pct": 4.46
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.6332,
-   "value": 4082.2196,
+   "price": 39.61,
+   "value": 4079.83,
    "weight_pct": 4.09,
-   "pnl_pct": 0.74
+   "pnl_pct": 0.68
   },
   {
    "symbol": "QBTS",
    "qty": 412.0,
    "avg_entry": 8.56,
-   "price": 8.755,
-   "value": 3607.06,
-   "weight_pct": 3.61,
-   "pnl_pct": 2.28
+   "price": 8.67,
+   "value": 3572.04,
+   "weight_pct": 3.58,
+   "pnl_pct": 1.29
   }
  ],
  "trades": [
-  {
-   "id": "T0033",
-   "ticker": "TTC",
-   "status": "queued",
-   "signal_at": "2026-12-16T19:38:53Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.75,
-   "trust": 0.4305,
-   "score": 0.6458,
-   "event_type": "earnings",
-   "sector": "Industrials",
-   "rationale": "The Toro Company reported record financial results for its fourth quarter and full fiscal year 2026, supported by strong end-market demand. Record earnings reports typically serve as strong positive catalysts, driving institutional buying over the 1-3 day post-earnings window.",
-   "key_risk": "Broader macro headwinds or cautious forward-looking remarks during the earnings call could limit upside.",
-   "news": {
-    "id": "alp-145817464",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "The Toro Company Reports Record Fourth-Quarter and Full-Year Fiscal 2026 Financial Results",
-    "summary": "The Toro Company announced record financial results for the fourth quarter and full fiscal year 2026, driven by strong end-market demand and productivity improvements.",
-    "url": "https://www.businesswire.com/newsroom/subject/earnings",
-    "published_at": "2026-12-16T19:02:39Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0032",
-   "ticker": "STM",
-   "status": "queued",
-   "signal_at": "2026-12-16T19:38:53Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.78,
-   "trust": 0.45,
-   "score": 0.702,
-   "event_type": "contract",
-   "sector": "Technology",
-   "rationale": "STMicroelectronics secured a second multiyear, multibillion-dollar supply deal with Amazon Web Services (AWS) for optical connection lasers used in AI data centers. This substantial deal directly expands STM's high-margin footprint in AI infrastructure and provides strong revenue visibility. The material positive surprise is expected to drive strong buying interest over the next 1-3 trading days.",
-   "key_risk": "Manufacturing ramp risks for the new technology platform and potential macro semiconductor cyclicality.",
-   "news": {
-    "id": "nasdaq_com-c45ca3601cc93cd4",
-    "source_key": "nasdaq_com",
-    "source_name": "Nasdaq.com",
-    "headline": "STMicroelectronics Lands Second Multibillion-Dollar AWS Deal, Targets AI Data Center Lasers",
-    "summary": "STMicroelectronics Could Reach New Highs\u2014Here's What Needs to HappenSTMicroelectronics (NYSE:STM) announced a second multiyear, multibillion-dollar agreement with AWS to supply lasers for optical connections in AI data centers, alongside a new technology platform and an acquisiti",
-    "url": "https://www.nasdaq.com/articles/stmicroelectronics-lands-second-multibillion-dollar-aws-deal-targets-ai-data-center-lasers",
-    "published_at": "2026-12-16T19:12:26Z",
-    "category": "announcement",
-    "check_note": "could not check the link (timed out)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0031",
-   "ticker": "ALKS",
-   "status": "queued",
-   "signal_at": "2026-12-16T18:12:45Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.75,
-   "trust": 0.4243,
-   "score": 0.6364,
-   "event_type": "approval",
-   "sector": "Healthcare",
-   "rationale": "Alkermes reported strong, positive Phase 2 trial results for its sleep disorder drug alixorexton, meeting all primary and secondary endpoints with a clean safety profile. This successful trial validates a key novel drug in their pipeline and clears a major hurdle toward a Phase 3 study, creating strong 1-3 day upward momentum.",
-   "key_risk": "Profit-taking following the stock reaching new 52-week highs.",
-   "news": {
-    "id": "benzinga_rss-46d177fecb286a4e",
-    "source_key": "benzinga_rss",
-    "source_name": "Benzinga (RSS)",
-    "headline": "Alkermes Sleep Drug Shows Clean Safety, Strong Efficacy, Stock Hits 52-Week High",
-    "summary": "Alkermes plc (NASDAQ:ALKS) on Wednesday reported positive topline data from its Vibrance-3 dose-ranging Phase 2 trial of alixorexton for idiopathic hypersomnia (IH), meeting all primary and secondary endpoints and setting the stage for a global Phase 3 program in 2027. Strong Symptom Reductions In Split-Dose Regimen The study enrolled 141 adults experiencing severe daytime sleepiness and heavy IH symptom burdens. Researchers assigned participants to receive a placebo, once-daily doses of 10 mg, 14 mg, or 18 mg, or a 24 mg split-dose daily regimen of the oral, selective orexin 2 receptor agonis",
-    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64218021/alkermes-sleep-drug-shows-clean-safety-strong-efficacy-stock-hits-52-week-high",
-    "published_at": "2026-12-16T17:38:42Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0030",
-   "ticker": "WOR",
-   "status": "queued",
-   "signal_at": "2026-12-16T18:12:45Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.72,
-   "trust": 0.45,
-   "score": 0.648,
-   "event_type": "earnings",
-   "sector": "Industrials",
-   "rationale": "Worthington Enterprises reported strong Q2 fiscal 2027 earnings with net sales up 16% year-over-year to $381 million, including 10% organic growth. Revenue growth was driven by demand for data center cooling equipment and portable fuel products, positioning the stock well over the next 1-3 days.",
-   "key_risk": "Broader industrial sector cyclicality or broader market profit-taking could offset earnings strength.",
-   "news": {
-    "id": "nasdaq_com-69da7e4aab70a555",
-    "source_key": "nasdaq_com",
-    "source_name": "Nasdaq.com",
-    "headline": "Worthington Enterprises Q2 Earnings Call Highlights",
-    "summary": "Worthington Enterprises (NYSE:WOR) reported higher sales and earnings in its fiscal 2027 second quarter, as demand for portable fuel products and tanks used in data center cooling helped drive organic growth. Sales rose 16% from a year earlier to $381 million, including 10% orga",
-    "url": "https://www.nasdaq.com/articles/worthington-enterprises-q2-earnings-call-highlights",
-    "published_at": "2026-12-16T17:13:08Z",
-    "category": "announcement",
-    "check_note": "could not check the link (timed out)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0029",
-   "ticker": "NDSN",
-   "status": "queued",
-   "signal_at": "2026-12-16T18:12:45Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.75,
-   "trust": 0.45,
-   "score": 0.675,
-   "event_type": "earnings",
-   "sector": "Industrials",
-   "rationale": "Nordson reported record fiscal Q4 sales and earnings alongside a strong fiscal 2027 growth forecast, supported by a 36% year-over-year surge in backlog due to semiconductor equipment demand. This clear beat and strong guidance present a solid upside catalyst for the stock over the next 1-3 trading days.",
-   "key_risk": "Broader semiconductor sector volatility or general macroeconomic headwinds affecting capital equipment spending.",
-   "news": {
-    "id": "nasdaq_com-934bb8c6111a8e90",
-    "source_key": "nasdaq_com",
-    "source_name": "Nasdaq.com",
-    "headline": "Nordson Q4 Earnings Call Highlights",
-    "summary": "Nordson (NASDAQ:NDSN) reported record fiscal fourth-quarter sales and earnings and forecast further growth in 2027, supported by strong demand for semiconductor and electronics equipment and a backlog 36% above the prior year. The company reported fourth-quarter sales of $848 mi",
-    "url": "https://www.nasdaq.com/articles/nordson-q4-earnings-call-highlights",
-    "published_at": "2026-12-16T17:13:08Z",
-    "category": "announcement",
-    "check_note": "could not check the link (timed out)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0028",
-   "ticker": "WULF",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:47:29Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.78,
-   "trust": 0.4243,
-   "score": 0.6619,
-   "event_type": "contract",
-   "sector": "Technology",
-   "rationale": "TeraWulf completed and commercially delivered its 168-MW CB-4 data center building, bringing active capacity to 270 MW generating ~$500M in annual contracted lease revenue. The facility is fully operational supporting Anthropic AI workloads, providing immediate cash flow visibility and fundamental upside.",
-   "key_risk": "Potential execution or operational delays in scaling remaining site capacity.",
-   "news": {
-    "id": "benzinga_rss-1f37002f37faff18",
-    "source_key": "benzinga_rss",
-    "source_name": "Benzinga (RSS)",
-    "headline": "TeraWulf Fires Up Massive AI Data Center, Eyes $700 Million in Annual Lease Revenue",
-    "summary": "TeraWulf Inc. (NASDAQ:WULF) stock is trading higher on Wednesday after the company completed and commercially delivered its 168-megawatt (MW) CB-4 data center building at its Lake Mariner Data Campus in Western New York . All four data halls are now operational and generating contracted lease revenue to support Anthropic, PBC (NASDAQ:ANT) artificial intelligence (AI) workloads through lease agreements with Fluidstack . The delivery brings TeraWulf\u2019s revenue-generating critical IT capacity at Lake Mariner to 270 MW, representing approximately $500 million in average annual contracted lease reve",
-    "url": "https://www.benzinga.com/markets/tech/26/12/64213405/terawulf-fires-up-massive-ai-data-center-eyes-700-million-in-annual-lease-revenue",
-    "published_at": "2026-12-16T16:31:30Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0027",
-   "ticker": "JBL",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:47:29Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.83,
-   "trust": 0.45,
-   "score": 0.747,
-   "event_type": "earnings",
-   "sector": "Technology",
-   "rationale": "Jabil reported Q1 earnings that beat guidance and subsequently raised its full-year fiscal 2027 revenue and earnings outlook. Strong underlying demand for AI infrastructure and improved component availability support a positive multi-day price re-rating.",
-   "key_risk": "Broader tech sector profit-taking could limit immediate upside.",
-   "news": {
-    "id": "nasdaq_com-083ce8f2aeae674f",
-    "source_key": "nasdaq_com",
-    "source_name": "Nasdaq.com",
-    "headline": "Jabil Q1 Earnings Call Highlights",
-    "summary": "Wall Street Analysts Are in Rare Agreement: These 4 Stocks Are Unanimous BuysJabil (NYSE:JBL) raised its fiscal 2027 revenue and earnings outlook after first-quarter results exceeded its guidance, as artificial intelligence demand, improved component procurement and added manufac",
-    "url": "https://www.nasdaq.com/articles/jabil-q1-earnings-call-highlights",
-    "published_at": "2026-12-16T16:13:09Z",
-    "category": "announcement",
-    "check_note": "could not check the link (timed out)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0026",
-   "ticker": "AAPL",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:06:43Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.6,
-   "trust": 0.5041,
-   "score": 0.6049,
-   "event_type": "contract",
-   "sector": "Technology",
-   "rationale": "Apple signed an $8.5 billion agreement with Micron to secure domestic advanced memory for its in-house 5G cellular modems. This strategic partnership signals solid operational progress in Apple's transition toward proprietary modems and supply chain resilience over the next 1-3 trading days.",
-   "key_risk": "As the buyer in this contract, capital expenditure commitments may offset near-term excitement compared to the memory vendor receiving the revenue.",
-   "news": {
-    "id": "alp-145610623",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
-    "summary": "Apple and Micron Technology have entered into a strategic partnership involving approximately $8.5 billion in commitments to produce advanced memory for Apple's in-house 5G cellular modems in Virginia.",
-    "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
-    "published_at": "2026-12-16T16:01:38Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0025",
-   "ticker": "FOUR",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:06:43Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.65,
-   "trust": 0.5041,
-   "score": 0.6553,
-   "event_type": "upgrade",
-   "sector": "Financial Technology",
-   "rationale": "Wells Fargo upgraded Shift4 Payments to Overweight and raised its price target from $46 to $55. The substantial price target increase from a major Wall Street firm provides positive momentum for the stock. This rating change is likely to spur institutional buying interest over the next 1-3 trading days.",
-   "key_risk": "Broader tech and fintech sector weakness could offset analyst upgrade momentum.",
-   "news": {
-    "id": "alp-145521923",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "Wells Fargo Upgrades Shift4 Payments to Overweight, Raises Price Target to $55",
-    "summary": "Wells Fargo analyst Jason Kupferberg has upgraded Shift4 Payments (NYSE: FOUR) to an overweight rating and increased the price target from $46 to $55.",
-    "url": "https://www.moomoo.com/ja/news/post/1007776678/wells-fargo-upgrades-shift4-payments-fourus-to-buy-rating-raises",
-    "published_at": "2026-12-16T14:32:23Z",
-    "category": "announcement"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0024",
-   "ticker": "XENE",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:06:43Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.8,
-   "trust": 0.4243,
-   "score": 0.6789,
-   "event_type": "approval",
-   "sector": "Healthcare",
-   "rationale": "Xenon Pharmaceuticals announced positive Phase 3 X-NOVA2 trial results for azetukalner in major depressive disorder, meeting all primary and secondary efficacy endpoints. This successful late-stage readout substantially de-risks a core pipeline asset and provides a strong multi-day fundamental catalyst. Positive momentum should sustain buying interest over the 1-3 day horizon.",
-   "key_risk": "The stock experienced an initial intraday surge, creating short-term risk of profit taking or dilution via a secondary offering.",
-   "news": {
-    "id": "benzinga_rss-8a63606f101205c9",
-    "source_key": "benzinga_rss",
-    "source_name": "Benzinga (RSS)",
-    "headline": "Why Is Xenon Pharmaceuticals Stock Skyrocketing Wednesday?",
-    "summary": "Xenon Pharmaceuticals Inc. (NASDAQ:XENE) stock jumped on Wednesday after the biopharmaceutical company announced positive late-stage trial results for its experimental depression treatment, azetukalner . The neuroscience-focused biopharmaceutical company confirmed that the oral therapy achieved statistically significant improvements across primary and secondary efficacy measures. Phase 3 Trial Meets Primary Endpoint The Phase 3 X-NOVA2 trial enrolled 357 adults with moderate to severe major depressive disorder. Participants received either a 20 -milligram daily dose of azetukalner or a placebo",
-    "url": "https://www.benzinga.com/markets/biotech/26/12/64208455/why-is-xenon-pharmaceuticals-stock-skyrocketing-wednesday",
-    "published_at": "2026-12-16T15:35:01Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0023",
-   "ticker": "FRVO",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:06:43Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.7,
-   "trust": 0.5041,
-   "score": 0.7057,
-   "event_type": "approval",
-   "sector": "Energy",
-   "rationale": "Fervo Energy received a $4.8 billion conditional loan commitment from the U.S. Department of Energy to fund its Cape Station geothermal expansion project. This massive government backing substantially reduces capital availability risk and validates its technology scale-up. The magnitude of this federal commitment is expected to drive positive stock momentum over the 1-3 day horizon.",
-   "key_risk": "The loan commitment is conditional and subject to satisfying final DOE underwriting and regulatory closing requirements.",
-   "news": {
-    "id": "alp-145521901",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "Fervo Energy Secures $4.8 Billion Conditional Commitment from the U.S. Department of Energy",
-    "summary": "Fervo Energy Company has received a conditional commitment for a loan of up to $4.8 billion from the U.S. Department of Energy to support the expansion of its Cape Station geothermal project.",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422659/0/en/fervo-energy-secures-4-8-billion-conditional-commitment-from-the-u-s-department-of-energy-to-fund-1-gw-expansion-at-cape-station.html",
-    "published_at": "2026-12-16T14:32:15Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0022",
-   "ticker": "ABM",
-   "status": "queued",
-   "signal_at": "2026-12-16T16:06:43Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.7,
-   "trust": 0.5041,
-   "score": 0.7057,
-   "event_type": "earnings",
-   "sector": "Industrials",
-   "rationale": "ABM Industries reported Q4 earnings, initiated FY2027 revenue and earnings guidance, and boosted its dividend by 11%. Combining earnings results, forward guidance, and a substantial dividend hike provides a strong multi-faceted catalyst for institutional inflows. These combined factors should drive share price appreciation over the next 1-3 trading days.",
-   "key_risk": "Macroeconomic slowing in commercial real estate services could temper long-term enthusiasm.",
-   "news": {
-    "id": "alp-145521919",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "ABM Industries Reports Q4 Financial Results, Initiates FY2027 Guidance and Increases Dividend",
-    "summary": "ABM Industries reported fourth-quarter financial results, provided fiscal 2027 earnings and revenue guidance, and announced an 11% increase in its cash dividend.",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/abm-industries-sees-growth-in-fy27;-boosts-dividend-11percent-update-1036843937",
-    "published_at": "2026-12-16T14:32:22Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
   {
    "id": "T0021",
    "ticker": "QBTS",
@@ -606,8 +127,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 80.34,
-   "return_pct": 2.28,
+   "pnl": 45.32,
+   "return_pct": 1.29,
    "confidence": 0.72,
    "trust": 0.5041,
    "score": 0.7259,
@@ -706,8 +227,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 57.82,
-   "return_pct": 1.9,
+   "pnl": 56.56,
+   "return_pct": 1.86,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -755,8 +276,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 41.3,
-   "return_pct": 1.37,
+   "pnl": 44.52,
+   "return_pct": 1.47,
    "confidence": 0.72,
    "trust": 0.4243,
    "score": 0.611,
@@ -855,8 +376,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -20.15,
-   "return_pct": -0.57,
+   "pnl": -26.52,
+   "return_pct": -0.75,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -904,8 +425,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 1.4,
-   "return_pct": 0.04,
+   "pnl": 9.8,
+   "return_pct": 0.27,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -1002,8 +523,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 231.53,
-   "return_pct": 5.88,
+   "pnl": 175.5,
+   "return_pct": 4.46,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1235,8 +756,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -126.45,
-   "return_pct": -3.11,
+   "pnl": -141.905,
+   "return_pct": -3.49,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1430,8 +951,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 30.069614,
-   "return_pct": 0.74,
+   "pnl": 27.680014,
+   "return_pct": 0.68,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -9433,6 +8954,18 @@
    "data_usd": 0.0,
    "email_usd": 0.0,
    "total_usd": 0.3269
+  },
+  {
+   "date": "2026-12-17",
+   "llm_usd": 0.0,
+   "calls": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "infra_usd": 0.0,
+   "hosting_usd": 0.0,
+   "data_usd": 0.0,
+   "email_usd": 0.0,
+   "total_usd": 0.0
   }
  ],
  "cost_by_purpose": {
@@ -9458,8 +8991,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3822.39,
-   "pnl": -8.12
+   "value": 3818.37,
+   "pnl": -12.14
   },
   {
    "id": 2,
@@ -9468,8 +9001,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 8995.96,
-   "pnl": -19.12
+   "value": 8986.5,
+   "pnl": -28.58
   },
   {
    "id": 3,
@@ -9478,8 +9011,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8557.04,
-   "pnl": -18.19
+   "value": 8548.05,
+   "pnl": -27.18
   },
   {
    "id": 4,
@@ -9488,8 +9021,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11060.74,
-   "pnl": -23.51
+   "value": 11049.11,
+   "pnl": -35.14
   },
   {
    "id": 5,
@@ -9498,8 +9031,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5249.05,
-   "pnl": -11.16
+   "value": 5243.54,
+   "pnl": -16.67
   },
   {
    "id": 6,
@@ -9508,8 +9041,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5115.85,
-   "pnl": -10.87
+   "value": 5110.47,
+   "pnl": -16.25
   },
   {
    "id": 7,
@@ -9518,8 +9051,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9269.28,
-   "pnl": -19.7
+   "value": 9259.53,
+   "pnl": -29.45
   },
   {
    "id": 8,
@@ -9528,8 +9061,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8612.68,
-   "pnl": -18.31
+   "value": 8603.63,
+   "pnl": -27.36
   },
   {
    "id": 9,
@@ -9538,8 +9071,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5525.84,
-   "pnl": -11.75
+   "value": 5520.04,
+   "pnl": -17.55
   },
   {
    "id": 10,
@@ -9548,8 +9081,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8836.59,
-   "pnl": -18.78
+   "value": 8827.3,
+   "pnl": -28.07
   },
   {
    "id": 11,
@@ -9558,8 +9091,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6339.41,
-   "pnl": -13.47
+   "value": 6332.74,
+   "pnl": -20.14
   },
   {
    "id": 12,
@@ -9568,8 +9101,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9646.67,
-   "pnl": -20.5
+   "value": 9636.53,
+   "pnl": -30.64
   },
   {
    "id": 13,
@@ -9578,8 +9111,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3922.87,
-   "pnl": -8.34
+   "value": 3918.75,
+   "pnl": -12.46
   },
   {
    "id": 14,
@@ -9588,8 +9121,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4833.54,
-   "pnl": -10.27
+   "value": 4828.45,
+   "pnl": -15.36
   }
  ],
  "equity_curve": [
@@ -10277,6 +9810,11 @@
    "t": "2026-12-16T20:52:17Z",
    "equity": 99787.91,
    "spy": 697.43
+  },
+  {
+   "t": "2026-12-16T21:01:11Z",
+   "equity": 99683.01,
+   "spy": 696.11
   }
  ],
  "errors": [
