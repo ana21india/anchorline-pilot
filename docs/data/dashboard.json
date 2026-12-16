@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T20:46:59Z",
+ "generated_at": "2026-12-16T20:52:17Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99823.15,
+  "equity": 99787.91,
   "cash": 62751.29,
-  "cash_pct": 62.86,
-  "invested": 37071.86,
-  "return_pct": -0.177,
-  "pnl": -176.85,
-  "day_change_pct": 0.412,
+  "cash_pct": 62.88,
+  "invested": 37036.62,
+  "return_pct": -0.212,
+  "pnl": -212.09,
+  "day_change_pct": 0.377,
   "completed_trades": 6,
   "open_positions": 10,
   "win_rate": 33.3,
@@ -27,91 +27,91 @@
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.29,
-   "value": 3985.37,
+   "price": 11.28,
+   "value": 3981.84,
    "weight_pct": 3.99,
-   "pnl_pct": -2.0
+   "pnl_pct": -2.08
   },
   {
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 26.075,
-   "value": 3650.5,
-   "weight_pct": 3.66,
-   "pnl_pct": 0.29
+   "price": 26.01,
+   "value": 3641.4,
+   "weight_pct": 3.65,
+   "pnl_pct": 0.04
   },
   {
    "symbol": "CRTO",
    "qty": 149.0,
    "avg_entry": 26.44,
-   "price": 26.525,
-   "value": 3952.225,
+   "price": 26.52,
+   "value": 3951.48,
    "weight_pct": 3.96,
-   "pnl_pct": 0.32
+   "pnl_pct": 0.3
   },
   {
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 111.07,
-   "value": 3109.96,
-   "weight_pct": 3.12,
-   "pnl_pct": 2.1
+   "price": 110.845,
+   "value": 3103.66,
+   "weight_pct": 3.11,
+   "pnl_pct": 1.9
   },
   {
    "symbol": "GEV",
    "qty": 4.0,
    "avg_entry": 755.94,
-   "price": 766.39,
-   "value": 3065.56,
+   "price": 766.265,
+   "value": 3065.06,
    "weight_pct": 3.07,
-   "pnl_pct": 1.38
+   "pnl_pct": 1.37
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 13.985,
-   "value": 3929.785,
-   "weight_pct": 3.94,
-   "pnl_pct": -3.35
+   "price": 14.02,
+   "value": 3939.62,
+   "weight_pct": 3.95,
+   "pnl_pct": -3.11
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 134.12,
-   "value": 3487.12,
-   "weight_pct": 3.49,
-   "pnl_pct": -0.79
+   "price": 134.415,
+   "value": 3494.79,
+   "weight_pct": 3.5,
+   "pnl_pct": -0.57
   },
   {
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 160.45,
-   "value": 4171.7,
+   "price": 160.365,
+   "value": 4169.49,
    "weight_pct": 4.18,
-   "pnl_pct": 5.94
+   "pnl_pct": 5.88
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.648,
-   "value": 4083.744,
+   "price": 39.6332,
+   "value": 4082.2196,
    "weight_pct": 4.09,
-   "pnl_pct": 0.78
+   "pnl_pct": 0.74
   },
   {
    "symbol": "QBTS",
    "qty": 412.0,
    "avg_entry": 8.56,
-   "price": 8.825,
-   "value": 3635.9,
-   "weight_pct": 3.64,
-   "pnl_pct": 3.1
+   "price": 8.755,
+   "value": 3607.06,
+   "weight_pct": 3.61,
+   "pnl_pct": 2.28
   }
  ],
  "trades": [
@@ -606,8 +606,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 109.18,
-   "return_pct": 3.1,
+   "pnl": 80.34,
+   "return_pct": 2.28,
    "confidence": 0.72,
    "trust": 0.5041,
    "score": 0.7259,
@@ -706,8 +706,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 64.12,
-   "return_pct": 2.1,
+   "pnl": 57.82,
+   "return_pct": 1.9,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -755,8 +755,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 41.8,
-   "return_pct": 1.38,
+   "pnl": 41.3,
+   "return_pct": 1.37,
    "confidence": 0.72,
    "trust": 0.4243,
    "score": 0.611,
@@ -855,8 +855,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -27.82,
-   "return_pct": -0.79,
+   "pnl": -20.15,
+   "return_pct": -0.57,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -904,8 +904,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 10.5,
-   "return_pct": 0.29,
+   "pnl": 1.4,
+   "return_pct": 0.04,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -953,8 +953,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 12.665,
-   "return_pct": 0.32,
+   "pnl": 11.92,
+   "return_pct": 0.3,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -1002,8 +1002,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 233.74,
-   "return_pct": 5.94,
+   "pnl": 231.53,
+   "return_pct": 5.88,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1187,8 +1187,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -81.19,
-   "return_pct": -2.0,
+   "pnl": -84.72,
+   "return_pct": -2.08,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1235,8 +1235,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -136.285,
-   "return_pct": -3.35,
+   "pnl": -126.45,
+   "return_pct": -3.11,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1430,8 +1430,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 31.594014,
-   "return_pct": 0.78,
+   "pnl": 30.069614,
+   "return_pct": 0.74,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -9458,8 +9458,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3823.74,
-   "pnl": -6.77
+   "value": 3822.39,
+   "pnl": -8.12
   },
   {
    "id": 2,
@@ -9468,8 +9468,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 8999.14,
-   "pnl": -15.94
+   "value": 8995.96,
+   "pnl": -19.12
   },
   {
    "id": 3,
@@ -9478,8 +9478,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8560.06,
-   "pnl": -15.17
+   "value": 8557.04,
+   "pnl": -18.19
   },
   {
    "id": 4,
@@ -9488,8 +9488,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11064.65,
-   "pnl": -19.6
+   "value": 11060.74,
+   "pnl": -23.51
   },
   {
    "id": 5,
@@ -9498,8 +9498,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5250.91,
-   "pnl": -9.3
+   "value": 5249.05,
+   "pnl": -11.16
   },
   {
    "id": 6,
@@ -9508,8 +9508,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5117.65,
-   "pnl": -9.07
+   "value": 5115.85,
+   "pnl": -10.87
   },
   {
    "id": 7,
@@ -9518,8 +9518,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9272.55,
-   "pnl": -16.43
+   "value": 9269.28,
+   "pnl": -19.7
   },
   {
    "id": 8,
@@ -9528,8 +9528,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8615.73,
-   "pnl": -15.26
+   "value": 8612.68,
+   "pnl": -18.31
   },
   {
    "id": 9,
@@ -9538,8 +9538,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5527.8,
-   "pnl": -9.79
+   "value": 5525.84,
+   "pnl": -11.75
   },
   {
    "id": 10,
@@ -9548,8 +9548,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8839.71,
-   "pnl": -15.66
+   "value": 8836.59,
+   "pnl": -18.78
   },
   {
    "id": 11,
@@ -9558,8 +9558,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6341.64,
-   "pnl": -11.24
+   "value": 6339.41,
+   "pnl": -13.47
   },
   {
    "id": 12,
@@ -9568,8 +9568,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9650.07,
-   "pnl": -17.1
+   "value": 9646.67,
+   "pnl": -20.5
   },
   {
    "id": 13,
@@ -9578,8 +9578,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3924.26,
-   "pnl": -6.95
+   "value": 3922.87,
+   "pnl": -8.34
   },
   {
    "id": 14,
@@ -9588,8 +9588,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4835.24,
-   "pnl": -8.57
+   "value": 4833.54,
+   "pnl": -10.27
   }
  ],
  "equity_curve": [
@@ -10272,14 +10272,14 @@
    "t": "2026-12-16T20:46:59Z",
    "equity": 99823.15,
    "spy": 696.87
+  },
+  {
+   "t": "2026-12-16T20:52:17Z",
+   "equity": 99787.91,
+   "spy": 697.43
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-16T14:38:43Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
   {
    "at": "2026-12-16T14:52:41Z",
    "where": "news:globenewswire",
@@ -10322,6 +10322,11 @@
   },
   {
    "at": "2026-12-16T20:19:07Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-16T20:52:04Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }

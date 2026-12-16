@@ -14448,6 +14448,14 @@
    "positions": 10,
    "open": true,
    "spy": 696.87
+  },
+  {
+   "at": "2026-12-16T20:52:17Z",
+   "equity": 99787.91,
+   "cash": 62751.29,
+   "positions": 10,
+   "open": true,
+   "spy": 697.43
   }
  ],
  "news_seen": {
@@ -15658,7 +15666,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-16T19:36:06Z",
-  "last_tick_at": "2026-12-16T20:46:59Z",
+  "last_tick_at": "2026-12-16T20:52:17Z",
   "trade_seq": 33,
   "errors": [
    {
@@ -15770,6 +15778,11 @@
     "at": "2026-12-16T20:19:07Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-16T20:52:04Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 496,
@@ -15780,7 +15793,7 @@
    }
   },
   "digest_upto": "2026-12-15T21:09:28Z",
-  "last_held_news_at": "2026-12-16T20:18:39Z",
+  "last_held_news_at": "2026-12-16T20:51:54Z",
   "orphans": {}
  },
  "scans": [
