@@ -86,6 +86,7 @@ def scan(ctx):
     """Fetch news, evaluate new items, return ranked candidates (dicts)."""
     st, rules, settings = ctx.state, ctx.rules, ctx.settings
     items = ctx.fetch_news(rules)
+    ctx.news_cache = items            # reused by the held-stock news check in the same run (no second download)
     record_macro(ctx, items)
     now = now_utc()
     max_age = timedelta(hours=rules["max_news_age_hours"])

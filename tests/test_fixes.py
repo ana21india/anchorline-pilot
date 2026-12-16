@@ -428,3 +428,11 @@ def test_F_old_news_from_before_the_purchase_is_ignored():
     ctx._llm = _LLM({"evaluations": [{"id": "old1", "exit": True, "reason": "x"}]})
     trading.exit_on_news(ctx)
     assert ctx.state["trades"][0]["status"] == "open"
+
+
+def test_F_news_about_a_stock_we_do_not_hold_is_ignored_without_error():
+    ctx, b, signals = _open_aaa()
+    ctx.fetch_news = lambda r: [_news_item("ZZZ", "z1", "ZZZ announces something")]
+    ctx._llm = _LLM({"evaluations": []})
+    trading.exit_on_news(ctx)
+    assert ctx.state["trades"][0]["status"] == "open"

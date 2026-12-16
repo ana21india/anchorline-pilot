@@ -122,7 +122,6 @@ def tick(ctx):
         t.get("closed_session") == ctx.prev_session for t in st["trades"])
 
     if ctx.is_open:
-        trading.exit_on_news(ctx)
         trading.manage_exits(ctx, positions)
         trading.enforce_caps(ctx, account, positions)
         cp = r.get("close_positions") or []
@@ -143,6 +142,7 @@ def tick(ctx):
         extra = []
         if can_enter and ctx.minutes_to_close > r["no_entries_last_minutes"] and scan_due(ctx):
             extra = run_scan(ctx)
+        trading.exit_on_news(ctx)
         hold = signals.econ_hold(ctx) if can_enter else None
         if hold:
             key = "econ_hold_" + hold["id"]

@@ -494,12 +494,16 @@ def exit_on_news(ctx):
         if age < ctx.settings["schedule"]["scan_interval_minutes"]:
             return
     st["meta"]["last_held_news_at"] = iso()
-    try:
-        items = ctx.fetch_news(ctx.rules)
-    except Exception as e:  # noqa: BLE001
-        ctx.log("held-news:fetch", e)
-        st["meta"]["last_held_news_at"] = last
-        return
+    items = getattr(ctx, "news_cache", None)
+    if items is None:                 # no scan this run (e.g. entries closed): download once ourselves
+        try:
+            items = ctx.fetch_news(ctx.rules)
+            from . import signals
+            signals.record_macro(ctx, items)
+        except Exception as e:  # noqa: BLE001
+            ctx.log("held-news:fetch", e)
+            st["meta"]["last_held_news_at"] = last
+            return
     seen = st.setdefault("held_news_seen", {})
     by_t = {t["ticker"]: t for t in open_t}
     todo = []
@@ -508,8 +512,10 @@ def exit_on_news(ctx):
             continue
         for tk in it.get("tickers") or []:
             t = by_t.get(tk)
+            if not t:
+                continue
             since = (t.get("entry") or {}).get("submitted_at") or t["created_at"]
-            if t and it["id"] != t["news"].get("id") and str(it.get("published_at", "")) >= since:
+            if it["id"] != t["news"].get("id") and str(it.get("published_at", "")) >= since:
                 todo.append((t, it))
                 break
     if not todo:
