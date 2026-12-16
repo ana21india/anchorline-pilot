@@ -128,6 +128,7 @@ def _context(ctx):
 
 def process_inbox(ctx):
     authorised = os.environ.get("AUTHORISED_EMAIL", "squad_1@pg27.mesaschool.co").lower()
+    reply_to = os.environ.get("REPORT_TO", authorised)   # replies follow the configured report address
     st = ctx.state
     try:
         msgs = ctx.mail.fetch_unseen(since_date=ctx.imap_since)
@@ -163,7 +164,7 @@ def process_inbox(ctx):
                        f"{m['subject'][:80]}")
             if not failed:
                 try:
-                    ctx.mail.send(authorised, "Re: " + m["subject"],
+                    ctx.mail.send(reply_to, "Re: " + m["subject"],
                                   "I received an email from your address but could not verify its sender, so I did "
                                   "NOT change any pilot condition. If it was you, please send it again.\n\n"
                                   "— Anchorline Pilot System (automated)", in_reply_to=m["message_id"])
@@ -247,7 +248,7 @@ def process_inbox(ctx):
                      + (f" ({rec.get('summary')})" if rec.get("summary") else "") + "; no change to the pilot was needed.")
         if reply:
             try:
-                ctx.mail.send(authorised, "Re: " + m["subject"], reply + "\n\n— Anchorline Pilot System (automated)",
+                ctx.mail.send(reply_to, "Re: " + m["subject"], reply + "\n\n— Anchorline Pilot System (automated)",
                               in_reply_to=m["message_id"])
                 rec["replied"] = True
             except Exception as e:  # noqa: BLE001
