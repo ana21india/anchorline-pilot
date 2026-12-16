@@ -6789,7 +6789,7 @@
   "active": {
    "trading_paused": false,
    "max_position_pct": 10.0,
-   "entry_max_pct": 8.0,
+   "entry_max_pct": 4.5,
    "entry_min_pct": 3.0,
    "trim_trigger_pct": 9.8,
    "trim_to_pct": 9.0,
@@ -6798,7 +6798,7 @@
    "stop_loss_pct": 4.0,
    "take_profit_pct": 6.0,
    "max_new_trades_per_day": 8,
-   "max_open_positions": 12,
+   "max_open_positions": 20,
    "min_score": 0.55,
    "max_news_age_hours": 20,
    "min_price": 5.0,
@@ -8178,6 +8178,14 @@
    "positions": 5,
    "open": true,
    "spy": 692.17
+  },
+  {
+   "at": "2026-12-16T14:53:01Z",
+   "equity": 99703.71,
+   "cash": 79036.41,
+   "positions": 5,
+   "open": true,
+   "spy": 688.67
   }
  ],
  "news_seen": {
@@ -8932,7 +8940,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-16T14:38:21Z",
-  "last_tick_at": "2026-12-16T14:39:55Z",
+  "last_tick_at": "2026-12-16T14:53:01Z",
   "trade_seq": 13,
   "errors": [
    {
@@ -8999,6 +9007,11 @@
     "at": "2026-12-16T14:38:43Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-16T14:52:41Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 355,
@@ -9008,7 +9021,9 @@
     "alerts": 16
    }
   },
-  "digest_upto": "2026-12-15T21:09:28Z"
+  "digest_upto": "2026-12-15T21:09:28Z",
+  "last_held_news_at": "2026-12-16T14:52:32Z",
+  "orphans": {}
  },
  "scans": [
   {
@@ -9309,6 +9324,30 @@
    "high": false
   },
   {
+   "id": "tave-6ee2d5bd89f3c783",
+   "at": "2026-12-15T19:00:00Z",
+   "headline": "Fed's Williams says 'flow of data' will drive future policy decisions",
+   "url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-flow-data-200113937.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-4b802a076331d3be",
+   "at": "2026-12-15T20:00:00Z",
+   "headline": "Next Fed rate hike? Odds & Predictions",
+   "url": "https://kalshi.com/markets/kxfedhike/next-fed-rate-hike/kxfedhike-3",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-41e59b7923d7c9db",
+   "at": "2026-12-15T20:00:00Z",
+   "headline": "What's ahead for the US in 2027 and beyond for inflation, Fed rate cuts, ...",
+   "url": "https://www.morningstar.com.au/markets/whats-ahead-us-2027-beyond-inflation-fed-rate-cuts-more",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-a3c6d2a51eddb99e",
    "at": "2026-12-15T21:51:25Z",
    "headline": "Fed's Williams says 'flow of data' will drive future policy decisions - Kitco",
@@ -9357,6 +9396,14 @@
    "high": false
   },
   {
+   "id": "tave-e4b18da4c2edeb45",
+   "at": "2026-12-16T05:00:00Z",
+   "headline": "Fed Dot Plot Explained: December 2026 FOMC | Longbridge",
+   "url": "https://longbridge.com/en/academy/us-stocks/blog/how-to-read-the-fed-dot-plot-what-the-december-rate-decision-chart-shows-101829",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-4b38449310fa7e7d",
    "at": "2026-12-16T06:00:00Z",
    "headline": "Trump asks Fed to 'wise up', cut rates",
@@ -9371,6 +9418,14 @@
    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-0513210a7392cec8",
+   "at": "2026-12-16T07:00:00Z",
+   "headline": "FX Daily Snapshot - MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-16-december-2026",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-c281ab181cee455d",
@@ -9404,5 +9459,6 @@
    "source": "tavily_econ",
    "high": false
   }
- ]
+ ],
+ "held_news_seen": {}
 }

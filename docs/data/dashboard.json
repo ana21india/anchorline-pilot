@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T14:39:55Z",
+ "generated_at": "2026-12-16T14:53:01Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99858.85,
+  "equity": 99703.71,
   "cash": 79036.41,
-  "cash_pct": 79.15,
-  "invested": 20822.44,
-  "return_pct": -0.141,
-  "pnl": -141.15,
-  "day_change_pct": 0.448,
+  "cash_pct": 79.27,
+  "invested": 20667.3,
+  "return_pct": -0.296,
+  "pnl": -296.29,
+  "day_change_pct": 0.292,
   "completed_trades": 3,
   "open_positions": 5,
   "win_rate": 33.3,
@@ -27,46 +27,46 @@
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.43,
-   "value": 4034.79,
-   "weight_pct": 4.04,
-   "pnl_pct": -0.78
+   "price": 11.19,
+   "value": 3950.07,
+   "weight_pct": 3.96,
+   "pnl_pct": -2.86
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.35,
-   "value": 4032.35,
-   "weight_pct": 4.04,
-   "pnl_pct": -0.83
+   "price": 14.27,
+   "value": 4009.87,
+   "weight_pct": 4.02,
+   "pnl_pct": -1.38
   },
   {
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 157.4012,
-   "value": 4092.4312,
-   "weight_pct": 4.1,
-   "pnl_pct": 3.92
+   "price": 153.805,
+   "value": 3998.93,
+   "weight_pct": 4.01,
+   "pnl_pct": 1.55
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.63,
-   "value": 4081.89,
-   "weight_pct": 4.09,
-   "pnl_pct": 0.73
+   "price": 39.7226,
+   "value": 4091.4278,
+   "weight_pct": 4.1,
+   "pnl_pct": 0.97
   },
   {
    "symbol": "QURE",
    "qty": 225.0,
    "avg_entry": 20.52,
-   "price": 20.3599,
-   "value": 4580.9775,
-   "weight_pct": 4.59,
-   "pnl_pct": -0.78
+   "price": 20.52,
+   "value": 4617.0,
+   "weight_pct": 4.63,
+   "pnl_pct": 0.0
   }
  ],
  "trades": [
@@ -82,8 +82,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 154.4712,
-   "return_pct": 3.92,
+   "pnl": 60.97,
+   "return_pct": 1.55,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -267,8 +267,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -31.77,
-   "return_pct": -0.78,
+   "pnl": -116.49,
+   "return_pct": -2.86,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -315,8 +315,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -33.72,
-   "return_pct": -0.83,
+   "pnl": -56.2,
+   "return_pct": -1.38,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -412,8 +412,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -36.0225,
-   "return_pct": -0.78,
+   "pnl": 0.0,
+   "return_pct": 0.0,
    "confidence": 0.7,
    "trust": 0.5,
    "score": 0.7,
@@ -509,8 +509,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 29.740014,
-   "return_pct": 0.73,
+   "pnl": 39.277814,
+   "return_pct": 0.97,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -7210,6 +7210,14 @@
    "high": false
   },
   {
+   "id": "tave-0513210a7392cec8",
+   "at": "2026-12-16T07:00:00Z",
+   "headline": "FX Daily Snapshot - MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-16-december-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-b8e89b01baf02838",
    "at": "2026-12-16T07:00:00Z",
    "headline": "Consumer price inflation, UK - Office for National Statistics",
@@ -7224,6 +7232,14 @@
    "url": "https://telanganatoday.com/trump-asks-fed-to-wise-up-cut-rates",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-e4b18da4c2edeb45",
+   "at": "2026-12-16T05:00:00Z",
+   "headline": "Fed Dot Plot Explained: December 2026 FOMC | Longbridge",
+   "url": "https://longbridge.com/en/academy/us-stocks/blog/how-to-read-the-fed-dot-plot-what-the-december-rate-decision-chart-shows-101829",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-5cd872611fdaf99d",
@@ -7270,6 +7286,30 @@
    "at": "2026-12-15T21:51:25Z",
    "headline": "Fed's Williams says 'flow of data' will drive future policy decisions - Kitco",
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/feds-williams-says-flow-data-will-drive-future-policy-decisions",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-41e59b7923d7c9db",
+   "at": "2026-12-15T20:00:00Z",
+   "headline": "What's ahead for the US in 2027 and beyond for inflation, Fed rate cuts, ...",
+   "url": "https://www.morningstar.com.au/markets/whats-ahead-us-2027-beyond-inflation-fed-rate-cuts-more",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-4b802a076331d3be",
+   "at": "2026-12-15T20:00:00Z",
+   "headline": "Next Fed rate hike? Odds & Predictions",
+   "url": "https://kalshi.com/markets/kxfedhike/next-fed-rate-hike/kxfedhike-3",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-6ee2d5bd89f3c783",
+   "at": "2026-12-15T19:00:00Z",
+   "headline": "Fed's Williams says 'flow of data' will drive future policy decisions",
+   "url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-flow-data-200113937.html",
    "source": "tavily_econ",
    "high": false
   },
@@ -7534,7 +7574,7 @@
   "active": {
    "trading_paused": false,
    "max_position_pct": 10.0,
-   "entry_max_pct": 8.0,
+   "entry_max_pct": 4.5,
    "entry_min_pct": 3.0,
    "trim_trigger_pct": 9.8,
    "trim_to_pct": 9.0,
@@ -7543,7 +7583,7 @@
    "stop_loss_pct": 4.0,
    "take_profit_pct": 6.0,
    "max_new_trades_per_day": 8,
-   "max_open_positions": 12,
+   "max_open_positions": 20,
    "min_score": 0.55,
    "max_news_age_hours": 20,
    "min_price": 5.0,
@@ -7650,8 +7690,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3825.1,
-   "pnl": -5.41
+   "value": 3819.16,
+   "pnl": -11.35
   },
   {
    "id": 2,
@@ -7660,8 +7700,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9002.36,
-   "pnl": -12.72
+   "value": 8988.37,
+   "pnl": -26.71
   },
   {
    "id": 3,
@@ -7670,8 +7710,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8563.13,
-   "pnl": -12.1
+   "value": 8549.82,
+   "pnl": -25.41
   },
   {
    "id": 4,
@@ -7680,8 +7720,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11068.6,
-   "pnl": -15.65
+   "value": 11051.41,
+   "pnl": -32.84
   },
   {
    "id": 5,
@@ -7690,8 +7730,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5252.79,
-   "pnl": -7.42
+   "value": 5244.62,
+   "pnl": -15.59
   },
   {
    "id": 6,
@@ -7700,8 +7740,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5119.48,
-   "pnl": -7.24
+   "value": 5111.53,
+   "pnl": -15.19
   },
   {
    "id": 7,
@@ -7710,8 +7750,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9275.87,
-   "pnl": -13.11
+   "value": 9261.46,
+   "pnl": -27.52
   },
   {
    "id": 8,
@@ -7720,8 +7760,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8618.81,
-   "pnl": -12.18
+   "value": 8605.42,
+   "pnl": -25.57
   },
   {
    "id": 9,
@@ -7730,8 +7770,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5529.77,
-   "pnl": -7.82
+   "value": 5521.18,
+   "pnl": -16.41
   },
   {
    "id": 10,
@@ -7740,8 +7780,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8842.87,
-   "pnl": -12.5
+   "value": 8829.13,
+   "pnl": -26.24
   },
   {
    "id": 11,
@@ -7750,8 +7790,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6343.91,
-   "pnl": -8.97
+   "value": 6334.06,
+   "pnl": -18.82
   },
   {
    "id": 12,
@@ -7760,8 +7800,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9653.52,
-   "pnl": -13.65
+   "value": 9638.53,
+   "pnl": -28.64
   },
   {
    "id": 13,
@@ -7770,8 +7810,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3925.66,
-   "pnl": -5.55
+   "value": 3919.56,
+   "pnl": -11.65
   },
   {
    "id": 14,
@@ -7780,8 +7820,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4836.97,
-   "pnl": -6.84
+   "value": 4829.46,
+   "pnl": -14.35
   }
  ],
  "equity_curve": [
@@ -8334,14 +8374,14 @@
    "t": "2026-12-16T14:39:55Z",
    "equity": 99858.85,
    "spy": 692.17
+  },
+  {
+   "t": "2026-12-16T14:53:01Z",
+   "equity": 99703.71,
+   "spy": 688.67
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-15T15:48:44Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: model gemini-3.5-flash returned no JSON (tokens out=2996): '{\"evaluations\":[{\"id\":\"sec-78c6d5d60d4fb6ed\",\"actionable\":false,\"ticker\":\"DAKT\",\"direction\":\"none\",\"event_type\":\"other\",\"sector\":\"Technology\",\"confide'"
-  },
   {
    "at": "2026-12-15T15:51:04Z",
    "where": "news:globenewswire",
@@ -8384,6 +8424,11 @@
   },
   {
    "at": "2026-12-16T14:38:43Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-16T14:52:41Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
