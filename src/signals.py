@@ -1,5 +1,6 @@
 """Turn news into trade candidates. The LLM proposes; code filters and scores."""
 import json
+import re
 from datetime import datetime, timedelta, timezone
 
 from . import news as news_mod
@@ -82,6 +83,33 @@ def macro_context(ctx):
             "is likely to hurt): " + " | ".join(m["headline"][:110] for m in recent))
 
 
+# 8-K items that can carry a price-moving event for a long-only trade. A filing with none of these (e.g. only
+# 5.07 shareholder votes, 5.02 board changes, 9.01 exhibits) is routine and is not worth an analyst call.
+MATERIAL_8K_ITEMS = {"1.01", "2.01", "2.02", "7.01", "8.01"}
+
+
+def routine_filing(it):
+    if it.get("source_key") != "sec_8k":
+        return False
+    codes = set(re.findall(r"Item (\d+\.\d+)", str(it.get("summary") or "")))
+    return bool(codes) and not (codes & MATERIAL_8K_ITEMS)
+
+
+def fair_pick(items, trust, n):
+    """Up to n items, taking turns between sources (most trusted source first, newest item first within a source),
+    so one busy source can never crowd every other source out of the analyst's queue."""
+    by_src = {}
+    for it in sorted(items, key=lambda it: it["published_at"], reverse=True):
+        by_src.setdefault(it["source_key"], []).append(it)
+    order = sorted(by_src, key=lambda k: trust(by_src[k][0]), reverse=True)
+    out = []
+    while len(out) < n and any(by_src[k] for k in order):
+        for k in order:
+            if by_src[k] and len(out) < n:
+                out.append(by_src[k].pop(0))
+    return out
+
+
 def scan(ctx):
     """Fetch news, evaluate new items, return ranked candidates (dicts)."""
     st, rules, settings = ctx.state, ctx.rules, ctx.settings
@@ -95,8 +123,13 @@ def scan(ctx):
     allowed_only = set(rules.get("allowed_tickers_only") or [])
 
     fresh = []
+    routine = 0
     for it in items:
         if it["id"] in st["news_seen"] or not it.get("url") or not it.get("tickers"):
+            continue
+        if routine_filing(it):
+            st["news_seen"][it["id"]] = iso()      # routine filing: never sent to the analyst, not re-checked
+            routine += 1
             continue
         pub = _parse_time(it.get("published_at"))
         if not pub or now - pub > max_age:
@@ -107,7 +140,7 @@ def scan(ctx):
             continue
         it["tickers"] = tickers
         fresh.append(it)
-    print(f"[scan] {len(items)} fetched, {len(fresh)} new candidates for screening")
+    print(f"[scan] {len(items)} fetched, {len(fresh)} new candidates for screening, {routine} routine filings skipped")
     if not fresh:
         return []
 
@@ -146,8 +179,7 @@ def scan(ctx):
     def trust(it):
         return st["sources"].get(it["source_key"], {}).get("trust", 0.5)
 
-    screened.sort(key=lambda it: (trust(it), it["published_at"]), reverse=True)
-    screened = screened[: settings["llm"]["max_items_per_scan"]]
+    screened = fair_pick(screened, trust, settings["llm"]["max_items_per_scan"])
     print(f"[scan] {len(screened)} items pass price/liquidity screen -> LLM")
 
     guidance = ""
@@ -227,7 +259,7 @@ def scan(ctx):
     ranked = sorted(best.values(), key=lambda c: c["score"], reverse=True)
     print(f"[scan] {len(evaluations)} evaluated, {len(ranked)} candidates above threshold")
     st.setdefault("scans", []).append({
-        "at": iso(), "fetched": len(items), "new_items": len(fresh), "passed_screen": len(screened),
+        "at": iso(), "fetched": len(items), "new_items": len(fresh), "routine_filings_skipped": routine, "passed_screen": len(screened),
         "evaluated": len(evaluations), "above_threshold": len(ranked),
         "new_by_category": {k: sum(1 for i in fresh if i.get("category", "announcement") == k)
                             for k in {i.get("category", "announcement") for i in fresh}},
