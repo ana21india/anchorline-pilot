@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T11:47:59Z",
+ "generated_at": "2026-12-16T12:02:08Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100002.62,
+  "equity": 99976.47,
   "cash": 70831.45,
-  "cash_pct": 70.83,
-  "invested": 29171.17,
-  "return_pct": 0.003,
-  "pnl": 2.62,
-  "day_change_pct": 0.593,
+  "cash_pct": 70.85,
+  "invested": 29145.02,
+  "return_pct": -0.024,
+  "pnl": -23.53,
+  "day_change_pct": 0.567,
   "completed_trades": 1,
   "open_positions": 7,
   "win_rate": 0.0,
@@ -36,10 +36,10 @@
    "symbol": "DIS",
    "qty": 31.0,
    "avg_entry": 130.81,
-   "price": 127.6,
-   "value": 3955.6,
-   "weight_pct": 3.96,
-   "pnl_pct": -2.45
+   "price": 126.71,
+   "value": 3928.01,
+   "weight_pct": 3.93,
+   "pnl_pct": -3.13
   },
   {
    "symbol": "MLTX",
@@ -54,19 +54,19 @@
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 154.0,
-   "value": 4004.0,
-   "weight_pct": 4.0,
-   "pnl_pct": 1.68
+   "price": 154.3047,
+   "value": 4011.9222,
+   "weight_pct": 4.01,
+   "pnl_pct": 1.88
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 40.33,
-   "value": 4153.99,
-   "weight_pct": 4.15,
-   "pnl_pct": 2.51
+   "price": 40.17,
+   "value": 4137.51,
+   "weight_pct": 4.14,
+   "pnl_pct": 2.11
   },
   {
    "symbol": "QURE",
@@ -81,10 +81,10 @@
    "symbol": "STM",
    "qty": 100.0,
    "avg_entry": 40.3903,
-   "price": 42.61,
-   "value": 4261.0,
-   "weight_pct": 4.26,
-   "pnl_pct": 5.5
+   "price": 42.71,
+   "value": 4271.0,
+   "weight_pct": 4.27,
+   "pnl_pct": 5.74
   }
  ],
  "trades": [
@@ -100,8 +100,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 66.04,
-   "return_pct": 1.68,
+   "pnl": 73.9622,
+   "return_pct": 1.88,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -381,8 +381,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 221.97,
-   "return_pct": 5.5,
+   "pnl": 231.97,
+   "return_pct": 5.74,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -477,8 +477,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -99.51,
-   "return_pct": -2.45,
+   "pnl": -127.1,
+   "return_pct": -3.13,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -525,8 +525,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 101.840014,
-   "return_pct": 2.51,
+   "pnl": 85.360014,
+   "return_pct": 2.11,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -4236,8 +4236,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3830.61,
-   "pnl": 0.1
+   "value": 3829.61,
+   "pnl": -0.9
   },
   {
    "id": 2,
@@ -4246,8 +4246,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9015.32,
-   "pnl": 0.24
+   "value": 9012.96,
+   "pnl": -2.12
   },
   {
    "id": 3,
@@ -4256,8 +4256,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8575.45,
-   "pnl": 0.22
+   "value": 8573.21,
+   "pnl": -2.02
   },
   {
    "id": 4,
@@ -4266,8 +4266,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11084.54,
-   "pnl": 0.29
+   "value": 11081.64,
+   "pnl": -2.61
   },
   {
    "id": 5,
@@ -4276,8 +4276,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5260.35,
-   "pnl": 0.14
+   "value": 5258.97,
+   "pnl": -1.24
   },
   {
    "id": 6,
@@ -4286,8 +4286,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5126.85,
-   "pnl": 0.13
+   "value": 5125.51,
+   "pnl": -1.21
   },
   {
    "id": 7,
@@ -4296,8 +4296,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9289.22,
-   "pnl": 0.24
+   "value": 9286.79,
+   "pnl": -2.19
   },
   {
    "id": 8,
@@ -4306,8 +4306,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8631.22,
-   "pnl": 0.23
+   "value": 8628.96,
+   "pnl": -2.03
   },
   {
    "id": 9,
@@ -4316,8 +4316,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5537.74,
-   "pnl": 0.15
+   "value": 5536.29,
+   "pnl": -1.3
   },
   {
    "id": 10,
@@ -4326,8 +4326,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8855.6,
-   "pnl": 0.23
+   "value": 8853.29,
+   "pnl": -2.08
   },
   {
    "id": 11,
@@ -4336,8 +4336,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6353.05,
-   "pnl": 0.17
+   "value": 6351.39,
+   "pnl": -1.49
   },
   {
    "id": 12,
@@ -4346,8 +4346,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9667.42,
-   "pnl": 0.25
+   "value": 9664.9,
+   "pnl": -2.27
   },
   {
    "id": 13,
@@ -4356,8 +4356,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3931.31,
-   "pnl": 0.1
+   "value": 3930.28,
+   "pnl": -0.93
   },
   {
    "id": 14,
@@ -4366,8 +4366,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4843.94,
-   "pnl": 0.13
+   "value": 4842.67,
+   "pnl": -1.14
   }
  ],
  "equity_curve": [
@@ -4849,6 +4849,11 @@
   {
    "t": "2026-12-16T11:47:59Z",
    "equity": 100002.62,
+   "spy": 689.42
+  },
+  {
+   "t": "2026-12-16T12:02:08Z",
+   "equity": 99976.47,
    "spy": 689.42
   }
  ],
