@@ -1165,7 +1165,7 @@
    "dollar_volume": 26388367.758750003,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $26M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1205,7 +1205,7 @@
    "dollar_volume": 97427557.53,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $97M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1245,7 +1245,7 @@
    "dollar_volume": 71324011.515,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.5 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.68 >= 0.55 (confidence 0.80 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $71M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1284,7 +1284,7 @@
    "dollar_volume": 54175711.765,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $54M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1324,7 +1324,7 @@
    "dollar_volume": 12014761242.343124,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.60 >= 0.55 (confidence 0.60 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $12,015M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1364,7 +1364,7 @@
    "dollar_volume": 357754698.70125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.9 h old (max 20 h): Nasdaq.com",
+    "ok news is 3.1 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.75 >= 0.55 (confidence 0.83 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $358M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1404,7 +1404,7 @@
    "dollar_volume": 454886862.846875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $455M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1444,7 +1444,7 @@
    "dollar_volume": 136270977.3025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.9 h old (max 20 h): Nasdaq.com",
+    "ok news is 2.1 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.68 >= 0.55 (confidence 0.75 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $136M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1484,7 +1484,7 @@
    "dollar_volume": 18254630.3717125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.9 h old (max 20 h): Nasdaq.com",
+    "ok news is 2.1 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.65 >= 0.55 (confidence 0.72 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $18M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1524,7 +1524,7 @@
    "dollar_volume": 148275222.3925,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.5 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.7 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.64 >= 0.55 (confidence 0.75 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $148M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -13283,6 +13283,14 @@
    "positions": 10,
    "open": true,
    "spy": 696.99
+  },
+  {
+   "at": "2026-12-16T19:21:56Z",
+   "equity": 99862.33,
+   "cash": 62751.29,
+   "positions": 10,
+   "open": true,
+   "spy": 696.94
   }
  ],
  "news_seen": {
@@ -14402,7 +14410,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-16T18:53:45Z",
-  "last_tick_at": "2026-12-16T19:07:49Z",
+  "last_tick_at": "2026-12-16T19:21:56Z",
   "trade_seq": 31,
   "errors": [
    {
