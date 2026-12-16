@@ -59,6 +59,24 @@ def test_sec_parsing():
     assert "Item 2.02" in items[0]["summary"]
 
 
+def test_form4_purchase_only():
+    xml = ("<ownershipDocument><issuer><issuerTradingSymbol>ABCD</issuerTradingSymbol></issuer><reportingOwner>"
+           "<reportingOwnerId><rptOwnerName>DOE JANE</rptOwnerName></reportingOwnerId><reportingOwnerRelationship>"
+           "<officerTitle>CEO</officerTitle></reportingOwnerRelationship></reportingOwner><nonDerivativeTable>"
+           "<nonDerivativeTransaction><transactionCoding><transactionCode>{c}</transactionCode></transactionCoding>"
+           "<transactionAmounts><transactionShares><value>5000</value></transactionShares><transactionPricePerShare>"
+           "<value>40.5</value></transactionPricePerShare></transactionAmounts></nonDerivativeTransaction>"
+           "</nonDerivativeTable></ownershipDocument>")
+    assert news.parse_form4(xml.format(c="P")) == ("ABCD", "Doe Jane", "CEO", 202500.0)
+    assert news.parse_form4(xml.format(c="S")) is None      # a sale is not a buy signal
+
+
+def test_high_impact_economic_headlines():
+    assert news.HIGH_IMPACT_RE.search("Federal Reserve issues FOMC statement")
+    assert news.HIGH_IMPACT_RE.search("US consumer price index rises 0.3%")
+    assert not news.HIGH_IMPACT_RE.search("Federal Reserve Board announces enforcement action against a bank")
+
+
 def test_live_url_refused():
     try:
         Alpaca("k", "s", "https://api.alpaca.markets")

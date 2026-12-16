@@ -215,11 +215,21 @@ class FakeMail:
         return out
 
 
+ECON_TIMES = []
+
+
 def fake_news_factory():
     count = {"n": 0}
 
     def fetch(rules):
         items = []
+        if rng.random() < 0.12:                      # a high-impact economic release now and then
+            count["n"] += 1
+            ECON_TIMES.append(state_mod.iso())
+            items.append({"id": f"econ{count['n']}", "source_key": "fed", "source_name": "Federal Reserve",
+                          "headline": f"Federal Reserve issues FOMC statement #{count['n']}", "summary": "sim",
+                          "url": f"https://example.com/fed/{count['n']}", "published_at": state_mod.iso(),
+                          "tickers": [], "category": "economic"})
         for _ in range(rng.randint(3, 9)):
             count["n"] += 1
             s = rng.choice(UNIVERSE)
@@ -227,7 +237,8 @@ def fake_news_factory():
             items.append({"id": f"n{count['n']}", "source_key": src, "source_name": src,
                           "headline": f"{s} announces simulated event #{count['n']}",
                           "summary": "sim", "url": f"https://example.com/news/{count['n']}",
-                          "published_at": state_mod.iso(), "tickers": [s]})
+                          "published_at": state_mod.iso(), "tickers": [s],
+                          "category": "regulatory" if src == "sec_8k" else "announcement"})
         return items
     return fetch
 
@@ -348,6 +359,19 @@ def main():
         if t.get("entry", {}).get("order_id"):
             assert t.get("announced_at") and t["entry"]["submitted_at"] >= t["veto_until"], f"{t['id']} bought inside veto window"
     print(f"telegram alerts    {len(tg.sent)} sent; vetoed trades {list(vetoed)}")
+    # ---- economic news: recorded, and no new buy inside the pause window after a high-impact release
+    assert ECON_TIMES and st.get("macro"), "no economic news was recorded"
+    pause = timedelta(minutes=settings["rules"]["economic_pause_minutes"])
+    for t in st["trades"]:
+        sub_at = t.get("entry", {}).get("submitted_at")
+        if sub_at:
+            at = datetime.fromisoformat(sub_at.replace("Z", "+00:00"))
+            for e in ECON_TIMES:
+                e0 = datetime.fromisoformat(e.replace("Z", "+00:00"))
+                assert not (e0 <= at < e0 + pause), f"{t['id']} bought {at} inside economic pause after {e0}"
+    assert "NEW BUYS PAUSED" in kinds, "economic pause never alerted"
+    assert all(d.get("category") for d in st["decisions"][-50:]), "decisions without a news category"
+    print(f"economic releases  {len(ECON_TIMES)} (buys paused {pause} after each)")
     print("ALL RULE ASSERTIONS PASSED")
     return st, mail
 

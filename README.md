@@ -139,3 +139,6 @@ Only the configured chat id is listened to.
 
 ## Optional extra news: Tavily
 Add secret `TAVILY_API_KEY`; Tavily web-news results that name a US-listed ticker become a fifth source ("tavily").
+
+## News categories and the economic-news guard
+Every news item is tagged **Company announcement**, **Regulatory filing** (SEC 8-K, latest 300, plus insider open-market buys of $100k+ from Form 4) or **Economic news** (Federal Reserve releases, plus CPI/jobs/GDP headlines via Tavily when a key is set). Economic news has no ticker, so no stock is bought on it. It is shown to the analyst as context, and a high-impact release pauses *new buys* for `economic_pause_minutes` (30). Exits are never paused. The daily report and the Investment Head > News tab show the split.

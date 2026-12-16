@@ -45,7 +45,8 @@ class Context:
                                         "score": item.get("score"), "confidence": item.get("confidence"),
                                         "headline": item.get("news", {}).get("headline"),
                                         "url": item.get("news", {}).get("url"),
-                                        "source": item.get("news", {}).get("source_key")})
+                                        "source": item.get("news", {}).get("source_key"),
+                                        "category": item.get("news", {}).get("category")})
 
 
 def _parse(ts):
@@ -134,6 +135,13 @@ def tick(ctx):
         extra = []
         if can_enter and ctx.minutes_to_close > r["no_entries_last_minutes"] and scan_due(ctx):
             extra = run_scan(ctx)
+        hold = signals.econ_hold(ctx) if can_enter else None
+        if hold:
+            key = "econ_hold_" + hold["id"]
+            if not st["meta"].get(key):
+                st["meta"][key] = iso()
+                ctx.notify(f"NEW BUYS PAUSED {r.get('economic_pause_minutes', 30)} min: economic release \"{hold['headline'][:110]}\". Exits continue as normal.")
+            can_enter = False
         if can_enter:
             placed = trading.execute_entries(ctx, extra)
             if placed:

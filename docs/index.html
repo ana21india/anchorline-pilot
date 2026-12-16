@@ -155,7 +155,9 @@ function viewKarthik(){
     +sec('Open positions',`cap ${D.rules.active.max_position_pct}% each`,`<div class="card">${positionsTable()}</div>`)
     +sec('Latest trades','the 5 most recent; see the Trades tab for all',`<div class="card">${tradesTable(5,true)}</div>`);
   if(tab==='trades')body=sec('Every trade and its reason','click a row for the news, rationale, risk checks and order IDs',`<div class="card" id="trb">${tradesBlock()}</div>`);
-  if(tab==='news')body=sec('Ignored news','everything the system read, what was selected, what was not, and why',`<div class="card">${ignoredBlock()}</div>`)
+  if(tab==='news')body=sec('News by type','announcements, regulatory filings and economic news',categoryBlock())
+    +sec('Economic news and the trading pause','',`<div class="card">${macroBlock()}</div>`)
+    +sec('Ignored news','everything the system read, what was selected, what was not, and why',`<div class="card">${ignoredBlock()}</div>`)
     +sec('Source trust','learning loop',`<div class="card">${sourceTable()}</div>`);
   if(tab==='rules')body=sec('Pilot conditions in force','',`<div class="card">${rulesBlock()}</div>`)
     +sec('Emails received and actions taken','',`<div class="card">${emailTable()}</div>`);
@@ -193,7 +195,7 @@ function tradesTable(limit=15,latest=false){
    <td>${esc(t.entry_session||'—')}</td><td>${t.qty??'—'}</td><td>${money(t.entry_price)}</td><td>${money(t.exit_price)}</td>
    <td class="${cls(t.return_pct)}">${pct(t.return_pct)}</td><td>${esc(t.event_type||'')}</td><td>${t.score?.toFixed(2)}</td><td>${esc(t.deadline||'—')}</td></tr>
    <tr class="detail" id="d-${t.id}" style="display:none"><td colspan="11">
-    <b>News:</b> <a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline)}</a> <span class="muted">· ${esc(t.news.source_name)} · published ${ist(t.news.published_at)}</span><br>
+    <b>News:</b> ${catChip(catOf(t.news))} <a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline)}</a> <span class="muted">· ${esc(t.news.source_name)} · published ${ist(t.news.published_at)}</span><br>
     <b>Why:</b> ${esc(t.rationale)}<br>${t.key_risk?`<b>Key risk:</b> ${esc(t.key_risk)}<br>`:''}
     <b>Score:</b> confidence ${t.confidence?.toFixed(2)} × source trust ${t.trust?.toFixed(2)} ÷ 0.5 = ${t.score?.toFixed(2)}<br>
     ${t.exit_reason?`<b>Exit reason:</b> ${esc(t.exit_reason)}<br>`:''}${t.note?`<b>Note:</b> ${esc(t.note)}<br>`:''}
@@ -230,7 +232,30 @@ function reportsBlock(){
   if(!D.reports.length)return '<span class="muted">No reports sent yet.</span>';
   return D.reports.map((r,i)=>`<details ${i===0?'open':''}><summary><b>${esc(r.session)}</b> · sent ${ist(r.sent_at)} · ${esc(r.subject)}</summary><pre>${esc(r.text)}</pre></details>`).join('');
 }
-const SRC_NAMES={'alpaca_fiscal.ai':'Alpaca News','alpaca_benzinga':'Alpaca News (Benzinga)','sec_8k':'SEC 8-K filings','prnewswire':'PR Newswire','globenewswire':'GlobeNewswire','benzinga_rss':'Benzinga (RSS)','nasdaq_com':'Nasdaq.com','tavily':'Tavily web search'};
+const CAT={announcement:['Company announcement','#ceecf2'],regulatory:['Regulatory filing','#ceedc4'],economic:['Economic news','#fbe0cb']};
+function catOf(x){if(x&&x.category)return x.category;const s=(x&&(x.source||x.source_key))||'';return /^sec_/.test(s)?'regulatory':(s==='fed'||s==='tavily_econ')?'economic':'announcement'}
+function catChip(c){const [l,b]=CAT[c]||CAT.announcement;return `<span class="chip" style="background:${b}">${l}</span>`}
+function categoryBlock(){
+  const T=(D.scan_totals&&D.scan_totals.by_category)||{},tr=D.trades.map(t=>catOf(t.news)),dc=(D.decisions||[]).map(catOf);
+  const macro=D.macro||[],hi=macro.filter(m=>m.high).length;
+  const card=(k,what)=>{const read=k==='economic'?macro.length:(T[k]||0);
+    const traded=tr.filter(x=>x===k).length,ign=dc.filter(x=>x===k).length;
+    return `<div class="card rulecard"><div>${catChip(k)}</div><div class="rv">${read.toLocaleString()}</div><div class="rt">${k==='economic'?'items logged':'new items read'}</div>
+     <p class="note" style="margin:10px 0 6px">${what}</p>
+     <div class="rt"><b>${k==='economic'?hi:traded}</b> ${k==='economic'?'high-impact (each pauses new buys)':'traded'} · <b>${k==='economic'?'-':ign}</b> ${k==='economic'?'':'ignored'}</div></div>`};
+  return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+   ${card('announcement','Earnings, guidance, contracts, approvals, deals and upgrades from Alpaca, Benzinga, Nasdaq.com, PR Newswire and web search.')}
+   ${card('regulatory','SEC 8-K filings (the latest 300) and insider open-market buying from Form 4 filings of $100k or more.')}
+   ${card('economic','Federal Reserve releases plus CPI, jobs and GDP headlines. No stock is bought on these; they warn the analyst and pause new buys.')}</div>`;
+}
+function macroBlock(){
+  const M=(D.macro||[]).slice(0,8),mins=D.economic_pause_minutes??30;
+  const now=Date.now(),active=M.find(m=>m.high&&now-new Date(m.at)<mins*60000&&now>=new Date(m.at));
+  const head=`<p class="note">${active?'<b>New buys are paused right now</b> after: '+esc(active.headline)+'. ':''}New buys pause for ${mins} minutes after every high-impact release. Exits (stop-loss, take-profit, deadlines) are never paused.</p>`;
+  if(!M.length)return head+'<span class="muted">No economic news recorded yet.</span>';
+  return head+`<table>${M.map(m=>`<tr><td style="white-space:nowrap;vertical-align:top">${ist(m.at)}</td><td>${m.high?'<span class="chip" style="background:#eebfd3">HIGH IMPACT</span> ':''}<a href="${esc(m.url||'#')}" target="_blank" rel="noopener">${esc(m.headline)}</a> <span class="muted">${esc(srcName(m.source))}</span></td></tr>`).join('')}</table>`;
+}
+const SRC_NAMES={sec_form4:'SEC Form 4 (insider buys)',fed:'Federal Reserve',tavily_econ:'Tavily (economic)','alpaca_fiscal.ai':'Alpaca News','alpaca_benzinga':'Alpaca News (Benzinga)','sec_8k':'SEC 8-K filings','prnewswire':'PR Newswire','globenewswire':'GlobeNewswire','benzinga_rss':'Benzinga (RSS)','nasdaq_com':'Nasdaq.com','tavily':'Tavily web search'};
 const srcName=k=>SRC_NAMES[k]||k;
 let IG={q:'',open:new Set(['__traded']),shown:{}};
 function igSrcMix(){
@@ -248,7 +273,7 @@ function ignoredBlock(){
 }
 function igRow(x){
   const q=(x.headline||'').slice(0,110);
-  return `<details class="ig"><summary><span class="t">${ist(x.at)}</span><b>${esc(x.ticker)}</b><span class="h">${esc(q)}</span><span class="chip">${x.score==null?'no score':'score '+Number(x.score).toFixed(2)}</span></summary>
+  return `<details class="ig"><summary><span class="t">${ist(x.at)}</span><b>${esc(x.ticker)}</b>${catChip(catOf(x))}<span class="h">${esc(q)}</span><span class="chip">${x.score==null?'no score':'score '+Number(x.score).toFixed(2)}</span></summary>
    <div class="igb"><p><b>Why:</b> ${esc(x.reason)}</p><p class="muted">Source: ${esc(srcName(x.source))}${x.confidence!=null?' · analyst confidence '+Number(x.confidence).toFixed(2):''}${x.url?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">open the story</a>`:''}</p></div></details>`;
 }
 function igStages(){

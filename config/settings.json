@@ -24,6 +24,7 @@
     "max_gap_pct": 8.0,
     "no_entries_last_minutes": 60,
     "exit_window_minutes": 45,
+    "economic_pause_minutes": 30,
     "banned_tickers": [],
     "banned_sectors": [],
     "allowed_tickers_only": [],
@@ -37,7 +38,8 @@
     "tavily": 0.50,
     "globenewswire": 0.50,
     "benzinga_rss": 0.50,
-    "nasdaq_com": 0.45
+    "nasdaq_com": 0.45,
+    "sec_form4": 0.60
   },
   "learning": {
     "rate": 0.08,

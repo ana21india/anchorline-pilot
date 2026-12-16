@@ -39,10 +39,54 @@ def _parse_time(s):
         return None
 
 
+def record_macro(ctx, items):
+    """Economic news has no ticker: keep it as context for the analyst and as the trigger for the entry pause."""
+    st = ctx.state
+    macro = st.setdefault("macro", [])
+    have = {m["id"] for m in macro}
+    now = now_utc()
+    for it in items:
+        if it.get("category") != "economic" or it["id"] in have:
+            continue
+        high = bool(news_mod.HIGH_IMPACT_RE.search(it["headline"]))
+        macro.append({"id": it["id"], "at": it["published_at"], "headline": it["headline"], "url": it.get("url"),
+                      "source": it["source_key"], "high": high})
+        have.add(it["id"])
+        pub = _parse_time(it["published_at"])
+        if high and pub and now - pub < timedelta(hours=3):
+            ctx.notify(f"ECONOMIC NEWS (high impact): {it['headline'][:140]} - new buys pause "
+                       f"{ctx.rules.get('economic_pause_minutes', 30)} min after release")
+    macro.sort(key=lambda m: m["at"])
+    st["macro"] = macro[-60:]
+
+
+def econ_hold(ctx):
+    """The high-impact economic release still inside its pause window, if any. Exits are never held."""
+    mins = ctx.rules.get("economic_pause_minutes", 30)
+    if not mins:
+        return None
+    now = now_utc()
+    for m in reversed(ctx.state.get("macro", [])):
+        pub = _parse_time(m["at"])
+        if pub and m.get("high") and timedelta(0) <= now - pub < timedelta(minutes=mins):
+            return m
+    return None
+
+
+def macro_context(ctx):
+    recent = [m for m in ctx.state.get("macro", []) if m.get("high")
+              and (now_utc() - (_parse_time(m["at"]) or now_utc())) < timedelta(hours=24)][-6:]
+    if not recent:
+        return ""
+    return ("\n- Recent economic news (context only; never a reason to buy by itself, but do not propose stocks this news "
+            "is likely to hurt): " + " | ".join(m["headline"][:110] for m in recent))
+
+
 def scan(ctx):
     """Fetch news, evaluate new items, return ranked candidates (dicts)."""
     st, rules, settings = ctx.state, ctx.rules, ctx.settings
     items = ctx.fetch_news(rules)
+    record_macro(ctx, items)
     now = now_utc()
     max_age = timedelta(hours=rules["max_news_age_hours"])
     held = {t["ticker"] for t in st["trades"] if t["status"] in ("queued", "entry_pending", "open", "exit_pending")}
@@ -93,7 +137,7 @@ def scan(ctx):
             screened.append(it)
         else:
             ctx.decision({"ticker": orig[0], "confidence": None, "score": None,
-                          "news": {k: it.get(k) for k in ("headline", "url", "source_key")}},
+                          "news": {k: it.get(k) for k in ("headline", "url", "source_key", "category")}},
                          "screened out: " + why.get(orig[0], "not tradable"))
             st["news_seen"][it["id"]] = iso()   # not tradable; don't look again
             st["meta"]["screened_out"] = st["meta"].get("screened_out", 0) + 1
@@ -110,6 +154,7 @@ def scan(ctx):
         guidance = f"- Additional instruction from the investment head (must be followed): {rules['extra_guidance']}"
     if rules.get("banned_sectors"):
         guidance += f"\n- Do not propose stocks in these sectors: {', '.join(rules['banned_sectors'])}"
+    guidance += macro_context(ctx)
     system = SYSTEM.format(guidance=guidance)
 
     by_id = {it["id"]: it for it in screened}
@@ -144,13 +189,14 @@ def scan(ctx):
             conf = 0.0
         if not ev.get("actionable") or ev.get("direction") != "long" or ticker not in it["tickers"]:
             ctx.decision({"ticker": ticker or it["tickers"][0], "confidence": conf, "score": None,
-                          "news": {k: it.get(k) for k in ("headline", "url", "source_key")}},
+                          "news": {k: it.get(k) for k in ("headline", "url", "source_key", "category")}},
                          "not selected by analyst: " + (str(ev.get("rationale") or "no clear catalyst")[:160]))
             continue
         t = trust(it)
         score = round(conf * (t / 0.5), 4)
-        cand = {"ticker": ticker, "news": {k: it[k] for k in ("id", "source_key", "source_name", "headline",
-                                                            "summary", "url", "published_at")},
+        cand = {"ticker": ticker, "news": {**{k: it[k] for k in ("id", "source_key", "source_name", "headline",
+                                                              "summary", "url", "published_at")},
+                         "category": it.get("category", "announcement")},
                 "event_type": ev.get("event_type", "other"), "sector": ev.get("sector", ""),
                 "confidence": conf, "trust": round(t, 4), "score": score,
                 "rationale": str(ev.get("rationale", ""))[:800], "key_risk": str(ev.get("key_risk", ""))[:300],
@@ -174,6 +220,8 @@ def scan(ctx):
     st.setdefault("scans", []).append({
         "at": iso(), "fetched": len(items), "new_items": len(fresh), "passed_screen": len(screened),
         "evaluated": len(evaluations), "above_threshold": len(ranked),
+        "new_by_category": {k: sum(1 for i in fresh if i.get("category", "announcement") == k)
+                            for k in {i.get("category", "announcement") for i in fresh}},
         "new_by_source": {k: sum(1 for i in fresh if i["source_key"] == k) for k in {i["source_key"] for i in fresh}},
         "by_source": {k: sum(1 for i in items if i["source_key"] == k) for k in {i["source_key"] for i in items}}})
     st["scans"] = st["scans"][-200:]

@@ -125,8 +125,12 @@ def export(ctx, account, positions):
                         "judged": sum(x["evaluated"] for x in st.get("scans", [])),
                         "above_threshold": sum(x["above_threshold"] for x in st.get("scans", [])),
                         "traded": sum(1 for t in st["trades"] if t.get("entry", {}).get("order_id")),
+                        "by_category": {k: sum(x.get("new_by_category", {}).get(k, 0) for x in st.get("scans", []))
+                                        for k in ("announcement", "regulatory", "economic")},
                         "by_source": {k: sum(x.get("new_by_source", {}).get(k, 0) for x in st.get("scans", []))
                                       for k in sorted({k for x in st.get("scans", []) for k in x.get("new_by_source", {})})}},
+        "macro": list(reversed(st.get("macro", [])[-30:])),
+        "economic_pause_minutes": ctx.rules.get("economic_pause_minutes", 30),
         "stakeholders": [
             {"id": "karthik", "name": "Karthik (Investment Head)", "email": "karthik@anchorline-demo.example"},
             {"id": "anand", "name": "Mr Anand (Owner)", "email": "anand@anchorline-demo.example"},

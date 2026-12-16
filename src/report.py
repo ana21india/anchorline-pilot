@@ -80,6 +80,12 @@ def build_report(ctx, account, positions):
                  f"{sum(x['passed_screen'] for x in scans)} passed the price/liquidity screen, "
                  f"{sum(x['evaluated'] for x in scans)} judged by the analyst, "
                  f"{sum(x['above_threshold'] for x in scans)} above the quality threshold.")
+        cats = {k: sum(x.get("new_by_category", {}).get(k, 0) for x in scans) for k in ("announcement", "regulatory", "economic")}
+        macro = [m for m in st.get("macro", []) if m["at"][:10] >= prev]
+        L.append(f"   By type: {cats['announcement']} company announcements, {cats['regulatory']} regulatory filings "
+                 f"(SEC 8-K and insider Form 4), {len(macro)} economic news items "
+                 f"({sum(1 for m in macro if m.get('high'))} high-impact; new buys pause "
+                 f"{ctx.rules.get('economic_pause_minutes', 30)} min after each).")
     skipped = [d for d in st["decisions"] if d["at"][:10] >= prev][-12:]
     for d in reversed(skipped):
         L.append(f"   NOT TRADED {d.get('ticker')}: {d['reason'][:170]}")
