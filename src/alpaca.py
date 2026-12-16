@@ -61,6 +61,16 @@ class Alpaca:
     def open_orders(self):
         return self._req("GET", f"{self.base}/v2/orders", params={"status": "open", "limit": 500})
 
+    def order_by_client_id(self, client_order_id):
+        """The order we sent with this client id, or None when the broker has no such order (404)."""
+        try:
+            return self._req("GET", f"{self.base}/v2/orders:by_client_order_id",
+                             params={"client_order_id": client_order_id})
+        except AlpacaError as e:
+            if "-> 404" in str(e):
+                return None
+            raise
+
     def submit_order(self, symbol, qty, side, client_order_id):
         body = {"symbol": symbol, "qty": str(int(qty)), "side": side, "type": "market",
                 "time_in_force": "day", "client_order_id": client_order_id[:120]}

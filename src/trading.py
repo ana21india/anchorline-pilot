@@ -33,6 +33,38 @@ def deadline_date(ctx, entry_date):
     return min(days[min(i + n - 1, len(days) - 1)], ctx.settings["pilot"]["end_date"])
 
 
+def _submit(ctx, sym, qty, side, cid):
+    """Send an order. After ANY error, ask the broker whether it got the order before giving up: a timeout or a
+    retried POST can leave an accepted order behind, and treating that as 'rejected' loses track of real shares."""
+    try:
+        return ctx.broker.submit_order(sym, qty, side, cid)
+    except Exception as e:  # noqa: BLE001
+        try:
+            found = ctx.broker.order_by_client_id(cid)
+        except Exception as e2:  # noqa: BLE001
+            ctx.log(f"order:{side}:lookup", e2)
+            return {"id": None, "client_order_id": cid, "status": "unknown"}   # resolved by reconcile
+        if found:
+            ctx.log(f"order:{side} accepted despite error, recovered by client id", e)
+            return found
+        raise
+
+
+def _fetch_order(ctx, rec):
+    """Current state of an order we sent, by broker id or (when the reply was lost) by client id."""
+    if rec.get("order_id"):
+        return ctx.broker.order(rec["order_id"])
+    o = ctx.broker.order_by_client_id(rec["client_order_id"])
+    if o:
+        rec["order_id"] = o.get("id")
+        return o
+    from datetime import datetime
+    age = (now_utc() - datetime.fromisoformat(rec["submitted_at"].replace("Z", "+00:00"))).total_seconds() / 60
+    if age >= 10:      # the broker never saw it
+        return {"status": "canceled", "filled_qty": "0", "filled_avg_price": None}
+    return {"status": "new", "filled_qty": "0", "filled_avg_price": None}
+
+
 def pending_buy_notional(st):
     tot = 0.0
     for t in st["trades"]:
@@ -237,7 +269,7 @@ def execute_entries(ctx, extra_candidates=()):
             ctx.notify(f"NOT BOUGHT {t['ticker']} [{t['id']}]: risk gate - {reason}")
             continue
         try:
-            o = ctx.broker.submit_order(t["ticker"], qty, "buy", f"anc-{t['id']}-buy-{iso().replace(':', '').replace('-', '')}")
+            o = _submit(ctx, t["ticker"], qty, "buy", f"anc-{t['id']}-buy-{iso().replace(':', '').replace('-', '')}")
         except Exception as e:  # noqa: BLE001
             t["status"] = "rejected"
             t["note"] = f"Order rejected by broker: {e}"
@@ -261,7 +293,7 @@ def submit_exit(ctx, t, reason, qty=None):
     if q < 1:
         return
     try:
-        o = ctx.broker.submit_order(t["ticker"], q, "sell", f"anc-{t['id']}-sell-{iso().replace(':', '').replace('-', '')}")
+        o = _submit(ctx, t["ticker"], q, "sell", f"anc-{t['id']}-sell-{iso().replace(':', '').replace('-', '')}")
     except Exception as e:  # noqa: BLE001
         ctx.log("order:sell", e)
         return
@@ -272,7 +304,7 @@ def submit_exit(ctx, t, reason, qty=None):
         print(f"[trade] SELL {q} {t['ticker']} ({t['id']}): {reason}")
         ctx.notify(f"SELL ORDER {t['ticker']} [{t['id']}]: {q} sh. Reason: {reason}")
     else:
-        t["trims"].append({"order_id": o.get("id"), "qty": q, "reason": reason, "submitted_at": iso(),
+        t["trims"].append({"order_id": o.get("id"), "client_order_id": o.get("client_order_id"), "qty": q, "reason": reason, "submitted_at": iso(),
                            "status": "pending"})
         t["trim_pending"] = True
         print(f"[trade] TRIM {q} {t['ticker']} ({t['id']}): {reason}")
@@ -343,7 +375,7 @@ def reconcile(ctx):
     for t in st["trades"]:
         try:
             if t["status"] == "entry_pending":
-                o = ctx.broker.order(t["entry"]["order_id"])
+                o = _fetch_order(ctx, t["entry"])
                 q, px = _filled(o)
                 if o["status"] in done or (q > 0 and o["status"] == "filled"):
                     if q > 0:
@@ -361,7 +393,7 @@ def reconcile(ctx):
                 for tr in t["trims"]:
                     if tr["status"] != "pending":
                         continue
-                    o = ctx.broker.order(tr["order_id"])
+                    o = _fetch_order(ctx, tr)
                     if o["status"] in done:
                         q, px = _filled(o)
                         tr.update({"status": "filled" if q else o["status"], "filled_qty": q, "price": px})
@@ -370,7 +402,7 @@ def reconcile(ctx):
                             t["realized_pnl"] += (px - t["entry"]["price"]) * q
                 t["trim_pending"] = any(tr["status"] == "pending" for tr in t["trims"])
             if t["status"] == "exit_pending":
-                o = ctx.broker.order(t["exit"]["order_id"])
+                o = _fetch_order(ctx, t["exit"])
                 q, px = _filled(o)
                 if o["status"] in done:
                     if q > 0:

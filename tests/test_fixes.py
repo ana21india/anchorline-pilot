@@ -1,4 +1,5 @@
 """Regression tests for the fixes in FIXES (phase 1-4). Heavy tests run the offline simulation in subprocesses."""
+import copy
 import json
 import os
 import subprocess
@@ -26,3 +27,152 @@ def test_A_twenty_trades_closed_by_pilot_end_every_seed():
     bad = [(i + 1, r["closed"], r["open_positions"]) for i, r in enumerate(results)
            if r["closed"] < 20 or r["open_positions"]]
     assert not bad, f"seed, closed, still-open: {bad}"
+
+
+# ---------------------------------------------------------------- tiny scripted broker + context for unit-level tests
+sys.path.insert(0, ROOT)
+from src import state as state_mod  # noqa: E402
+from src import trading  # noqa: E402
+from src.main import Context  # noqa: E402
+
+DAYS = ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
+
+
+class ScriptedBroker:
+    """Fills market orders at once. Can accept an order and then lose the reply, like a network timeout."""
+
+    def __init__(self, px=None):
+        self.cash, self.pos, self.orders, self.by_cid, self.n = 100000.0, {}, {}, {}, 0
+        self.px = dict(px or {"AAA": 50.0, "BBB": 20.0})
+        self.lose_reply = set()          # sides whose reply is lost after the broker accepted the order
+        self.reject_before_accept = set()
+        self.submits = []
+
+    def account(self):
+        eq = self.cash + sum(q * self.px[s] for s, q in self.pos.items())
+        return {"equity": str(eq), "cash": str(self.cash), "last_equity": str(eq), "status": "ACTIVE"}
+
+    def positions(self):
+        return [{"symbol": s, "qty": str(q), "avg_entry_price": str(self.px[s]), "current_price": str(self.px[s]),
+                 "market_value": str(q * self.px[s]), "unrealized_pl": "0", "unrealized_plpc": "0"}
+                for s, q in self.pos.items() if q]
+
+    def asset(self, s):
+        return {"tradable": True, "status": "active", "exchange": "NASDAQ"}
+
+    def snapshots(self, syms):
+        return {s: {"latestTrade": {"p": self.px[s]}, "prevDailyBar": {"c": self.px[s], "v": 5e6}} for s in syms}
+
+    def submit_order(self, sym, qty, side, cid):
+        self.submits.append((sym, qty, side, cid))
+        if side in self.reject_before_accept:
+            raise RuntimeError("422 insufficient buying power")
+        if cid in self.by_cid:
+            raise RuntimeError("422 client_order_id must be unique")
+        self.n += 1
+        oid = f"o{self.n}"
+        p = self.px[sym]
+        self.pos[sym] = self.pos.get(sym, 0) + (qty if side == "buy" else -qty)
+        self.cash += -qty * p if side == "buy" else qty * p
+        o = {"id": oid, "client_order_id": cid, "status": "filled", "filled_qty": str(qty), "filled_avg_price": str(p),
+             "filled_at": state_mod.iso()}
+        self.orders[oid] = o
+        self.by_cid[cid] = o
+        if side in self.lose_reply:
+            raise TimeoutError("read timed out; reply lost")
+        return o
+
+    def order(self, oid):
+        return self.orders[oid]
+
+    def order_by_client_id(self, cid):
+        return self.by_cid.get(cid)
+
+
+def make_ctx(broker, rules=None, session="2026-12-16", minutes_to_close=200):
+    settings = state_mod.load_settings()
+    st = copy.deepcopy(state_mod.EMPTY_STATE)
+    st["rules"]["active"] = copy.deepcopy(settings["rules"])
+    st["rules"]["active"].update(rules or {})
+    st["rules"].setdefault("overrides", {})
+    for k, pr in settings.get("source_priors", {}).items():
+        st["sources"][k] = {"trust": pr, "prior": pr, "wins": 0, "losses": 0, "trades": 0, "history": []}
+    ctx = Context(settings, st, broker, llm=None, mail=None, fetch_news=lambda r: [], tg=None)
+    ctx.is_open, ctx.minutes_to_close, ctx.minutes_to_open = True, minutes_to_close, 0
+    ctx.session_date, ctx.prev_session, ctx.trading_days = session, DAYS[DAYS.index(session) - 1], DAYS
+    ctx.now = state_mod.now_utc()
+    return ctx
+
+
+def queue_trade(ctx, ticker="AAA", news_id="news-1", sector="Technology", score=0.8):
+    c = {"ticker": ticker, "news": {"id": news_id, "source_key": "alpaca_benzinga", "source_name": "Alpaca",
+                                    "headline": f"{ticker} wins big contract", "summary": "x",
+                                    "url": f"https://example.com/{news_id}", "published_at": state_mod.iso(),
+                                    "category": "announcement"},
+         "event_type": "contract", "sector": sector, "confidence": 0.8, "trust": 0.5, "score": score,
+         "rationale": "because", "key_risk": "none", "price_at_signal": 50.0, "prev_close": 50.0, "dollar_volume": 5e8}
+    trading.queue_candidates(ctx, [c])
+    return ctx.state["trades"][-1]
+
+
+def test_B_control_buy_then_sell_without_errors():
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    assert trading.execute_entries(ctx) == 1 and t["status"] == "entry_pending"
+    trading.reconcile(ctx)
+    assert t["status"] == "open" and b.pos["AAA"] == t["entry"]["qty_filled"]
+    trading.submit_exit(ctx, t, "test exit")
+    trading.reconcile(ctx)
+    assert t["status"] == "closed" and not b.pos.get("AAA")
+
+
+def test_B_buy_accepted_but_reply_lost_is_not_rejected():
+    b = ScriptedBroker()
+    b.lose_reply.add("buy")
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    assert t["status"] == "entry_pending", f"order accepted by broker but trade is {t['status']}: {t.get('note')}"
+    trading.reconcile(ctx)
+    assert t["status"] == "open" and t["entry"]["qty_filled"] == b.pos["AAA"]
+    b.lose_reply.clear()
+    trading.submit_exit(ctx, t, "test exit")
+    trading.reconcile(ctx)
+    assert t["status"] == "closed" and not b.pos.get("AAA")
+
+
+def test_B_sale_with_lost_reply_ends_closed():
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    b.lose_reply.add("sell")
+    trading.submit_exit(ctx, t, "test exit")
+    assert t["status"] == "exit_pending", f"sale accepted but trade is {t['status']}"
+    trading.reconcile(ctx)
+    assert t["status"] == "closed" and not b.pos.get("AAA")
+
+
+def test_B_genuinely_rejected_buy_is_still_rejected():
+    b = ScriptedBroker()
+    b.reject_before_accept.add("buy")
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    assert t["status"] == "rejected" and not b.pos
+
+
+def test_B_lookup_also_fails_then_resolved_next_run():
+    b = ScriptedBroker()
+    b.lose_reply.add("buy")
+    real_lookup = b.order_by_client_id
+    b.order_by_client_id = lambda cid: (_ for _ in ()).throw(RuntimeError("network down"))
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    assert t["status"] == "entry_pending" and t["entry"]["order_id"] is None
+    b.order_by_client_id = real_lookup          # network is back on the next run
+    trading.reconcile(ctx)
+    assert t["status"] == "open" and t["entry"]["qty_filled"] == b.pos["AAA"]
