@@ -9,6 +9,7 @@ from .state import iso
 WHITELIST = {
     "trading_paused": ("bool", None, None),
     "close_all_positions": ("bool", None, None),
+    "close_positions": ("list", None, None),
     "max_position_pct": ("float", 1.0, 20.0),
     "entry_max_pct": ("float", 0.5, 20.0),
     "entry_min_pct": ("float", 0.5, 20.0),
@@ -44,6 +45,7 @@ cannot be expressed with these settings, list it in "unsupported". Lists must be
 (e.g. add a ticker to the existing banned list). If a change is ambiguous, set needs_clarification=true.
 Use extra_guidance for soft instructions about which news/stocks to prefer or avoid (keep any existing
 guidance that still applies). Use close_all_positions=true only if told to exit/sell all positions now.
+Use close_positions (a list of tickers, e.g. ["GOOGL"]) when told to close/sell/exit specific positions now; it is one-off.
 
 Portfolio context for answering questions: {context}
 
@@ -90,6 +92,27 @@ def sanitize(changes, current):
         if current.get(k) != nv:
             ok[k] = nv
     return ok, refused
+
+
+def _eta(ctx):
+    """When a sell triggered by an email will actually reach the market."""
+    from datetime import timedelta
+    from zoneinfo import ZoneInfo
+    if ctx.is_open:
+        return ("The market is open, so the sell order goes to Alpaca in this same run, within a minute or two of "
+                "this email being read. It is a market order and normally fills within seconds. I will email you the "
+                "fill price as soon as it is confirmed.")
+    opens = ctx.now + timedelta(minutes=ctx.minutes_to_open)
+    et, ist = opens.astimezone(ZoneInfo("America/New_York")), opens.astimezone(ZoneInfo("Asia/Kolkata"))
+    return (f"The US market is closed right now, so nothing can trade until it opens at {et:%a %d %b, %I:%M %p} ET "
+            f"({ist:%I:%M %p} IST). The sell order is submitted automatically in the first run after the open "
+            "(about 15 minutes at most) and normally fills within seconds. I will email you the fill price as soon "
+            "as it is confirmed.")
+
+
+def _open_trades(ctx, ticker):
+    return [t for t in ctx.state["trades"] if t["ticker"] == ticker
+            and t["status"] in ("queued", "entry_pending", "open", "exit_pending")]
 
 
 def _context(ctx):
@@ -165,6 +188,27 @@ def process_inbox(ctx):
         if cat == "condition_change" and not out.get("needs_clarification"):
             applied, refused = sanitize(out.get("changes"), current)
             refused += [str(u) for u in out.get("unsupported") or []]
+            close_lines = []
+            if "close_positions" in applied:
+                keep = []
+                for tk in applied["close_positions"]:
+                    ts = _open_trades(ctx, tk)
+                    if not ts:
+                        refused.append(f"close {tk}: no open or pending {tk} position exists")
+                        continue
+                    keep.append(tk)
+                    for t in ts:
+                        if t["status"] == "open":
+                            close_lines.append(f"- {tk}: {t['entry'].get('qty_filled')} shares bought on {t['entry'].get('session_date')} "
+                                               f"at ${t['entry'].get('price'):,.2f} (trade {t['id']}) will be sold in full.")
+                        elif t["status"] == "exit_pending":
+                            close_lines.append(f"- {tk}: a sell order is already working (trade {t['id']}); nothing more to do.")
+                        else:
+                            close_lines.append(f"- {tk}: planned buy {t['id']} has not filled yet; it will be cancelled, no position will be opened.")
+                if keep:
+                    applied["close_positions"] = keep
+                else:
+                    applied.pop("close_positions")
             if applied:
                 change = {"at": iso(), "email_subject": m["subject"][:200], "summary": rec["summary"],
                           "changes": {k: {"old": current.get(k), "new": v} for k, v in applied.items()},
@@ -174,14 +218,22 @@ def process_inbox(ctx):
                 ctx.rules.update(applied)
                 lines = [f"- {k}: {current_val} -> {v['new']}" for k, v in change["changes"].items()
                          for current_val in [v['old']]]
-                reply = (f"Received and applied. From now on the pilot runs with:\n" + "\n".join(lines) +
-                         (f"\n\nNot applied: {'; '.join(refused)}" if refused else "") +
-                         "\n\nThe change is logged on the dashboard and in tonight's report.")
+                lines = [l for l in lines if not l.startswith("- close_positions")]
+                when = ("It applies from this run onwards." if ctx.is_open else
+                        "It applies from the next run; new entries resume at the next US open.")
+                reply = ("Received and applied.\n"
+                         + ("\nPosition close instruction:\n" + "\n".join(close_lines) + "\n\nETA: " + _eta(ctx) + "\n" if close_lines else "")
+                         + ("\nPilot conditions now:\n" + "\n".join(lines) + "\n\n" + when + "\n" if lines else "")
+                         + (f"\nNot applied: {'; '.join(refused)}\n" if refused else "")
+                         + "\nThe change is logged on the dashboard and in tonight's report.")
                 rec["action"] = "Applied: " + ", ".join(applied)
                 ctx.notify("RULE CHANGE applied from Karthik's email:\n" + "\n".join(lines))
             else:
                 rec["action"] = "No applicable change found" + (f" (refused: {'; '.join(refused)})" if refused else "")
-                if not reply:
+                if refused:
+                    reply = ("I did not change anything. " + "; ".join(refused) + ". "
+                             "If this was a mistake, please send the corrected instruction.")
+                elif not reply:
                     reply = "I could not translate this into a change I can apply. Could you restate the new condition?"
         elif cat == "condition_change":
             rec["action"] = "Asked for clarification; current rules unchanged."
@@ -190,6 +242,9 @@ def process_inbox(ctx):
             ctx.notify(f"EMAIL IGNORED: instruction not from Karthik/committee ({m['subject'][:80]}).")
         else:
             rec["action"] = "Replied" if reply else "Logged"
+        if not reply:
+            reply = (f"Received your email \"{m['subject'][:80]}\". Logged on the dashboard"
+                     + (f" ({rec.get('summary')})" if rec.get("summary") else "") + "; no change to the pilot was needed.")
         if reply:
             try:
                 ctx.mail.send(authorised, "Re: " + m["subject"], reply + "\n\n— Anchorline Pilot System (automated)",

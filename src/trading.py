@@ -277,9 +277,17 @@ def submit_exit(ctx, t, reason, qty=None):
         print(f"[trade] TRIM {q} {t['ticker']} ({t['id']}): {reason}")
 
 
+CLOSE_REASON = "closed on the investment head's instruction (email)"
+
+
 def manage_exits(ctx, positions):
     r = ctx.rules
     pos = {p["symbol"]: p for p in positions}
+    for t in ctx.state["trades"]:                     # a planned buy that was told not to happen
+        if t["status"] == "queued" and t["ticker"] in (r.get("close_positions") or []):
+            t["status"] = "rejected"
+            t["note"] = "cancelled before buying: investment head asked to close/avoid this ticker (email)"
+            ctx.decision(t, "vetoed: investment head asked to close this ticker (email)")
     for t in ctx.state["trades"]:
         if t["status"] != "open" or t.get("trim_pending"):
             continue
@@ -288,7 +296,9 @@ def manage_exits(ctx, positions):
             continue
         plpc = float(p.get("unrealized_plpc") or 0) * 100
         t["deadline_date"] = deadline_date(ctx, t["entry"]["session_date"])
-        if r.get("close_all_positions"):
+        if t["ticker"] in (r.get("close_positions") or []):
+            submit_exit(ctx, t, CLOSE_REASON)
+        elif r.get("close_all_positions"):
             submit_exit(ctx, t, "pilot conditions changed: close all positions")
         elif t["ticker"] in (r.get("banned_tickers") or []):
             submit_exit(ctx, t, "pilot conditions changed: ticker now banned")
@@ -384,6 +394,18 @@ def close_trade(ctx, t):
     learn(ctx, t)
     ctx.notify(f"TRADE CLOSED {t['ticker']} [{t['id']}]: {t['return_pct']:+.2f}% (${t['realized_pnl']:+,.2f}). "
                f"{t.get('exit', {}).get('reason', '')}. {t.get('learning', '')}")
+    if t.get("exit", {}).get("reason") == CLOSE_REASON and ctx.mail:
+        import os
+        try:
+            ctx.mail.send(os.environ.get("REPORT_TO", "squad_1@pg27.mesaschool.co"),
+                          f"Done: {t['ticker']} position closed",
+                          f"As instructed, the {t['ticker']} position is closed.\n\n"
+                          f"Sold {t['entry'].get('qty_filled')} shares at ${t['exit'].get('price', 0):,.2f} "
+                          f"(bought at ${t['entry'].get('price', 0):,.2f}).\n"
+                          f"Result: {t['return_pct']:+.2f}% (${t['realized_pnl']:+,.2f}). Trade {t['id']}.\n"
+                          f"Alpaca order ID: {t['exit'].get('order_id')}\n\n— Anchorline Pilot System (automated)")
+        except Exception as e:  # noqa: BLE001
+            ctx.log("email:close-confirmation", e)
 
 
 # ---------------------------------------------------------------- learning loop

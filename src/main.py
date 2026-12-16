@@ -124,6 +124,13 @@ def tick(ctx):
     if ctx.is_open:
         trading.manage_exits(ctx, positions)
         trading.enforce_caps(ctx, account, positions)
+        cp = r.get("close_positions") or []
+        if cp:
+            left = [x for x in cp if any(t["ticker"] == x and t["status"] in ("queued", "entry_pending", "open", "exit_pending")
+                                         for t in st["trades"])]
+            if left != cp:
+                r["close_positions"] = left
+                st["rules"]["overrides"]["close_positions"] = left
         if r.get("close_all_positions") and not any(t["status"] in ("open", "entry_pending") for t in st["trades"]):
             r["close_all_positions"] = False
             st["rules"]["overrides"]["close_all_positions"] = False
