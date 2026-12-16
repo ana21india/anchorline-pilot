@@ -134,6 +134,8 @@ def process_inbox(ctx):
         msgs = ctx.mail.fetch_unseen(since_date=ctx.imap_since)
     except Exception as e:  # noqa: BLE001
         ctx.log("email:fetch", e)
+        ctx.notify_daily("inbox", f"INBOX UNREADABLE: could not read the mailbox ({str(e)[:120]}). Emailed instructions "
+                                  "are not being processed until this is fixed.")
         return
     done = []   # IMAP ids to mark as read, only once fully handled
     require_pass = os.environ.get("REQUIRE_AUTH_PASS", "1") != "0"

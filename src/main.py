@@ -40,6 +40,25 @@ class Context:
         except Exception as e:  # noqa: BLE001
             log_error(self.state, "telegram:send", e)
 
+    def notify_daily(self, kind, text):
+        """A trouble alert (alert list, Telegram, and an email to the report address) at most once a day per kind."""
+        day = iso()[:10]
+        sent = self.state["meta"].setdefault("daily_alerts", {})
+        key = f"{kind}:{day}"
+        if key in sent:
+            return False
+        sent[key] = iso()
+        for k in [k for k in sent if not k.endswith(day)]:      # keep only today's keys
+            del sent[k]
+        self.notify(text)
+        if self.mail:
+            try:
+                self.mail.send(os.environ.get("REPORT_TO") or os.environ.get("AUTHORISED_EMAIL", "squad_1@pg27.mesaschool.co"),
+                               "[Anchorline ALERT] " + text.split(":")[0][:80], text + "\n\n— Anchorline Pilot System (automated)")
+            except Exception as e:  # noqa: BLE001
+                log_error(self.state, "alert:email", e)
+        return True
+
     def decision(self, item, reason):
         self.state["decisions"].append({"at": iso(), "ticker": item.get("ticker"), "reason": reason,
                                         "score": item.get("score"), "confidence": item.get("confidence"),
@@ -47,6 +66,15 @@ class Context:
                                         "url": item.get("news", {}).get("url"),
                                         "source": item.get("news", {}).get("source_key"),
                                         "category": item.get("news", {}).get("category")})
+
+
+def handle_tick_error(ctx, e):
+    """A run failed. Record it; a rejected broker key gets its own once-a-day alert."""
+    log_error(ctx.state, "tick", e)
+    msg = str(e)
+    if "-> 401" in msg or "-> 403" in msg:
+        ctx.notify_daily("broker-key", "BROKER KEY PROBLEM: Alpaca refused the API key (401/403). No trading or "
+                                       "monitoring is possible until the keys in GitHub secrets are fixed.")
 
 
 def _parse(ts):
@@ -244,7 +272,7 @@ def main():
     try:
         tick(ctx)
     except Exception as e:  # noqa: BLE001
-        log_error(st, "tick", e)
+        handle_tick_error(ctx, e)
         save_state(st)
         raise
     save_state(st)

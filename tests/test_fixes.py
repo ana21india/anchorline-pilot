@@ -531,3 +531,66 @@ def test_G_rejected_items_are_not_queued_and_the_reason_is_recorded():
     out = signals.scan(ctx)
     assert out == [], out
     assert any("link" in d["reason"].lower() for d in ctx.state["decisions"]), ctx.state["decisions"]
+
+
+# ---------------------------------------------------------------- H: one alert a day for each kind of trouble
+def _alerts(ctx, word):
+    return [a for a in ctx.state["alerts"] if word in a["text"]]
+
+
+def test_H_failed_sale_alerts_once_a_day():
+    with _Clock() as clk:
+        b = ScriptedBroker()
+        ctx = make_ctx(b)
+        ctx.mail = _Mail([])
+        t = queue_trade(ctx)
+        trading.execute_entries(ctx)
+        trading.reconcile(ctx)
+        b.reject_before_accept.add("sell")
+        for _ in range(4):                     # four runs, each retries the sale and fails
+            trading.submit_exit(ctx, t, "deadline")
+            clk.advance(15)
+        assert len(_alerts(ctx, "SALE FAILED")) == 1, ctx.state["alerts"]
+        assert len([m for m in ctx.mail.sent if "SALE FAILED" in m["subject"]]) == 1
+        clk.advance(24 * 60)                   # next day: still failing, tell them again
+        trading.submit_exit(ctx, t, "deadline")
+        assert len(_alerts(ctx, "SALE FAILED")) == 2
+        b.reject_before_accept.clear()         # control: when it works, the sale goes through
+        trading.submit_exit(ctx, t, "deadline")
+        trading.reconcile(ctx)
+        assert t["status"] == "closed"
+
+
+def test_H_unreadable_inbox_alerts_once_a_day():
+    from src import inbox
+    with _Clock() as clk:
+        ctx = make_ctx(ScriptedBroker())
+
+        class Broken(_Mail):
+            def fetch_unseen(self, since_date=None):
+                raise OSError("IMAP login failed")
+        ctx.mail = Broken([])
+        for _ in range(3):
+            inbox.process_inbox(ctx)
+            clk.advance(15)
+        assert len(_alerts(ctx, "INBOX UNREADABLE")) == 1
+        clk.advance(24 * 60)
+        inbox.process_inbox(ctx)
+        assert len(_alerts(ctx, "INBOX UNREADABLE")) == 2
+
+
+def test_H_bad_broker_key_alerts_once_a_day_and_other_errors_do_not_claim_it():
+    from src import main as main_mod
+    from src.alpaca import AlpacaError
+    with _Clock() as clk:
+        ctx = make_ctx(ScriptedBroker())
+        ctx.mail = _Mail([])
+        for _ in range(3):
+            main_mod.handle_tick_error(ctx, AlpacaError("GET https://paper-api.alpaca.markets/v2/clock -> 401: unauthorized"))
+            clk.advance(15)
+        assert len(_alerts(ctx, "BROKER KEY")) == 1
+        main_mod.handle_tick_error(ctx, AlpacaError("GET .../v2/clock -> 500: server error"))
+        assert len(_alerts(ctx, "BROKER KEY")) == 1          # a plain outage is not a key problem
+        clk.advance(24 * 60)
+        main_mod.handle_tick_error(ctx, AlpacaError("GET .../v2/account -> 403: forbidden"))
+        assert len(_alerts(ctx, "BROKER KEY")) == 2

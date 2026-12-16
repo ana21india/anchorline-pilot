@@ -350,6 +350,8 @@ def submit_exit(ctx, t, reason, qty=None):
         o = _submit(ctx, t["ticker"], q, "sell", sell_cid(t))
     except Exception as e:  # noqa: BLE001
         ctx.log("order:sell", e)
+        ctx.notify_daily(f"sale-failed:{t['ticker']}", f"SALE FAILED for {t['ticker']} [{t['id']}]: the broker did not "
+                         f"accept the sell order ({str(e)[:150]}). The system retries every run; check the position.")
         return
     t["sell_n"] = t.get("sell_n", 0) + 1
     if qty is None:
