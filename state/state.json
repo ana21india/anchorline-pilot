@@ -53,7 +53,7 @@
   {
    "id": "T0002",
    "ticker": "DIS",
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-15T16:26:45Z",
    "session_date": "2026-12-15",
    "news": {
@@ -94,15 +94,28 @@
     "submitted_at": "2026-12-15T16:26:45Z",
     "session_date": "2026-12-15",
     "qty_filled": 31.0,
-    "qty_held": 31.0,
+    "qty_held": 0.0,
     "price": 130.81,
     "filled_at": "2026-12-15T16:26:48.271891374Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "8aaf4a2a-1984-4a32-9706-a2f86ab96916",
+    "client_order_id": "anc-T0002-sell-20261216T143821Z",
+    "reason": "stop-loss hit (-5.2%)",
+    "submitted_at": "2026-12-16T14:38:21Z",
+    "qty": 31,
+    "price": 124.03,
+    "filled_qty": 31.0,
+    "filled_at": "2026-12-16T14:38:22.277658938Z"
+   },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -210.18,
    "deadline_date": "2026-12-17",
-   "deadline_at_entry": "2026-12-17"
+   "deadline_at_entry": "2026-12-17",
+   "return_pct": -5.183,
+   "closed_at": "2026-12-16T14:39:55Z",
+   "closed_session": "2026-12-16",
+   "learning": "source alpaca_fiscal.ai trust 0.50 -> 0.42"
   },
   {
    "id": "T0003",
@@ -161,7 +174,7 @@
   {
    "id": "T0004",
    "ticker": "STM",
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-15T17:09:14Z",
    "session_date": "2026-12-15",
    "news": {
@@ -202,15 +215,28 @@
     "submitted_at": "2026-12-15T17:09:15Z",
     "session_date": "2026-12-15",
     "qty_filled": 100.0,
-    "qty_held": 100.0,
+    "qty_held": 0.0,
     "price": 40.3903,
     "filled_at": "2026-12-15T17:09:21.724574551Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "f7e2e8b0-27d8-40c7-b3cc-88f91157b519",
+    "client_order_id": "anc-T0004-sell-20261216T143821Z",
+    "reason": "take-profit hit (+8.0%)",
+    "submitted_at": "2026-12-16T14:38:21Z",
+    "qty": 100,
+    "price": 43.6003,
+    "filled_qty": 100.0,
+    "filled_at": "2026-12-16T14:38:24.061017038Z"
+   },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 321.0,
    "deadline_date": "2026-12-17",
-   "deadline_at_entry": "2026-12-17"
+   "deadline_at_entry": "2026-12-17",
+   "return_pct": 7.947,
+   "closed_at": "2026-12-16T14:39:55Z",
+   "closed_session": "2026-12-16",
+   "learning": "source alpaca_fiscal.ai trust 0.42 -> 0.50"
   },
   {
    "id": "T0005",
@@ -5194,6 +5220,1469 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1439288/000162828026079353/0001628280-26-079353-index.htm",
    "source": "sec_8k",
    "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "JOBY",
+   "reason": "screened out: price $3.33 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Joby Aviation Subsidiary Blade, Tropic Ocean to Offer Miami-Palm Beach Seaplane Service",
+   "url": "https://www.marketscreener.com/news/joby-aviation-subsidiary-blade-tropic-ocean-to-offer-miami-palm-beach-seaplane-service-ce7850dcd98ef025",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FGMC",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "BOXABL Inc. Launches BOXABL Rewards Program",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403686-5-things-to-know-about-boxabl-s-new-rewards-program-011.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "TIC",
+   "reason": "screened out: average daily traded value $7.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "TIC Solutions Reaffirms Full-Year 2026 Guidance and Provides Preliminary 2027 Outlook",
+   "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "IFC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intact Financial Corporation Announces Ex-Dividend Date for Class A Series 5 Shares",
+   "url": "https://www.moomoo.com/hant/news/post/1007703284/intact-financial-corporation-non-cum-shares-class-a-series-5",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "IFC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intact Insurance Launches Climate Risk Assessment Feature",
+   "url": "https://www.newswire.ca/news-releases/know-your-home-s-risks-intact-insurance-adds-new-climate-risk-assessment-feature-to-its-app-to-help-canadians-prepare-for-extreme-weather-839747193.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ATZ",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "CIBC Initiates Coverage on Aritzia with Outperform Rating",
+   "url": "https://www.moomoo.com/hans/news/post/1007784973",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BBD.A",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "IAM Union Accepts Bombardier's New Five-Year Collective Deal",
+   "url": "https://www.marketscreener.com/news/iam-union-accepts-bombardier-s-new-five-year-collective-deal-ce7850dcd888f027",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "WSP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "WSP Appointed by Great Southern Copper for Mostaza Project Assessment",
+   "url": "https://www.voxmarkets.com/articles/great-southern-copper-appoints-wsp-to-assess-mostaza-development-potential",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "KITTW",
+   "reason": "screened out: price $0.01 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Nauticus Robotics, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000185/0001849820-26-000185-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CHRS",
+   "reason": "screened out: price $0.39 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Coherus Oncology, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/0001104659-26-137651-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "NUMD",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Nu-Med Plus, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543637/000157587226000837/0001575872-26-000837-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "MTVA",
+   "reason": "screened out: price $0.78 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "MetaVia Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1638287/000110465926137643/0001104659-26-137643-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "AERGP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "APPLIED ENERGETICS, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026129945/0001213900-26-129945-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "RSVR",
+   "reason": "screened out: average daily traded value $1.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Reservoir Media, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PROV",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "PROVIDENT FINANCIAL HOLDINGS INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1010470/000093905726000322/0000939057-26-000322-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BSVN",
+   "reason": "screened out: average daily traded value $1.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Bank7 Corp. filed 8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1746129/000114036126048179/0001140361-26-048179-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BRBS",
+   "reason": "screened out: price $3.39 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BLUE RIDGE BANKSHARES, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526497623/0001193125-26-497623-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PLAG",
+   "reason": "screened out: price $0.39 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Planet Green Holdings Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026129754/0001213900-26-129754-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CRON",
+   "reason": "screened out: price $2.95 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Cronos Group Inc. filed 8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000079/0001656472-26-000079-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PLAG",
+   "reason": "screened out: price $0.39 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Planet Green Holdings Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026129753/0001213900-26-129753-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "EDSA",
+   "reason": "screened out: price $2.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Edesa Biotech, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BFRGW",
+   "reason": "screened out: price $0.10 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BullFrog AI Holdings, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026079325/0001628280-26-079325-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "DFUKF",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "DeFi Development Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000214/0001805526-26-000214-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "VSEEW",
+   "reason": "screened out: price $0.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "VSEE HEALTH, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526006059/0001185185-26-006059-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "DCBG",
+   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Dime Commercial Bancshares, Inc. /NY/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/846617/000084661726000058/0000846617-26-000058-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FULTP",
+   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "FULTON FINANCIAL CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/700564/000070056426000044/0000700564-26-000044-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "VSEEW",
+   "reason": "screened out: price $0.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "VSEE HEALTH, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526006057/0001185185-26-006057-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FFAI",
+   "reason": "screened out: price $0.09 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "FARADAY FUTURE INTELLIGENT ELECTRIC INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129742/0001213900-26-129742-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "LGCY",
+   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Legacy Education Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226056859/0001493152-26-056859-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "IIIV",
+   "reason": "screened out: average daily traded value $4.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "i3 Verticals, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868826000058/0001728688-26-000058-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CTGO",
+   "reason": "screened out: average daily traded value $5.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Contango Silver & Gold Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1502377/000119312526497576/0001193125-26-497576-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CNSY",
+   "reason": "screened out: price $0.69 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "CERENOME, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526497578/0001193125-26-497578-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BYSI",
+   "reason": "screened out: price $0.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BeyondSpring Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326008068/0001171843-26-008068-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "NNUP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "NOCOPI TECHNOLOGIES INC/MD/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001622/0001079973-26-001622-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "HTB",
+   "reason": "screened out: average daily traded value $5.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "HomeTrust Bancshares, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1538263/000153826326000128/0001538263-26-000128-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "MEC",
+   "reason": "screened out: average daily traded value $8.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Mayville Engineering Company, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1766368/000110465926137366/0001104659-26-137366-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PYYX",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "PYXUS INTERNATIONAL, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000067/0000939930-26-000067-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "OCGN",
+   "reason": "screened out: price $0.84 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Ocugen, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026079322/0001628280-26-079322-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "SWRD",
+   "reason": "screened out: price $2.25 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Stewards, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000416/0001663577-26-000416-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BNCWW",
+   "reason": "screened out: price $0.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BNB Standard Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "AIRI",
+   "reason": "screened out: price $2.54 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "AIR INDUSTRIES GROUP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026129720/0001213900-26-129720-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "TULP",
+   "reason": "screened out: price $1.88 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BLOOMIA HOLDINGS, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875355/000110465926137346/0001104659-26-137346-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ASTC",
+   "reason": "screened out: price $3.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ASTROTECH Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001907/000143774926039887/0001437749-26-039887-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CWD",
+   "reason": "screened out: price $0.27 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "CaliberCos Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000097/0001627282-26-000097-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "GNSS",
+   "reason": "screened out: price $1.36 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Genasys Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "LIMNW",
+   "reason": "screened out: price $0.04 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Liminatus Pharma, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926137341/0001104659-26-137341-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "AEON",
+   "reason": "screened out: price $0.13 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "AEON Biopharma, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1837607/000183760726000094/0001837607-26-000094-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "DAVEW",
+   "reason": "screened out: price $0.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Dave Inc./DE filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841408/000119312526497518/0001193125-26-497518-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "HBANP",
+   "reason": "screened out: average daily traded value $2.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "HUNTINGTON BANCSHARES INC /MD/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000096/0000049196-26-000096-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "WNEB",
+   "reason": "screened out: average daily traded value $1.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Western New England Bancorp, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157647/000199937126027669/0001999371-26-027669-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "SREA",
+   "reason": "screened out: average daily traded value $2.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "SEMPRA filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000059/0001032208-26-000059-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BNCWW",
+   "reason": "screened out: price $0.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BNB Standard Corp filed 8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000096/0001482541-26-000096-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FOXXW",
+   "reason": "screened out: price $0.05 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Foxx Development Holdings Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2013807/000121390026129714/0001213900-26-129714-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "AMJB",
+   "reason": "screened out: average daily traded value $7.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "JPMORGAN CHASE & CO filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/0001193125-26-497514-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "RDGL",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "VIVOS INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1449349/000149315226056853/0001493152-26-056853-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "XZO",
+   "reason": "screened out: average daily traded value $1.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Exzeo Group, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873951/000119312526497513/0001193125-26-497513-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PSBD",
+   "reason": "screened out: average daily traded value $1.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Palmer Square Capital BDC Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1794776/000119312526497510/0001193125-26-497510-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CYCUW",
+   "reason": "screened out: price $0.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Cycurion, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226056852/0001493152-26-056852-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "XPON",
+   "reason": "screened out: price $1.17 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Expion Energy, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894954/000190359626000456/0001903596-26-000456-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FCBC",
+   "reason": "screened out: average daily traded value $3.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "FIRST COMMUNITY BANKSHARES INC /VA/ filed 8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/859070/000143774926039884/0001437749-26-039884-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "AIDX",
+   "reason": "screened out: price $0.17 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "20/20 Biolabs, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1139685/000121390026129713/0001213900-26-129713-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ICRP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "InPoint Commercial Real Estate Income, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690012/000119312526497498/0001193125-26-497498-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PPLC",
+   "reason": "screened out: average daily traded value $9.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "PPL Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000054/0000922224-26-000054-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ZPTAW",
+   "reason": "screened out: price $0.01 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Zapata Quantum, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226056850/0001493152-26-056850-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "LFWD",
+   "reason": "screened out: price $2.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Lifeward Ltd. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1607962/000117891326005727/0001178913-26-005727-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "RGNX",
+   "reason": "screened out: average daily traded value $7.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "REGENXBIO Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526497484/0001193125-26-497484-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "GXLM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Grayscale Stellar Lumens Trust (XLM) filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761325/000119312526497476/0001193125-26-497476-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "GWRS",
+   "reason": "screened out: average daily traded value $1.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Global Water Resources, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434728/000162828026079292/0001628280-26-079292-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "WHLRL",
+   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Wheeler Real Estate Investment Trust, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000501/0001527541-26-000501-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FRAF",
+   "reason": "screened out: average daily traded value $7.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "FRANKLIN FINANCIAL SERVICES CORP /PA/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/723646/000143774926039877/0001437749-26-039877-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ANNX",
+   "reason": "screened out: price $1.33 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Annexon, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/0001193125-26-497468-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ROLR",
+   "reason": "screened out: price $2.07 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "High Roller Technologies, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626002422/0001753926-26-002422-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "WRAP",
+   "reason": "screened out: price $0.99 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "WRAP TECHNOLOGIES, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702924/000149315226056846/0001493152-26-056846-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "VBIO",
+   "reason": "screened out: price $1.06 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Valion Bio, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009536/0001683168-26-009536-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "INMB",
+   "reason": "screened out: price $0.88 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Inmune Bio Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026129692/0001213900-26-129692-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "XELB",
+   "reason": "screened out: price $0.42 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "XCel Brands, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926137322/0001104659-26-137322-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FTHM",
+   "reason": "screened out: price $0.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Fathom Holdings Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753162/000143774926039873/0001437749-26-039873-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "PLOW",
+   "reason": "screened out: average daily traded value $6.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "DOUGLAS DYNAMICS, INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1287213/000143774926039872/0001437749-26-039872-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "NWPX",
+   "reason": "screened out: average daily traded value $6.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "NWPX Infrastructure, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774926039871/0001437749-26-039871-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "SI",
+   "reason": "screened out: average daily traded value $3.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "SHOULDER INNOVATIONS, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699350/000169935026000066/0001699350-26-000066-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CAC",
+   "reason": "screened out: average daily traded value $5.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "CAMDEN NATIONAL CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/750686/000075068626000085/0000750686-26-000085-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "FRMM",
+   "reason": "screened out: price $2.51 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "FORUM MARKETS Inc filed 8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026129686/0001213900-26-129686-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "IGC",
+   "reason": "screened out: price $1.45 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "IGC Pharma, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006052/0001185185-26-006052-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ZSTK",
+   "reason": "screened out: price $1.41 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ZeroStack Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006548/0001062993-26-006548-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "MIRA",
+   "reason": "screened out: price $0.12 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "MIRA PHARMACEUTICALS, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226056842/0001493152-26-056842-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "ODRS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Outdoor Specialty Products, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1610718/000109690626001986/0001096906-26-001986-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "BWEN",
+   "reason": "screened out: price $1.98 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "BROADWIND, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120370/000143774926039861/0001437749-26-039861-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "LTSV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lightstone Value Plus REIT IV, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619312/000118518526006043/0001185185-26-006043-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CMRF",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "CIM GROUP, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1498547/000149854726000101/0001498547-26-000101-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "MTLX",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Direxion Launches MTLX, Offering 2X Daily Exposure to Rare Earth & Strategic Metals",
+   "url": "https://www.prnewswire.com/news-releases/direxion-launches-mtlx-offering-2x-daily-exposure-to-rare-earth--strategic-metals-302968628.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "JDVM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
+   "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-launches-disciplined-value-mid-cap-select-etf-302969360.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "CODX",
+   "reason": "screened out: price $0.65 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Co-Diagnostics to Participate in Virtual Fireside Chat on December 16, 2026",
+   "url": "https://www.prnewswire.com/news-releases/co-diagnostics-to-participate-in-virtual-fireside-chat-on-december-16-2026-302968652.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:38:59Z",
+   "ticker": "MOBX",
+   "reason": "screened out: price $1.24 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Power-Hour Watch: Stocks Showing Momentum as Earnings, FDA ...",
+   "url": "https://www.finanzwire.com/press-release/power-hour-watch-stocks-showing-momentum-as-earnings-fda-milestones-and-corporate-deals-drive-attention-UwN6P31vt74",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "XENE",
+   "reason": "not selected by analyst: Xenon Pharmaceuticals filed a routine Form 8-K containing Item 7.01 Regulation FD Disclosure without specific details of a material positive business event. Pro",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Xenon Pharmaceuticals Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/0001193125-26-498652-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "CLF",
+   "reason": "not selected by analyst: Cleveland-Cliffs President and CFO Celso Goncalves Jr. purchased $510,875 worth of common stock in the open market. While insider buying signals executive confi",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Insider buying: Goncalves Celso L Jr (President and CFO) bought $510,875 of CLF stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000127/0000764065-26-000127-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "DAKT",
+   "reason": "not selected by analyst: Daktronics filed an 8-K regarding a temporary suspension of trading under registrant's employee benefit plans. This is a routine administrative filing that offe",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "DAKTRONICS INC /SD/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026079482/0001628280-26-079482-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "DBX",
+   "reason": "not selected by analyst: Dropbox filed a routine Form 8-K under Item 7.01 Regulation FD Disclosure. Without concrete news or financial updates detailed, this filing is non-actionable.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "DROPBOX, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/0001467623-26-000065-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "BKV",
+   "reason": "not selected by analyst: BKV Corp filed a standard Form 8-K Item 7.01 Regulation FD disclosure. The filing summary provides no indication of a material market-moving event.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BKV Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/0001104659-26-137646-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "FRVO",
+   "reason": "not selected by analyst: Fervo Energy Co filed an 8-K covering Regulation FD disclosure. Routine disclosures without explicit financial or strategic catalysts do not justify a long posi",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Fervo Energy Co filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/0001628280-26-079475-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "PGR",
+   "reason": "not selected by analyst: Progressive filed a Regulation FD 8-K disclosure, which is standard routine reporting without provided financial outcome details. Without specific bullish metri",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "PROGRESSIVE CORP/OH/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/0000080661-26-000393-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "HEI",
+   "reason": "not selected by analyst: HEICO filed an 8-K under Item 2.02 indicating earnings results, but the filing summary lacks revenue and earnings data. Without explicit proof that the results ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "HEICO CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "DRVN",
+   "reason": "not selected by analyst: Driven Brands filed an 8-K regarding corporate director and officer changes (Item 5.02). Executive board notifications are routine administrative events and rar",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Driven Brands Holdings Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1804745/000162828026079340/0001628280-26-079340-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "DAN",
+   "reason": "not selected by analyst: Dana Inc. reported entry into a material definitive agreement and creation of financial obligations. Corporate financing or debt facility adjustments do not gua",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "DANA Inc filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526497628/0001193125-26-497628-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "DAN",
+   "reason": "not selected by analyst: Dana Inc. filed a routine 8-K containing Item 7.01 and Item 8.01 disclosures. Generic regulatory disclosures without specific positive operational updates do no",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "DANA Inc filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/26780/000095014226003289/0000950142-26-003289-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "GRAL",
+   "reason": "not selected by analyst: GRAIL filed a standard Item 7.01 Regulation FD disclosure. Without specific press release data indicating clinical success or material commercial expansion, the",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "GRAIL, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/0001628280-26-079335-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "DMC",
+   "reason": "not selected by analyst: Del Monte Corporation filed an 8-K indicating cost exit/disposal activities and material impairments. These restructuring charges and asset write-downs generall",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "DEL MONTE CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1047340/000104734026000054/0001047340-26-000054-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "IMO",
+   "reason": "not selected by analyst: Imperial Oil filed a routine 8-K under Item 7.01 for Regulation FD Disclosure. Without details indicating material positive news, routine disclosures do not ser",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "IMPERIAL OIL LTD filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/49938/000004993826000056/0000049938-26-000056-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "NDSN",
+   "reason": "not selected by analyst: Nordson Corp filed an 8-K under Item 2.02 reporting financial results. However, without specific metrics confirming a clear beat on top and bottom lines or rais",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "NORDSON CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "PAG",
+   "reason": "not selected by analyst: Penske Automotive Group filed an 8-K regarding a temporary trading suspension under employee benefit plans. This is a routine administrative blackout notice wit",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "PENSKE AUTOMOTIVE GROUP, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026079324/0001628280-26-079324-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "THO",
+   "reason": "not selected by analyst: Thor Industries filed a generic Item 8.01 8-K filing without details of a major positive event. Procedural filings without verifiable market-moving content do n",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "THOR INDUSTRIES INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000040/0000730263-26-000040-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "AXSM",
+   "reason": "not selected by analyst: Axsome Therapeutics filed an 8-K containing only Item 9.01 exhibits. Routine exhibit filings carry no directional catalyst for price movement.",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Axsome Therapeutics, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/0001193125-26-497577-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "PCAR",
+   "reason": "not selected by analyst: PACCAR filed a generic Form 8-K under Item 8.01 without detailing any material positive catalyst in the summary. Without concrete details on a financial beat or",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "PACCAR INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526497579/0001193125-26-497579-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "RKLB",
+   "reason": "not selected by analyst: Rocket Lab filed an 8-K covering Regulation FD Disclosure and Item 8.01. No specific underlying news, guidance, or contract win details were provided in the tex",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Rocket Lab Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/0001753926-26-002424-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "VRNS",
+   "reason": "not selected by analyst: Varonis Systems filed a standard 8-K under Item 8.01 with no details on material growth catalysts or financial updates.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "VARONIS SYSTEMS INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026129730/0001213900-26-129730-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "WOR",
+   "reason": "not selected by analyst: Worthington Enterprises filed an 8-K under Item 2.02 indicating earnings results are being reported, but no financial figures or beats are provided in the summa",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "WORTHINGTON ENTERPRISES, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "IRDM",
+   "reason": "not selected by analyst: Iridium Communications filed an 8-K under Item 8.01 without specifying any positive material development in the summary.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Iridium Communications Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/0000950103-26-019310-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "IDT",
+   "reason": "not selected by analyst: IDT Corp filed an 8-K under Item 5.07 covering routine annual meeting voting results, which is a standard administrative event with no price impact.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "IDT CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926039886/0001437749-26-039886-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "OPCH",
+   "reason": "not selected by analyst: Option Care Health filed an 8-K reporting shareholder voting results from a meeting (Item 5.07). Routine governance filings do not provide a near-term price cat",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Option Care Health, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926137338/0001104659-26-137338-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "XE",
+   "reason": "not selected by analyst: X-Energy filed a Regulation FD disclosure (Item 7.01) with financial exhibits. Without concrete, material guidance or operational updates specified, this is a n",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "X-Energy, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/0002088896-26-000015-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "LEVI",
+   "reason": "not selected by analyst: Levi Strauss filed an amended 8-K/A covering administrative financial statements and exhibits (Item 9.01). Routine filings of this nature do not move share pric",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "LEVI STRAUSS & CO filed 8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000050/0000094845-26-000050-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "UNH",
+   "reason": "not selected by analyst: UnitedHealth Group filed a generic Regulation FD disclosure (Item 7.01). Without specific details indicating earnings beats or major corporate developments, it ",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "UNITEDHEALTH GROUP INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/0000731766-26-000288-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "NTNX",
+   "reason": "not selected by analyst: Nutanix filed an 8-K to report voting results of security holders (Item 5.07). Annual meeting voting disclosures are standard administrative events with no mark",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Nutanix, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618732/000119312526497500/0001193125-26-497500-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "CTSH",
+   "reason": "not selected by analyst: Cognizant Technology Solutions filed an 8-K disclosing financial statements and exhibits (Item 9.01). Routine exhibit filings lack actionable trading catalysts.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "COGNIZANT TECHNOLOGY SOLUTIONS CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000043/0001058290-26-000043-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "TDOC",
+   "reason": "not selected by analyst: The 8-K filing lists a generic Item 8.01 (Other Events) without details on any material positive financial catalyst. Generic regulatory disclosures rarely move ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Teladoc Health, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477449/000147744926000054/0001477449-26-000054-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "PEB",
+   "reason": "not selected by analyst: The filing contains routine Regulation FD and Item 8.01 disclosures with no explicit business win or financial guidance beat mentioned. Routine filings do not p",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Pebblebrook Hotel Trust filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/0001474098-26-000078-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "HBNC",
+   "reason": "not selected by analyst: The filing reports a general Item 8.01 event without actionable material details provided in the summary. Generic bank filings do not warrant a pre-market long ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "HORIZON BANCORP INC /IN/ filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/706129/000070612926000092/0000706129-26-000092-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "TYL",
+   "reason": "not selected by analyst: Tyler Technologies submitted a routine Item 8.01 8-K filing without specific positive commentary or quantitative disclosures. This does not provide a clear shor",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "TYLER TECHNOLOGIES INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000060/0000860731-26-000060-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "WDFC",
+   "reason": "not selected by analyst: The filing primarily reports Item 5.07 regarding the results of votes at a shareholder meeting. Annual voting results are routine governance items that do not d",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "WD 40 CO filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/0000105132-26-000134-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "TRMB",
+   "reason": "not selected by analyst: The filing notes entry into a material definitive agreement (Item 1.01), but lacks details regarding whether it is an acquisition, credit facility, or commercia",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "TRIMBLE INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "LBTYK",
+   "reason": "not selected by analyst: Liberty Global filed a routine Form 8-K under Item 7.01 (Regulation FD Disclosure). Without press release details showing a material positive business update, t",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Liberty Global Ltd. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000169/0001570585-26-000169-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "O",
+   "reason": "not selected by analyst: Realty Income Corp. submitted a standard Form 8-K filing covering Regulation FD disclosure. Standard administrative disclosures without financial upside guidanc",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "REALTY INCOME CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000070/0000726728-26-000070-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "ERAS",
+   "reason": "not selected by analyst: Erasca filed an 8-K disclosing entry into a material agreement and unregistered sales of equity securities. Equity issuances often carry dilution risks that tem",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Erasca, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497472/0001193125-26-497472-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "ticker": "CLDX",
+   "reason": "not selected by analyst: Celldex Therapeutics submitted a routine 8-K disclosure under Regulation FD. Routine corporate disclosures without explicit financial or clinical trial data are",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Celldex Therapeutics, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926137326/0001104659-26-137326-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
   }
  ],
  "sources": {
@@ -5269,6 +6758,31 @@
    "losses": 0,
    "trades": 0,
    "history": []
+  },
+  "alpaca_fiscal.ai": {
+   "trust": 0.5041,
+   "prior": 0.5,
+   "wins": 1,
+   "losses": 1,
+   "trades": 2,
+   "history": [
+    {
+     "at": "2026-12-16T14:39:55Z",
+     "trade_id": "T0002",
+     "ticker": "DIS",
+     "return_pct": -5.183,
+     "old": 0.5,
+     "new": 0.4249
+    },
+    {
+     "at": "2026-12-16T14:39:55Z",
+     "trade_id": "T0004",
+     "ticker": "STM",
+     "return_pct": 7.947,
+     "old": 0.4249,
+     "new": 0.5041
+    }
+   ]
   }
  },
  "rules": {
@@ -5739,6 +7253,62 @@
    "tokens_in": 1055,
    "tokens_out": 1470,
    "usd": 0.003992
+  },
+  {
+   "at": "2026-12-16T14:39:09Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1264,
+   "tokens_out": 1710,
+   "usd": 0.004654
+  },
+  {
+   "at": "2026-12-16T14:39:17Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1313,
+   "tokens_out": 1455,
+   "usd": 0.004031
+  },
+  {
+   "at": "2026-12-16T14:39:25Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1244,
+   "tokens_out": 1496,
+   "usd": 0.004113
+  },
+  {
+   "at": "2026-12-16T14:39:34Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1203,
+   "tokens_out": 1260,
+   "usd": 0.003511
+  },
+  {
+   "at": "2026-12-16T14:39:40Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1182,
+   "tokens_out": 1505,
+   "usd": 0.004117
+  },
+  {
+   "at": "2026-12-16T14:39:49Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1218,
+   "tokens_out": 1521,
+   "usd": 0.004168
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1019,
+   "tokens_out": 954,
+   "usd": 0.002691
   }
  ],
  "snapshots": [
@@ -6600,6 +8170,14 @@
    "positions": 7,
    "open": false,
    "spy": 689.42
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "equity": 99858.85,
+   "cash": 79036.41,
+   "positions": 5,
+   "open": true,
+   "spy": 692.17
   }
  ],
  "news_seen": {
@@ -7203,7 +8781,140 @@
   "sec-e0f3316f44dbb481": "2026-12-16T13:43:26Z",
   "sec-317c822f89613841": "2026-12-16T13:43:26Z",
   "sec-2f4c19b4a2f12c3e": "2026-12-16T13:43:26Z",
-  "sec-f6dd32de7049bd91": "2026-12-16T13:43:26Z"
+  "sec-f6dd32de7049bd91": "2026-12-16T13:43:26Z",
+  "alp-145521960": "2026-12-16T14:38:59Z",
+  "alp-145521935": "2026-12-16T14:38:59Z",
+  "alp-145521930": "2026-12-16T14:38:59Z",
+  "alp-145521928": "2026-12-16T14:38:59Z",
+  "alp-145521927": "2026-12-16T14:38:59Z",
+  "alp-145521906": "2026-12-16T14:38:59Z",
+  "alp-145521882": "2026-12-16T14:38:59Z",
+  "alp-145520980": "2026-12-16T14:38:59Z",
+  "sec-1cc37eda4854174a": "2026-12-16T14:38:59Z",
+  "sec-49b4ef588e2d107b": "2026-12-16T14:38:59Z",
+  "sec-3cd039dd5cc98f4f": "2026-12-16T14:38:59Z",
+  "sec-f566f4c438dc4985": "2026-12-16T14:38:59Z",
+  "sec-ddd14869a0e1e623": "2026-12-16T14:38:59Z",
+  "sec-b7f3a448bb8a0539": "2026-12-16T14:38:59Z",
+  "sec-9001954026cc962c": "2026-12-16T14:38:59Z",
+  "sec-ae65c57076c8e3af": "2026-12-16T14:38:59Z",
+  "sec-9aa83c4ef1233460": "2026-12-16T14:38:59Z",
+  "sec-76394b75a912f497": "2026-12-16T14:38:59Z",
+  "sec-b66884144d0ba7f4": "2026-12-16T14:38:59Z",
+  "sec-37a2590e38a5576b": "2026-12-16T14:38:59Z",
+  "sec-f884ca25bb90949d": "2026-12-16T14:38:59Z",
+  "sec-7c29e7f14f84d6f2": "2026-12-16T14:38:59Z",
+  "sec-2c76a897180decdc": "2026-12-16T14:38:59Z",
+  "sec-4cf8b4fa6f383ac1": "2026-12-16T14:38:59Z",
+  "sec-dc62a218ff4fc70d": "2026-12-16T14:38:59Z",
+  "sec-28dedc9141db6399": "2026-12-16T14:38:59Z",
+  "sec-a6298db2c6935f03": "2026-12-16T14:38:59Z",
+  "sec-af62041af1c0a92a": "2026-12-16T14:38:59Z",
+  "sec-f504c7be4f5d374d": "2026-12-16T14:38:59Z",
+  "sec-f122cc8c7980cba8": "2026-12-16T14:38:59Z",
+  "sec-4345eea9f91aca81": "2026-12-16T14:38:59Z",
+  "sec-3910a8acfdc74610": "2026-12-16T14:38:59Z",
+  "sec-24e523052f97dea0": "2026-12-16T14:38:59Z",
+  "sec-29afad1fcd55c6d5": "2026-12-16T14:38:59Z",
+  "sec-245c205c6dd32bc7": "2026-12-16T14:38:59Z",
+  "sec-e1540a9c56b4b759": "2026-12-16T14:38:59Z",
+  "sec-b6f60ef6d2fca8dd": "2026-12-16T14:38:59Z",
+  "sec-880a1660a4b656d1": "2026-12-16T14:38:59Z",
+  "sec-bf3328d8f56f179b": "2026-12-16T14:38:59Z",
+  "sec-66604fac74c94ac5": "2026-12-16T14:38:59Z",
+  "sec-13ef4bb908e6014a": "2026-12-16T14:38:59Z",
+  "sec-9a006c1097416038": "2026-12-16T14:38:59Z",
+  "sec-7b2304b530cccad2": "2026-12-16T14:38:59Z",
+  "sec-1121ca4f20786b27": "2026-12-16T14:38:59Z",
+  "sec-9592951af73114e4": "2026-12-16T14:38:59Z",
+  "sec-c62569d8d28737a9": "2026-12-16T14:38:59Z",
+  "sec-8e26228e5eb6596f": "2026-12-16T14:38:59Z",
+  "sec-9634c5c9f5a09c0e": "2026-12-16T14:38:59Z",
+  "sec-6cd890ca15cd0b7a": "2026-12-16T14:38:59Z",
+  "sec-feba4a558be8ef94": "2026-12-16T14:38:59Z",
+  "sec-88b0c0d86e359c00": "2026-12-16T14:38:59Z",
+  "sec-e97b2903c7d12609": "2026-12-16T14:38:59Z",
+  "sec-c4164ace7fe7d3f7": "2026-12-16T14:38:59Z",
+  "sec-616fd619b584601e": "2026-12-16T14:38:59Z",
+  "sec-6ae69e9edcd210da": "2026-12-16T14:38:59Z",
+  "sec-1238d460ddef5472": "2026-12-16T14:38:59Z",
+  "sec-f26521ce88186cdf": "2026-12-16T14:38:59Z",
+  "sec-bcdff751251e3346": "2026-12-16T14:38:59Z",
+  "sec-bc28c0dbb7ba13ef": "2026-12-16T14:38:59Z",
+  "sec-09eb9ce5bf4719bf": "2026-12-16T14:38:59Z",
+  "sec-5a0b2c7dcf1e46e7": "2026-12-16T14:38:59Z",
+  "sec-d849d10f0ae69958": "2026-12-16T14:38:59Z",
+  "sec-f5bf55c407b1c3f4": "2026-12-16T14:38:59Z",
+  "sec-e00a6acb4cf96017": "2026-12-16T14:38:59Z",
+  "sec-763fcc3068cd66ac": "2026-12-16T14:38:59Z",
+  "sec-40339439bd512bb9": "2026-12-16T14:38:59Z",
+  "sec-534ab04ae9457e53": "2026-12-16T14:38:59Z",
+  "sec-9ef501363a1406e1": "2026-12-16T14:38:59Z",
+  "sec-11d0edf7a527d928": "2026-12-16T14:38:59Z",
+  "sec-c63d9786dbd0d95f": "2026-12-16T14:38:59Z",
+  "sec-4def5f50254b59fc": "2026-12-16T14:38:59Z",
+  "sec-6373d935ecdf04ac": "2026-12-16T14:38:59Z",
+  "sec-8bcf31e35b979456": "2026-12-16T14:38:59Z",
+  "sec-8a1a1898cc8d8252": "2026-12-16T14:38:59Z",
+  "sec-c62c2e50a08fb9c7": "2026-12-16T14:38:59Z",
+  "sec-628087d09307bd9b": "2026-12-16T14:38:59Z",
+  "sec-19781cd1225a924e": "2026-12-16T14:38:59Z",
+  "sec-d7673a002c297ce3": "2026-12-16T14:38:59Z",
+  "sec-a2a5d85e26b55029": "2026-12-16T14:38:59Z",
+  "sec-467a8faa9af8debe": "2026-12-16T14:38:59Z",
+  "sec-c97ec4f65053e07a": "2026-12-16T14:38:59Z",
+  "sec-a2cfffc44f03f029": "2026-12-16T14:38:59Z",
+  "sec-16f3436ae1415892": "2026-12-16T14:38:59Z",
+  "sec-c0117674dbf5a84a": "2026-12-16T14:38:59Z",
+  "sec-ec6f8fe12ca2815b": "2026-12-16T14:38:59Z",
+  "sec-e032d80f3599f0de": "2026-12-16T14:38:59Z",
+  "sec-5471f0863a8d6778": "2026-12-16T14:38:59Z",
+  "sec-6f6bdd437c10a243": "2026-12-16T14:38:59Z",
+  "sec-36bec4296b47cb7e": "2026-12-16T14:38:59Z",
+  "prnewswire-16ee6446e60c10d6": "2026-12-16T14:38:59Z",
+  "prnewswire-1dd6bd063ee7ca89": "2026-12-16T14:38:59Z",
+  "prnewswire-5983e026b119e6ed": "2026-12-16T14:38:59Z",
+  "tav-08ac7020e3a29942": "2026-12-16T14:38:59Z",
+  "sec-aef29a480f37edbd": "2026-12-16T14:39:09Z",
+  "sec4-69cd63fd93d53aed": "2026-12-16T14:39:09Z",
+  "sec-c9e6cfa67f3008b0": "2026-12-16T14:39:09Z",
+  "sec-a6c61732a5704ea7": "2026-12-16T14:39:09Z",
+  "sec-df9f14b4fbf94668": "2026-12-16T14:39:09Z",
+  "sec-9049689203ca711b": "2026-12-16T14:39:09Z",
+  "sec-4e29d31ee9594a6a": "2026-12-16T14:39:17Z",
+  "sec-52f2dbc56eb64f92": "2026-12-16T14:39:17Z",
+  "sec-15cf8ed9e7dc1931": "2026-12-16T14:39:17Z",
+  "sec-ffd90f64c899e0be": "2026-12-16T14:39:17Z",
+  "sec-3cdabf158e054ee1": "2026-12-16T14:39:17Z",
+  "sec-c29d3e585d6db4fc": "2026-12-16T14:39:17Z",
+  "sec-ada99bdd009c6e9c": "2026-12-16T14:39:25Z",
+  "sec-3e7a4098a1a72612": "2026-12-16T14:39:25Z",
+  "sec-18d4dab9faddaf50": "2026-12-16T14:39:25Z",
+  "sec-0b2c1885a3eea5fd": "2026-12-16T14:39:25Z",
+  "sec-10b0fe96879e68a8": "2026-12-16T14:39:25Z",
+  "sec-47446c5a03c20a88": "2026-12-16T14:39:25Z",
+  "sec-74a45be083b3443a": "2026-12-16T14:39:34Z",
+  "sec-cbfc9b72fac90000": "2026-12-16T14:39:34Z",
+  "sec-ec4f3d14e6044aa2": "2026-12-16T14:39:34Z",
+  "sec-00aed71548c35704": "2026-12-16T14:39:34Z",
+  "sec-98bd8dbac5be45fb": "2026-12-16T14:39:34Z",
+  "sec-3f94852665a14bc2": "2026-12-16T14:39:34Z",
+  "sec-2dc34f1e5e5d469f": "2026-12-16T14:39:40Z",
+  "sec-5751053e06cc41f6": "2026-12-16T14:39:40Z",
+  "sec-0bfc11812409401e": "2026-12-16T14:39:40Z",
+  "sec-f1f73076e3232b4e": "2026-12-16T14:39:40Z",
+  "sec-307438da9715c676": "2026-12-16T14:39:40Z",
+  "sec-b021f4944427faff": "2026-12-16T14:39:40Z",
+  "sec-feb761575cb58c88": "2026-12-16T14:39:49Z",
+  "sec-d973336d8f72fd4f": "2026-12-16T14:39:49Z",
+  "sec-505076ef9e3d6830": "2026-12-16T14:39:49Z",
+  "sec-4947a29c72df44bc": "2026-12-16T14:39:49Z",
+  "sec-509c6f282ccb0200": "2026-12-16T14:39:49Z",
+  "sec-d43bb2f77e5ad90f": "2026-12-16T14:39:49Z",
+  "sec-452d49551f7f94f9": "2026-12-16T14:39:55Z",
+  "sec-ed24f0586306176e": "2026-12-16T14:39:55Z",
+  "sec-1f7314b7251d2b5f": "2026-12-16T14:39:55Z",
+  "sec-130657891a59d8cc": "2026-12-16T14:39:55Z"
  },
  "reports": {
   "2026-12-15": {
@@ -7220,8 +8931,8 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-16T13:41:38Z",
-  "last_tick_at": "2026-12-16T14:24:20Z",
+  "last_scan_at": "2026-12-16T14:38:21Z",
+  "last_tick_at": "2026-12-16T14:39:55Z",
   "trade_seq": 13,
   "errors": [
    {
@@ -7283,9 +8994,14 @@
     "at": "2026-12-16T13:42:07Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-16T14:38:43Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 262,
+  "screened_out": 355,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -7420,6 +9136,37 @@
     "sec_8k": 90,
     "alpaca_fiscal.ai": 150
    }
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "fetched": 413,
+   "new_items": 306,
+   "passed_screen": 40,
+   "evaluated": 40,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 179,
+    "regulatory": 127
+   },
+   "new_by_source": {
+    "nasdaq_com": 2,
+    "tavily": 4,
+    "benzinga_rss": 20,
+    "alpaca_fiscal.ai": 147,
+    "sec_8k": 126,
+    "sec_form4": 1,
+    "prnewswire": 6
+   },
+   "by_source": {
+    "nasdaq_com": 2,
+    "tavily_econ": 8,
+    "tavily": 4,
+    "benzinga_rss": 24,
+    "alpaca_fiscal.ai": 150,
+    "sec_8k": 218,
+    "sec_form4": 1,
+    "prnewswire": 6
+   }
   }
  ],
  "alerts": [
@@ -7514,6 +9261,26 @@
   {
    "at": "2026-12-16T13:43:27Z",
    "text": "Daily report emailed: Anchorline pilot 2026-12-16: 8 bought, 1 sold, 0 planned \u2014 value $99,523.26"
+  },
+  {
+   "at": "2026-12-16T14:38:21Z",
+   "text": "SELL ORDER DIS [T0002]: 31 sh. Reason: stop-loss hit (-5.2%)"
+  },
+  {
+   "at": "2026-12-16T14:38:21Z",
+   "text": "SELL ORDER STM [T0004]: 100 sh. Reason: take-profit hit (+8.0%)"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "text": "NEWS SCAN: 306 new items read, 40 passed screening, 40 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "text": "TRADE CLOSED DIS [T0002]: -5.18% ($-210.18). stop-loss hit (-5.2%). source alpaca_fiscal.ai trust 0.50 -> 0.42"
+  },
+  {
+   "at": "2026-12-16T14:39:55Z",
+   "text": "TRADE CLOSED STM [T0004]: +7.95% ($+321.00). take-profit hit (+8.0%). source alpaca_fiscal.ai trust 0.42 -> 0.50"
   }
  ],
  "macro": [
@@ -7534,6 +9301,14 @@
    "high": true
   },
   {
+   "id": "tave-2b8d8bff9f1eab52",
+   "at": "2026-12-15T19:00:00Z",
+   "headline": "Fed's Williams Says 'Flow of Data' Will Drive Future Policy Decisions",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-15/feds-williams-says-flow-of-data-will-drive-future-policy-decisions",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-a3c6d2a51eddb99e",
    "at": "2026-12-15T21:51:25Z",
    "headline": "Fed's Williams says 'flow of data' will drive future policy decisions - Kitco",
@@ -7548,6 +9323,14 @@
    "url": "https://statistics.gov.rw?option=com_content&task=view&id=91&Itemid=122&page=4",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-f0c3ab71a26e1edc",
+   "at": "2026-12-15T23:00:00Z",
+   "headline": "Fed's decision and US CPI in November - United States - HR Ratings",
+   "url": "https://www.hrratings.com/pdf/FedAs_decision_and_US_CPI_in_November26.pdf",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-5afae2d6f8e5ed3c",
@@ -7566,10 +9349,50 @@
    "high": false
   },
   {
+   "id": "tave-5cd872611fdaf99d",
+   "at": "2026-12-16T04:00:00Z",
+   "headline": "Home",
+   "url": "https://statistics.gov.rw?option=com_content&task=view&page=6",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-4b38449310fa7e7d",
+   "at": "2026-12-16T06:00:00Z",
+   "headline": "Trump asks Fed to 'wise up', cut rates",
+   "url": "https://telanganatoday.com/trump-asks-fed-to-wise-up-cut-rates",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-b8e89b01baf02838",
+   "at": "2026-12-16T07:00:00Z",
+   "headline": "Consumer price inflation, UK - Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-c281ab181cee455d",
    "at": "2026-12-16T09:30:15Z",
    "headline": "Policy rate unchanged at 2 per cent",
    "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-unchanged-at-2-per-cent",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-0a0970478bb61209",
+   "at": "2026-12-16T12:00:00Z",
+   "headline": "Economic Release Calendar | FRED | St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/releases/calendar",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e5ec59898286fa92",
+   "at": "2026-12-16T12:00:00Z",
+   "headline": "Live: Inflation held at 3.6% in November",
+   "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report",
    "source": "tavily_econ",
    "high": false
   },
