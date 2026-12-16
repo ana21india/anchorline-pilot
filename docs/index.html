@@ -187,7 +187,7 @@ function positionsTable(){
   return `<table><tr><th>Stock</th><th>Shares</th><th>Avg cost</th><th>Price</th><th>Value</th><th>Weight</th><th>P&L</th></tr>${D.positions.map(p=>`<tr><td><b>${esc(p.symbol)}</b></td><td>${p.qty}</td><td>${money(p.avg_entry)}</td><td>${money(p.price)}</td><td>${money(p.value)}</td><td>${p.weight_pct}%</td><td class="${cls(p.pnl_pct)}">${pct(p.pnl_pct)}</td></tr>`).join('')}</table>`;
 }
 function tradesTable(limit=15,latest=false){
-  let T=latest?D.trades.slice(-limit).reverse():D.trades.filter(t=>TR.f==='All'||trGroup(t)===TR.f).slice().reverse();
+  let T=latest?D.trades.slice(0,limit):D.trades.filter(t=>TR.f==='All'||trGroup(t)===TR.f);
   const total=T.length;T=T.slice(0,limit);
   if(!T.length)return '<span class="muted">No trades here yet.</span>';
   return `<table><tr><th>ID</th><th>Stock</th><th>Status</th><th>Bought (session)</th><th>Shares</th><th>Entry</th><th>Exit</th><th>Return</th><th>Event</th><th>Score</th><th>Sell by</th></tr>${T.map(t=>`
@@ -279,7 +279,7 @@ function igRow(x){
 function igStages(){
   const q=IG.q.trim().toLowerCase(),match=x=>!q||((x.ticker||'')+' '+(x.headline||'')).toLowerCase().includes(q);
   const groups=[];
-  const traded=(D.trades||[]).filter(t=>match({ticker:t.ticker,headline:t.news&&t.news.headline})).map(t=>({at:t.signal_at,ticker:t.ticker,headline:t.news&&t.news.headline,url:t.news&&t.news.url,source:t.news&&t.news.source_key,score:t.score,confidence:t.confidence,reason:'SELECTED: '+(t.rationale||'')}));
+  const traded=(D.trades||[]).filter(t=>t.entry_price&&match({ticker:t.ticker,headline:t.news&&t.news.headline})).map(t=>({at:t.signal_at,ticker:t.ticker,headline:t.news&&t.news.headline,url:t.news&&t.news.url,source:t.news&&t.news.source_key,score:t.score,confidence:t.confidence,reason:'SELECTED: '+(t.rationale||'')}));
   groups.push({id:'__traded',title:'Selected and traded',sub:'passed every check and was bought',rows:traded});
   const C=D.decision_counts||{};
   Object.keys(C).sort((a,b)=>(a.startsWith('Analyst')?0:1)-(b.startsWith('Analyst')?0:1)).forEach(k=>{

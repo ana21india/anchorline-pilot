@@ -84,6 +84,9 @@ def export(ctx, account, positions):
         d["calls"] += 1
         d["tokens_in"] += c["tokens_in"]
         d["tokens_out"] += c["tokens_out"]
+    for day in ctx.trading_days:            # a row for every session so far, even with no AI use
+        if s["pilot"]["start_date"] <= day <= min(ctx.session_date, s["pilot"]["end_date"]):
+            cost_by_day[day]
     by_purpose = {}
     for c in st["costs"]:
         b = by_purpose.setdefault(c.get("purpose", "other"), {"calls": 0, "tokens_in": 0, "tokens_out": 0, "usd": 0.0})
@@ -92,13 +95,16 @@ def export(ctx, account, positions):
         b["tokens_out"] += c["tokens_out"]
         b["usd"] = round(b["usd"] + c["usd"], 6)
     costs = [{"date": k, **{kk: (round(vv, 4) if isinstance(vv, float) else vv) for kk, vv in v.items()},
-              "infra_usd": 0.0, "total_usd": round(v["llm_usd"], 4)} for k, v in sorted(cost_by_day.items())]
+              "infra_usd": 0.0, "hosting_usd": 0.0, "data_usd": 0.0, "email_usd": 0.0, "total_usd": round(v["llm_usd"], 4)} for k, v in sorted(cost_by_day.items())]
 
-    fams = []
-    for f in load_families()["families"]:
-        share = f["contribution"] / init
-        fams.append({**f, "share_pct": round(share * 100, 3), "value": round(share * equity, 2),
-                     "pnl": round(share * (equity - init), 2)})
+    families = load_families()["families"]
+    cents = round(equity * 100)
+    raw = [f["contribution"] / init * cents for f in families]
+    parts = [int(x) for x in raw]
+    for k in sorted(range(len(raw)), key=lambda k: raw[k] - parts[k], reverse=True)[: cents - sum(parts)]:
+        parts[k] += 1          # hand out the leftover cents, so the parts always add up to the total
+    fams = [{**f, "share_pct": round(f["contribution"] / init * 100, 3), "value": c / 100,
+             "pnl": round(c / 100 - f["contribution"], 2)} for f, c in zip(families, parts)]
 
     curve = [{"t": x["at"], "equity": x["equity"], "spy": x.get("spy")} for x in st["snapshots"]]
     data = {

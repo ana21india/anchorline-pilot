@@ -1,0 +1,89 @@
+"""Tests for the six dashboard / report / learning fixes. Fakes only (see tests/test_fixes.py)."""
+import json
+import random
+
+import pytest
+
+from tests.test_fixes import ScriptedBroker, make_ctx, queue_trade, _Clock, timedelta  # noqa: F401
+from src import dashboard, report, trading
+from src import state as state_mod
+
+
+@pytest.fixture
+def out_file(tmp_path, monkeypatch):
+    p = tmp_path / "dashboard.json"
+    monkeypatch.setattr(dashboard, "OUT", str(p))      # never write docs/data/
+    return p
+
+
+def _sold_trade():
+    b = ScriptedBroker()
+    ctx = make_ctx(b, session="2026-12-16")
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    trading.submit_exit(ctx, t, "stop-loss hit (-5.0%)")
+    trading.reconcile(ctx)
+    assert t["status"] == "closed"
+    return ctx, b, t
+
+
+def test_sold_line_has_news_link():
+    ctx, b, t = _sold_trade()
+    ctx.session_date, ctx.prev_session = "2026-12-17", "2026-12-16"      # the next morning's report
+    _, text, _ = report.build_report(ctx, b.account(), b.positions())
+    lines = text.splitlines()
+    i = next(k for k, l in enumerate(lines) if l.strip().startswith(f"SOLD {t['ticker']}"))
+    assert t["news"]["url"] in lines[i + 1] and lines[i + 1].strip().startswith("News:"), lines[i:i + 2]
+
+
+def test_family_values_add_up(out_file):
+    rnd = random.Random(1)
+    ctx = make_ctx(ScriptedBroker())
+    for _ in range(300):
+        eq = round(rnd.uniform(95000, 105000), 2)
+        acct = {"equity": str(eq), "cash": str(eq), "last_equity": str(eq)}
+        dashboard.export(ctx, acct, [])
+        fams = json.loads(out_file.read_text())["families"]
+        assert len(fams) == 14
+        total = sum(round(f["value"] * 100) for f in fams)
+        assert total == round(eq * 100), f"equity {eq}: families add up to {total / 100}"
+
+
+def test_cost_row_for_every_session(out_file):
+    ctx = make_ctx(ScriptedBroker(), session="2026-12-16")
+    assert not ctx.state["costs"]
+    b = ScriptedBroker()
+    dashboard.export(ctx, b.account(), [])
+    costs = json.loads(out_file.read_text())["costs"]
+    days = [c["date"] for c in costs]
+    assert days == ["2026-12-14", "2026-12-15", "2026-12-16"], days
+    for c in costs:
+        for k in ("hosting_usd", "data_usd", "email_usd"):
+            assert k in c, (k, c)
+
+
+def _learn(return_pct, reason):
+    ctx = make_ctx(ScriptedBroker())
+    t = {"id": "T9", "ticker": "AAA", "news": {"source_key": "alpaca_benzinga"}, "return_pct": return_pct,
+         "exit": {"reason": reason}}
+    before = dict(ctx.state["sources"]["alpaca_benzinga"])
+    trading.learn(ctx, t)
+    after = ctx.state["sources"]["alpaca_benzinga"]
+    keys = ("trust", "wins", "losses", "trades")
+    return {k: before[k] for k in keys}, {k: after[k] for k in keys}
+
+
+def test_forced_sale_not_scored():
+    before, after = _learn(-3.0, "pilot conditions changed: sector now banned (ENERGY)")
+    assert before == after, (before, after)
+
+
+def test_zero_return_not_scored():
+    before, after = _learn(0.0, "holding limit: 3 trading days reached")
+    assert before == after, (before, after)
+
+
+def test_normal_loss_still_scored():
+    before, after = _learn(-5.0, "stop-loss hit (-5.0%)")
+    assert after["trust"] < before["trust"] and after["losses"] == before["losses"] + 1

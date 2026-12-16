@@ -52,6 +52,7 @@ def build_report(ctx, account, positions):
     for t in sold:
         L.append(f"   SOLD {t['ticker']} [{t['id']}] — {t['exit'].get('reason', '')}; "
                  f"result {_money(t['realized_pnl'])} ({t['return_pct']:+.2f}%)")
+        L.append(f"     News: {t['news']['headline']} ({t['news']['source_name']}) {t['news']['url']}")
     L.append("")
     L.append("2) EARLIER TRADES STILL OPEN")
     if not open_t:
