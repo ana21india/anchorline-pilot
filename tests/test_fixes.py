@@ -69,13 +69,15 @@ class ScriptedBroker:
             raise RuntimeError("422 insufficient buying power")
         if cid in self.by_cid:
             raise RuntimeError("422 client_order_id must be unique")
+        if side == "sell" and qty > self.pos.get(sym, 0):
+            raise RuntimeError("403 insufficient qty available for order (no shorting)")
         self.n += 1
         oid = f"o{self.n}"
         p = self.px[sym]
         self.pos[sym] = self.pos.get(sym, 0) + (qty if side == "buy" else -qty)
         self.cash += -qty * p if side == "buy" else qty * p
-        o = {"id": oid, "client_order_id": cid, "status": "filled", "filled_qty": str(qty), "filled_avg_price": str(p),
-             "filled_at": state_mod.iso()}
+        o = {"id": oid, "client_order_id": cid, "symbol": sym, "side": side, "status": "filled", "filled_qty": str(qty),
+             "filled_avg_price": str(p), "filled_at": state_mod.iso()}
         self.orders[oid] = o
         self.by_cid[cid] = o
         if side in self.lose_reply:
@@ -176,3 +178,93 @@ def test_B_lookup_also_fails_then_resolved_next_run():
     b.order_by_client_id = real_lookup          # network is back on the next run
     trading.reconcile(ctx)
     assert t["status"] == "open" and t["entry"]["qty_filled"] == b.pos["AAA"]
+
+
+# ---------------------------------------------------------------- C: duplicate orders
+from datetime import datetime, timedelta, timezone  # noqa: E402
+
+
+class _Clock:
+    def __enter__(self):
+        self.t = datetime(2026, 12, 16, 15, 0, tzinfo=timezone.utc)
+        state_mod.set_clock(lambda: self.t)
+        return self
+
+    def advance(self, minutes):
+        self.t += timedelta(minutes=minutes)
+
+    def __exit__(self, *a):
+        state_mod.set_clock(None)
+
+
+def test_C_replaying_a_buy_with_old_state_does_not_double_the_shares():
+    with _Clock() as clk:
+        b = ScriptedBroker()
+        ctx = make_ctx(b)
+        queue_trade(ctx)
+        old_state = copy.deepcopy(ctx.state)              # the state file as committed BEFORE this run
+        trading.execute_entries(ctx)
+        trading.reconcile(ctx)
+        shares = b.pos["AAA"]
+        assert shares > 0 and len(b.orders) == 1           # control: one buy, one order
+        clk.advance(15)
+        ctx2 = make_ctx(b)
+        ctx2.state = old_state                               # state commit was lost: replay the same run
+        ctx2.rules = old_state["rules"]["active"]
+        trading.execute_entries(ctx2)
+        trading.reconcile(ctx2)
+        assert b.pos["AAA"] == shares, f"shares doubled: {shares} -> {b.pos['AAA']}"
+        assert len(b.orders) == 1, f"a second order was created: {[o['client_order_id'] for o in b.orders.values()]}"
+        t = old_state["trades"][0]
+        assert t["status"] == "open" and t["entry"]["qty_held"] == shares
+
+
+def test_C_replaying_a_sale_with_old_state_closes_without_a_second_sell():
+    with _Clock() as clk:
+        b = ScriptedBroker()
+        ctx = make_ctx(b)
+        queue_trade(ctx)
+        trading.execute_entries(ctx)
+        trading.reconcile(ctx)
+        old_state = copy.deepcopy(ctx.state)              # open trade, before the sale run
+        trading.submit_exit(ctx, ctx.state["trades"][0], "deadline")
+        trading.reconcile(ctx)
+        assert not b.pos.get("AAA") and ctx.state["trades"][0]["status"] == "closed"
+        clk.advance(15)
+        ctx2 = make_ctx(b)
+        ctx2.state, ctx2.rules = old_state, old_state["rules"]["active"]
+        trading.submit_exit(ctx2, old_state["trades"][0], "deadline")
+        trading.reconcile(ctx2)
+        assert old_state["trades"][0]["status"] == "closed", old_state["trades"][0]["status"]
+        assert sum(1 for o in b.orders.values() if o["side"] == "sell") == 1
+
+
+def test_C_sale_attempts_get_their_own_numbered_ids():
+    b = ScriptedBroker()
+    ctx = make_ctx(b)
+    t = queue_trade(ctx)
+    trading.execute_entries(ctx)
+    trading.reconcile(ctx)
+    b.orders[next(iter(b.orders))]  # noqa: B018
+    trading.submit_exit(ctx, t, "first")
+    first = [c for (_, _, s, c) in b.submits if s == "sell"][-1]
+    t["status"], t["entry"]["qty_held"] = "open", b.pos.get("AAA", 0) or 10   # the first sale did not fill: retry
+    b.pos["AAA"] = t["entry"]["qty_held"]
+    trading.submit_exit(ctx, t, "second")
+    second = [c for (_, _, s, c) in b.submits if s == "sell"][-1]
+    assert first != second and first.endswith("-1") and second.endswith("-2"), (first, second)
+
+
+def test_C_position_with_no_matching_trade_is_alerted_once_and_sold():
+    b = ScriptedBroker()
+    b.pos["BBB"] = 40                                        # nobody asked for this
+    ctx = make_ctx(b)
+    queue_trade(ctx)
+    trading.execute_entries(ctx)                              # AAA is a normal, matched position
+    trading.reconcile(ctx)
+    for _ in range(2):                                        # two runs: one alert, one sale
+        trading.reconcile_positions(ctx, b.positions())
+    assert not b.pos.get("BBB"), "orphan position was not sold"
+    assert b.pos["AAA"] > 0, "a matched position was touched"
+    alerts = [a for a in ctx.state["alerts"] if "BBB" in a["text"]]
+    assert len(alerts) == 1, alerts

@@ -154,6 +154,7 @@ def tick(ctx):
             if placed:
                 time.sleep(float(os.environ.get("FILL_WAIT_SECONDS", "6")))
         trading.reconcile(ctx)
+        trading.reconcile_positions(ctx, ctx.broker.positions())
     else:
         due = ctx.minutes_to_open <= ctx.settings["schedule"]["report_minutes_before_open"]
         if due and ctx.session_date not in st["reports"] and report_needed:

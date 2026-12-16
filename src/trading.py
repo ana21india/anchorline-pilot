@@ -44,10 +44,22 @@ def _submit(ctx, sym, qty, side, cid):
         except Exception as e2:  # noqa: BLE001
             ctx.log(f"order:{side}:lookup", e2)
             return {"id": None, "client_order_id": cid, "status": "unknown"}   # resolved by reconcile
-        if found:
+        if found and found.get("symbol", sym) == sym and found.get("side", side) == side:
             ctx.log(f"order:{side} accepted despite error, recovered by client id", e)
             return found
         raise
+
+
+def buy_cid(t):
+    """Same stock + same news story = same id, so a replayed run can never place a second buy."""
+    import hashlib
+    key = str(t["news"].get("id") or t["news"].get("url") or t["id"])
+    return f"anc-b-{t['ticker']}-{hashlib.sha1(key.encode()).hexdigest()[:12]}"
+
+
+def sell_cid(t):
+    """Each sale attempt of a trade has its own number; a replay of attempt n finds the existing order."""
+    return f"anc-s-{t['ticker']}-{t['id']}-{t.get('sell_n', 0) + 1}"
 
 
 def _fetch_order(ctx, rec):
@@ -269,7 +281,7 @@ def execute_entries(ctx, extra_candidates=()):
             ctx.notify(f"NOT BOUGHT {t['ticker']} [{t['id']}]: risk gate - {reason}")
             continue
         try:
-            o = _submit(ctx, t["ticker"], qty, "buy", f"anc-{t['id']}-buy-{iso().replace(':', '').replace('-', '')}")
+            o = _submit(ctx, t["ticker"], qty, "buy", buy_cid(t))
         except Exception as e:  # noqa: BLE001
             t["status"] = "rejected"
             t["note"] = f"Order rejected by broker: {e}"
@@ -293,10 +305,11 @@ def submit_exit(ctx, t, reason, qty=None):
     if q < 1:
         return
     try:
-        o = _submit(ctx, t["ticker"], q, "sell", f"anc-{t['id']}-sell-{iso().replace(':', '').replace('-', '')}")
+        o = _submit(ctx, t["ticker"], q, "sell", sell_cid(t))
     except Exception as e:  # noqa: BLE001
         ctx.log("order:sell", e)
         return
+    t["sell_n"] = t.get("sell_n", 0) + 1
     if qty is None:
         t["status"] = "exit_pending"
         t["exit"] = {"order_id": o.get("id"), "client_order_id": o.get("client_order_id"),
@@ -415,6 +428,27 @@ def reconcile(ctx):
                         t["status"] = "open"   # unfilled / partial: retry next tick
         except Exception as e:  # noqa: BLE001
             ctx.log(f"reconcile:{t['id']}", e)
+
+
+def reconcile_positions(ctx, positions):
+    """Every share at the broker must belong to a trade we know. A position with no matching trade (lost state, a
+    manual order, a lost reply we could not resolve) is reported once a day and sold, so it can never sit unmanaged."""
+    st = ctx.state
+    known = {t["ticker"] for t in st["trades"] if t["status"] in ("entry_pending", "open", "exit_pending")}
+    sold = st["meta"].setdefault("orphans", {})
+    for p in positions:
+        sym, qty = p["symbol"], int(float(p.get("qty") or 0))
+        if sym in known or qty < 1 or not ctx.is_open:
+            continue
+        key = f"{sym}:{ctx.session_date}"
+        n = sold.get(key, 0)
+        if n == 0:
+            ctx.notify(f"UNMATCHED POSITION {sym}: {qty} sh at the broker but no trade of ours owns them. Selling them now.")
+        try:
+            _submit(ctx, sym, qty, "sell", f"anc-orphan-{sym}-{ctx.session_date}-{n + 1}")
+            sold[key] = n + 1
+        except Exception as e:  # noqa: BLE001
+            ctx.log("order:orphan-sell", e)
 
 
 def close_trade(ctx, t):
