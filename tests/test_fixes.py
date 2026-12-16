@@ -789,3 +789,55 @@ def test_K_control_full_fill_is_unaffected_by_the_ten_minute_rule():
         clk.advance(11)
         trading.reconcile(ctx)
         assert t["status"] == "open"      # control: a normal full fill is unaffected by the 10-minute rule
+
+
+def test_C_open_trade_whose_shares_are_already_sold_is_closed_from_the_broker_record():
+    with _Clock() as clk:
+        b = ScriptedBroker()
+        ctx = make_ctx(b)
+        queue_trade(ctx)
+        trading.execute_entries(ctx)
+        trading.reconcile(ctx)
+        old_state = copy.deepcopy(ctx.state)              # committed state still shows the trade open
+        trading.submit_exit(ctx, ctx.state["trades"][0], "deadline")
+        trading.reconcile(ctx)
+        assert not b.pos.get("AAA")
+        clk.advance(15)
+        ctx2 = make_ctx(b)
+        ctx2.state, ctx2.rules = old_state, old_state["rules"]["active"]
+        ctx2.mail = _Mail([])
+        trading.manage_exits(ctx2, b.positions())         # broker shows no AAA position
+        trading.reconcile(ctx2)
+        t = old_state["trades"][0]
+        assert t["status"] == "closed", t["status"]
+        assert sum(1 for o in b.orders.values() if o["side"] == "sell") == 1
+
+
+def test_C_open_trade_with_no_position_and_no_sale_on_record_alerts_once_a_day():
+    with _Clock() as clk:
+        b = ScriptedBroker()
+        ctx = make_ctx(b)
+        ctx.mail = _Mail([])
+        t = queue_trade(ctx)
+        trading.execute_entries(ctx)
+        trading.reconcile(ctx)
+        b.pos.clear()                                      # shares vanished without any sale of ours
+        for _ in range(3):
+            trading.manage_exits(ctx, b.positions())
+            clk.advance(15)
+        assert t["status"] == "open"
+        assert len([a for a in ctx.state["alerts"] if "NO POSITION" in a["text"]]) == 1
+
+
+# ---------------------------------------------------------------- final: one chaotic week (see chaos_checks in simulate.py)
+def _chaos(seed):
+    env = dict(os.environ, SIM_SEED=str(seed), SIM_CHAOS="1", SIM_END="2026-12-18", PYTHONPATH=ROOT)
+    return subprocess.run([sys.executable, os.path.join(ROOT, "tests", "simulate.py")], env=env, capture_output=True,
+                          text=True, timeout=600)
+
+
+def test_chaos_week_every_hard_rule_holds():
+    with ThreadPoolExecutor(3) as ex:
+        runs = list(ex.map(_chaos, (7, 3, 11)))
+    for r in runs:
+        assert "CHAOS WEEK PASSED" in r.stdout, "\n".join(l for l in r.stdout.splitlines() if "FAIL" in l) + r.stderr[-500:]

@@ -375,6 +375,28 @@ def submit_exit(ctx, t, reason, qty=None):
 CLOSE_REASON = "closed on the investment head's instruction (email)"
 
 
+def _no_position(ctx, t):
+    """Our books say 'open' but the broker holds none (e.g. the state file from before our sale was restored).
+    If our sale order exists at the broker, adopt it so the trade closes with the real fill; otherwise alert."""
+    if not ctx.is_open:
+        return
+    cid = sell_cid(t)
+    try:
+        o = ctx.broker.order_by_client_id(cid)
+    except Exception as e:  # noqa: BLE001
+        ctx.log(f"book-sync:{t['id']}", e)
+        return
+    if o and o.get("side", "sell") == "sell":
+        t["status"] = "exit_pending"
+        t["sell_n"] = t.get("sell_n", 0) + 1
+        t["exit"] = {"order_id": o.get("id"), "client_order_id": cid, "submitted_at": iso(),
+                     "reason": "sale found at the broker after the saved state was out of date", "qty": t["entry"]["qty_held"]}
+        ctx.notify(f"BOOKS RESYNCED {t['ticker']} [{t['id']}]: the sale had already happened at the broker.")
+    else:
+        ctx.notify_daily(f"no-position:{t['id']}", f"TRADE WITH NO POSITION {t['ticker']} [{t['id']}]: our books show it "
+                         "open but the broker holds no shares and has no sale of ours on record. Needs a human look.")
+
+
 def manage_exits(ctx, positions):
     r = ctx.rules
     pos = {p["symbol"]: p for p in positions}
@@ -388,6 +410,7 @@ def manage_exits(ctx, positions):
             continue
         p = pos.get(t["ticker"])
         if not p:
+            _no_position(ctx, t)
             continue
         plpc = float(p.get("unrealized_plpc") or 0) * 100
         t["deadline_date"] = deadline_date(ctx, t["entry"]["session_date"])
