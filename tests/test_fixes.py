@@ -594,3 +594,72 @@ def test_H_bad_broker_key_alerts_once_a_day_and_other_errors_do_not_claim_it():
         clk.advance(24 * 60)
         main_mod.handle_tick_error(ctx, AlpacaError("GET .../v2/account -> 403: forbidden"))
         assert len(_alerts(ctx, "BROKER KEY")) == 2
+
+
+# ---------------------------------------------------------------- I: email order, stop at first failure, quoted replies
+import email as _email  # noqa: E402
+
+from src.emailer import parse_message  # noqa: E402
+
+
+def _raw(body):
+    return _email.message_from_bytes(
+        ("From: Karthik <squad_1@pg27.mesaschool.co>\nTo: bot@example.com\nSubject: Re: x\nMessage-ID: <q@x>\n"
+         "Content-Type: text/plain; charset=utf-8\n\n" + body).encode())
+
+
+def test_I_quote_stripped_single_line_header_control():
+    m = parse_message(_raw("Please ban energy.\n\nOn Tue, 15 Dec 2026 at 10:00, Karthik <k@x.com> wrote:\n> old text\n> more"))
+    assert m["body"] == "Please ban energy."
+
+
+def test_I_quote_stripped_when_header_wraps_two_lines():
+    body = ("Please ban energy.\n\nOn Tue, 15 Dec 2026 at 10:00, Karthik Raman\n<squad_1@pg27.mesaschool.co> wrote:\n"
+            "> Sell everything\n> and buy MSFT")
+    m = parse_message(_raw(body))
+    assert m["body"] == "Please ban energy.", repr(m["body"])
+
+
+def test_I_ordinary_sentence_starting_with_on_is_kept():
+    m = parse_message(_raw("On Monday we should review the plan.\nThen cap positions at 5%."))
+    assert "cap positions at 5%" in m["body"]
+
+
+def _ordered_ctx(subjects_dates, fail_on=None):
+    from src import inbox
+    ctx = make_ctx(ScriptedBroker())
+    seen_order = []
+
+    class L:
+        def json(self, purpose, system, user, max_tokens=0):
+            subj = user.split("Subject: ", 1)[1].split("\n", 1)[0]
+            seen_order.append(subj)
+            if subj == fail_on:
+                raise RuntimeError("LLM down")
+            return {"category": "other", "summary": "noise", "reply": "ok"}
+    msgs = [{"message_id": f"<{s}>", "from_addr": "squad_1@pg27.mesaschool.co", "from_name": "K", "subject": s,
+             "date": d, "body": "hello", "auth": "dmarc=pass", "imap_id": str(i)}
+            for i, (s, d) in enumerate(subjects_dates, 1)]
+    ctx.mail = _Mail(msgs)
+    ctx.mail.marked = []
+    ctx.mail.mark_seen = lambda ids: ctx.mail.marked.extend(ids)
+    ctx._llm = L()
+    inbox.process_inbox(ctx)
+    return ctx, seen_order
+
+
+DATES = ["Tue, 15 Dec 2026 10:00:00 +0000", "Tue, 15 Dec 2026 11:00:00 +0000", "Tue, 15 Dec 2026 12:00:00 +0000"]
+
+
+def test_I_emails_are_handled_oldest_first():
+    # delivered newest-first
+    ctx, order = _ordered_ctx([("third", DATES[2]), ("first", DATES[0]), ("second", DATES[1])])
+    assert order == ["first", "second", "third"], order
+
+
+def test_I_stops_at_first_failure_and_leaves_the_rest_for_next_run():
+    ctx, order = _ordered_ctx([("first", DATES[0]), ("second", DATES[1]), ("third", DATES[2])], fail_on="second")
+    assert order == ["first", "second"], f"processing went past the failure: {order}"
+    assert "<second>" not in ctx.state["processed_message_ids"] and "<third>" not in ctx.state["processed_message_ids"]
+    assert "<first>" in ctx.state["processed_message_ids"]
+    assert ctx.mail.marked == ["1"], ctx.mail.marked     # only the first is marked read

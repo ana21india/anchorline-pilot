@@ -137,6 +137,13 @@ def process_inbox(ctx):
         ctx.notify_daily("inbox", f"INBOX UNREADABLE: could not read the mailbox ({str(e)[:120]}). Emailed instructions "
                                   "are not being processed until this is fixed.")
         return
+    def _when(m):
+        from email.utils import parsedate_to_datetime
+        try:
+            return (parsedate_to_datetime(m["date"]).timestamp(), int(m.get("imap_id") or 0))
+        except Exception:  # noqa: BLE001
+            return (0.0, int(m.get("imap_id") or 0))
+    msgs = sorted(msgs, key=_when)       # oldest first: instructions must apply in the order they were sent
     done = []   # IMAP ids to mark as read, only once fully handled
     require_pass = os.environ.get("REQUIRE_AUTH_PASS", "1") != "0"
     for m in msgs:
@@ -184,7 +191,7 @@ def process_inbox(ctx):
         except Exception as e:  # noqa: BLE001
             ctx.log("llm:email", e)
             st["processed_message_ids"].remove(m["message_id"])  # stays unread: retried next run
-            continue
+            break          # later emails wait too, so a newer instruction can never be applied before an older one
         cat = out.get("category", "other")
         rec.update(category=cat, summary=str(out.get("summary", ""))[:300])
         reply = str(out.get("reply") or "").strip()
