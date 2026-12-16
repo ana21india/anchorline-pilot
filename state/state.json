@@ -3786,6 +3786,7 @@
    "no_entries_last_minutes": 60,
    "exit_window_minutes": 45,
    "economic_pause_minutes": 30,
+   "close_positions": [],
    "banned_tickers": [],
    "banned_sectors": [],
    "allowed_tickers_only": [],
@@ -4868,6 +4869,14 @@
    "positions": 7,
    "open": false,
    "spy": 689.42
+  },
+  {
+   "at": "2026-12-16T10:08:41Z",
+   "equity": 99910.18,
+   "cash": 70831.45,
+   "positions": 7,
+   "open": false,
+   "spy": 689.42
   }
  ],
  "news_seen": {
@@ -5346,7 +5355,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-15T19:44:08Z",
-  "last_tick_at": "2026-12-16T09:54:31Z",
+  "last_tick_at": "2026-12-16T10:08:41Z",
   "trade_seq": 13,
   "errors": [
    {
