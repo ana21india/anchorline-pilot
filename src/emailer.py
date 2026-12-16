@@ -117,7 +117,8 @@ def parse_message(msg):
     else:
         body = msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", "replace")
     # strip quoted reply history
-    body = re.split(r"\n(?:On .{5,120}wrote:|-{2,} ?Original Message)", body)[0]
+    # "On <date>, <name> <address> wrote:" may wrap onto a second or third line (no blank line inside the header)
+    body = re.split(r"(?:^|\n)[ \t]*(?:On\s(?:(?!\n[ \t]*\n)[\s\S]){5,300}?wrote:|-{2,} ?Original Message)", body)[0]
     auth = " ".join(msg.get_all("Authentication-Results") or [])
     return {"message_id": msg.get("Message-ID") or "noid-" + hashlib.sha1(body.encode("utf-8", "replace")).hexdigest()[:16], "from_addr": addr.lower(),
             "from_name": name, "subject": _dec(msg.get("Subject")), "date": msg.get("Date"),

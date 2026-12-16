@@ -30,7 +30,7 @@ a{color:var(--accent)}pre{white-space:pre-wrap;font-size:12px;background:#fbfbf8
 .chartbox{height:260px}.note{font-size:13px;color:var(--muted);line-height:1.5}
 select{font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--line)}
 .banner{background:#fff8e6;border:1px solid #f0dca8;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:13px}
-.two{grid-template-columns:2fr 1fr}@media(max-width:900px){.two{grid-template-columns:1fr}main{padding:16px}}
+.two{grid-template-columns:2fr 1fr}@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)!important}main{padding:16px}}
 .runbtn{background:#fff;color:var(--accent);border:0;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer;margin-left:14px}
 .runbtn:disabled{opacity:.6;cursor:wait}#runmsg{font-size:12px;margin-left:10px;opacity:.9}
 .hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
@@ -620,7 +620,7 @@ function render(){
 }
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.v;render()});
 window.addEventListener('hashchange',render);
-const src=new URLSearchParams(location.search).get('data')||(location.hostname.endsWith('github.io')?'data/dashboard.json':'https://ana21india.github.io/anchorline-pilot/data/dashboard.json');
+const src=location.hostname.endsWith('github.io')?'data/dashboard.json':'https://ana21india.github.io/anchorline-pilot/data/dashboard.json';
 fetch(src+'?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   D=normalise(d);
   $('#sub').textContent=`Pilot ${d.pilot.start_date} → ${d.pilot.end_date} · market ${d.summary.market_open?'OPEN':'closed'} · last update ${ist(d.generated_at)} · updates every 15 min`;

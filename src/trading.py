@@ -29,7 +29,65 @@ def deadline_date(ctx, entry_date):
             return entry_date
         entry_date = later[0]
     i = days.index(entry_date)
-    return days[min(i + n - 1, len(days) - 1)]
+    # never later than the last pilot day: positions must be flat when the pilot ends
+    return min(days[min(i + n - 1, len(days) - 1)], ctx.settings["pilot"]["end_date"])
+
+
+def _submit(ctx, sym, qty, side, cid):
+    """Send an order. After ANY error, ask the broker whether it got the order before giving up: a timeout or a
+    retried POST can leave an accepted order behind, and treating that as 'rejected' loses track of real shares."""
+    try:
+        return ctx.broker.submit_order(sym, qty, side, cid)
+    except Exception as e:  # noqa: BLE001
+        try:
+            found = ctx.broker.order_by_client_id(cid)
+        except Exception as e2:  # noqa: BLE001
+            ctx.log(f"order:{side}:lookup", e2)
+            return {"id": None, "client_order_id": cid, "status": "unknown"}   # resolved by reconcile
+        if found and found.get("symbol", sym) == sym and found.get("side", side) == side:
+            ctx.log(f"order:{side} accepted despite error, recovered by client id", e)
+            return found
+        raise
+
+
+def sector_banned(rules, sector):
+    """The ban that applies to this sector, if any (case-insensitive substring, same rule the scan uses)."""
+    for b in rules.get("banned_sectors") or []:
+        if b and str(b).lower() in str(sector or "").lower():
+            return b
+    return None
+
+
+def buy_cid(t):
+    """Same stock + same news story = same id, so a replayed run can never place a second buy."""
+    import hashlib
+    key = str(t["news"].get("id") or t["news"].get("url") or t["id"])
+    return f"anc-b-{t['ticker']}-{hashlib.sha1(key.encode()).hexdigest()[:12]}"
+
+
+def sell_cid(t):
+    """Each sale attempt of a trade has its own number; a replay of attempt n finds the existing order."""
+    return f"anc-s-{t['ticker']}-{t['id']}-{t.get('sell_n', 0) + 1}"
+
+
+def _minutes_since(ts):
+    from datetime import datetime
+    return (now_utc() - datetime.fromisoformat(ts.replace("Z", "+00:00"))).total_seconds() / 60
+
+
+def _fetch_order(ctx, rec):
+    """Current state of an order we sent, by broker id or (when the reply was lost) by client id."""
+    if rec.get("order_id"):
+        return ctx.broker.order(rec["order_id"])
+    o = ctx.broker.order_by_client_id(rec["client_order_id"])
+    if o:
+        rec["order_id"] = o.get("id")
+        return o
+    from datetime import datetime
+    age = (now_utc() - datetime.fromisoformat(rec["submitted_at"].replace("Z", "+00:00"))).total_seconds() / 60
+    if age >= 10:      # the broker never saw it
+        return {"status": "canceled", "filled_qty": "0", "filled_avg_price": None}
+    return {"status": "new", "filled_qty": "0", "filled_avg_price": None}
 
 
 def pending_buy_notional(st):
@@ -47,11 +105,42 @@ def entries_today(ctx):
 
 
 # ---------------------------------------------------------------- queueing (pre-market)
+_STOP = set("the a an and or of to in on for with as at by from is are was were its it this that has have after "
+            "will new says said stock stocks shares share why how what today jump jumped jumps surge surges rally "
+            "rallies falls announces announced announce reports report".split())
+
+
+def event_tokens(headline):
+    import re
+    return {w for w in re.findall(r"[a-z0-9$%.]+", str(headline).lower().replace(",", "")) if len(w) > 2 and w not in _STOP}
+
+
+def same_event(ticker, tok_a, tok_b):
+    a, b = tok_a - {ticker.lower()}, tok_b - {ticker.lower()}
+    common = a & b
+    return len(common) >= 3 and len(common) / max(1, min(len(a), len(b))) >= 0.6
+
+
+def already_traded_event(st, c, days=5):
+    """A trade (open or already sold) exists for this stock on what is clearly the same news story."""
+    tok = event_tokens(c["news"]["headline"])
+    for t in st["trades"]:
+        if t["ticker"] != c["ticker"] or t["status"] in ("rejected", "expired", "cancelled"):
+            continue
+        if t["news"].get("id") == c["news"].get("id") or same_event(c["ticker"], tok, event_tokens(t["news"]["headline"])):
+            return t
+    return None
+
+
 def queue_candidates(ctx, candidates):
     st = ctx.state
     queued = {t["ticker"] for t in st["trades"] if t["status"] in ACTIVE}
     n = 0
     for c in candidates:
+        dup = already_traded_event(st, c)
+        if dup:
+            ctx.decision(c, f"skipped: same news event already traded as {dup['id']} (another publisher or after its sale)")
+            continue
         if c["ticker"] in queued:
             continue
         t = {"id": next_trade_id(st), "ticker": c["ticker"], "status": "queued",
@@ -156,6 +245,9 @@ def check_and_size(ctx, t, account, open_syms):
         return fail("already holding this stock")
     if t["ticker"] in (r.get("banned_tickers") or []):
         return fail("ticker banned by current rules")
+    hit = sector_banned(r, t.get("sector"))
+    if hit:
+        return fail(f"sector banned by current rules ({hit})")
     allowed = r.get("allowed_tickers_only") or []
     if allowed and t["ticker"] not in allowed:
         return fail("ticker not in allowed list")
@@ -236,7 +328,7 @@ def execute_entries(ctx, extra_candidates=()):
             ctx.notify(f"NOT BOUGHT {t['ticker']} [{t['id']}]: risk gate - {reason}")
             continue
         try:
-            o = ctx.broker.submit_order(t["ticker"], qty, "buy", f"anc-{t['id']}-buy-{iso().replace(':', '').replace('-', '')}")
+            o = _submit(ctx, t["ticker"], qty, "buy", buy_cid(t))
         except Exception as e:  # noqa: BLE001
             t["status"] = "rejected"
             t["note"] = f"Order rejected by broker: {e}"
@@ -260,10 +352,13 @@ def submit_exit(ctx, t, reason, qty=None):
     if q < 1:
         return
     try:
-        o = ctx.broker.submit_order(t["ticker"], q, "sell", f"anc-{t['id']}-sell-{iso().replace(':', '').replace('-', '')}")
+        o = _submit(ctx, t["ticker"], q, "sell", sell_cid(t))
     except Exception as e:  # noqa: BLE001
         ctx.log("order:sell", e)
+        ctx.notify_daily(f"sale-failed:{t['ticker']}", f"SALE FAILED for {t['ticker']} [{t['id']}]: the broker did not "
+                         f"accept the sell order ({str(e)[:150]}). The system retries every run; check the position.")
         return
+    t["sell_n"] = t.get("sell_n", 0) + 1
     if qty is None:
         t["status"] = "exit_pending"
         t["exit"] = {"order_id": o.get("id"), "client_order_id": o.get("client_order_id"),
@@ -271,13 +366,35 @@ def submit_exit(ctx, t, reason, qty=None):
         print(f"[trade] SELL {q} {t['ticker']} ({t['id']}): {reason}")
         ctx.notify(f"SELL ORDER {t['ticker']} [{t['id']}]: {q} sh. Reason: {reason}")
     else:
-        t["trims"].append({"order_id": o.get("id"), "qty": q, "reason": reason, "submitted_at": iso(),
+        t["trims"].append({"order_id": o.get("id"), "client_order_id": o.get("client_order_id"), "qty": q, "reason": reason, "submitted_at": iso(),
                            "status": "pending"})
         t["trim_pending"] = True
         print(f"[trade] TRIM {q} {t['ticker']} ({t['id']}): {reason}")
 
 
 CLOSE_REASON = "closed on the investment head's instruction (email)"
+
+
+def _no_position(ctx, t):
+    """Our books say 'open' but the broker holds none (e.g. the state file from before our sale was restored).
+    If our sale order exists at the broker, adopt it so the trade closes with the real fill; otherwise alert."""
+    if not ctx.is_open:
+        return
+    cid = sell_cid(t)
+    try:
+        o = ctx.broker.order_by_client_id(cid)
+    except Exception as e:  # noqa: BLE001
+        ctx.log(f"book-sync:{t['id']}", e)
+        return
+    if o and o.get("side", "sell") == "sell":
+        t["status"] = "exit_pending"
+        t["sell_n"] = t.get("sell_n", 0) + 1
+        t["exit"] = {"order_id": o.get("id"), "client_order_id": cid, "submitted_at": iso(),
+                     "reason": "sale found at the broker after the saved state was out of date", "qty": t["entry"]["qty_held"]}
+        ctx.notify(f"BOOKS RESYNCED {t['ticker']} [{t['id']}]: the sale had already happened at the broker.")
+    else:
+        ctx.notify_daily(f"no-position:{t['id']}", f"TRADE WITH NO POSITION {t['ticker']} [{t['id']}]: our books show it "
+                         "open but the broker holds no shares and has no sale of ours on record. Needs a human look.")
 
 
 def manage_exits(ctx, positions):
@@ -293,6 +410,7 @@ def manage_exits(ctx, positions):
             continue
         p = pos.get(t["ticker"])
         if not p:
+            _no_position(ctx, t)
             continue
         plpc = float(p.get("unrealized_plpc") or 0) * 100
         t["deadline_date"] = deadline_date(ctx, t["entry"]["session_date"])
@@ -302,6 +420,8 @@ def manage_exits(ctx, positions):
             submit_exit(ctx, t, "pilot conditions changed: close all positions")
         elif t["ticker"] in (r.get("banned_tickers") or []):
             submit_exit(ctx, t, "pilot conditions changed: ticker now banned")
+        elif sector_banned(r, t.get("sector")):
+            submit_exit(ctx, t, f"pilot conditions changed: sector now banned ({sector_banned(r, t.get('sector'))})")
         elif plpc <= -r["stop_loss_pct"]:
             submit_exit(ctx, t, f"stop-loss hit ({plpc:.1f}%)")
         elif plpc >= r["take_profit_pct"]:
@@ -342,8 +462,21 @@ def reconcile(ctx):
     for t in st["trades"]:
         try:
             if t["status"] == "entry_pending":
-                o = ctx.broker.order(t["entry"]["order_id"])
+                o = _fetch_order(ctx, t["entry"])
                 q, px = _filled(o)
+                if q > 0 and o["status"] not in done and o.get("id") and _minutes_since(t["entry"]["submitted_at"]) >= 10:
+                    # part-filled for 10 minutes: stop waiting for the rest, keep and manage what we own
+                    try:
+                        ctx.broker.cancel_order(o["id"])
+                    except Exception as e:  # noqa: BLE001
+                        ctx.log(f"cancel-rest:{t['id']}", e)      # e.g. it just filled completely; re-read below
+                    o = _fetch_order(ctx, t["entry"])
+                    q, px = _filled(o)
+                    if o["status"] in done:
+                        t["entry"]["partial"] = q < t["entry"].get("qty_ordered", q)
+                        if t["entry"]["partial"]:
+                            ctx.notify(f"PART FILL {t['ticker']} [{t['id']}]: {q:g} of {t['entry'].get('qty_ordered')} sh "
+                                       "bought; the rest of the order was cancelled after 10 minutes.")
                 if o["status"] in done or (q > 0 and o["status"] == "filled"):
                     if q > 0:
                         t["status"] = "open"
@@ -360,7 +493,7 @@ def reconcile(ctx):
                 for tr in t["trims"]:
                     if tr["status"] != "pending":
                         continue
-                    o = ctx.broker.order(tr["order_id"])
+                    o = _fetch_order(ctx, tr)
                     if o["status"] in done:
                         q, px = _filled(o)
                         tr.update({"status": "filled" if q else o["status"], "filled_qty": q, "price": px})
@@ -369,7 +502,7 @@ def reconcile(ctx):
                             t["realized_pnl"] += (px - t["entry"]["price"]) * q
                 t["trim_pending"] = any(tr["status"] == "pending" for tr in t["trims"])
             if t["status"] == "exit_pending":
-                o = ctx.broker.order(t["exit"]["order_id"])
+                o = _fetch_order(ctx, t["exit"])
                 q, px = _filled(o)
                 if o["status"] in done:
                     if q > 0:
@@ -382,6 +515,94 @@ def reconcile(ctx):
                         t["status"] = "open"   # unfilled / partial: retry next tick
         except Exception as e:  # noqa: BLE001
             ctx.log(f"reconcile:{t['id']}", e)
+
+
+HELD_NEWS_SYSTEM = """You protect a cautious long-only paper portfolio. Each item is NEW news about a stock we currently
+hold, which we bought on positive news. Decide if the news is clearly NEGATIVE and material enough that we should sell
+now instead of waiting (guidance cut, fraud/probe, CEO exit, offering/dilution, product failure, downgrade with cause,
+lawsuit, halted trading, deal collapse). Routine, neutral or positive news: exit=false.
+Return JSON only: {"evaluations":[{"id":"<item id>","exit":true|false,"reason":"<one short sentence>"}]}"""
+
+
+def exit_on_news(ctx):
+    """Read fresh news about the stocks we hold; sell early if it is clearly bad. Checked at the normal scan pace."""
+    st = ctx.state
+    open_t = [t for t in st["trades"] if t["status"] == "open"]
+    if not open_t:
+        return
+    last = st["meta"].get("last_held_news_at")
+    if last:
+        from datetime import datetime
+        age = (now_utc() - datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() / 60
+        if age < ctx.settings["schedule"]["scan_interval_minutes"]:
+            return
+    st["meta"]["last_held_news_at"] = iso()
+    items = getattr(ctx, "news_cache", None)
+    if items is None:                 # no scan this run (e.g. entries closed): download once ourselves
+        try:
+            items = ctx.fetch_news(ctx.rules)
+            from . import signals
+            signals.record_macro(ctx, items)
+        except Exception as e:  # noqa: BLE001
+            ctx.log("held-news:fetch", e)
+            st["meta"]["last_held_news_at"] = last
+            return
+    seen = st.setdefault("held_news_seen", {})
+    by_t = {t["ticker"]: t for t in open_t}
+    todo = []
+    for it in items:
+        if not it.get("url") or it["id"] in seen:
+            continue
+        for tk in it.get("tickers") or []:
+            t = by_t.get(tk)
+            if not t:
+                continue
+            since = (t.get("entry") or {}).get("submitted_at") or t["created_at"]
+            if it["id"] != t["news"].get("id") and str(it.get("published_at", "")) >= since:
+                todo.append((t, it))
+                break
+    if not todo:
+        return
+    import json
+    payload = [{"id": it["id"], "ticker": t["ticker"], "published_at": it.get("published_at"),
+                "headline": it["headline"], "summary": it.get("summary", "")} for t, it in todo]
+    try:
+        out = ctx.llm.json("held_news_review", HELD_NEWS_SYSTEM, "Items:\n" + json.dumps(payload, ensure_ascii=False),
+                           max_tokens=2000)
+    except Exception as e:  # noqa: BLE001
+        ctx.log("llm:held_news_review", e)
+        return                                   # not marked seen: tried again next time
+    for t, it in todo:
+        seen[it["id"]] = iso()
+    for ev in (out.get("evaluations") if isinstance(out, dict) else out) or []:
+        match = next(((t, it) for t, it in todo if it["id"] == str(ev.get("id"))), None)
+        if match and ev.get("exit") and match[0]["status"] == "open":
+            t, it = match
+            ctx.notify(f"ADVERSE NEWS on held {t['ticker']}: {it['headline'][:120]}. Selling early.")
+            submit_exit(ctx, t, f"adverse news: {it['headline'][:100]} ({str(ev.get('reason', ''))[:120]})")
+    if len(seen) > 1500:
+        st["held_news_seen"] = dict(sorted(seen.items(), key=lambda kv: kv[1])[-1000:])
+
+
+def reconcile_positions(ctx, positions):
+    """Every share at the broker must belong to a trade we know. A position with no matching trade (lost state, a
+    manual order, a lost reply we could not resolve) is reported once a day and sold, so it can never sit unmanaged."""
+    st = ctx.state
+    known = {t["ticker"] for t in st["trades"] if t["status"] in ("entry_pending", "open", "exit_pending")}
+    sold = st["meta"].setdefault("orphans", {})
+    for p in positions:
+        sym, qty = p["symbol"], int(float(p.get("qty") or 0))
+        if sym in known or qty < 1 or not ctx.is_open:
+            continue
+        key = f"{sym}:{ctx.session_date}"
+        n = sold.get(key, 0)
+        if n == 0:
+            ctx.notify(f"UNMATCHED POSITION {sym}: {qty} sh at the broker but no trade of ours owns them. Selling them now.")
+        try:
+            _submit(ctx, sym, qty, "sell", f"anc-orphan-{sym}-{ctx.session_date}-{n + 1}")
+            sold[key] = n + 1
+        except Exception as e:  # noqa: BLE001
+            ctx.log("order:orphan-sell", e)
 
 
 def close_trade(ctx, t):

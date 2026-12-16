@@ -370,3 +370,50 @@ def gather(alpaca, max_age_hours, disabled, log):
         except Exception as e:  # noqa: BLE001 - one bad feed must not stop the run
             log(f"news:{key}", e)
     return items
+
+
+# ---------------------------------------------------------------- sanity checks before an item may start a trade
+_MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+_DATELINE = re.compile(r"^.{0,80}?\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)\b",
+                       re.I | re.S)
+
+
+def _http_check(url, **kw):
+    r = requests.get(url, timeout=8, stream=True, allow_redirects=True,
+                     headers={"User-Agent": "Mozilla/5.0 (compatible; research-bot)"})
+    r.close()
+    return r
+
+
+def validate_item(it, now, max_age_hours, check=None):
+    """(ok, reason). Rejects an item whose link is dead, whose time is in the future, or whose dateline is old.
+    401/403/429, timeouts and server errors mean 'could not check', not 'dead': the item is allowed through."""
+    pub = None
+    try:
+        pub = datetime.fromisoformat(str(it.get("published_at")).replace("Z", "+00:00"))
+    except ValueError:
+        pass
+    if pub and pub > now + timedelta(minutes=10):
+        return False, f"published time {it['published_at']} is in the future"
+    m = _DATELINE.match(str(it.get("summary") or "")[:160]) or _DATELINE.match(str(it.get("headline") or "")[:160])
+    if m:
+        try:
+            d = datetime(int(m.group(3)), _MONTHS[m.group(1).lower()[:3]], int(m.group(2)), tzinfo=timezone.utc)
+            if d < now - timedelta(hours=max_age_hours + 24):
+                return False, f"old dateline ({d.date().isoformat()}): a story from before the freshness limit"
+        except ValueError:
+            pass
+    try:
+        r = (check or _http_check)(it["url"])
+    except requests.Timeout:
+        return True, "could not check the link (timed out)"
+    except requests.RequestException as e:
+        return False, f"dead link (host unreachable: {str(e)[:80]})"
+    except Exception as e:  # noqa: BLE001
+        return True, f"could not check the link ({str(e)[:80]})"
+    code = r.status_code
+    if code in (404, 410):
+        return False, f"dead link (HTTP {code})"
+    if code in (401, 403, 429) or code >= 400:
+        return True, f"could not check the link (HTTP {code})"
+    return True, "ok"

@@ -7,7 +7,7 @@
   "rules": {
     "trading_paused": false,
     "max_position_pct": 10.0,
-    "entry_max_pct": 8.0,
+    "entry_max_pct": 4.5,
     "entry_min_pct": 3.0,
     "trim_trigger_pct": 9.8,
     "trim_to_pct": 9.0,
@@ -16,7 +16,7 @@
     "stop_loss_pct": 4.0,
     "take_profit_pct": 6.0,
     "max_new_trades_per_day": 8,
-    "max_open_positions": 12,
+    "max_open_positions": 20,
     "min_score": 0.55,
     "max_news_age_hours": 20,
     "min_price": 5.0,
