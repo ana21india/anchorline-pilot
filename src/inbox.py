@@ -1,6 +1,7 @@
 """Read incoming email; apply pilot-condition changes from the authorised address only."""
 import json
 import os
+import re
 
 from .emailer import auth_verdict
 from .state import iso
@@ -75,7 +76,23 @@ def _coerce(kind, lo, hi, v):
     return str(v)[:1000]
 
 
-def sanitize(changes, current):
+class ConfigError(Exception):
+    pass
+
+
+_ADDR = re.compile(r"^[^@\s,;<>]+@[^@\s,;<>]+\.[A-Za-z]{2,}$")
+
+
+def trusted_address():
+    """The only address allowed to change the rules. No default: missing or malformed means the system must not start."""
+    a = (os.environ.get("AUTHORISED_EMAIL") or "").strip().lower()
+    if not a or not _ADDR.match(a):
+        raise ConfigError("AUTHORISED_EMAIL is missing or is not a valid email address; refusing to run because "
+                          "nobody could be trusted to change the pilot conditions.")
+    return a
+
+
+def sanitize(changes, current, limited=None):
     ok, refused = {}, []
     for k, v in (changes or {}).items():
         if k not in WHITELIST:
@@ -89,6 +106,12 @@ def sanitize(changes, current):
             continue
         if k == "disabled_sources":
             nv = [s.lower() for s in nv]
+        if kind in ("float", "int") and limited is not None:
+            raw = float(v)
+            if raw < lo or raw > hi:
+                same = current.get(k) == nv
+                limited.append(f"{k}: you asked for {raw:g}, but it is limited to {lo:g}..{hi:g}; "
+                               + (f"{nv:g} was already in force." if same else f"I applied {nv:g}."))
         if current.get(k) != nv:
             ok[k] = nv
     return ok, refused
@@ -127,7 +150,7 @@ def _context(ctx):
 
 
 def process_inbox(ctx):
-    authorised = os.environ.get("AUTHORISED_EMAIL", "squad_1@pg27.mesaschool.co").lower()
+    authorised = trusted_address()
     reply_to = os.environ.get("REPORT_TO", authorised)   # replies follow the configured report address
     st = ctx.state
     try:
@@ -196,7 +219,8 @@ def process_inbox(ctx):
         rec.update(category=cat, summary=str(out.get("summary", ""))[:300])
         reply = str(out.get("reply") or "").strip()
         if cat == "condition_change" and not out.get("needs_clarification"):
-            applied, refused = sanitize(out.get("changes"), current)
+            limited = []
+            applied, refused = sanitize(out.get("changes"), current, limited)
             refused += [str(u) for u in out.get("unsupported") or []]
             close_lines = []
             if "close_positions" in applied:
@@ -243,6 +267,7 @@ def process_inbox(ctx):
                 reply = ("Received and applied.\n"
                          + ("\nPosition close instruction:\n" + "\n".join(close_lines) + "\n\nETA: " + _eta(ctx) + "\n" if close_lines else "")
                          + ("\nPilot conditions now:\n" + "\n".join(lines) + "\n\n" + when + "\n" if lines else "")
+                         + (f"\nValue limited: {'; '.join(limited)}\n" if limited else "")
                          + (f"\nNot applied: {'; '.join(refused)}\n" if refused else "")
                          + "\nThe change is logged on the dashboard and in tonight's report.")
                 rec["action"] = "Applied: " + ", ".join(applied)
@@ -252,6 +277,9 @@ def process_inbox(ctx):
                 if refused:
                     reply = ("I did not change anything. " + "; ".join(refused) + ". "
                              "If this was a mistake, please send the corrected instruction.")
+                elif limited:
+                    reply = ("I did not change anything. Value limited: " + "; ".join(limited) + "\n"
+                             "Allowed values are fixed to keep the pilot within its safety limits.")
                 elif not reply:
                     reply = "I could not translate this into a change I can apply. Could you restate the new condition?"
         elif cat == "condition_change":

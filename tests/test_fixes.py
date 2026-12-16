@@ -6,6 +6,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
+os.environ.setdefault("AUTHORISED_EMAIL", "squad_1@pg27.mesaschool.co")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -663,3 +664,58 @@ def test_I_stops_at_first_failure_and_leaves_the_rest_for_next_run():
     assert "<second>" not in ctx.state["processed_message_ids"] and "<third>" not in ctx.state["processed_message_ids"]
     assert "<first>" in ctx.state["processed_message_ids"]
     assert ctx.mail.marked == ["1"], ctx.mail.marked     # only the first is marked read
+
+
+# ---------------------------------------------------------------- J: trusted address, limited values
+def test_J_trusted_address_valid_control(monkeypatch):
+    from src import inbox
+    monkeypatch.setenv("AUTHORISED_EMAIL", " Squad_1@PG27.mesaschool.co ")
+    assert inbox.trusted_address() == "squad_1@pg27.mesaschool.co"
+
+
+def test_J_missing_or_invalid_trusted_address_is_refused(monkeypatch):
+    import pytest
+    from src import inbox
+    monkeypatch.delenv("AUTHORISED_EMAIL", raising=False)
+    with pytest.raises(inbox.ConfigError):
+        inbox.trusted_address()
+    for bad in ("", "   ", "not-an-email", "a@b", "two words@x.com", "a@@x.com", "@x.com"):
+        monkeypatch.setenv("AUTHORISED_EMAIL", bad)
+        with pytest.raises(inbox.ConfigError):
+            inbox.trusted_address()
+
+
+def test_J_main_refuses_to_start_without_a_trusted_address(monkeypatch):
+    from src import main as main_mod
+    from src import alpaca
+    monkeypatch.delenv("AUTHORISED_EMAIL", raising=False)
+
+    def boom(*a, **k):
+        raise AssertionError("started trading without a trusted address")
+    monkeypatch.setattr(alpaca, "Alpaca", boom)
+    assert main_mod.main() == 2
+
+
+def test_J_reply_says_when_a_requested_value_was_limited():
+    from src import inbox
+    ctx = make_ctx(ScriptedBroker())
+    ctx.mail = _Mail([_msg("Put 35 percent in each stock.")])
+    ctx._llm = _LLM({"category": "condition_change", "changes": {"max_position_pct": 35, "stop_loss_pct": 5},
+                     "unsupported": [], "summary": "bigger positions", "reply": ""})
+    inbox.process_inbox(ctx)
+    text = ctx.mail.sent[0]["text"]
+    assert "35" in text and "20" in text and "limit" in text.lower(), text
+    assert ctx.rules["max_position_pct"] == 20
+    assert "stop_loss_pct" in text            # the in-range request is applied and not called limited
+    assert "limited" not in text.split("stop_loss_pct")[1].split("\n")[0].lower()
+
+
+def test_J_limited_value_equal_to_current_still_explained():
+    from src import inbox
+    ctx = make_ctx(ScriptedBroker(), rules={"max_position_pct": 20})
+    ctx.mail = _Mail([_msg("Put 35 percent in each stock.")])
+    ctx._llm = _LLM({"category": "condition_change", "changes": {"max_position_pct": 35}, "unsupported": [],
+                     "summary": "bigger", "reply": ""})
+    inbox.process_inbox(ctx)
+    text = ctx.mail.sent[0]["text"]
+    assert "35" in text and "20" in text and "limit" in text.lower(), text

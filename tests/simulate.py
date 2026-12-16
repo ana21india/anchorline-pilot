@@ -18,6 +18,7 @@ TMP = tempfile.mkdtemp()
 os.environ["STATE_DIR"] = TMP
 os.environ["DASHBOARD_DATA"] = os.environ.get("SIM_DASHBOARD_OUT", os.path.join(TMP, "dashboard.json"))
 os.environ["FILL_WAIT_SECONDS"] = "0"
+os.environ.setdefault("AUTHORISED_EMAIL", "squad_1@pg27.mesaschool.co")
 
 from src import state as state_mod  # noqa: E402
 from src.main import Context, tick  # noqa: E402

@@ -251,7 +251,14 @@ def _safe_report(ctx, account, positions):
 
 
 def main():
-    from .alpaca import Alpaca
+    from . import inbox as _inbox
+    try:
+        _inbox.trusted_address()
+    except _inbox.ConfigError as e:
+        print(f"[fatal] {e}")
+        return 2
+    from . import alpaca as _alpaca
+    Alpaca = _alpaca.Alpaca
     settings = load_settings()
     st = load_state(settings)
     broker = Alpaca()
