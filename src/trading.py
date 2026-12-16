@@ -635,6 +635,10 @@ def learn(ctx, t):
     key = t["news"]["source_key"]
     src = ctx.state["sources"].setdefault(key, {"trust": 0.5, "prior": 0.5, "wins": 0, "losses": 0,
                                                 "trades": 0, "history": []})
+    forced = t.get("exit", {}).get("reason", "").startswith(("pilot conditions changed", CLOSE_REASON))
+    if forced or t["return_pct"] == 0:
+        t["learning"] = f"source {key} not scored (" + ("sale forced by a rule" if forced else "no gain or loss") + ")"
+        return
     old = src["trust"]
     delta = cfg["rate"] * math.tanh(t["return_pct"] / cfg["scale_pct"])
     src["trust"] = round(max(cfg["min_trust"], min(cfg["max_trust"], old + delta)), 4)

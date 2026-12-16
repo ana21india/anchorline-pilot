@@ -37,6 +37,11 @@ def decision_counts(decisions):
     return out
 
 
+def _pct(part, whole):
+    """part as a % of whole; 0 when whole is 0 (an empty account must not crash the export)."""
+    return part / whole * 100 if whole else 0.0
+
+
 def _mask(e):
     """Public dashboard: hide the local part of addresses other than the authorised one."""
     e = dict(e)
@@ -84,6 +89,9 @@ def export(ctx, account, positions):
         d["calls"] += 1
         d["tokens_in"] += c["tokens_in"]
         d["tokens_out"] += c["tokens_out"]
+    for day in ctx.trading_days:            # a row for every session so far, even with no AI use
+        if s["pilot"]["start_date"] <= day <= min(ctx.session_date, s["pilot"]["end_date"]):
+            cost_by_day[day]
     by_purpose = {}
     for c in st["costs"]:
         b = by_purpose.setdefault(c.get("purpose", "other"), {"calls": 0, "tokens_in": 0, "tokens_out": 0, "usd": 0.0})
@@ -92,22 +100,25 @@ def export(ctx, account, positions):
         b["tokens_out"] += c["tokens_out"]
         b["usd"] = round(b["usd"] + c["usd"], 6)
     costs = [{"date": k, **{kk: (round(vv, 4) if isinstance(vv, float) else vv) for kk, vv in v.items()},
-              "infra_usd": 0.0, "total_usd": round(v["llm_usd"], 4)} for k, v in sorted(cost_by_day.items())]
+              "infra_usd": 0.0, "hosting_usd": 0.0, "data_usd": 0.0, "email_usd": 0.0, "total_usd": round(v["llm_usd"], 4)} for k, v in sorted(cost_by_day.items())]
 
-    fams = []
-    for f in load_families()["families"]:
-        share = f["contribution"] / init
-        fams.append({**f, "share_pct": round(share * 100, 3), "value": round(share * equity, 2),
-                     "pnl": round(share * (equity - init), 2)})
+    families = load_families()["families"]
+    cents = round(equity * 100)
+    raw = [f["contribution"] / init * cents for f in families]
+    parts = [int(x) for x in raw]
+    for k in sorted(range(len(raw)), key=lambda k: raw[k] - parts[k], reverse=True)[: cents - sum(parts)]:
+        parts[k] += 1          # hand out the leftover cents, so the parts always add up to the total
+    fams = [{**f, "share_pct": round(f["contribution"] / init * 100, 3), "value": c / 100,
+             "pnl": round(c / 100 - f["contribution"], 2)} for f, c in zip(families, parts)]
 
     curve = [{"t": x["at"], "equity": x["equity"], "spy": x.get("spy")} for x in st["snapshots"]]
     data = {
         "generated_at": iso(),
         "pilot": s["pilot"],
-        "summary": {"equity": equity, "cash": cash, "cash_pct": round(cash / equity * 100, 2),
+        "summary": {"equity": equity, "cash": cash, "cash_pct": round(_pct(cash, equity), 2),
                     "invested": round(equity - cash, 2), "return_pct": round((equity / init - 1) * 100, 3),
                     "pnl": round(equity - init, 2),
-                    "day_change_pct": round((equity / float(account.get("last_equity") or equity) - 1) * 100, 3),
+                    "day_change_pct": round(_pct(equity - float(account.get("last_equity") or 0), float(account.get("last_equity") or 0)), 3),
                     "completed_trades": len(closed), "open_positions": sum(1 for t in st["trades"] if t["status"] in ("open", "exit_pending")),
                     "win_rate": round(len(wins) / len(closed) * 100, 1) if closed else None,
                     "realized_pnl": round(sum(t["realized_pnl"] for t in closed), 2),
@@ -115,7 +126,7 @@ def export(ctx, account, positions):
                     "total_cost_usd": round(sum(c["usd"] for c in st["costs"]), 4)},
         "positions": [{"symbol": p["symbol"], "qty": float(p["qty"]), "avg_entry": float(p["avg_entry_price"]),
                        "price": float(p["current_price"]), "value": float(p["market_value"]),
-                       "weight_pct": round(float(p["market_value"]) / equity * 100, 2),
+                       "weight_pct": round(_pct(float(p["market_value"]), equity), 2),
                        "pnl_pct": round(float(p["unrealized_plpc"]) * 100, 2)} for p in positions],
         "trades": list(reversed(trades)),
         "decisions": [{**d, "stage": stage_of(d["reason"])} for d in reversed(st["decisions"][-600:])],

@@ -34,8 +34,8 @@ def build_report(ctx, account, positions):
     L.append(f"Anchorline pilot — daily report for the US session of {S}")
     L.append("")
     L.append(f"Portfolio value: {_money(equity)}  ({(equity / init - 1) * 100:+.2f}% since start, "
-             f"{(equity / last_eq - 1) * 100:+.2f}% last session)")
-    L.append(f"Cash: {_money(cash)} ({cash / equity * 100:.1f}%)  |  Completed trades: {len(completed)} "
+             f"{((equity / last_eq - 1) * 100 if last_eq else 0.0):+.2f}% last session)")
+    L.append(f"Cash: {_money(cash)} ({(cash / equity * 100 if equity else 0.0):.1f}%)  |  Completed trades: {len(completed)} "
              f"(target ≥ 20), wins {wins}/{len(completed)}")
     L.append("")
     L.append(f"1) WHAT WAS DONE IN THE LAST SESSION ({prev})")
@@ -52,6 +52,7 @@ def build_report(ctx, account, positions):
     for t in sold:
         L.append(f"   SOLD {t['ticker']} [{t['id']}] — {t['exit'].get('reason', '')}; "
                  f"result {_money(t['realized_pnl'])} ({t['return_pct']:+.2f}%)")
+        L.append(f"     News: {t['news']['headline']} ({t['news']['source_name']}) {t['news']['url']}")
     L.append("")
     L.append("2) EARLIER TRADES STILL OPEN")
     if not open_t:
