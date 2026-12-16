@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T18:39:36Z",
+ "generated_at": "2026-12-16T18:54:52Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 99660.93,
+  "equity": 99916.42,
   "cash": 62751.29,
-  "cash_pct": 62.96,
-  "invested": 36909.64,
-  "return_pct": -0.339,
-  "pnl": -339.07,
-  "day_change_pct": 0.249,
+  "cash_pct": 62.8,
+  "invested": 37165.13,
+  "return_pct": -0.084,
+  "pnl": -83.58,
+  "day_change_pct": 0.506,
   "completed_trades": 6,
   "open_positions": 10,
   "win_rate": 33.3,
@@ -20,98 +20,98 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-16",
-  "total_cost_usd": 0.4485
+  "total_cost_usd": 0.4575
  },
  "positions": [
   {
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.44,
-   "value": 4038.32,
-   "weight_pct": 4.05,
-   "pnl_pct": -0.69
+   "price": 11.49,
+   "value": 4055.97,
+   "weight_pct": 4.06,
+   "pnl_pct": -0.26
   },
   {
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 25.981,
-   "value": 3637.34,
-   "weight_pct": 3.65,
-   "pnl_pct": -0.07
+   "price": 26.16,
+   "value": 3662.4,
+   "weight_pct": 3.67,
+   "pnl_pct": 0.61
   },
   {
    "symbol": "CRTO",
    "qty": 149.0,
    "avg_entry": 26.44,
-   "price": 26.47,
-   "value": 3944.03,
-   "weight_pct": 3.96,
-   "pnl_pct": 0.11
+   "price": 26.5,
+   "value": 3948.5,
+   "weight_pct": 3.95,
+   "pnl_pct": 0.23
   },
   {
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 110.66,
-   "value": 3098.48,
+   "price": 110.9,
+   "value": 3105.2,
    "weight_pct": 3.11,
-   "pnl_pct": 1.73
+   "pnl_pct": 1.95
   },
   {
    "symbol": "GEV",
    "qty": 4.0,
    "avg_entry": 755.94,
-   "price": 756.61,
-   "value": 3026.44,
-   "weight_pct": 3.04,
-   "pnl_pct": 0.09
+   "price": 765.11,
+   "value": 3060.44,
+   "weight_pct": 3.06,
+   "pnl_pct": 1.21
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.02,
-   "value": 3939.62,
-   "weight_pct": 3.95,
-   "pnl_pct": -3.11
+   "price": 14.11,
+   "value": 3964.91,
+   "weight_pct": 3.97,
+   "pnl_pct": -2.49
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 135.06,
-   "value": 3511.56,
-   "weight_pct": 3.52,
-   "pnl_pct": -0.1
+   "price": 135.02,
+   "value": 3510.52,
+   "weight_pct": 3.51,
+   "pnl_pct": -0.13
   },
   {
    "symbol": "MRVL",
    "qty": 26.0,
    "avg_entry": 151.46,
-   "price": 155.9725,
-   "value": 4055.285,
-   "weight_pct": 4.07,
-   "pnl_pct": 2.98
+   "price": 158.0176,
+   "value": 4108.4576,
+   "weight_pct": 4.11,
+   "pnl_pct": 4.33
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 39.675,
-   "value": 4086.525,
-   "weight_pct": 4.1,
-   "pnl_pct": 0.85
+   "price": 39.83,
+   "value": 4102.49,
+   "weight_pct": 4.11,
+   "pnl_pct": 1.24
   },
   {
    "symbol": "QBTS",
    "qty": 412.0,
    "avg_entry": 8.56,
-   "price": 8.67,
-   "value": 3572.04,
-   "weight_pct": 3.58,
-   "pnl_pct": 1.29
+   "price": 8.8501,
+   "value": 3646.2412,
+   "weight_pct": 3.65,
+   "pnl_pct": 3.39
   }
  ],
  "trades": [
@@ -149,7 +149,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.0 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.64 >= 0.55 (confidence 0.75 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $148M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -193,7 +193,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.4 h old (max 20 h): Nasdaq.com",
+    "ok news is 1.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.65 >= 0.55 (confidence 0.72 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $18M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -237,7 +237,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.4 h old (max 20 h): Nasdaq.com",
+    "ok news is 1.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.68 >= 0.55 (confidence 0.75 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $136M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -281,7 +281,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $455M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -325,7 +325,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.4 h old (max 20 h): Nasdaq.com",
+    "ok news is 2.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.75 >= 0.55 (confidence 0.83 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $358M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -369,7 +369,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.60 >= 0.55 (confidence 0.60 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $12,015M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -412,7 +412,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $54M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -456,7 +456,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.68 >= 0.55 (confidence 0.80 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $71M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -500,7 +500,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $97M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -544,7 +544,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $26M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -566,8 +566,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 45.32,
-   "return_pct": 1.29,
+   "pnl": 119.5212,
+   "return_pct": 3.39,
    "confidence": 0.72,
    "trust": 0.5041,
    "score": 0.7259,
@@ -666,8 +666,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 52.64,
-   "return_pct": 1.73,
+   "pnl": 59.36,
+   "return_pct": 1.95,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -715,8 +715,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 2.68,
-   "return_pct": 0.09,
+   "pnl": 36.68,
+   "return_pct": 1.21,
    "confidence": 0.72,
    "trust": 0.4243,
    "score": 0.611,
@@ -815,8 +815,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -3.38,
-   "return_pct": -0.1,
+   "pnl": -4.42,
+   "return_pct": -0.13,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -864,8 +864,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -2.66,
-   "return_pct": -0.07,
+   "pnl": 22.4,
+   "return_pct": 0.61,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -913,8 +913,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 4.47,
-   "return_pct": 0.11,
+   "pnl": 8.94,
+   "return_pct": 0.23,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -962,8 +962,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 117.325,
-   "return_pct": 2.98,
+   "pnl": 170.4976,
+   "return_pct": 4.33,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1147,8 +1147,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -28.24,
-   "return_pct": -0.69,
+   "pnl": -10.59,
+   "return_pct": -0.26,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1195,8 +1195,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -126.45,
-   "return_pct": -3.11,
+   "pnl": -101.16,
+   "return_pct": -2.49,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1390,8 +1390,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 34.375014,
-   "return_pct": 0.85,
+   "pnl": 50.340014,
+   "return_pct": 1.24,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1424,6 +1424,66 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "HEI",
+   "reason": "not selected by analyst: Heico posted record fiscal Q4 sales and earnings driven by defense and aerospace products. However, the report is a routine earnings call highlights recap and n",
+   "score": null,
+   "confidence": 0.4,
+   "headline": "Heico Q4 Earnings Call Highlights",
+   "url": "https://www.nasdaq.com/articles/heico-q4-earnings-call-highlights",
+   "source": "nasdaq_com",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "TTC",
+   "reason": "not selected by analyst: Toro highlighted a 9.1% increase in Q4 sales and introduced FY2027 EPS guidance of $4.90 to $5.20. The summary report lacks comparative consensus data to determ",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Toro Q4 Earnings Call Highlights",
+   "url": "https://www.nasdaq.com/articles/toro-q4-earnings-call-highlights",
+   "source": "nasdaq_com",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "CRM",
+   "reason": "not selected by analyst: KeyBanc downgraded Salesforce to Underweight from Sector Weight and set a $145 price forecast, citing slowing organic growth and IT spending shifts to hardware ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64222151/salesforce-gets-a-wall-street-downgrade-as-growth-risks-mount",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "UNH",
+   "reason": "not selected by analyst: UnitedHealth Group announced 2027 financial targets expecting revenue over $457 billion and adjusted EPS above $23.50. While providing forward clarity, the news",
+   "score": null,
+   "confidence": 0.45,
+   "headline": "UnitedHealth Group Targets $457 Billion in Revenue as Optum Reshuffle and AI Spending Take Shape",
+   "url": "https://www.nasdaq.com/articles/unitedhealth-group-targets-457-billion-revenue-optum-reshuffle-and-ai-spending-take-shape",
+   "source": "nasdaq_com",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-16T18:54:30Z",
+   "ticker": "ORBS",
+   "reason": "screened out: price $0.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Eightco Holdings shareholders approve major increase in authorized shares By Investing.com",
+   "url": "https://www.investing.com/news/sec-filings/eightco-holdings-shareholders-approve-major-increase-in-authorized-shares-93CH-5088537",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-16T18:12:45Z",
    "ticker": "ARM",
@@ -8563,96 +8623,44 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-16T13:42:25Z",
-   "ticker": "MONC",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Moncler Grenoble Opens New Flagship Boutique in Courchevel",
-   "url": "https://www.milanofinanza.it/fashion/moncler-grenoble-apre-una-boutique-a-courchevel-202612161202422586",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-16T13:42:25Z",
-   "ticker": "ORK",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Handelsbanken Upgrades Orkla to Buy",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Friksbanken-lamnar-rantan-oforandrad-2026-12-16",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-16T13:42:25Z",
-   "ticker": "SWEC.B",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Sweco Acquires Finnish Built Environment Consultancy FCG Rakennettu Ymp\u00e4rist\u00f6 Oy",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_4a582cce-89b7-4be8-baa8-2d77d094e7fb",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-16T13:42:25Z",
-   "ticker": "STLA",
-   "reason": "screened out: price $2.93 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "UAW Accuses Stellantis of Short-Term Cost-Cutting Measures",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_161772f0-b50f-4ea4-811b-fd40964d9d5d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-16T13:42:25Z",
-   "ticker": "AUTO",
-   "reason": "screened out: price $0.39 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "StrongPoint to deliver an AutoStore facility for UK retailer",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_5b545441-cd27-4bc7-870e-71af09d8d583",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Analyst: no clear catalyst": 427,
-  "Screened out (price / liquidity)": 478,
+  "Analyst: no clear catalyst": 431,
+  "Screened out (price / liquidity)": 479,
   "Blocked by risk gate": 2,
   "Below quality threshold": 2
  },
  "scan_totals": {
-  "scans": 13,
-  "items_read": 1511,
-  "judged": 460,
+  "scans": 14,
+  "items_read": 1516,
+  "judged": 464,
   "above_threshold": 30,
   "traded": 16,
   "by_category": {
-   "announcement": 798,
+   "announcement": 803,
    "regulatory": 227,
    "economic": 0
   },
   "by_source": {
    "alpaca_fiscal.ai": 805,
-   "benzinga_rss": 103,
-   "nasdaq_com": 24,
+   "benzinga_rss": 104,
+   "nasdaq_com": 27,
    "prnewswire": 23,
    "sec_8k": 227,
    "sec_form4": 3,
-   "tavily": 35
+   "tavily": 36
   }
  },
  "macro": [
+  {
+   "id": "tave-473f2896390e2c22",
+   "at": "2026-12-16T16:00:00Z",
+   "headline": "Billing Code 6210-01-P FEDERAL RESERVE SYSTEM 12 CFR Part ...",
+   "url": "https://public-inspection.federalregister.gov/2026-25722.pdf",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-e4bbae82ed170cde",
    "at": "2026-12-16T16:00:00Z",
@@ -8692,6 +8700,14 @@
    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-df4faa1d92ca5be9",
+   "at": "2026-12-16T14:00:00Z",
+   "headline": "Behind the Zero Growth in U.S. \"Terror Data\": Sharp Drop in Oil Prices Masks ...",
+   "url": "https://www.moomoo.com/news/post/1007796194/behind-the-zero-growth-in-us-terror-data-sharp-drop",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-7c278a68c88be53c",
@@ -8876,22 +8892,6 @@
    "url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-flow-data-200113937.html",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-2b8d8bff9f1eab52",
-   "at": "2026-12-15T19:00:00Z",
-   "headline": "Fed's Williams Says 'Flow of Data' Will Drive Future Policy Decisions",
-   "url": "https://money.usnews.com/investing/news/articles/2026-12-15/feds-williams-says-flow-of-data-will-drive-future-policy-decisions",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-9bbbbcf24d73cd66",
-   "at": "2026-12-15T18:37:17Z",
-   "headline": "Fed's Williams says 'some further tightening' of US monetary policy likely - Kitco",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/feds-williams-says-some-further-tightening-us-monetary-policy-likely",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -8913,6 +8913,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "text": "NEWS SCAN: 5 new items read, 4 passed screening, 4 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-16T18:12:45Z",
    "text": "NEWS SCAN: 58 new items read, 23 passed screening, 23 judged, 3 above the quality threshold.\n- Candidate: NDSN score 0.68 - Nordson Q4 Earnings Call Highlights (Nasdaq.com)\n- Candidate: WOR score 0.65 - Worthington Enterprises Q2 Earnings Call Highlights (Nasdaq.com)\n- Candidate: ALKS score 0.64 - Alkermes Sleep Drug Shows Clean Safety, Strong Efficacy, Stock Hits 52-Week High (Benzinga (RSS))"
@@ -9351,30 +9355,48 @@
  ],
  "costs": [
   {
+   "date": "2026-12-14",
+   "llm_usd": 0.0,
+   "calls": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "infra_usd": 0.0,
+   "hosting_usd": 0.0,
+   "data_usd": 0.0,
+   "email_usd": 0.0,
+   "total_usd": 0.0
+  },
+  {
    "date": "2026-12-15",
    "llm_usd": 0.1947,
    "calls": 42,
    "tokens_in": 50459,
    "tokens_out": 71812,
    "infra_usd": 0.0,
+   "hosting_usd": 0.0,
+   "data_usd": 0.0,
+   "email_usd": 0.0,
    "total_usd": 0.1947
   },
   {
    "date": "2026-12-16",
-   "llm_usd": 0.2538,
-   "calls": 54,
-   "tokens_in": 70404,
-   "tokens_out": 93073,
+   "llm_usd": 0.2628,
+   "calls": 55,
+   "tokens_in": 71637,
+   "tokens_out": 96541,
    "infra_usd": 0.0,
-   "total_usd": 0.2538
+   "hosting_usd": 0.0,
+   "data_usd": 0.0,
+   "email_usd": 0.0,
+   "total_usd": 0.2628
   }
  ],
  "cost_by_purpose": {
   "signal_scan": {
-   "calls": 95,
-   "tokens_in": 120403,
-   "tokens_out": 164570,
-   "usd": 0.447545
+   "calls": 96,
+   "tokens_in": 121636,
+   "tokens_out": 168038,
+   "usd": 0.456585
   },
   "held_news_review": {
    "calls": 1,
@@ -9392,8 +9414,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3817.52,
-   "pnl": -12.99
+   "value": 3827.31,
+   "pnl": -3.2
   },
   {
    "id": 2,
@@ -9402,8 +9424,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 8984.51,
-   "pnl": -30.57
+   "value": 9007.55,
+   "pnl": -7.53
   },
   {
    "id": 3,
@@ -9412,8 +9434,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8546.15,
-   "pnl": -29.08
+   "value": 8568.06,
+   "pnl": -7.17
   },
   {
    "id": 4,
@@ -9422,8 +9444,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11046.67,
-   "pnl": -37.58
+   "value": 11074.99,
+   "pnl": -9.26
   },
   {
    "id": 5,
@@ -9432,8 +9454,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5242.37,
-   "pnl": -17.84
+   "value": 5255.81,
+   "pnl": -4.4
   },
   {
    "id": 6,
@@ -9442,8 +9464,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5109.34,
-   "pnl": -17.38
+   "value": 5122.43,
+   "pnl": -4.29
   },
   {
    "id": 7,
@@ -9452,8 +9474,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9257.48,
-   "pnl": -31.5
+   "value": 9281.22,
+   "pnl": -7.76
   },
   {
    "id": 8,
@@ -9462,8 +9484,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8601.72,
-   "pnl": -29.27
+   "value": 8623.78,
+   "pnl": -7.21
   },
   {
    "id": 9,
@@ -9472,8 +9494,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5518.81,
-   "pnl": -18.78
+   "value": 5532.96,
+   "pnl": -4.63
   },
   {
    "id": 10,
@@ -9482,8 +9504,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8825.34,
-   "pnl": -30.03
+   "value": 8847.97,
+   "pnl": -7.4
   },
   {
    "id": 11,
@@ -9492,8 +9514,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6331.34,
-   "pnl": -21.54
+   "value": 6347.57,
+   "pnl": -5.31
   },
   {
    "id": 12,
@@ -9502,8 +9524,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9634.39,
-   "pnl": -32.78
+   "value": 9659.09,
+   "pnl": -8.08
   },
   {
    "id": 13,
@@ -9512,8 +9534,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3917.88,
-   "pnl": -13.33
+   "value": 3927.92,
+   "pnl": -3.29
   },
   {
    "id": 14,
@@ -9522,8 +9544,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4827.39,
-   "pnl": -16.42
+   "value": 4839.76,
+   "pnl": -4.05
   }
  ],
  "equity_curve": [
@@ -10161,14 +10183,14 @@
    "t": "2026-12-16T18:39:36Z",
    "equity": 99660.93,
    "spy": 694.1
+  },
+  {
+   "t": "2026-12-16T18:54:52Z",
+   "equity": 99916.42,
+   "spy": 696.835
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-15T19:01:45Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
   {
    "at": "2026-12-15T19:44:15Z",
    "where": "news:globenewswire",
@@ -10211,6 +10233,11 @@
   },
   {
    "at": "2026-12-16T18:11:17Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-16T18:54:11Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }

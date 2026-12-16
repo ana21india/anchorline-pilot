@@ -1165,7 +1165,7 @@
    "dollar_volume": 26388367.758750003,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $26M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1205,7 +1205,7 @@
    "dollar_volume": 97427557.53,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.71 >= 0.55 (confidence 0.70 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $97M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1245,7 +1245,7 @@
    "dollar_volume": 71324011.515,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.68 >= 0.55 (confidence 0.80 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $71M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1284,7 +1284,7 @@
    "dollar_volume": 54175711.765,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $54M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1324,7 +1324,7 @@
    "dollar_volume": 12014761242.343124,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.60 >= 0.55 (confidence 0.60 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $12,015M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1364,7 +1364,7 @@
    "dollar_volume": 357754698.70125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.4 h old (max 20 h): Nasdaq.com",
+    "ok news is 2.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.75 >= 0.55 (confidence 0.83 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $358M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1404,7 +1404,7 @@
    "dollar_volume": 454886862.846875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $455M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1444,7 +1444,7 @@
    "dollar_volume": 136270977.3025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.4 h old (max 20 h): Nasdaq.com",
+    "ok news is 1.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.68 >= 0.55 (confidence 0.75 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $136M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1484,7 +1484,7 @@
    "dollar_volume": 18254630.3717125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.4 h old (max 20 h): Nasdaq.com",
+    "ok news is 1.7 h old (max 20 h): Nasdaq.com",
     "ok quality score 0.65 >= 0.55 (confidence 0.72 x source trust 0.45/0.50)",
     "ok liquidity: avg daily traded value $18M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -1524,7 +1524,7 @@
    "dollar_volume": 148275222.3925,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.0 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.64 >= 0.55 (confidence 0.75 x source trust 0.42/0.50)",
     "ok liquidity: avg daily traded value $148M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -11229,6 +11229,61 @@
    "url": "https://www.marketscreener.com/news/arm-and-anthropic-partner-to-bring-ai-to-physical-robots-ce7850dcda88f223",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T18:54:30Z",
+   "ticker": "ORBS",
+   "reason": "screened out: price $0.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Eightco Holdings shareholders approve major increase in authorized shares By Investing.com",
+   "url": "https://www.investing.com/news/sec-filings/eightco-holdings-shareholders-approve-major-increase-in-authorized-shares-93CH-5088537",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "UNH",
+   "reason": "not selected by analyst: UnitedHealth Group announced 2027 financial targets expecting revenue over $457 billion and adjusted EPS above $23.50. While providing forward clarity, the news",
+   "score": null,
+   "confidence": 0.45,
+   "headline": "UnitedHealth Group Targets $457 Billion in Revenue as Optum Reshuffle and AI Spending Take Shape",
+   "url": "https://www.nasdaq.com/articles/unitedhealth-group-targets-457-billion-revenue-optum-reshuffle-and-ai-spending-take-shape",
+   "source": "nasdaq_com",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "CRM",
+   "reason": "not selected by analyst: KeyBanc downgraded Salesforce to Underweight from Sector Weight and set a $145 price forecast, citing slowing organic growth and IT spending shifts to hardware ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64222151/salesforce-gets-a-wall-street-downgrade-as-growth-risks-mount",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "TTC",
+   "reason": "not selected by analyst: Toro highlighted a 9.1% increase in Q4 sales and introduced FY2027 EPS guidance of $4.90 to $5.20. The summary report lacks comparative consensus data to determ",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Toro Q4 Earnings Call Highlights",
+   "url": "https://www.nasdaq.com/articles/toro-q4-earnings-call-highlights",
+   "source": "nasdaq_com",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "ticker": "HEI",
+   "reason": "not selected by analyst: Heico posted record fiscal Q4 sales and earnings driven by defense and aerospace products. However, the report is a routine earnings call highlights recap and n",
+   "score": null,
+   "confidence": 0.4,
+   "headline": "Heico Q4 Earnings Call Highlights",
+   "url": "https://www.nasdaq.com/articles/heico-q4-earnings-call-highlights",
+   "source": "nasdaq_com",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -12199,6 +12254,14 @@
    "tokens_in": 1123,
    "tokens_out": 1962,
    "usd": 0.005242
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1233,
+   "tokens_out": 3468,
+   "usd": 0.00904
   }
  ],
  "snapshots": [
@@ -13204,6 +13267,14 @@
    "positions": 10,
    "open": true,
    "spy": 694.1
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "equity": 99916.42,
+   "cash": 62751.29,
+   "positions": 10,
+   "open": true,
+   "spy": 696.835
   }
  ],
  "news_seen": {
@@ -14297,7 +14368,15 @@
   "alp-145710170": "2026-12-16T18:12:29Z",
   "alp-145708990": "2026-12-16T18:12:29Z",
   "alp-145708985": "2026-12-16T18:12:29Z",
-  "alp-145708978": "2026-12-16T18:12:29Z"
+  "alp-145708978": "2026-12-16T18:12:29Z",
+  "sec-7c0825f9488ee85e": "2026-12-16T18:54:30Z",
+  "sec-4c0dc71d5d248c23": "2026-12-16T18:54:30Z",
+  "sec-b8e943adf8d8dc64": "2026-12-16T18:54:30Z",
+  "tav-37d83b2c827fa4af": "2026-12-16T18:54:30Z",
+  "nasdaq_com-7957fc1d5b6cee58": "2026-12-16T18:54:52Z",
+  "benzinga_rss-32beb33f337fff86": "2026-12-16T18:54:52Z",
+  "nasdaq_com-e6fcab0762bd927d": "2026-12-16T18:54:52Z",
+  "nasdaq_com-b65e2449b8b5c3b6": "2026-12-16T18:54:52Z"
  },
  "reports": {
   "2026-12-15": {
@@ -14314,8 +14393,8 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-16T18:11:06Z",
-  "last_tick_at": "2026-12-16T18:39:36Z",
+  "last_scan_at": "2026-12-16T18:53:45Z",
+  "last_tick_at": "2026-12-16T18:54:52Z",
   "trade_seq": 31,
   "errors": [
    {
@@ -14412,9 +14491,14 @@
     "at": "2026-12-16T18:11:17Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-16T18:54:11Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 486,
+  "screened_out": 487,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -14422,7 +14506,7 @@
    }
   },
   "digest_upto": "2026-12-15T21:09:28Z",
-  "last_held_news_at": "2026-12-16T18:12:45Z",
+  "last_held_news_at": "2026-12-16T18:54:52Z",
   "orphans": {}
  },
  "scans": [
@@ -14726,6 +14810,32 @@
     "alpaca_fiscal.ai": 150,
     "tavily": 7
    }
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "fetched": 269,
+   "new_items": 5,
+   "routine_filings_skipped": 3,
+   "passed_screen": 4,
+   "evaluated": 4,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 5
+   },
+   "new_by_source": {
+    "tavily": 1,
+    "nasdaq_com": 3,
+    "benzinga_rss": 1
+   },
+   "by_source": {
+    "prnewswire": 1,
+    "alpaca_fiscal.ai": 150,
+    "tavily_econ": 9,
+    "nasdaq_com": 4,
+    "sec_8k": 78,
+    "tavily": 3,
+    "benzinga_rss": 24
+   }
   }
  ],
  "alerts": [
@@ -14956,6 +15066,10 @@
   {
    "at": "2026-12-16T18:12:45Z",
    "text": "NEWS SCAN: 58 new items read, 23 passed screening, 23 judged, 3 above the quality threshold.\n- Candidate: NDSN score 0.68 - Nordson Q4 Earnings Call Highlights (Nasdaq.com)\n- Candidate: WOR score 0.65 - Worthington Enterprises Q2 Earnings Call Highlights (Nasdaq.com)\n- Candidate: ALKS score 0.64 - Alkermes Sleep Drug Shows Clean Safety, Strong Efficacy, Stock Hits 52-Week High (Benzinga (RSS))"
+  },
+  {
+   "at": "2026-12-16T18:54:52Z",
+   "text": "NEWS SCAN: 5 new items read, 4 passed screening, 4 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
@@ -15168,6 +15282,14 @@
    "high": false
   },
   {
+   "id": "tave-df4faa1d92ca5be9",
+   "at": "2026-12-16T14:00:00Z",
+   "headline": "Behind the Zero Growth in U.S. \"Terror Data\": Sharp Drop in Oil Prices Masks ...",
+   "url": "https://www.moomoo.com/news/post/1007796194/behind-the-zero-growth-in-us-terror-data-sharp-drop",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-bdb8f2e26fb2bec3",
    "at": "2026-12-16T14:00:17Z",
    "headline": "Speech by Vice Chair for Supervision Bowman on cross currents in the U.S. economy and outlook for monetary policy - Federal Reserve Board",
@@ -15204,6 +15326,14 @@
    "at": "2026-12-16T16:00:00Z",
    "headline": "The gift of paid holidays : The Economics Daily",
    "url": "https://www.bls.gov/opub/ted/2026/the-gift-of-paid-holidays.htm",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-473f2896390e2c22",
+   "at": "2026-12-16T16:00:00Z",
+   "headline": "Billing Code 6210-01-P FEDERAL RESERVE SYSTEM 12 CFR Part ...",
+   "url": "https://public-inspection.federalregister.gov/2026-25722.pdf",
    "source": "tavily_econ",
    "high": false
   }
