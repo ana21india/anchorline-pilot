@@ -44,10 +44,13 @@ def main():
     print("News sources")
     step("alpaca news", lambda: len(news.fetch_alpaca(a, since)))
     step("sec 8-K", lambda: len(news.fetch_sec(since)))
+    step("sec form 4 (insider buys, last 40 min)", lambda: len(news.fetch_sec_form4(since)))
+    step("federal reserve (economic)", lambda: len(news.fetch_fed(since)))
     for k in news.RSS_FEEDS:
         step(k, lambda k=k: len(news.fetch_rss(k, since)))
     if os.environ.get("TAVILY_API_KEY"):
         step("tavily", lambda: len(news.fetch_tavily(since)))
+        step("tavily economic", lambda: len(news.fetch_tavily_econ(since)))
     else:
         print("  --   tavily: TAVILY_API_KEY not set (optional)")
     print("LLM")
