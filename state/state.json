@@ -2162,7 +2162,7 @@
    "dollar_volume": 218762317.63375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.5 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2201,7 +2201,7 @@
    "dollar_volume": 78240050.72874999,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2240,7 +2240,7 @@
    "dollar_volume": 87486848.63125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2279,7 +2279,7 @@
    "dollar_volume": 249161535.25375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2318,7 +2318,7 @@
    "dollar_volume": 370019928.68875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2357,7 +2357,7 @@
    "dollar_volume": 1964134682.057875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 7.3 h old (max 20 h): Tavily web news",
+    "ok news is 7.5 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2397,7 +2397,7 @@
    "dollar_volume": 73076027.1575,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.3 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.5 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2436,7 +2436,7 @@
    "dollar_volume": 1118178635.74875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2475,7 +2475,7 @@
    "dollar_volume": 721558889.025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2514,7 +2514,7 @@
    "dollar_volume": 1415914634.4468749,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2554,7 +2554,7 @@
    "dollar_volume": 141523361.00125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.6 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $142M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -22527,6 +22527,14 @@
    "positions": 13,
    "open": true,
    "spy": 717.23
+  },
+  {
+   "at": "2026-12-17T18:32:15Z",
+   "equity": 100693.59,
+   "cash": 52026.18,
+   "positions": 13,
+   "open": true,
+   "spy": 717.65
   }
  ],
  "news_seen": {
@@ -24592,7 +24600,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-17T18:03:58Z",
-  "last_tick_at": "2026-12-17T18:18:07Z",
+  "last_tick_at": "2026-12-17T18:32:15Z",
   "trade_seq": 53,
   "errors": [
    {
