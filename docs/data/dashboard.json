@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T17:07:21Z",
+ "generated_at": "2026-12-17T17:23:34Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100704.73,
+  "equity": 100647.41,
   "cash": 45461.36,
-  "cash_pct": 45.14,
-  "invested": 55243.37,
-  "return_pct": 0.705,
-  "pnl": 704.73,
-  "day_change_pct": 0.99,
+  "cash_pct": 45.17,
+  "invested": 55186.05,
+  "return_pct": 0.647,
+  "pnl": 647.41,
+  "day_change_pct": 0.932,
   "completed_trades": 9,
   "open_positions": 15,
   "win_rate": 55.6,
@@ -20,89 +20,89 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-17",
-  "total_cost_usd": 0.7961
+  "total_cost_usd": 0.8102
  },
  "positions": [
   {
    "symbol": "ACN",
    "qty": 16.0,
    "avg_entry": 219.295,
-   "price": 215.01,
-   "value": 3440.16,
+   "price": 214.84,
+   "value": 3437.44,
    "weight_pct": 3.42,
-   "pnl_pct": -1.95
+   "pnl_pct": -2.03
   },
   {
    "symbol": "ALL",
    "qty": 14.0,
    "avg_entry": 246.78,
-   "price": 252.135,
-   "value": 3529.89,
-   "weight_pct": 3.51,
-   "pnl_pct": 2.17
+   "price": 251.7725,
+   "value": 3524.815,
+   "weight_pct": 3.5,
+   "pnl_pct": 2.02
   },
   {
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.345,
-   "value": 4004.785,
+   "price": 11.355,
+   "value": 4008.315,
    "weight_pct": 3.98,
-   "pnl_pct": -1.52
+   "pnl_pct": -1.43
   },
   {
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 27.215,
-   "value": 3810.1,
-   "weight_pct": 3.78,
-   "pnl_pct": 4.67
+   "price": 27.275,
+   "value": 3818.5,
+   "weight_pct": 3.79,
+   "pnl_pct": 4.9
   },
   {
    "symbol": "CRTO",
    "qty": 149.0,
    "avg_entry": 26.44,
-   "price": 26.525,
-   "value": 3952.225,
-   "weight_pct": 3.92,
-   "pnl_pct": 0.32
+   "price": 26.515,
+   "value": 3950.735,
+   "weight_pct": 3.93,
+   "pnl_pct": 0.28
   },
   {
    "symbol": "CTAS",
    "qty": 18.0,
    "avg_entry": 223.09,
-   "price": 223.16,
-   "value": 4016.88,
+   "price": 223.055,
+   "value": 4014.99,
    "weight_pct": 3.99,
-   "pnl_pct": 0.03
+   "pnl_pct": -0.02
   },
   {
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 113.8,
-   "value": 3186.4,
+   "price": 113.55,
+   "value": 3179.4,
    "weight_pct": 3.16,
-   "pnl_pct": 4.61
+   "pnl_pct": 4.38
   },
   {
    "symbol": "EXK",
    "qty": 482.0,
    "avg_entry": 8.26,
-   "price": 8.135,
-   "value": 3921.07,
-   "weight_pct": 3.89,
-   "pnl_pct": -1.51
+   "price": 8.21,
+   "value": 3957.22,
+   "weight_pct": 3.93,
+   "pnl_pct": -0.6
   },
   {
    "symbol": "FDS",
    "qty": 10.0,
    "avg_entry": 317.48,
-   "price": 310.44,
-   "value": 3104.4,
-   "weight_pct": 3.08,
-   "pnl_pct": -2.22
+   "price": 305.765,
+   "value": 3057.65,
+   "weight_pct": 3.04,
+   "pnl_pct": -3.69
   },
   {
    "symbol": "MLTX",
@@ -110,56 +110,100 @@
    "avg_entry": 14.47,
    "price": 14.56,
    "value": 4091.36,
-   "weight_pct": 4.06,
+   "weight_pct": 4.07,
    "pnl_pct": 0.62
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 137.28,
-   "value": 3569.28,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.55
+   "price": 137.6,
+   "value": 3577.6,
+   "weight_pct": 3.55,
+   "pnl_pct": 1.78
   },
   {
    "symbol": "NUE",
    "qty": 13.0,
    "avg_entry": 246.806923,
-   "price": 251.67,
-   "value": 3271.71,
+   "price": 251.49,
+   "value": 3269.37,
    "weight_pct": 3.25,
-   "pnl_pct": 1.97
+   "pnl_pct": 1.9
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 40.075,
-   "value": 4127.725,
+   "price": 40.06,
+   "value": 4126.18,
    "weight_pct": 4.1,
-   "pnl_pct": 1.86
+   "pnl_pct": 1.83
   },
   {
    "symbol": "UBSI",
    "qty": 87.0,
    "avg_entry": 41.24,
-   "price": 41.38,
-   "value": 3600.06,
+   "price": 41.3,
+   "value": 3593.1,
    "weight_pct": 3.57,
-   "pnl_pct": 0.34
+   "pnl_pct": 0.14
   },
   {
    "symbol": "WULF",
    "qty": 345.0,
    "avg_entry": 10.71,
-   "price": 10.485,
-   "value": 3617.325,
-   "weight_pct": 3.59,
-   "pnl_pct": -2.1
+   "price": 10.375,
+   "value": 3579.375,
+   "weight_pct": 3.56,
+   "pnl_pct": -3.13
   }
  ],
  "trades": [
+  {
+   "id": "T0053",
+   "ticker": "KMX",
+   "status": "queued",
+   "signal_at": "2026-12-17T17:23:34Z",
+   "entry_session": null,
+   "qty": null,
+   "entry_price": null,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": null,
+   "pnl": null,
+   "return_pct": null,
+   "confidence": 0.75,
+   "trust": 0.5808,
+   "score": 0.8712,
+   "event_type": "earnings",
+   "sector": "Consumer Cyclical",
+   "rationale": "CarMax reported Q3 adjusted EPS of $0.76, significantly beating the analyst consensus estimate of $0.44, while revenue grew 15% year-over-year to $6.68 billion. The strong double-digit vehicle sales growth and EPP margin expansion signal strong underlying business momentum. This earnings blowout is likely to drive continued positive post-earnings price drift over the next 1-3 trading days.",
+   "key_risk": "The stock already experienced an initial price surge on the report, creating potential for short-term profit-taking.",
+   "news": {
+    "id": "benzinga_rss-deffce4f5cc97c34",
+    "source_key": "benzinga_rss",
+    "source_name": "Benzinga (RSS)",
+    "headline": "CarMax CEO Says Consumers Remain Resilient",
+    "summary": "CarMax Inc. (NYSE:KMX) stock surged Thursday after the used-car retailer reported better-than-expected third-quarter fiscal 2027 results, driven by double-digit vehicle sales growth and improved Extended Protection Plan (EPP) margins . Adjusted earnings of 76 cents per share beat the analyst consensus estimate of 44 cents . Revenue rose 15% year over year to $6.68 billion, exceeding the consensus estimate of $6.62 billion. CarMax President and CEO Keith Barr described consumers as \u201cresilient\u201d during the earnings call, highlighting growth among middle- and higher-income customers. He also noted",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64258798/carmax-ceo-says-consumers-remain-resilient",
+    "published_at": "2026-12-17T16:42:01Z",
+    "category": "announcement",
+    "check_note": "could not check the link (HTTP 403)"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.7 h old (max 20 h): Benzinga (RSS)",
+    "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
+    "ok liquidity: avg daily traded value $142M >= $10M",
+    "FAIL daily entry limit 8 reached"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": []
+  },
   {
    "id": "T0052",
    "ticker": "BA",
@@ -193,7 +237,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -236,7 +280,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -279,7 +323,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -323,7 +367,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -366,7 +410,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 6.1 h old (max 20 h): Tavily web news",
+    "ok news is 6.4 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -409,7 +453,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -452,7 +496,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -495,7 +539,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -538,7 +582,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -582,7 +626,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -604,8 +648,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 12.18,
-   "return_pct": 0.34,
+   "pnl": 5.22,
+   "return_pct": 0.14,
    "confidence": 0.72,
    "trust": 0.5097,
    "score": 0.734,
@@ -653,8 +697,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -77.625,
-   "return_pct": -2.1,
+   "pnl": -115.575,
+   "return_pct": -3.13,
    "confidence": 0.75,
    "trust": 0.5097,
    "score": 0.7646,
@@ -702,8 +746,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -60.25,
-   "return_pct": -1.51,
+   "pnl": -24.1,
+   "return_pct": -0.6,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -752,8 +796,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 1.26,
-   "return_pct": 0.03,
+   "pnl": -0.63,
+   "return_pct": -0.02,
    "confidence": 0.85,
    "trust": 0.5097,
    "score": 0.8665,
@@ -801,8 +845,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -70.4,
-   "return_pct": -2.22,
+   "pnl": -117.15,
+   "return_pct": -3.69,
    "confidence": 0.78,
    "trust": 0.4243,
    "score": 0.6619,
@@ -851,8 +895,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 74.97,
-   "return_pct": 2.17,
+   "pnl": 69.895,
+   "return_pct": 2.02,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -900,8 +944,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 63.220001,
-   "return_pct": 1.97,
+   "pnl": 60.880001,
+   "return_pct": 1.9,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -949,8 +993,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -68.56,
-   "return_pct": -1.95,
+   "pnl": -71.28,
+   "return_pct": -2.03,
    "confidence": 0.85,
    "trust": 0.4243,
    "score": 0.7213,
@@ -1145,8 +1189,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 140.56,
-   "return_pct": 4.61,
+   "pnl": 133.56,
+   "return_pct": 4.38,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -1295,8 +1339,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 54.34,
-   "return_pct": 1.55,
+   "pnl": 62.66,
+   "return_pct": 1.78,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -1344,8 +1388,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 170.1,
-   "return_pct": 4.67,
+   "pnl": 178.5,
+   "return_pct": 4.9,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -1393,8 +1437,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 12.665,
-   "return_pct": 0.32,
+   "pnl": 11.175,
+   "return_pct": 0.28,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -1628,8 +1672,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -61.775,
-   "return_pct": -1.52,
+   "pnl": -58.245,
+   "return_pct": -1.43,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1871,8 +1915,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 75.575014,
-   "return_pct": 1.86,
+   "pnl": 74.030014,
+   "return_pct": 1.83,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1905,6 +1949,642 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "SW",
+   "reason": "not selected by analyst: A routine ex-dividend date announcement is a scheduled corporate action rather than a price-driving material surprise. Ex-dividend dates typically result in a b",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Sodexo Announces Ex-Dividend Date for December 18, 2026",
+   "url": "https://www.moomoo.com/hans/news/post/1007839309/sodexo-to-go-ex-dividend-on-december-18th-2026-with",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "STR",
+   "reason": "not selected by analyst: The contract announcement relates to European construction firm STRABAG SE, which is misattributed to US ticker STR (Sitio Royalties). Even for STRABAG, regiona",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "STRABAG Subsidiary Z\u00fcblin Awarded Contract for New Zentralklinikum Hochrhein",
+   "url": "https://www.finanzen.at/nachrichten/aktien/strabag-aktie-gefragt-zueblin-baut-neues-zentralklinikum-hochrhein-1036845178",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "ALE",
+   "reason": "not selected by analyst: The news regarding holiday sales records refers to Polish e-commerce platform Allegro, which appears to be mis-mapped to ticker ALE (ALLETE Inc., a US utility).",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Allegro Reports Record Sales During Holiday Peak",
+   "url": "https://www.pap.pl/mediaroom/rekord-sprzedazy-na-allegro-trwa-szczyt-swiatecznych-zakupow",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "ERF",
+   "reason": "not selected by analyst: A WARN notice filing for 71 employees at a single facility is a minor operational restructuring item and not a positive catalyst for the stock.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Eurofins Professional Scientific Services Midwest Files WARN Notice for Layoffs in Kalamazoo",
+   "url": "https://www.prlog.org/13190587-kalamazoos-newest-layoff-is-not-auto-71-lab-workers-got-warning-window.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "ZGN",
+   "reason": "not selected by analyst: Deutsche Bank maintained its Buy rating but lowered the target price from $16 to $14.70, which is neutral-to-negative overall.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Deutsche Bank Maintains Buy Rating on Ermenegildo Zegna",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ermenegildo-zegna-db-conferma-buy-202612171748027453",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "MTX",
+   "reason": "not selected by analyst: A routine upgrade to 'Add' by a regional broker without a major fundamental catalyst is generally insufficient to move the stock significantly.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "MICC",
+   "reason": "not selected by analyst: The acquisition of Go Zero by a subsidiary is a minor bolt-on transaction that lacks disclosed financial details and is unlikely to materially impact MICC's sto",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "JBS",
+   "reason": "not selected by analyst: The news involves a regulatory/legal investigation into a subsidiary's inauguration donation, which presents down-side or headline risk rather than a long catal",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
+   "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "BMA",
+   "reason": "not selected by analyst: UBS maintained its Buy rating on Banco Macro S.A. while adjusting the price target to $70. A routine price target adjustment without a rating change or fresh ca",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
+   "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "BYND",
+   "reason": "not selected by analyst: A short report from Fugazi Research describes Beyond Meat as uninvestable due to governance concerns, shareholder dilution, and debt restructuring gains masking",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Beyond Meat Faces Brutal Verdict: 'Uninvestable at Any Price Above Zero'",
+   "url": "https://www.benzinga.com/trading-ideas/short-ideas/26/12/64260566/beyond-meat-faces-brutal-verdict-uninvestable-at-any-price-above-zero",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "BWXT",
+   "reason": "not selected by analyst: The news detailed a 600 million pound UK submarine reactor contract won by Rolls-Royce. Although BWX Technologies is cited in the summary text, there is no conf",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With ...",
+   "url": "https://www.nasdaq.com/articles/rolls-royce-wins-600-million-pound-submarine-reactor-contract-royal-navy",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "CNC",
+   "reason": "not selected by analyst: Centene's subsidiary Carolina Complete Health announced the opening of a regional diaper bank distribution hub in Raleigh. This is a local public relations and ",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+   "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "GGAL",
+   "reason": "not selected by analyst: UBS lowered its price target on Grupo Financiero Galicia from $45 to $35 while maintaining a Neutral rating. A price target cut provides a negative signaling ef",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "UBS Adjusts Price Target on Grupo Financiero Galicia to $35 From $45, Keeps Neutral Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-grupo-financiero-galicia-to-35-from-45-keeps-neutral-rating-ce7850dddb8dfe2d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "AAPL",
+   "reason": "not selected by analyst: Apple extended its memory supply partnership with Micron Technology, which analyst Dan Ives highlighted as a positive long-term strategic move. While securing l",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Apple Gets \u2018Long-Term Supply Answer\u2019 with Micron Deal: Dan Ives Says \u2018Another Building Block\u2019 for Tech Giant",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64260677/apple-gets-long-term-supply-answer-with-micron-deal-dan-ives-says-another-building-block-for-tech-giant",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "MKLY",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "McKinley Acquisition Corporation (MKLY): Can This SPAC Reach ...",
+   "url": "https://tickeron.com/blogs/mckinley-acquisition-corporation-mkly-can-this-spac-reach-11-50-before-its-deal-deadline-66448",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "NTHI",
+   "reason": "screened out: price $2.96 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "FDA Strategy, New Patent Protection and Bladder-Cancer Data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423650/0/en/fda-strategy-new-patent-protection-and-bladder-cancer-data-put-these-biotechs-in-focus.html",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SXTC",
+   "reason": "screened out: price $0.03 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "China SXT Pharmaceuticals Inc. Announces Termination of Additional Purchase Right",
+   "url": "https://www.prnewswire.com/news-releases/china-sxt-pharmaceuticals-inc-announces-termination-of-additional-purchase-right-302971007.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "WASH",
+   "reason": "screened out: average daily traded value $6.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Washington Trust Bancorp, Inc. Announces Quarterly Dividend",
+   "url": "https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "LHA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lufthansa Systems Expands Partnership with Rocket Software",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423516/0/en/lufthansa-systems-expands-the-use-of-rocket-software-to-streamline-global-airline-operations-and-improve-reliability-in-remote-geographies.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "UQA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "UNIQA Insurance Group AG: Director's Dealings by Mag. Kurt Svoboda",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-uniqa-insurance-group-ag-mag-kurt-svoboda-kauf-1036845720",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SGSN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SGS Laboratories in China Gain FIBA Accreditation",
+   "url": "https://news.europawire.eu/basketball-equipment-makers-gain-fiba-testing-access-through-three-sgs-labs-in-china/2026/12/17/15/32/04/195306/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "OHB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Airbus Awarded German Armed Forces Contract for Early-Warning Satellites with OHB as Subcontractor",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/airbus-aktie-zieht-an-bundeswehr-setzt-bei-raketenfruehwarnung-auf-airbus-satelliten-1036846132",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TEMN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Temenos Secures Peruvian Financial Platform Yape as New Customer",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/temenos-aktie-peruanische-finanzplattform-yape-wird-neuer-kunde-1036845760",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "KER",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Bernstein Downgrades Kering to 'Underperform' Amid Luxury Sector Slowdown",
+   "url": "https://www.abcbourse.com/marches/bernstein-se-montre-plus-prudent-sur-le-luxe-et-degrade-lvmh-hermes-et-kering_707831",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TKA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "thyssenkrupp AG Announces Virtual Annual General Meeting for February 2027",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036845766",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "VK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Vallourec Publishes Monthly Voting Rights and Share Capital Information",
+   "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/vallourec-monthly-information-relating-to-the-total-number-of-voting-rights-and-shares-comprising-the-share-capital/2493754",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "ACS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Greenland Mines Appoints ACS Group Subsidiary Sedgman as Process Engineering Adviser",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423559/0/en/greenland-mines-appoints-sedgman-as-process-engineering-advisor-for-the-skaergaard-palladium-platinum-gold-project.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "RHM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Rheinmetall Secures \u20ac1 Billion Artillery Ammunition Order from Bundeswehr",
+   "url": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "ASSA.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Pareto Securities Raises Target Price for ASSA ABLOY",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_f678c433-5a23-44f5-8285-e0d75a09e1a2",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "STLA",
+   "reason": "screened out: price $2.81 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Stellantis Denies Capital Increase Rumors",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "HEXA.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Hexagon CEO Discusses Potential Financial Target Increases and Robotics Partnerships",
+   "url": "https://www.borsvarlden.com/finwire/FWM0107B85",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "MAP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Allianz Trade to Sell Brazilian Business to Solunion Joint Venture",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-trade-bringt-brasilien-geschaft-in-joint-venture-ein-1036846162",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "WCH",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies Lowers Price Target for Wacker Chemie",
+   "url": "https://www.finanzen.ch/analyse/wacker-chemie-hold-1125571",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "PUB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "AlphaValue/Baader Europe Raises Publicis Groupe to Add Rating",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-raises-publicis-groupe-to-add-rating-ce7850ddd88dfe27",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "PUIG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Puig's Uriage Brand Launches XEMOSE C8+ Skincare Range",
+   "url": "https://www.prnewswire.com/fr/communiques-de-presse/uriage-presente-xemose-c8--8-ceramides-biomimetiques-pour-restaurer-la-barriere-cutanee-des-peaux-seches-ou-a-tendance-a-leczema-atopique-302970647.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "UHR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Swatch Group Shares Rise Following November Swiss Watch Export Data",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/richemont-und-swatch-aktien-gefragt-schweizer-uhrenexporte-legen-kraftig-zu-1036845353",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "CAP",
+   "reason": "screened out: average daily traded value $1.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Capgemini Announces Share Capital Reduction",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423892/0/en/capgemini-se-declaration-of-the-number-of-shares-and-voting-rights.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TRE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "T\u00e9cnicas Reunidas Receives Approval for Voerde Project",
+   "url": "https://www.investor-sms.de/rwe-aktie-tecnicas-reunidas-hat-gruenes-licht-fuer-voerde/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "AVIO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Italian Government Golden Power Interventions in 2026",
+   "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "AAK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies raises target price for AAK to 175 SEK",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "LUND.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "L E Lundbergf\u00f6retagen AB Receives Credit Rating Upgrade from S&P",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_958e4b5c-6897-4b59-b00c-1c06f643fa38",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "EXO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Exor Participates in Tekion's $150 Million Series C Funding Round",
+   "url": "https://stockanalysis.com/private/tekion/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "BURE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Bure Equity's Subsidiary Allgon to Acquire Hetronic for $100 Million",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_8ac48b14-a43e-440d-a68a-5713dd0f8bdb",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "FGR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "RBC Capital Markets Adjusts Eiffage Price Target",
+   "url": "https://www.marketscreener.com/news/rbc-capital-markets-trims-eiffage-pt-maintains-outperform-rating-ce7850ddd88df020",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SSAB.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Danske Bank Lowers Target Price for SSAB",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "VEI",
+   "reason": "screened out: average daily traded value $5.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Veidekke Wins NOK260 Million Residential Project Construction Deal in Norway",
+   "url": "https://www.marketscreener.com/news/veidekke-wins-nok260-million-residential-project-construction-deal-in-norway-ce7850ddd981f620",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "HPOL.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SHB Fonder Increases Ownership in HEXPOL",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "BEIJ.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Marshall Wace Reports New Short Position in Beijer Ref",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "ACLN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Accelleron to bring maintenance operations in-house in Baden",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fnvidia-avancerar-i-teknikledd-uppgang-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TREL.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Trelleborg Maintains Optimistic Outlook at Recent Conference",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SWEC.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Sweco Secures Assignment for Finnish Biomethanol Project",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_52f46114-f297-4b15-940a-22f1853b39ed",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "PIRC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Italian Government Imposes Governance and Technology Restrictions on Pirelli",
+   "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "MBG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Mercedes-Benz Group AG: Release of Voting Rights Notification",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-17T16:41:37Z",
    "ticker": "HD",
@@ -8468,669 +9148,33 @@
    "source": "sec_form4",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "HIGR",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Hi-Great Group Holding Co filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1807616/000121390026130098/0001213900-26-130098-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "WLYB",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "JOHN WILEY & SONS, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "PRXA",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "PROCACCIANTI HOTEL REIT, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1692345/000110465926137851/0001104659-26-137851-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "GLOH",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Glow Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "TPTS",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Terra Property Trust, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000110465926137863/0001104659-26-137863-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "MIRA",
-   "reason": "screened out: price $0.11 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "MIRA PHARMACEUTICALS, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226057027/0001493152-26-057027-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "DVLT",
-   "reason": "screened out: price $0.04 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Datavault AI Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926137867/0001104659-26-137867-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "GSBC",
-   "reason": "screened out: average daily traded value $6.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "GREAT SOUTHERN BANCORP, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/854560/000117184326008109/0001171843-26-008109-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "HBT",
-   "reason": "screened out: average daily traded value $4.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "HBT Financial, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/775215/000077521526000108/0000775215-26-000108-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "NXGLW",
-   "reason": "screened out: price $0.01 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "NEXGEL, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/0001493152-26-057029-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "CLNE",
-   "reason": "screened out: price $1.11 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Clean Energy Fuels Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/0001104659-26-137871-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "AIB",
-   "reason": "screened out: price $0.36 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "AIB Data Centers Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026130132/0001213900-26-130132-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ALDS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "APPlife Digital Solutions Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626002004/0001096906-26-002004-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "EXOZ",
-   "reason": "screened out: price $3.34 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "EXOZYMES INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2010788/000149315226057032/0001493152-26-057032-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "HGIT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "HINES GLOBAL INCOME TRUST, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1585101/000162828026079740/0001628280-26-079740-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "AGLTW",
-   "reason": "screened out: price $4.87 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Agility Robotics, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/0001437749-26-040038-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "JUSH",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Jushi Holdings Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1909747/000162828026079746/0001628280-26-079746-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "TZIC",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Trinzic, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/0001140361-26-048341-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "OPXS",
-   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Optex Systems Holdings Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/0001493152-26-057038-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "GEDC",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "TerraVolt Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1174891/000149315226057041/0001493152-26-057041-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "XMAX",
-   "reason": "screened out: average daily traded value $3.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "XMax Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1473334/000149315226057042/0001493152-26-057042-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "IMAQW",
-   "reason": "screened out: price $0.02 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "International Media Acquisition Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1846235/000121390026130149/0001213900-26-130149-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "LVWWQ",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "LiveWire Group, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/0001898795-26-000148-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "PANL",
-   "reason": "screened out: average daily traded value $3.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Pangaea Logistics Solutions Ltd. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1606909/000162828026079780/0001628280-26-079780-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "GYRE",
-   "reason": "screened out: price $4.21 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "GYRE THERAPEUTICS, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1124105/000114036126048350/0001140361-26-048350-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "CFOR",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "CapForce Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013505/0001829126-26-013505-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ORC",
-   "reason": "screened out: price $4.96 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Orchid Island Capital, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926040045/0001437749-26-040045-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "WSBF",
-   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Waterstone Financial, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1569994/000143774926040050/0001437749-26-040050-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "CIIT",
-   "reason": "screened out: price $1.37 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Tianci International, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1557798/000168316826009587/0001683168-26-009587-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "RZLT",
-   "reason": "screened out: price $4.03 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Rezolute, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/0001104659-26-137927-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "RPDL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Rapid Line Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009588/0001683168-26-009588-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "STI",
-   "reason": "screened out: price $2.55 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Solidion Technology Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1881551/000121390026130177/0001213900-26-130177-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "BHFAP",
-   "reason": "screened out: average daily traded value $2.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Brighthouse Financial, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312526499562/0001193125-26-499562-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ELTP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "ELITE PHARMACEUTICALS INC /NV/ filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1053369/000149315226057068/0001493152-26-057068-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "APACR",
-   "reason": "screened out: price $0.10 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "StoneBridge Acquisition II Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "DRTTF",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "DIRTT ENVIRONMENTAL SOLUTIONS LTD filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1340476/000119312526499568/0001193125-26-499568-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "AUUD",
-   "reason": "screened out: price $0.98 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "AUDDIA INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009590/0001683168-26-009590-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ALISR",
-   "reason": "screened out: price $0.68 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Goodvision AI Holding Ltd filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/0001493152-26-057073-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "SCNX",
-   "reason": "screened out: price $1.24 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Scienture Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315226057076/0001493152-26-057076-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "SLRC",
-   "reason": "screened out: average daily traded value $7.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "SLR Investment Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526499598/0001193125-26-499598-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "CTSO",
-   "reason": "screened out: price $3.22 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Cytosorbents Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926137941/0001104659-26-137941-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "CBNK",
-   "reason": "screened out: average daily traded value $3.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Capital Bancorp Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/0001193125-26-499618-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ESOA",
-   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Energy Services of America CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/0001104659-26-137948-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "DRDBW",
-   "reason": "screened out: price $0.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Roman DBDR Acquisition Corp. II filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2032528/000110465926137961/0001104659-26-137961-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "GTE",
-   "reason": "screened out: average daily traded value $5.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "GRAN TIERRA ENERGY INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526499775/0001193125-26-499775-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "DJTWW",
-   "reason": "screened out: price $1.39 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Trump Media & Technology Group Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040069/0001437749-26-040069-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "NWSLL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "NEWS CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/0001564708-26-000284-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "SWMR",
-   "reason": "screened out: average daily traded value $3.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Swarmer, Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/0001104659-26-137989-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ESCA",
-   "reason": "screened out: average daily traded value $1.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "ESCALADE INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/33488/000143774926040083/0001437749-26-040083-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "SBCWW",
-   "reason": "screened out: price $0.95 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "SBC Medical Group Holdings Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226057103/0001493152-26-057103-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "ESOA",
-   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Energy Services of America CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138014/0001104659-26-138014-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "AITX",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Artificial Intelligence Technology Solutions Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226057106/0001493152-26-057106-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T13:34:51Z",
-   "ticker": "NPWR",
-   "reason": "screened out: price $0.80 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Net Power Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926138046/0001104659-26-138046-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 742,
-  "Analyst: no clear catalyst": 752,
+  "Screened out (price / liquidity)": 781,
+  "Analyst: no clear catalyst": 766,
   "Blocked by risk gate": 3,
   "Below quality threshold": 3
  },
  "scan_totals": {
-  "scans": 20,
-  "items_read": 2507,
-  "judged": 874,
-  "above_threshold": 51,
+  "scans": 21,
+  "items_read": 2561,
+  "judged": 889,
+  "above_threshold": 52,
   "traded": 24,
   "by_category": {
-   "announcement": 1636,
+   "announcement": 1690,
    "regulatory": 385,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 1537,
-   "benzinga_rss": 136,
+   "alpaca_fiscal.ai": 1582,
+   "benzinga_rss": 139,
    "nasdaq_com": 32,
-   "prnewswire": 66,
+   "prnewswire": 69,
    "sec_8k": 382,
    "sec_form4": 6,
-   "tavily": 57
+   "tavily": 60
   }
  },
  "macro": [
@@ -9199,10 +9243,26 @@
    "high": true
   },
   {
+   "id": "tave-834d922941a79c0a",
+   "at": "2026-12-17T09:00:00Z",
+   "headline": "The Daily \u2014 In the news: Statistics Canada's official release bulletin.",
+   "url": "https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-c6673e11142c2e23",
    "at": "2026-12-17T09:00:00Z",
    "headline": "Regulation D: Reserve Requirements of Depository Institutions",
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-bb979a1b42b35460",
+   "at": "2026-12-17T08:00:00Z",
+   "headline": "There is no dynamism in the US labour market",
+   "url": "https://www.fxstreet.com/analysis/there-is-no-dynamism-in-the-us-labour-market-202612170813",
    "source": "tavily_econ",
    "high": false
   },
@@ -9237,6 +9297,14 @@
    "url": "https://www.pachamber.org/media/30200/federal_reserve_raises_interest_rates_signals_additional_hikes_in_2027",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-ee3c01f30cd3ada1",
+   "at": "2026-12-17T00:01:01Z",
+   "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-6f257b3fd55e4915",
@@ -9349,30 +9417,6 @@
    "url": "https://www.moomoo.com/news/post/1007796194/behind-the-zero-growth-in-us-terror-data-sharp-drop",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-7c278a68c88be53c",
-   "at": "2026-12-16T14:00:00Z",
-   "headline": "Morning Strategy Note",
-   "url": "https://enrichedthinking.scotiawealthmanagement.com/2026/12/16/morning-strategy-note-12",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-4dcc807e7e79f749",
-   "at": "2026-12-16T14:00:00Z",
-   "headline": "Three Pieces of Good News From the Federal Reserve: Insights From Our ...",
-   "url": "https://www.merceradvisors.com/market-commentary/three-pieces-of-good-news-from-the-federal-reserve-insights-from-our-cio",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d5d2ff696af169b0",
-   "at": "2026-12-16T13:19:38Z",
-   "headline": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Kitco",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-falls-firm-dollar-sticky-inflation-keeps-interest-rates-focus",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9394,6 +9438,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "text": "NEWS SCAN: 54 new items read, 15 passed screening, 15 judged, 1 above the quality threshold.\n- BIG NEWS: KMX score 0.87 - CarMax CEO Says Consumers Remain Resilient (Benzinga (RSS))"
+  },
   {
    "at": "2026-12-17T16:41:37Z",
    "text": "NEWS SCAN: 106 new items read, 51 passed screening, 51 judged, 4 above the quality threshold.\n- BIG NEWS: WOLF score 0.81 - Wolfspeed Stock Surges On $600 Million Micron AI Deal (Benzinga (RSS))\n- BIG NEWS: SNPS score 0.76 - Synopsys Authorizes New $2.5 Billion Share Repurchase Program (Alpaca News (Fiscal.Ai))\n- BIG NEWS: RTX score 0.76 - RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany (Alpaca News (Fiscal.Ai))\n- Candidate: BA score 0.66 - UPS Orders 20 Boeing 777 and 777-8 Freighters (Alpaca News (Fiscal.Ai))"
@@ -9709,10 +9757,6 @@
   {
    "at": "2026-12-15T18:19:42Z",
    "text": "BOUGHT CNH [T0006]: 353 sh at $11.52. Must be sold by close of 2026-12-17."
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "text": "BUY ORDER CNH [T0006]: 353 sh at about $11.52. Checks: ok news event with link; ok news is 0.3 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50); ok liquidity: avg daily traded value $160M >= $10M; ok tradable on NYSE; ok price $11.52 >= $5; ok move since prev close -0.7%; ok size 4.1% of portfolio (cap 10.0%); ok cash after order ~$75,104 (reserve $10,018, no margin)"
   }
  ],
  "sources": {
@@ -9991,29 +10035,29 @@
   },
   {
    "date": "2026-12-17",
-   "llm_usd": 0.2746,
-   "calls": 59,
-   "tokens_in": 74887,
-   "tokens_out": 100856,
+   "llm_usd": 0.2887,
+   "calls": 63,
+   "tokens_in": 79110,
+   "tokens_out": 105991,
    "infra_usd": 0.0,
    "hosting_usd": 0.0,
    "data_usd": 0.0,
    "email_usd": 0.0,
-   "total_usd": 0.2746
+   "total_usd": 0.2887
   }
  ],
  "cost_by_purpose": {
   "signal_scan": {
-   "calls": 168,
-   "tokens_in": 213658,
-   "tokens_out": 291576,
-   "usd": 0.793034
+   "calls": 171,
+   "tokens_in": 217479,
+   "tokens_out": 296512,
+   "usd": 0.80652
   },
   "held_news_review": {
-   "calls": 3,
-   "tokens_in": 1163,
-   "tokens_out": 1101,
-   "usd": 0.003101
+   "calls": 4,
+   "tokens_in": 1565,
+   "tokens_out": 1300,
+   "usd": 0.003719
   }
  },
  "llm_model": "gemini-3.5-flash",
@@ -10025,8 +10069,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3857.5,
-   "pnl": 26.99
+   "value": 3855.31,
+   "pnl": 24.8
   },
   {
    "id": 2,
@@ -10035,8 +10079,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9078.61,
-   "pnl": 63.53
+   "value": 9073.44,
+   "pnl": 58.36
   },
   {
    "id": 3,
@@ -10045,8 +10089,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8635.66,
-   "pnl": 60.43
+   "value": 8630.75,
+   "pnl": 55.52
   },
   {
    "id": 4,
@@ -10055,8 +10099,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11162.36,
-   "pnl": 78.11
+   "value": 11156.01,
+   "pnl": 71.76
   },
   {
    "id": 5,
@@ -10065,8 +10109,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5297.28,
-   "pnl": 37.07
+   "value": 5294.26,
+   "pnl": 34.05
   },
   {
    "id": 6,
@@ -10075,8 +10119,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5162.85,
-   "pnl": 36.13
+   "value": 5159.91,
+   "pnl": 33.19
   },
   {
    "id": 7,
@@ -10085,8 +10129,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9354.44,
-   "pnl": 65.46
+   "value": 9349.12,
+   "pnl": 60.14
   },
   {
    "id": 8,
@@ -10095,8 +10139,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8691.82,
-   "pnl": 60.83
+   "value": 8686.87,
+   "pnl": 55.88
   },
   {
    "id": 9,
@@ -10105,8 +10149,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5576.62,
-   "pnl": 39.03
+   "value": 5573.44,
+   "pnl": 35.85
   },
   {
    "id": 10,
@@ -10115,8 +10159,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8917.78,
-   "pnl": 62.41
+   "value": 8912.7,
+   "pnl": 57.33
   },
   {
    "id": 11,
@@ -10125,8 +10169,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6397.65,
-   "pnl": 44.77
+   "value": 6394.01,
+   "pnl": 41.13
   },
   {
    "id": 12,
@@ -10135,8 +10179,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9735.3,
-   "pnl": 68.13
+   "value": 9729.76,
+   "pnl": 62.59
   },
   {
    "id": 13,
@@ -10145,8 +10189,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3958.91,
-   "pnl": 27.7
+   "value": 3956.66,
+   "pnl": 25.45
   },
   {
    "id": 14,
@@ -10155,8 +10199,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4877.95,
-   "pnl": 34.14
+   "value": 4875.17,
+   "pnl": 31.36
   }
  ],
  "equity_curve": [
@@ -11284,19 +11328,14 @@
    "t": "2026-12-17T17:07:21Z",
    "equity": 100704.73,
    "spy": 716.38
+  },
+  {
+   "t": "2026-12-17T17:23:34Z",
+   "equity": 100647.41,
+   "spy": 715.36
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-16T20:19:07Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
-  {
-   "at": "2026-12-16T20:52:04Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
   {
    "at": "2026-12-17T13:34:30Z",
    "where": "news:globenewswire",
@@ -11334,6 +11373,16 @@
   },
   {
    "at": "2026-12-17T16:39:51Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-17T17:22:50Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-17T17:22:50Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }

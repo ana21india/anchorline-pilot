@@ -2134,7 +2134,7 @@
    "dollar_volume": 218762317.63375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2173,7 +2173,7 @@
    "dollar_volume": 78240050.72874999,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2212,7 +2212,7 @@
    "dollar_volume": 87486848.63125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2251,7 +2251,7 @@
    "dollar_volume": 249161535.25375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2290,7 +2290,7 @@
    "dollar_volume": 370019928.68875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2329,7 +2329,7 @@
    "dollar_volume": 1964134682.057875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 6.1 h old (max 20 h): Tavily web news",
+    "ok news is 6.4 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2369,7 +2369,7 @@
    "dollar_volume": 73076027.1575,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2408,7 +2408,7 @@
    "dollar_volume": 1118178635.74875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2447,7 +2447,7 @@
    "dollar_volume": 721558889.025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2486,9 +2486,49 @@
    "dollar_volume": 1415914634.4468749,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
+    "FAIL daily entry limit 8 reached"
+   ],
+   "entry": {},
+   "exit": {},
+   "trims": [],
+   "realized_pnl": 0.0,
+   "last_block": "daily entry limit 8 reached"
+  },
+  {
+   "id": "T0053",
+   "ticker": "KMX",
+   "status": "queued",
+   "created_at": "2026-12-17T17:23:34Z",
+   "session_date": "2026-12-17",
+   "news": {
+    "id": "benzinga_rss-deffce4f5cc97c34",
+    "source_key": "benzinga_rss",
+    "source_name": "Benzinga (RSS)",
+    "headline": "CarMax CEO Says Consumers Remain Resilient",
+    "summary": "CarMax Inc. (NYSE:KMX) stock surged Thursday after the used-car retailer reported better-than-expected third-quarter fiscal 2027 results, driven by double-digit vehicle sales growth and improved Extended Protection Plan (EPP) margins . Adjusted earnings of 76 cents per share beat the analyst consensus estimate of 44 cents . Revenue rose 15% year over year to $6.68 billion, exceeding the consensus estimate of $6.62 billion. CarMax President and CEO Keith Barr described consumers as \u201cresilient\u201d during the earnings call, highlighting growth among middle- and higher-income customers. He also noted",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64258798/carmax-ceo-says-consumers-remain-resilient",
+    "published_at": "2026-12-17T16:42:01Z",
+    "category": "announcement",
+    "check_note": "could not check the link (HTTP 403)"
+   },
+   "event_type": "earnings",
+   "sector": "Consumer Cyclical",
+   "confidence": 0.75,
+   "trust": 0.5808,
+   "score": 0.8712,
+   "rationale": "CarMax reported Q3 adjusted EPS of $0.76, significantly beating the analyst consensus estimate of $0.44, while revenue grew 15% year-over-year to $6.68 billion. The strong double-digit vehicle sales growth and EPP margin expansion signal strong underlying business momentum. This earnings blowout is likely to drive continued positive post-earnings price drift over the next 1-3 trading days.",
+   "key_risk": "The stock already experienced an initial price surge on the report, creating potential for short-term profit-taking.",
+   "price_at_signal": 56.45,
+   "prev_close": 49.43,
+   "dollar_volume": 141523361.00125,
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.7 h old (max 20 h): Benzinga (RSS)",
+    "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
+    "ok liquidity: avg daily traded value $142M >= $10M",
     "FAIL daily entry limit 8 reached"
    ],
    "entry": {},
@@ -2499,536 +2539,6 @@
   }
  ],
  "decisions": [
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "DEBS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Debenhams Group Launches AI-Powered Shopping Assistant",
-   "url": "https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "PTSB",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BAWAG Maintains Commitment to Permanent TSB Acquisition with Proposed Special Dividend",
-   "url": "https://www.finanzen.at/nachrichten/aktien/bawag-bietet-ptsb-aktionaren-sonderdividende-bis-zu-0-06-euro-an-1036842188",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "SAG",
-   "reason": "screened out: price $1.01 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "AB Dynamics plc Responds to Science Group plc Shareholding",
-   "url": "https://www.investegate.co.uk/announcement/rns/ab-dynamics--abdp/statement-following-science-group-plc-announcement/9922792",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "RWS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "RWS Holdings plc Announces Board Departure",
-   "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/directorate-change/9925249",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "VSVS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Vesuvius plc: Holding(s) in Company Notification",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70382674-vesuvius-plc-holding-s-in-company-008.htm",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "CKN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Clarksons Securities Serves as Financial Advisor in SEACOR Marine Take-Private Transaction",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421197/0/en/seacor-marine-to-be-acquired-by-britoil-in-all-cash-transaction.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "OBK",
-   "reason": "screened out: average daily traded value $7.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Origin Bancorp, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1516912/000151691226000072/0001516912-26-000072-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "FATN",
-   "reason": "screened out: price $4.43 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Fatpipe Inc/UT filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1993400/000149315226056802/0001493152-26-056802-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T17:46:41Z",
-   "ticker": "GWTI",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "GREENWAY TECHNOLOGIES, INC. & SUBSIDIARIES filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1572386/000149315226056800/0001493152-26-056800-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T17:46:47Z",
-   "ticker": "AXP",
-   "reason": "not selected by analyst: The filing is a routine Regulation FD 8-K disclosure with no concrete financial details or material positive news announced. Generic SEC filings without specifi",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "AMERICAN EXPRESS CO filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/0000004962-26-000454-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T17:46:47Z",
-   "ticker": "TT",
-   "reason": "not selected by analyst: Goldman Sachs lowered its price target on Trane Technologies from $556 to $499. This represents a negative target adjustment rather than a positive catalyst.",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Goldman Sachs Adjusts Price Target on Trane Technologies",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-trane-technologies-to-499-from-556-ce7850dfdb88f525",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:47Z",
-   "ticker": "HAS",
-   "reason": "not selected by analyst: This disclosure outlines routine director share acquisition resulting from dividend reinvestment. Routine insider dividend reinvestments are immaterial events t",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Hays plc Director Shareholding Disclosure",
-   "url": "https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9926784",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T17:46:47Z",
-   "ticker": "YOU",
-   "reason": "not selected by analyst: This is a routine press release of a public survey conducted by YouGov regarding German public sentiment. Publishing market research surveys is standard busines",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "YouGov Survey Reports German Public Sentiment for 2027",
-   "url": "https://www.finanzen.at/nachrichten/aktien/umfrage-zu-2027-duestere-prognose-fuer-deutschland-hellere-fuer-sich-1036841429",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "QLT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Deutsche Bank Research Lowers Quilter Price Target, Maintains Hold Rating",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-research-lowers-quilter-pt-keeps-hold-rating-ce7850dfd980f12d",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "ABBN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "ABB to Acquire Canadian Company Comaintel",
-   "url": "https://www.marketscreener.com/news/abb-to-buy-canada-s-comaintel-ce7850dfdb8ff021",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "ABBN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "ABB Wins New Contracts for Northern Lights Carbon Storage Project",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/abb-erhaelt-weitere-auftraege-fuer-den-ausbau-des-co2-abscheidungs-und-speicherprojekts-northern-ligh-ce7850dfdb81ff25",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "IMB",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Imperial Brands Rejects Joint Takeover Bid from Altria and Japan Tobacco",
-   "url": "https://www.marketscreener.com/news/altria-and-japan-tobacco-s-joint-takeover-bid-rejected-by-imperial-brands-ft-reports-ce7850dfda89f327",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "SCT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Jefferies Upgrades Softcat to Buy, Boosts Price Target",
-   "url": "https://www.marketscreener.com/news/jefferies-upgrades-softcat-to-buy-boosts-pt-ce7850dfd980f027",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "PNN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Pennon Group Announces Ofwat 2026 Cost Change Final Decision",
-   "url": "https://www.investegate.co.uk/announcement/rns/pennon-group--pnn/2026-cost-change-final-decision/9926649",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "SGE",
-   "reason": "screened out: price $1.60 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "The Sage Group plc Announces PDMR Share Transaction",
-   "url": "https://www.investegate.co.uk/announcement/rns/sage-group--sge/director-pdmr-shareholding/9927167",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "HLMA",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Salaera Appoints Adam Drapczuk as Chief Financial Officer",
-   "url": "https://www.prnewswire.com/news-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-302967909.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "MKS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Peel Hunt Issues Buy Recommendation for Marks & Spencer",
-   "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-1036842803",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "MAB",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Mitchells & Butlers plc: Director/PDMR Shareholding Notification",
-   "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/director-pdmr-shareholding/9927076",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "ENEL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Enel named as a top stock pick for 2027 by financial analysts",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-azionario-ecco-le-top-pick-di-isp-per-il-2027-202612151132023501",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "RSW",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Deutsche Bank Upgrades Renishaw to Buy",
-   "url": "https://www.moomoo.com/news/post/1007633323/global-equities-roundup-market-talk",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "SAF",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Safran Landing Systems Adds PCRT to Aircraft Wheel Component Maintenance Manuals",
-   "url": "https://www.einpresswire.com/article/962740528/safran-landing-systems-adds-vibrant-s-pcrt-to-aircraft-wheel-component-maintenance-manuals",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "AJB",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "AJ Bell plc Director/PDMR Shareholding Notification",
-   "url": "https://www.investegate.co.uk/announcement/rns/aj-bell--ajb/director-pdmr-shareholding/9927410",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "HILS",
-   "reason": "screened out: price $0.24 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Hill & Smith PLC Announces Share Purchase by Employee Benefit Trust",
-   "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/transaction-in-own-shares/9926842",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "ITH",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Ithaca Energy Announces Routine PDMR Share Dealings",
-   "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/directors-pdmr-shareholdings/9927437",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "OSB",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "OSB Group PLC Announces PDMR Shareholding Transaction",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421816/0/en/osb-group-plc-director-pdmr-shareholding.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "NESN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Nestl\u00e9 Philippines Receives PMAP Grand Slam Recognition",
-   "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/nestle-phs-pmap-grand-slam-highlights-development/2490296",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "IRMD",
-   "reason": "screened out: average daily traded value $6.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "IRADIMED CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1325618/000162828026079151/0001628280-26-079151-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T18:19:09Z",
-   "ticker": "BTQ",
-   "reason": "screened out: price $1.42 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
-   "url": "https://www.prnewswire.com/news-releases/btq-technologies-announces-closing-of-us30-million-registered-direct-offering-302968202.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "GPI",
-   "reason": "not selected by analyst: Group 1 Automotive announced a vice president appointment to lead an enterprise technology department. Routine corporate executive hires are non-material events",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology",
-   "url": "https://www.prnewswire.com/news-releases/group-1-automotive-appoints-mike-pandher-as-vice-president-ai-and-enterprise-technology-302968208.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "AWK",
-   "reason": "not selected by analyst: American Water issued a general public relations advisory encouraging customers to prepare for winter weather. This is routine community messaging with zero fin",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "Get Ahead of Winter Weather: American Water Shares Tips to Winterize Your Home and Sign Up for Emergency Notifications",
-   "url": "https://www.prnewswire.com/news-releases/get-ahead-of-winter-weather-american-water-shares-tips-to-winterize-your-home-and-sign-up-for-emergency-notifications-302968204.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "SNN",
-   "reason": "not selected by analyst: Deutsche Bank upgraded Smith & Nephew to Buy with an increased price target. However, the news item lacks details on a concrete fundamental catalyst backing the",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "Deutsche Bank Upgrades Smith & Nephew to Buy",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-upgrades-smith-nephew-to-buy-boosts-pt-ce7850dfd889f324",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "ALLE",
-   "reason": "not selected by analyst: Goldman Sachs raised its price target on Allegion plc from $206 to $216 without changing its investment rating. Minor analyst price target adjustments do not co",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Goldman Sachs Adjusts Price Target on Allegion plc",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-allegion-public-to-216-from-206-ce7850dfdb88f42c",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "WTW",
-   "reason": "not selected by analyst: TD Cowen made a minor price target increase on Willis Towers Watson from $455 to $459. Immaterial target tweaks without rating changes do not serve as actionabl",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "TD Cowen Adjusts Price Target on Willis Towers Watson to $459",
-   "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-willis-towers-watson-public-to-459-from-455-ce7850dfdb8bf322",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "AIR",
-   "reason": "not selected by analyst: The news relates to a single aircraft sale by China Aircraft Leasing Group, which appears incorrectly assigned to US-listed ticker AIR (AAR Corp). Even if relev",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "China Aircraft Leasing's SPV Enters Airbus Aircraft Sale Contract",
-   "url": "https://www.marketscreener.com/news/china-aircraft-leasing-s-spv-enters-airbus-aircraft-sale-contract-ce7850ded180f326",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "AIR",
-   "reason": "not selected by analyst: Facility expansion announcements represent long-term capex rather than an immediate earnings catalyst. Furthermore, Airbus's primary listing is not US-based AIR",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Airbus to Expand Fuselage Production Site in North Carolina, US",
-   "url": "https://www.marketscreener.com/news/airbus-to-expand-fuselage-production-site-in-north-carolina-us-ce7850dfdb81f424",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "RTO",
-   "reason": "not selected by analyst: Executive leadership appointments across operational divisions are routine corporate restructuring moves that rarely drive short-term stock price increases.",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Rentokil Terminix Announces Executive Leadership Appointments",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421468/0/en/rentokil-terminix-announces-executive-leadership-appointments-to-expand-frontline-focus-and-enhance-customer-centric-growth.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "VOD",
-   "reason": "not selected by analyst: Product expansion by a partner company is non-material for a mega-cap telecom provider like Vodafone and unlikely to impact earnings significantly.",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Pairpoint Expands 'Certless' Device Security Solution",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421477/0/en/pairpoint-introduces-certless-in-the-u-s-to-defend-connected-devices-against-ai-driven-attacks-and-quantum-threats.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "MRO",
-   "reason": "not selected by analyst: Form 8.3 disclosures are routine regulatory filings under UK Takeover Code rules and do not represent a new material driver for US-listed Marathon Oil (MRO).",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "Dimensional Fund Advisors Files Form 8.3 Disclosure for Melrose Industries PLC",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421357/0/en/dimensional-fund-advisors-ltd-form-8-3-melrose-industries-plc-ordinary-shares.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "AAL",
-   "reason": "not selected by analyst: Routine managerial share transaction disclosures for UK-listed Anglo American (mis-tagged under ticker AAL) are non-actionable administrative events.",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "Anglo American plc: Transactions in Ordinary Shares by PDMRs",
-   "url": "https://www.investegate.co.uk/announcement/rns/anglo-american--aal/director-pdmr-shareholding/9927327",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T18:19:36Z",
-   "ticker": "SAP",
-   "reason": "not selected by analyst: Strada, an SAP partner, announced completing cloud migrations for 150+ customers to SAP S/4HANA. While this represents ongoing adoption of SAP's cloud platform,",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Strada Completes Migration of 150+ Customers to SAP S/4HANA Private Cloud",
-   "url": "https://www.prnewswire.com/news-releases/strada-achieves-major-global-payroll-cloud-migration-milestone-transitioning-150-customers-to-sap-s4hana-private-cloud-302967734.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "COFS",
-   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "ChoiceOne Bank Expands Into Oakland County With New Troy Branch",
-   "url": "https://www.prnewswire.com/news-releases/choiceone-bank-expands-into-oakland-county-with-new-troy-branch-302968237.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "TWN",
-   "reason": "screened out: average daily traded value $1.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "The Taiwan Fund, Inc. Declares Distributions",
-   "url": "https://www.prnewswire.com/news-releases/the-taiwan-fund-inc-declares-distributions-302968231.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "RZLV",
-   "reason": "screened out: price $1.22 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Rezolve AI Cuts Costs, Pushes Back Debt Deadlines",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64176572/rezolve-ai-cuts-costs-pushes-back-debt-deadlines",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "BZAI",
-   "reason": "screened out: price $0.24 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Why Is Blaize Stock Surging Tuesday?",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64168616/why-is-blaize-stock-surging-tuesday",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "KYTX",
-   "reason": "screened out: price $4.43 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Kyverna stock rises after FDA accepts BLA for stiff person syndrome",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/kyverna-stock-rises-fda-accepts-172104000.html",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "SCNX",
-   "reason": "screened out: price $1.76 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Scienture Holdings, Inc. Announces Approval of $5 Million",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421547/0/en/scienture-holdings-inc-announces-approval-of-5-million-share-repurchase-program.html",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:01:57Z",
-   "ticker": "SCNX",
-   "reason": "screened out: price $1.76 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Scienture Holdings, Inc. Announces Approval of $5 Million Share ...",
-   "url": "https://www.biospace.com/press-releases/scienture-holdings-inc-announces-approval-of-5-million-share-repurchase-program",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "NUE",
-   "reason": "not selected by analyst: Nucor announced an increase in its regular quarterly dividend to $0.58 per share. While dividend growth is positive, regular dividend hikes for long-time divide",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Nucor Announces Increase in Cash Dividend",
-   "url": "https://www.prnewswire.com/news-releases/nucor-announces-increase-in-cash-dividend-302968109.html",
-   "source": "prnewswire"
-  },
   {
    "at": "2026-12-15T19:03:04Z",
    "ticker": "ORCL",
@@ -18869,6 +18379,589 @@
    "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "MBG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Mercedes-Benz Group AG: Release of Voting Rights Notification",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "PIRC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Italian Government Imposes Governance and Technology Restrictions on Pirelli",
+   "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SWEC.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Sweco Secures Assignment for Finnish Biomethanol Project",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_52f46114-f297-4b15-940a-22f1853b39ed",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TREL.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Trelleborg Maintains Optimistic Outlook at Recent Conference",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "ACLN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Accelleron to bring maintenance operations in-house in Baden",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fnvidia-avancerar-i-teknikledd-uppgang-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "BEIJ.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Marshall Wace Reports New Short Position in Beijer Ref",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "HPOL.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SHB Fonder Increases Ownership in HEXPOL",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "VEI",
+   "reason": "screened out: average daily traded value $5.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Veidekke Wins NOK260 Million Residential Project Construction Deal in Norway",
+   "url": "https://www.marketscreener.com/news/veidekke-wins-nok260-million-residential-project-construction-deal-in-norway-ce7850ddd981f620",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SSAB.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Danske Bank Lowers Target Price for SSAB",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "FGR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "RBC Capital Markets Adjusts Eiffage Price Target",
+   "url": "https://www.marketscreener.com/news/rbc-capital-markets-trims-eiffage-pt-maintains-outperform-rating-ce7850ddd88df020",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "BURE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Bure Equity's Subsidiary Allgon to Acquire Hetronic for $100 Million",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_8ac48b14-a43e-440d-a68a-5713dd0f8bdb",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "EXO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Exor Participates in Tekion's $150 Million Series C Funding Round",
+   "url": "https://stockanalysis.com/private/tekion/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "LUND.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "L E Lundbergf\u00f6retagen AB Receives Credit Rating Upgrade from S&P",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_958e4b5c-6897-4b59-b00c-1c06f643fa38",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "AAK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies raises target price for AAK to 175 SEK",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "AVIO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Italian Government Golden Power Interventions in 2026",
+   "url": "https://www.milanofinanza.it/news/golden-power-44-provvedimenti-prescrizioni-ordinarie-in-aumento-del-38-e-un-solo-veto-202612171557111436",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TRE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "T\u00e9cnicas Reunidas Receives Approval for Voerde Project",
+   "url": "https://www.investor-sms.de/rwe-aktie-tecnicas-reunidas-hat-gruenes-licht-fuer-voerde/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "CAP",
+   "reason": "screened out: average daily traded value $1.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Capgemini Announces Share Capital Reduction",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423892/0/en/capgemini-se-declaration-of-the-number-of-shares-and-voting-rights.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "UHR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Swatch Group Shares Rise Following November Swiss Watch Export Data",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/richemont-und-swatch-aktien-gefragt-schweizer-uhrenexporte-legen-kraftig-zu-1036845353",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "PUIG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Puig's Uriage Brand Launches XEMOSE C8+ Skincare Range",
+   "url": "https://www.prnewswire.com/fr/communiques-de-presse/uriage-presente-xemose-c8--8-ceramides-biomimetiques-pour-restaurer-la-barriere-cutanee-des-peaux-seches-ou-a-tendance-a-leczema-atopique-302970647.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "PUB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "AlphaValue/Baader Europe Raises Publicis Groupe to Add Rating",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-raises-publicis-groupe-to-add-rating-ce7850ddd88dfe27",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "WCH",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies Lowers Price Target for Wacker Chemie",
+   "url": "https://www.finanzen.ch/analyse/wacker-chemie-hold-1125571",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "MAP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Allianz Trade to Sell Brazilian Business to Solunion Joint Venture",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-trade-bringt-brasilien-geschaft-in-joint-venture-ein-1036846162",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "HEXA.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Hexagon CEO Discusses Potential Financial Target Increases and Robotics Partnerships",
+   "url": "https://www.borsvarlden.com/finwire/FWM0107B85",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "STLA",
+   "reason": "screened out: price $2.81 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Stellantis Denies Capital Increase Rumors",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "ASSA.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Pareto Securities Raises Target Price for ASSA ABLOY",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_f678c433-5a23-44f5-8285-e0d75a09e1a2",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "RHM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Rheinmetall Secures \u20ac1 Billion Artillery Ammunition Order from Bundeswehr",
+   "url": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "ACS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Greenland Mines Appoints ACS Group Subsidiary Sedgman as Process Engineering Adviser",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423559/0/en/greenland-mines-appoints-sedgman-as-process-engineering-advisor-for-the-skaergaard-palladium-platinum-gold-project.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "VK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Vallourec Publishes Monthly Voting Rights and Share Capital Information",
+   "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/vallourec-monthly-information-relating-to-the-total-number-of-voting-rights-and-shares-comprising-the-share-capital/2493754",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TKA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "thyssenkrupp AG Announces Virtual Annual General Meeting for February 2027",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-thyssenkrupp-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-05-02-2027-in-virtuell-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036845766",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "KER",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Bernstein Downgrades Kering to 'Underperform' Amid Luxury Sector Slowdown",
+   "url": "https://www.abcbourse.com/marches/bernstein-se-montre-plus-prudent-sur-le-luxe-et-degrade-lvmh-hermes-et-kering_707831",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "TEMN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Temenos Secures Peruvian Financial Platform Yape as New Customer",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/temenos-aktie-peruanische-finanzplattform-yape-wird-neuer-kunde-1036845760",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "OHB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Airbus Awarded German Armed Forces Contract for Early-Warning Satellites with OHB as Subcontractor",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/airbus-aktie-zieht-an-bundeswehr-setzt-bei-raketenfruehwarnung-auf-airbus-satelliten-1036846132",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SGSN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SGS Laboratories in China Gain FIBA Accreditation",
+   "url": "https://news.europawire.eu/basketball-equipment-makers-gain-fiba-testing-access-through-three-sgs-labs-in-china/2026/12/17/15/32/04/195306/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "UQA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "UNIQA Insurance Group AG: Director's Dealings by Mag. Kurt Svoboda",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-uniqa-insurance-group-ag-mag-kurt-svoboda-kauf-1036845720",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "LHA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lufthansa Systems Expands Partnership with Rocket Software",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423516/0/en/lufthansa-systems-expands-the-use-of-rocket-software-to-streamline-global-airline-operations-and-improve-reliability-in-remote-geographies.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "WASH",
+   "reason": "screened out: average daily traded value $6.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Washington Trust Bancorp, Inc. Announces Quarterly Dividend",
+   "url": "https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "SXTC",
+   "reason": "screened out: price $0.03 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "China SXT Pharmaceuticals Inc. Announces Termination of Additional Purchase Right",
+   "url": "https://www.prnewswire.com/news-releases/china-sxt-pharmaceuticals-inc-announces-termination-of-additional-purchase-right-302971007.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "NTHI",
+   "reason": "screened out: price $2.96 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "FDA Strategy, New Patent Protection and Bladder-Cancer Data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423650/0/en/fda-strategy-new-patent-protection-and-bladder-cancer-data-put-these-biotechs-in-focus.html",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:02Z",
+   "ticker": "MKLY",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "McKinley Acquisition Corporation (MKLY): Can This SPAC Reach ...",
+   "url": "https://tickeron.com/blogs/mckinley-acquisition-corporation-mkly-can-this-spac-reach-11-50-before-its-deal-deadline-66448",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "AAPL",
+   "reason": "not selected by analyst: Apple extended its memory supply partnership with Micron Technology, which analyst Dan Ives highlighted as a positive long-term strategic move. While securing l",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Apple Gets \u2018Long-Term Supply Answer\u2019 with Micron Deal: Dan Ives Says \u2018Another Building Block\u2019 for Tech Giant",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64260677/apple-gets-long-term-supply-answer-with-micron-deal-dan-ives-says-another-building-block-for-tech-giant",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "GGAL",
+   "reason": "not selected by analyst: UBS lowered its price target on Grupo Financiero Galicia from $45 to $35 while maintaining a Neutral rating. A price target cut provides a negative signaling ef",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "UBS Adjusts Price Target on Grupo Financiero Galicia to $35 From $45, Keeps Neutral Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-grupo-financiero-galicia-to-35-from-45-keeps-neutral-rating-ce7850dddb8dfe2d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "CNC",
+   "reason": "not selected by analyst: Centene's subsidiary Carolina Complete Health announced the opening of a regional diaper bank distribution hub in Raleigh. This is a local public relations and ",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+   "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "BWXT",
+   "reason": "not selected by analyst: The news detailed a 600 million pound UK submarine reactor contract won by Rolls-Royce. Although BWX Technologies is cited in the summary text, there is no conf",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With ...",
+   "url": "https://www.nasdaq.com/articles/rolls-royce-wins-600-million-pound-submarine-reactor-contract-royal-navy",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "BYND",
+   "reason": "not selected by analyst: A short report from Fugazi Research describes Beyond Meat as uninvestable due to governance concerns, shareholder dilution, and debt restructuring gains masking",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Beyond Meat Faces Brutal Verdict: 'Uninvestable at Any Price Above Zero'",
+   "url": "https://www.benzinga.com/trading-ideas/short-ideas/26/12/64260566/beyond-meat-faces-brutal-verdict-uninvestable-at-any-price-above-zero",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "BMA",
+   "reason": "not selected by analyst: UBS maintained its Buy rating on Banco Macro S.A. while adjusting the price target to $70. A routine price target adjustment without a rating change or fresh ca",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
+   "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "JBS",
+   "reason": "not selected by analyst: The news involves a regulatory/legal investigation into a subsidiary's inauguration donation, which presents down-side or headline risk rather than a long catal",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
+   "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "MICC",
+   "reason": "not selected by analyst: The acquisition of Go Zero by a subsidiary is a minor bolt-on transaction that lacks disclosed financial details and is unlikely to materially impact MICC's sto",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "MTX",
+   "reason": "not selected by analyst: A routine upgrade to 'Add' by a regional broker without a major fundamental catalyst is generally insufficient to move the stock significantly.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "ZGN",
+   "reason": "not selected by analyst: Deutsche Bank maintained its Buy rating but lowered the target price from $16 to $14.70, which is neutral-to-negative overall.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Deutsche Bank Maintains Buy Rating on Ermenegildo Zegna",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ermenegildo-zegna-db-conferma-buy-202612171748027453",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "ERF",
+   "reason": "not selected by analyst: A WARN notice filing for 71 employees at a single facility is a minor operational restructuring item and not a positive catalyst for the stock.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Eurofins Professional Scientific Services Midwest Files WARN Notice for Layoffs in Kalamazoo",
+   "url": "https://www.prlog.org/13190587-kalamazoos-newest-layoff-is-not-auto-71-lab-workers-got-warning-window.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "ALE",
+   "reason": "not selected by analyst: The news regarding holiday sales records refers to Polish e-commerce platform Allegro, which appears to be mis-mapped to ticker ALE (ALLETE Inc., a US utility).",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Allegro Reports Record Sales During Holiday Peak",
+   "url": "https://www.pap.pl/mediaroom/rekord-sprzedazy-na-allegro-trwa-szczyt-swiatecznych-zakupow",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "STR",
+   "reason": "not selected by analyst: The contract announcement relates to European construction firm STRABAG SE, which is misattributed to US ticker STR (Sitio Royalties). Even for STRABAG, regiona",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "STRABAG Subsidiary Z\u00fcblin Awarded Contract for New Zentralklinikum Hochrhein",
+   "url": "https://www.finanzen.at/nachrichten/aktien/strabag-aktie-gefragt-zueblin-baut-neues-zentralklinikum-hochrhein-1036845178",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "ticker": "SW",
+   "reason": "not selected by analyst: A routine ex-dividend date announcement is a scheduled corporate action rather than a price-driving material surprise. Ex-dividend dates typically result in a b",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Sodexo Announces Ex-Dividend Date for December 18, 2026",
+   "url": "https://www.moomoo.com/hans/news/post/1007839309/sodexo-to-go-ex-dividend-on-december-18th-2026-with",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -20463,6 +20556,38 @@
    "tokens_in": 859,
    "tokens_out": 823,
    "usd": 0.002315
+  },
+  {
+   "at": "2026-12-17T17:23:13Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1533,
+   "tokens_out": 2299,
+   "usd": 0.006207
+  },
+  {
+   "at": "2026-12-17T17:23:23Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1358,
+   "tokens_out": 1579,
+   "usd": 0.004355
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 930,
+   "tokens_out": 1058,
+   "usd": 0.002924
+  },
+  {
+   "at": "2026-12-17T17:23:34Z",
+   "purpose": "held_news_review",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 402,
+   "tokens_out": 199,
+   "usd": 0.000618
   }
  ],
  "snapshots": [
@@ -22252,6 +22377,14 @@
    "positions": 15,
    "open": true,
    "spy": 716.38
+  },
+  {
+   "at": "2026-12-17T17:23:34Z",
+   "equity": 100647.41,
+   "cash": 45461.36,
+   "positions": 15,
+   "open": true,
+   "spy": 715.36
   }
  ],
  "news_seen": {
@@ -24204,7 +24337,62 @@
   "alp-146568451": "2026-12-17T16:41:31Z",
   "alp-146568450": "2026-12-17T16:41:37Z",
   "alp-146568449": "2026-12-17T16:41:37Z",
-  "alp-146568448": "2026-12-17T16:41:37Z"
+  "alp-146568448": "2026-12-17T16:41:37Z",
+  "sec-71b84968d8eedba2": "2026-12-17T17:23:02Z",
+  "alp-146650148": "2026-12-17T17:23:02Z",
+  "alp-146650147": "2026-12-17T17:23:02Z",
+  "alp-146650145": "2026-12-17T17:23:02Z",
+  "alp-146650144": "2026-12-17T17:23:02Z",
+  "alp-146650143": "2026-12-17T17:23:02Z",
+  "alp-146650140": "2026-12-17T17:23:02Z",
+  "alp-146650136": "2026-12-17T17:23:02Z",
+  "alp-146650135": "2026-12-17T17:23:02Z",
+  "alp-146650134": "2026-12-17T17:23:02Z",
+  "alp-146650131": "2026-12-17T17:23:02Z",
+  "alp-146650130": "2026-12-17T17:23:02Z",
+  "alp-146650129": "2026-12-17T17:23:02Z",
+  "alp-146650128": "2026-12-17T17:23:02Z",
+  "alp-146650127": "2026-12-17T17:23:02Z",
+  "alp-146650126": "2026-12-17T17:23:02Z",
+  "alp-146650125": "2026-12-17T17:23:02Z",
+  "alp-146650124": "2026-12-17T17:23:02Z",
+  "alp-146650121": "2026-12-17T17:23:02Z",
+  "alp-146650120": "2026-12-17T17:23:02Z",
+  "alp-146650119": "2026-12-17T17:23:02Z",
+  "alp-146650118": "2026-12-17T17:23:02Z",
+  "alp-146650116": "2026-12-17T17:23:02Z",
+  "alp-146650114": "2026-12-17T17:23:02Z",
+  "alp-146650113": "2026-12-17T17:23:02Z",
+  "alp-146650112": "2026-12-17T17:23:02Z",
+  "alp-146650109": "2026-12-17T17:23:02Z",
+  "alp-146650107": "2026-12-17T17:23:02Z",
+  "alp-146650106": "2026-12-17T17:23:02Z",
+  "alp-146650105": "2026-12-17T17:23:02Z",
+  "alp-146650104": "2026-12-17T17:23:02Z",
+  "alp-146650103": "2026-12-17T17:23:02Z",
+  "alp-146650101": "2026-12-17T17:23:02Z",
+  "alp-146650100": "2026-12-17T17:23:02Z",
+  "alp-146650098": "2026-12-17T17:23:02Z",
+  "alp-146650097": "2026-12-17T17:23:02Z",
+  "prnewswire-5cf3a9180ae466bc": "2026-12-17T17:23:02Z",
+  "prnewswire-9e9c86d093d65788": "2026-12-17T17:23:02Z",
+  "tav-d5b0135deb87aeef": "2026-12-17T17:23:02Z",
+  "tav-2b8ae256c8153db5": "2026-12-17T17:23:02Z",
+  "benzinga_rss-ca065ed308b586b4": "2026-12-17T17:23:13Z",
+  "alp-146650146": "2026-12-17T17:23:13Z",
+  "prnewswire-252a8a3743567e6b": "2026-12-17T17:23:13Z",
+  "tav-13b2283c81619ae5": "2026-12-17T17:23:13Z",
+  "benzinga_rss-b324b8e830bc1a29": "2026-12-17T17:23:13Z",
+  "alp-146650139": "2026-12-17T17:23:13Z",
+  "benzinga_rss-deffce4f5cc97c34": "2026-12-17T17:23:23Z",
+  "alp-146650137": "2026-12-17T17:23:23Z",
+  "alp-146650133": "2026-12-17T17:23:23Z",
+  "alp-146650132": "2026-12-17T17:23:23Z",
+  "alp-146650123": "2026-12-17T17:23:23Z",
+  "alp-146650111": "2026-12-17T17:23:23Z",
+  "alp-146650110": "2026-12-17T17:23:31Z",
+  "alp-146650102": "2026-12-17T17:23:31Z",
+  "alp-146650099": "2026-12-17T17:23:31Z"
  },
  "reports": {
   "2026-12-15": {
@@ -24227,9 +24415,9 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-17T16:38:53Z",
-  "last_tick_at": "2026-12-17T17:07:21Z",
-  "trade_seq": 52,
+  "last_scan_at": "2026-12-17T17:21:49Z",
+  "last_tick_at": "2026-12-17T17:23:34Z",
+  "trade_seq": 53,
   "errors": [
    {
     "at": "2026-12-15T15:44:34Z",
@@ -24385,9 +24573,19 @@
     "at": "2026-12-17T16:39:51Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-17T17:22:50Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-17T17:22:50Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 860,
+  "screened_out": 899,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -24399,7 +24597,7 @@
    }
   },
   "digest_upto": "2026-12-16T21:01:10Z",
-  "last_held_news_at": "2026-12-17T16:41:37Z",
+  "last_held_news_at": "2026-12-17T17:23:31Z",
   "orphans": {}
  },
  "scans": [
@@ -24908,6 +25106,33 @@
     "benzinga_rss": 22,
     "fed": 2
    }
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "fetched": 352,
+   "new_items": 54,
+   "routine_filings_skipped": 1,
+   "passed_screen": 15,
+   "evaluated": 15,
+   "above_threshold": 1,
+   "new_by_category": {
+    "announcement": 54
+   },
+   "new_by_source": {
+    "benzinga_rss": 3,
+    "tavily": 3,
+    "alpaca_fiscal.ai": 45,
+    "prnewswire": 3
+   },
+   "by_source": {
+    "benzinga_rss": 22,
+    "tavily_econ": 10,
+    "sec_8k": 153,
+    "alpaca_fiscal.ai": 150,
+    "prnewswire": 7,
+    "fed": 2,
+    "tavily": 8
+   }
   }
  ],
  "alerts": [
@@ -25266,6 +25491,10 @@
   {
    "at": "2026-12-17T16:41:37Z",
    "text": "NEWS SCAN: 106 new items read, 51 passed screening, 51 judged, 4 above the quality threshold.\n- BIG NEWS: WOLF score 0.81 - Wolfspeed Stock Surges On $600 Million Micron AI Deal (Benzinga (RSS))\n- BIG NEWS: SNPS score 0.76 - Synopsys Authorizes New $2.5 Billion Share Repurchase Program (Alpaca News (Fiscal.Ai))\n- BIG NEWS: RTX score 0.76 - RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany (Alpaca News (Fiscal.Ai))\n- Candidate: BA score 0.66 - UPS Orders 20 Boeing 777 and 777-8 Freighters (Alpaca News (Fiscal.Ai))"
+  },
+  {
+   "at": "2026-12-17T17:23:31Z",
+   "text": "NEWS SCAN: 54 new items read, 15 passed screening, 15 judged, 1 above the quality threshold.\n- BIG NEWS: KMX score 0.87 - CarMax CEO Says Consumers Remain Resilient (Benzinga (RSS))"
   }
  ],
  "macro": [
@@ -25590,6 +25819,14 @@
    "high": false
   },
   {
+   "id": "tave-ee3c01f30cd3ada1",
+   "at": "2026-12-17T00:01:01Z",
+   "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-9609d4dac71b4e6c",
    "at": "2026-12-17T04:00:00Z",
    "headline": "Federal Reserve raises interest rates, signals additional hikes in 2027",
@@ -25622,10 +25859,26 @@
    "high": true
   },
   {
+   "id": "tave-bb979a1b42b35460",
+   "at": "2026-12-17T08:00:00Z",
+   "headline": "There is no dynamism in the US labour market",
+   "url": "https://www.fxstreet.com/analysis/there-is-no-dynamism-in-the-us-labour-market-202612170813",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-c6673e11142c2e23",
    "at": "2026-12-17T09:00:00Z",
    "headline": "Regulation D: Reserve Requirements of Depository Institutions",
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-834d922941a79c0a",
+   "at": "2026-12-17T09:00:00Z",
+   "headline": "The Daily \u2014 In the news: Statistics Canada's official release bulletin.",
+   "url": "https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm",
    "source": "tavily_econ",
    "high": false
   },
@@ -25699,6 +25952,7 @@
   "benzinga_rss-625a14c75e2905df": "2026-12-16T16:47:29Z",
   "alp-145817494": "2026-12-16T19:38:53Z",
   "sec-47b87225bc611c29": "2026-12-17T14:33:31Z",
-  "benzinga_rss-0c4f8f4e051486bf": "2026-12-17T14:33:31Z"
+  "benzinga_rss-0c4f8f4e051486bf": "2026-12-17T14:33:31Z",
+  "tav-4196216e0945840b": "2026-12-17T17:23:34Z"
  }
 }
