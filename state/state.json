@@ -22851,6 +22851,14 @@
    "positions": 10,
    "open": true,
    "spy": 717.49
+  },
+  {
+   "at": "2026-12-17T20:55:41Z",
+   "equity": 100598.79,
+   "cash": 64269.01,
+   "positions": 10,
+   "open": true,
+   "spy": 717.83
   }
  ],
  "news_seen": {
@@ -25018,7 +25026,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-17T19:29:03Z",
-  "last_tick_at": "2026-12-17T20:39:58Z",
+  "last_tick_at": "2026-12-17T20:55:41Z",
   "trade_seq": 54,
   "errors": [
    {
@@ -25220,6 +25228,16 @@
     "at": "2026-12-17T20:12:27Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-17T20:55:18Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-17T20:55:18Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 936,
@@ -25234,7 +25252,7 @@
    }
   },
   "digest_upto": "2026-12-16T21:01:10Z",
-  "last_held_news_at": "2026-12-17T20:11:32Z",
+  "last_held_news_at": "2026-12-17T20:54:03Z",
   "orphans": {}
  },
  "scans": [
@@ -26274,14 +26292,6 @@
  ],
  "macro": [
   {
-   "id": "tave-2b8d8bff9f1eab52",
-   "at": "2026-12-15T19:00:00Z",
-   "headline": "Fed's Williams Says 'Flow of Data' Will Drive Future Policy Decisions",
-   "url": "https://money.usnews.com/investing/news/articles/2026-12-15/feds-williams-says-flow-of-data-will-drive-future-policy-decisions",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
    "id": "tave-6ee2d5bd89f3c783",
    "at": "2026-12-15T19:00:00Z",
    "headline": "Fed's Williams says 'flow of data' will drive future policy decisions",
@@ -26751,6 +26761,14 @@
    "headline": "How Much More Expensive Is Christmas Dinner In 2026 - Newsweek",
    "url": "https://www.newsweek.com/how-much-more-expensive-is-christmas-dinner-in-2026-12836008",
    "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "fed-b4314e635f408fe8",
+   "at": "2026-12-17T20:30:00Z",
+   "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "source": "fed",
    "high": false
   }
  ],
