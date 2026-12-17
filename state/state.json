@@ -2162,7 +2162,7 @@
    "dollar_volume": 218762317.63375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.8 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.0 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2201,7 +2201,7 @@
    "dollar_volume": 78240050.72874999,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2240,7 +2240,7 @@
    "dollar_volume": 87486848.63125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2279,7 +2279,7 @@
    "dollar_volume": 249161535.25375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2318,7 +2318,7 @@
    "dollar_volume": 370019928.68875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2357,7 +2357,7 @@
    "dollar_volume": 1964134682.057875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 6.8 h old (max 20 h): Tavily web news",
+    "ok news is 7.1 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2397,7 +2397,7 @@
    "dollar_volume": 73076027.1575,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.8 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2436,7 +2436,7 @@
    "dollar_volume": 1118178635.74875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2475,7 +2475,7 @@
    "dollar_volume": 721558889.025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2514,7 +2514,7 @@
    "dollar_volume": 1415914634.4468749,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.1 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2554,7 +2554,7 @@
    "dollar_volume": 141523361.00125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.1 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $142M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2567,346 +2567,6 @@
   }
  ],
  "decisions": [
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "ORCL",
-   "reason": "not selected by analyst: This article is an opinion piece discussing ETF exposure options for Oracle following its recent earnings report. It presents no new corporate events, operation",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Oracle Stock Is Back in the AI Game: 4 ETFs Offer Exposure, But Are They Worth the Risk?",
-   "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64179570/oracle-stock-is-back-in-the-ai-game-4-etfs-offer-exposure-but-are-they-worth-the-risk",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "IMNM",
-   "reason": "not selected by analyst: The release is a litigation investigation notice regarding high rates of adverse events in preliminary clinical data. This is negative news with potential legal",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Immunome, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Immunome, Inc. (IMNM)",
-   "url": "https://www.prnewswire.com/news-releases/immunome-inc-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-immunome-inc-imnm-302968102.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "SNPS",
-   "reason": "not selected by analyst: Synopsys issued a routine press release detailing its planned exhibition topics for CES 2027. Trade show attendance announcements are promotional in nature and ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
-   "url": "https://www.prnewswire.com/news-releases/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027-302968232.html",
-   "source": "prnewswire"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "LMND",
-   "reason": "not selected by analyst: Lemonade's co-founder disclosed a $1 million open-market purchase, which is a positive signal. However, the headline and text confirm the stock already surged o",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "Lemonade Stock Rallies As Million-Dollar Insider Buy Signals Confidence",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64177550/lemonade-stock-rallies-as-million-dollar-insider-buy-signals-confidence",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "MSTR",
-   "reason": "not selected by analyst: An executive acknowledged over-issuing preferred shares as common stock hit multi-year lows. This signals potential capital structure missteps and represents ne",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Strategy Exec Says \u2018We Did Over-Issue STRC\u2019 as MSTR Hits Multi-Year Low",
-   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64176291/strategy-exec-says-we-did-over-issue-strc-as-mstr-hits-multi-year-low",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "IREN",
-   "reason": "not selected by analyst: The article is a routine price recap discussing a modest bounce off 52-week lows amid broader AI data center financing concerns. There is no new contract, earni",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "What Is Going On With IREN Stock on Tuesday?",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64176196/what-is-going-on-with-iren-stock-on-tuesday",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "GM",
-   "reason": "not selected by analyst: General Motors announced an executive reshuffle amid competitive pressures in the EV segment, causing the stock to trade down. Executive leadership changes with",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "GM Reshuffles Leadership as Competition from Cheaper EVs Intensifies",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64176038/gm-reshuffles-leadership-as-competition-from-cheaper-evs-intensifies",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "BP",
-   "reason": "not selected by analyst: While BP plans to resume share buybacks, the stock is trading down due to a explicit warning of significantly lower Q4 oil trading results. The negative earning",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "BP Plans to Bring Back Billions in Buybacks, but Oil Trading Warning Spooks Investors",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64175128/bp-plans-to-bring-back-billions-in-buybacks-but-oil-trading-warning-spooks-investors",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "PANW",
-   "reason": "not selected by analyst: The article is an analysis of price volatility in Palo Alto Networks and its leveraged 2X ETF driven by margin concerns. There is no new material catalyst or he",
-   "score": null,
-   "confidence": 0.25,
-   "headline": "Palo Alto\u2019s AI Push Fuels PALU Rebound, But Shrinking Margins Put 2X ETF Bulls to the Test",
-   "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64171371/palo-altos-ai-push-fuels-palu-rebound-but-shrinking-margins-put-2x-etf-bulls-to-the-test",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "CVX",
-   "reason": "not selected by analyst: The article describes routine stock price decline driven by lower crude oil market prices rather than a specific positive corporate event.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "What's Going On With Chevron Stock On Tuesday?",
-   "url": "https://www.benzinga.com/markets/large-cap/26/12/64168870/whats-going-on-with-chevron-stock-on-tuesday",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "PLTR",
-   "reason": "not selected by analyst: The expanded partnership with Zeta Global lacks specific financial metrics or revenue commitments required to drive sustained outperformance beyond initial intr",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Palantir Expands Zeta Partnership To Help Businesses Train and Own Their AI Models",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64168417/palantir-expands-zeta-partnership-to-help-businesses-train-and-own-their-ai-models",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "ORCL",
-   "reason": "not selected by analyst: This is a recap of commentary from Oracle's earnings call regarding existing GPU provisioning rather than a new standalone catalyst.",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "QUICK SPARK: Meta\u2019s Muse AI Has a 100,000-GPU Secret. Oracle Just Revealed It",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64167662/meta-muse-ai-oracle-gpus",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "META",
-   "reason": "not selected by analyst: This is a general market recap explaining Meta's intraday share price movement following Oracle earnings and analyst rating changes.",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "What's Going On With Meta Platforms Stock Tuesday?",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64166822/whats-going-on-with-meta-platforms-stock-tuesday-3",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "XOM",
-   "reason": "not selected by analyst: ExxonMobil stock is declining due to falling crude oil prices, offering no long catalyst for traders.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Why Is ExxonMobil Stock Falling Tuesday?",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64164688/why-is-exxonmobil-stock-falling-tuesday",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "AVGO",
-   "reason": "not selected by analyst: The piece recaps Broadcom's price movement in reaction to general market recovery and previously announced earnings results from earlier in the week.",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Why Is Broadcom Stock Gaining Tuesday?",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64162327/why-is-broadcom-stock-gaining-tuesday-3",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "V",
-   "reason": "not selected by analyst: Visa reported that its Tap to Phone technology surpassed 1 billion transactions in 2026. While it highlights strong operational growth in contactless payments, ",
-   "score": null,
-   "confidence": 0.25,
-   "headline": "What's Going On With Visa Stock Tuesday?",
-   "url": "https://www.benzinga.com/markets/large-cap/26/12/64159552/whats-going-on-with-visa-stock-tuesday-2",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "VSAT",
-   "reason": "not selected by analyst: Viasat announced a multi-year partnership with the European Space Agency to develop low Earth orbit satellite technologies. Although strategically positive, the",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "Viasat Deepens European Space Ties With New Satellite Connectivity Deal",
-   "url": "https://www.benzinga.com/news/space/26/12/64158789/viasat-deepens-european-space-ties-with-new-satellite-connectivity-deal",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "SPY",
-   "reason": "not selected by analyst: This article provides general macro pre-market commentary regarding stock index futures and US producer price inflation data. It does not contain any actionable",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to China for Refinement\u2014 ORCL, NET, HEI in Focus (UPDATED)",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "NVDA",
-   "reason": "not selected by analyst: The article offers a backward-looking market recap analyzing Nvidia's past stock decline between October and December relative to the Nasdaq 100. It contains no",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Nvidia Lost Nearly Half Its Value. Why Didn\u2019t the Nasdaq 100 Follow?",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64156621/nvidia-nasdaq-100-divergence",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "GOOGL",
-   "reason": "not selected by analyst: This article discusses third-party web traffic data comparing ChatGPT, Google Gemini, and Meta. It represents general industry commentary rather than a concrete",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "ChatGPT Still Owns 56% Of AI Traffic. Google And Meta Want Something More Valuable",
-   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64156274/chatgpt-ai-traffic-google-meta",
-   "source": "benzinga_rss"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "CNK",
-   "reason": "not selected by analyst: The commentary reviews past Q3 earnings beats and historical price moves in December for Cinemark and Aveanna Healthcare. It is a recap of old events rather tha",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "+107%, +54%: Earnings and upgrades have these new December AI picks climbing fast By Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/107-54-earnings-and-upgrades-have-these-new-december-ai-picks-climbing-fast-5086796",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "VOYG",
-   "reason": "not selected by analyst: The article recaps an earnings call and guidance update from early November 2026, which is over a month old. It does not represent a new price-catalyzing event ",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "3 Things Investors Should Know about Voyager Technology's Q3 Earnings ...",
-   "url": "https://www.nasdaq.com/articles/3-things-investors-should-know-about-voyager-technologys-q3-earnings-call",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "AZN",
-   "reason": "not selected by analyst: AstraZeneca is the acquiring entity offering over $10 billion in cash to acquire Rhythm Pharmaceuticals. Large acquisitions typically exert downward or neutral ",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "AstraZeneca Bets Up to $11.3 Billion on Rhythm\u2019s Rare Disease Drugs",
-   "url": "https://www.nasdaq.com/articles/astrazeneca-bets-113-billion-rhythms-rare-disease-drugs",
-   "source": "nasdaq_com"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "LULU",
-   "reason": "not selected by analyst: The article is an analytical commentary on Lululemon exiting its footwear business by 2027 following past earnings results. It is an opinion/recap piece rather ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Lululemon Stock Is Near a 52-Week Low Heading Into a Pivotal Reset Year",
-   "url": "https://www.nasdaq.com/articles/lululemon-stock-near-52-week-low-heading-pivotal-reset-year",
-   "source": "nasdaq_com"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "NVDA",
-   "reason": "not selected by analyst: This news item recaps a delayed quarterly 10-Q filing from Dec 9, 2026, accompanied by commentary on investor trust. This is old news and describes a negative g",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "NVIDIA\u2019s Earnings Aren\u2019t the Problem\u2014It\u2019s the Growing Cost of Lost Trust",
-   "url": "https://www.nasdaq.com/articles/nvidias-earnings-arent-problem-its-growing-cost-lost-trust",
-   "source": "nasdaq_com"
-  },
-  {
-   "at": "2026-12-15T19:03:04Z",
-   "ticker": "PLAY",
-   "reason": "not selected by analyst: Dave & Buster's reported a decline in third-quarter comparable-store sales and adjusted earnings. Although food and beverage growth provided a modest revenue in",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "What Dave & Buster's Entertainment (PLAY) Said on Its Q3 Earnings Call",
-   "url": "https://www.nasdaq.com/articles/what-dave-busters-entertainment-play-said-its-q3-earnings-call",
-   "source": "nasdaq_com"
-  },
-  {
-   "at": "2026-12-15T19:03:05Z",
-   "ticker": "OCUL",
-   "reason": "rejected by risk gate: already up 12.3% vs previous close (> 8.0%), news likely priced in",
-   "score": 0.72,
-   "confidence": 0.72,
-   "headline": "Ocular Therapeutix Starts AXPAXLI FDA Submission After Fast Track ...",
-   "url": "https://www.nasdaq.com/articles/ocular-therapeutix-starts-axpaxli-fda-submission-after-fast-track-designation",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:03:05Z",
-   "ticker": "ORCL",
-   "reason": "rejected by risk gate: already up 10.8% vs previous close (> 8.0%), news likely priced in",
-   "score": 0.675,
-   "confidence": 0.75,
-   "headline": "What Oracle (ORCL) Said on Its Q2 Earnings Call",
-   "url": "https://www.nasdaq.com/articles/what-oracle-orcl-said-its-q2-earnings-call",
-   "source": "nasdaq_com"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "LCLN",
-   "reason": "screened out: average daily traded value $9.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Lincoln International Acts as Financial Advisor to Blackstone in SEDIVER Acquisition",
-   "url": "https://www.prnewswire.com/news-releases/maclean-power-systems-and-sediver-join-forces-to-expand-global-presence-and-strengthen-transmission-grid-solutions-offering-302968155.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "LCLN",
-   "reason": "screened out: average daily traded value $9.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Lincoln International Advises Singer Industrial on Acquisition by SunSource",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261215cg21171/sunsource-joins-forces-with-singer-industrial",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "TVK",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "CIBC Raises Price Target for TerraVest Industries Inc.",
-   "url": "https://www.marketscreener.com/news/terravest-industries-price-target-raised-to-ca-157-at-cibc-ce7850dfd98dfe23",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "FMCC",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Gateless Integrates Self-Employed Income Calculations with Freddie Mac API",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421625/0/en/gateless-integrates-with-the-freddie-mac-income-calculator-api.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "ATRL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "AtkinsR\u00e9alis Releases Economic Impact Assessment for CANDU Nuclear Technology Exports",
-   "url": "https://www.newswire.ca/news-releases/study-estimates-a-twin-unit-candu-export-project-would-add-33-8-billion-to-canada-s-gdp-855861828.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "ALA",
-   "reason": "screened out: price $2.78 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "AltaGas Ltd. Declares Dividend for Shareholders",
-   "url": "https://www.moomoo.com/hans/news/post/1007567489/altagas-ltd-to-go-ex-dividend-on-december-16th-2026",
-   "source": "alpaca_fiscal.ai"
-  },
   {
    "at": "2026-12-15T19:44:25Z",
    "ticker": "CCL.A",
@@ -18990,6 +18650,380 @@
    "url": "https://www.moomoo.com/hans/news/post/1007839309/sodexo-to-go-ex-dividend-on-december-18th-2026-with",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "ITH",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Ithaca Energy Announces Share Issuance for Employee Benefit Trust",
+   "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/issue-of-shares-to-ebt-and-total-voting-rights/9931662",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "RMV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Rightmove plc Receives Notification of Major Holdings",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416981-rightmove-plc-holding-s-in-company-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "EMG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Man Group plc Form 8.3 Disclosure regarding RHI Magnesita N.V.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423411/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "MAB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Mitchells & Butlers Files 2026 Annual Report and Notice of 2027 AGM",
+   "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/annual-report-2026/9931647",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "INF",
+   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Technomic Inc. Announces Leadership Transition",
+   "url": "https://www.einpresswire.com/article/962540960/technomic-marks-joe-pawlak-s-retirement-and-names-david-henkes-managing-principal",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "AXIN",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Axiom and the OpenSSL Foundation Announce the First Formal Proof of Functional Correctness for OpenSSL's TLS 1.3 Client",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27486201",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "VTU",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Vertu Motors Acquires Two UK Car Dealerships for \u00a315.6 Million",
+   "url": "https://www.marketscreener.com/news/vertu-motors-buys-two-uk-car-dealerships-for-gbp15-6-million-ce7850ddd98bf420",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "AMS",
+   "reason": "screened out: price $1.03 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Form 8.3 Disclosure by CGWL Regarding Advanced Medical Solutions Group plc",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422392/0/en/form-8-3-advanced-medical-solutions-group-plc-15-12-2026-cgwl.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "FTC",
+   "reason": "screened out: average daily traded value $2.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Filtronic Announces \u20ac5.9m Contract Win and H1 FY2027 Trading Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/filtronic--ftc/contract-win-and-half-year-trading-update/9930169",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "RPI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Raspberry Pi Shares Rise Amid Tech Sector Optimism",
+   "url": "https://tnonline.uol.com.br/noticias/economia/bolsas-da-europa-fecham-em-alta-com-recuperacao-de-tecnologia-e-decisoes-do-bce-e-boe-1183147",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "BYIT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Warburtons Deploys ControlUp ONE Platform Supplied by Bytes",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422402/0/en/warburtons-selects-controlup-one-to-simplify-it-operations-and-drive-digital-workspace-automation.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "SSPG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SSP Group plc: PDMR Dealing Notification",
+   "url": "https://www.investegate.co.uk/announcement/rns/ssp-group--sspg/director-pdmr-shareholding/9931411",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "ELIX",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Elixirr International plc Offer Period and Regulatory Dispensations",
+   "url": "https://www.ticker.app/news/rns/2026-12-16/Disclosure-Table/6185H",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "FGP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "FirstGroup plc Announces Appointment of CFO Ryan Mangold to MJ Gleeson plc Board",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70410678-firstgroup-plc-director-declaration-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "AVON",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Avon Protection Named as Industry Partner for U.S. Army High-Cut Helmet Modernization",
+   "url": "https://www.dvidshub.net/news/581680/army-advances-high-cut-helmet-modernization-better-protect-and-connect-soldiers",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "FSG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Foresight VCT PLC Announces Transaction in Own Securities",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423808/0/en/transaction-in-own-shares.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "PBEE",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "PensionBee Appoints Nicole DeFusco as Chief Marketing Officer U.S.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423575/0/en/pensionbee-appoints-nicole-defusco-as-chief-marketing-officer-us.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "HTG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Hunting PLC Announces Share Buyback Results",
+   "url": "https://www.investegate.co.uk/announcement/rns/hunting--htg/transaction-in-own-shares/9931648",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "GBG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Bank of America Corporation reduces stake in GB Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/gb-group--gbg/holding-s-in-company/9928847",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:12Z",
+   "ticker": "RSSS",
+   "reason": "screened out: price $3.15 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "3 Things to Know About Research Solutions' Q1",
+   "url": "https://www.nasdaq.com/articles/3-things-know-about-research-solutions-q1",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "TFSL",
+   "reason": "not selected by analyst: A director purchased $231,165 of TFSL stock on the open market. While insider buying can indicate confidence, standard open-market director purchases of this sc",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Insider buying: Weir Daniel F (director) bought $231,165 of TFSL stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/1381668/000193666326000012/0001936663-26-000012-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "APLD",
+   "reason": "not selected by analyst: The article is a routine price-move recap describing Thursday's rally in Applied Digital driven by a broader technology sector rebound. No new material catalyst",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Applied Digital Stock Is Gaining Thursday: What's Going On?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64263197/applied-digital-stock-is-gaining-thursday-whats-going-on",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "AAL",
+   "reason": "not selected by analyst: The news describes a debt restructuring agreement involving Swedish miner Grangex and Anglo American. The news item is mis-tagged with American Airlines (AAL) a",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "ARM",
+   "reason": "not selected by analyst: The article recaps an ongoing rally in Arm Holdings following partner announcements made on prior days alongside broader market strength. Because the catalyst i",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "What's Going on with Arm Holdings Stock Thursday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64262038/whats-going-on-with-arm-holdings-stock-thursday-6",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "WTW",
+   "reason": "not selected by analyst: Jefferies raised its price target on Willis Towers Watson from $401 to $436 while keeping a Buy rating. Routine price target adjustments without a major fundame",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "CFR",
+   "reason": "not selected by analyst: November Swiss watch export data indicates positive performance in Richemont's high-end luxury division, which already contributed to stock gains. Macro industr",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
+   "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "PSO",
+   "reason": "not selected by analyst: Pearson's venture capital arm participated in a $35 million Series B funding round for an AI startup. Minority venture investments are routine capital allocatio",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+   "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "VOD",
+   "reason": "not selected by analyst: Vodafone Greece outlined long-term strategic plans for 2027, including potential regional ICT acquisitions and fiber optics collaboration. Vague long-term strat",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "SNY",
+   "reason": "not selected by analyst: Sanofi signed a six-year active pharmaceutical ingredient (API) supply agreement with EUROAPI. Commercial supply agreements for ingredients are standard operati",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "ROP",
+   "reason": "not selected by analyst: AbbVie joined the Bio-Hermes-002 Alzheimer's study, which is a collaborative research initiative. Participation in early-stage observational research studies is",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "AbbVie Joins Bio-Hermes-002 Alzheimer's Study Alongside Roche",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership-o88fsc",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "CMPS",
+   "reason": "not selected by analyst: COMPASS Pathways announced an intention to donate supplies of COMP360 to the VA contingent upon future FDA approval. A pledge to donate commercial supplies if a",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
+   "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "AON",
+   "reason": "not selected by analyst: Aon served as an advisor for Enlight's \u20ac370 million acquisition of EEF. Acting as a transaction advisor is routine business for a large financial advisory firm ",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Aon Advises Enlight on Acquisition of EEF",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170600PRIMZONEFULLFEED9897889",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "BRSL",
+   "reason": "not selected by analyst: Brightstar Lottery extended its contract with WestLotto to upgrade Germany's central system. While positive for revenue visibility, the announcement lacks finan",
+   "score": null,
+   "confidence": 0.4,
+   "headline": "Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System",
+   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "ticker": "ARQQ",
+   "reason": "not selected by analyst: Arqit Quantum reported fiscal year 2026 revenues of $990,000. Although up from $530,000 in FY25, absolute revenue remains negligible for a public company, refle",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -20632,6 +20666,30 @@
    "tokens_in": 402,
    "tokens_out": 199,
    "usd": 0.000618
+  },
+  {
+   "at": "2026-12-17T18:05:24Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1549,
+   "tokens_out": 1844,
+   "usd": 0.005075
+  },
+  {
+   "at": "2026-12-17T18:05:35Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1288,
+   "tokens_out": 1617,
+   "usd": 0.004429
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 824,
+   "tokens_out": 802,
+   "usd": 0.002252
   }
  ],
  "snapshots": [
@@ -22453,6 +22511,14 @@
    "positions": 13,
    "open": true,
    "spy": 716.71
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "equity": 100598.74,
+   "cash": 52026.18,
+   "positions": 13,
+   "open": true,
+   "spy": 717.25
   }
  ],
  "news_seen": {
@@ -24460,7 +24526,41 @@
   "alp-146650111": "2026-12-17T17:23:23Z",
   "alp-146650110": "2026-12-17T17:23:31Z",
   "alp-146650102": "2026-12-17T17:23:31Z",
-  "alp-146650099": "2026-12-17T17:23:31Z"
+  "alp-146650099": "2026-12-17T17:23:31Z",
+  "alp-146734550": "2026-12-17T18:05:12Z",
+  "alp-146734548": "2026-12-17T18:05:12Z",
+  "alp-146734547": "2026-12-17T18:05:12Z",
+  "alp-146734546": "2026-12-17T18:05:12Z",
+  "alp-146734543": "2026-12-17T18:05:12Z",
+  "alp-146692810": "2026-12-17T18:05:12Z",
+  "alp-146692809": "2026-12-17T18:05:12Z",
+  "alp-146691371": "2026-12-17T18:05:12Z",
+  "alp-146691369": "2026-12-17T18:05:12Z",
+  "alp-146691368": "2026-12-17T18:05:12Z",
+  "alp-146691367": "2026-12-17T18:05:12Z",
+  "alp-146691365": "2026-12-17T18:05:12Z",
+  "alp-146691364": "2026-12-17T18:05:12Z",
+  "alp-146691363": "2026-12-17T18:05:12Z",
+  "alp-146691362": "2026-12-17T18:05:12Z",
+  "alp-146691361": "2026-12-17T18:05:12Z",
+  "alp-146691360": "2026-12-17T18:05:12Z",
+  "alp-146691359": "2026-12-17T18:05:12Z",
+  "alp-146691358": "2026-12-17T18:05:12Z",
+  "tav-ea3b75dbd9cc53b7": "2026-12-17T18:05:12Z",
+  "sec4-49679ff25ee93e72": "2026-12-17T18:05:24Z",
+  "benzinga_rss-897b21b66b97f3ce": "2026-12-17T18:05:24Z",
+  "alp-146736001": "2026-12-17T18:05:24Z",
+  "benzinga_rss-f8a1e3c9c1d1451c": "2026-12-17T18:05:24Z",
+  "alp-146736000": "2026-12-17T18:05:24Z",
+  "alp-146735999": "2026-12-17T18:05:24Z",
+  "alp-146734549": "2026-12-17T18:05:35Z",
+  "alp-146734545": "2026-12-17T18:05:35Z",
+  "alp-146734544": "2026-12-17T18:05:35Z",
+  "alp-146734542": "2026-12-17T18:05:35Z",
+  "alp-146692808": "2026-12-17T18:05:35Z",
+  "alp-146692807": "2026-12-17T18:05:35Z",
+  "alp-146691370": "2026-12-17T18:05:41Z",
+  "alp-146691366": "2026-12-17T18:05:41Z"
  },
  "reports": {
   "2026-12-15": {
@@ -24483,8 +24583,8 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-17T17:21:49Z",
-  "last_tick_at": "2026-12-17T17:49:46Z",
+  "last_scan_at": "2026-12-17T18:03:58Z",
+  "last_tick_at": "2026-12-17T18:05:41Z",
   "trade_seq": 53,
   "errors": [
    {
@@ -24651,9 +24751,19 @@
     "at": "2026-12-17T17:22:50Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-17T18:04:53Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-17T18:04:53Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 899,
+  "screened_out": 919,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -24665,7 +24775,7 @@
    }
   },
   "digest_upto": "2026-12-16T21:01:10Z",
-  "last_held_news_at": "2026-12-17T17:23:31Z",
+  "last_held_news_at": "2026-12-17T18:05:41Z",
   "orphans": {}
  },
  "scans": [
@@ -25201,6 +25311,35 @@
     "fed": 2,
     "tavily": 8
    }
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "fetched": 305,
+   "new_items": 34,
+   "routine_filings_skipped": 0,
+   "passed_screen": 14,
+   "evaluated": 14,
+   "above_threshold": 0,
+   "new_by_category": {
+    "regulatory": 1,
+    "announcement": 33
+   },
+   "new_by_source": {
+    "sec_form4": 1,
+    "tavily": 1,
+    "benzinga_rss": 2,
+    "alpaca_fiscal.ai": 30
+   },
+   "by_source": {
+    "sec_8k": 112,
+    "tavily": 6,
+    "tavily_econ": 8,
+    "prnewswire": 4,
+    "fed": 2,
+    "sec_form4": 1,
+    "benzinga_rss": 22,
+    "alpaca_fiscal.ai": 150
+   }
   }
  ],
  "alerts": [
@@ -25579,6 +25718,10 @@
   {
    "at": "2026-12-17T17:49:45Z",
    "text": "TRADE CLOSED WULF [T0041]: -4.11% ($-151.80). stop-loss hit (-4.1%). source alpaca_fiscal.ai trust 0.51 -> 0.44"
+  },
+  {
+   "at": "2026-12-17T18:05:41Z",
+   "text": "NEWS SCAN: 34 new items read, 14 passed screening, 14 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
@@ -25925,6 +26068,14 @@
    "url": "https://www.ebnet.co.za/the-grinch-the-hawks-and-the-hikes",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-4dbeb55d5306f46c",
+   "at": "2026-12-17T06:00:00Z",
+   "headline": "Nasdaq 100 forecast: What does today\u2019s CPI mean for US stocks?",
+   "url": "https://www.stonex.com/en-gb/news-and-analysis/nasdaq-100-forecast-what-does-today-s-cpi-mean-for-us-stocks",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-c70c774a8e6a0f03",
