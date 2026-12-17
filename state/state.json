@@ -917,7 +917,7 @@
   {
    "id": "T0018",
    "ticker": "GEV",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-16T15:23:51Z",
    "session_date": "2026-12-16",
    "news": {
@@ -960,7 +960,7 @@
     "submitted_at": "2026-12-16T15:23:52Z",
     "session_date": "2026-12-16",
     "qty_filled": 4.0,
-    "qty_held": 4.0,
+    "qty_held": 0.0,
     "price": 755.94,
     "filled_at": "2026-12-16T15:23:54.987970164Z"
    },
@@ -969,13 +969,20 @@
     "client_order_id": "anc-s-GEV-T0018-1",
     "reason": "take-profit hit (+6.5%)",
     "submitted_at": "2026-12-17T14:31:10Z",
-    "qty": 4
+    "qty": 4,
+    "price": 799.8075,
+    "filled_qty": 4.0,
+    "filled_at": "2026-12-17T14:35:02.148549684Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 175.47,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 5.803,
+   "closed_at": "2026-12-17T14:45:20Z",
+   "closed_session": "2026-12-17",
+   "learning": "source benzinga_rss trust 0.50 -> 0.58"
   },
   {
    "id": "T0019",
@@ -1658,7 +1665,7 @@
   {
    "id": "T0035",
    "ticker": "ACN",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-17T13:37:36Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1699,16 +1706,22 @@
     "qty_ordered": 16,
     "est_price": 219.5,
     "submitted_at": "2026-12-17T14:33:31Z",
-    "session_date": "2026-12-17"
+    "session_date": "2026-12-17",
+    "qty_filled": 16.0,
+    "qty_held": 16.0,
+    "price": 219.295,
+    "filled_at": "2026-12-17T14:34:54.020137634Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-18",
+   "deadline_at_entry": "2026-12-18"
   },
   {
    "id": "T0036",
    "ticker": "NUE",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-17T13:37:36Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1748,16 +1761,22 @@
     "qty_ordered": 13,
     "est_price": 245.71,
     "submitted_at": "2026-12-17T14:33:31Z",
-    "session_date": "2026-12-17"
+    "session_date": "2026-12-17",
+    "qty_filled": 13.0,
+    "qty_held": 13.0,
+    "price": 246.806923,
+    "filled_at": "2026-12-17T14:35:38.123920667Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-18",
+   "deadline_at_entry": "2026-12-18"
   },
   {
    "id": "T0037",
    "ticker": "ALL",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-17T14:33:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1797,16 +1816,22 @@
     "qty_ordered": 14,
     "est_price": 244.93,
     "submitted_at": "2026-12-17T14:33:31Z",
-    "session_date": "2026-12-17"
+    "session_date": "2026-12-17",
+    "qty_filled": 14.0,
+    "qty_held": 14.0,
+    "price": 246.78,
+    "filled_at": "2026-12-17T14:34:04.310193336Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-18",
+   "deadline_at_entry": "2026-12-18"
   },
   {
    "id": "T0038",
    "ticker": "FDS",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-17T14:33:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1847,11 +1872,17 @@
     "qty_ordered": 10,
     "est_price": 318.47,
     "submitted_at": "2026-12-17T14:33:31Z",
-    "session_date": "2026-12-17"
+    "session_date": "2026-12-17",
+    "qty_filled": 10.0,
+    "qty_held": 10.0,
+    "price": 317.48,
+    "filled_at": "2026-12-17T14:34:20.371022577Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-18",
+   "deadline_at_entry": "2026-12-18"
   }
  ],
  "decisions": [
@@ -17113,11 +17144,11 @@
    "history": []
   },
   "benzinga_rss": {
-   "trust": 0.5041,
+   "trust": 0.5808,
    "prior": 0.5,
-   "wins": 1,
+   "wins": 2,
    "losses": 1,
-   "trades": 2,
+   "trades": 3,
    "history": [
     {
      "at": "2026-12-15T19:44:08Z",
@@ -17134,6 +17165,14 @@
      "return_pct": 9.983,
      "old": 0.4243,
      "new": 0.5041
+    },
+    {
+     "at": "2026-12-17T14:45:20Z",
+     "trade_id": "T0018",
+     "ticker": "GEV",
+     "return_pct": 5.803,
+     "old": 0.5041,
+     "new": 0.5808
     }
    ]
   },
@@ -20068,6 +20107,14 @@
    "positions": 8,
    "open": true,
    "spy": 706.72
+  },
+  {
+   "at": "2026-12-17T14:45:24Z",
+   "equity": 100441.82,
+   "cash": 60741.13,
+   "positions": 11,
+   "open": true,
+   "spy": 708.07
   }
  ],
  "news_seen": {
@@ -21764,7 +21811,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-17T14:31:10Z",
-  "last_tick_at": "2026-12-17T14:33:38Z",
+  "last_tick_at": "2026-12-17T14:45:24Z",
   "trade_seq": 38,
   "errors": [
    {
@@ -22620,6 +22667,26 @@
   {
    "at": "2026-12-17T14:33:37Z",
    "text": "TRADE CLOSED QBTS [T0021]: +7.94% ($+280.16). take-profit hit (+8.5%). source alpaca_fiscal.ai trust 0.43 -> 0.51"
+  },
+  {
+   "at": "2026-12-17T14:45:20Z",
+   "text": "TRADE CLOSED GEV [T0018]: +5.80% ($+175.47). take-profit hit (+6.5%). source benzinga_rss trust 0.50 -> 0.58"
+  },
+  {
+   "at": "2026-12-17T14:45:20Z",
+   "text": "BOUGHT ACN [T0035]: 16 sh at $219.29. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-17T14:45:21Z",
+   "text": "BOUGHT NUE [T0036]: 13 sh at $246.81. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-17T14:45:21Z",
+   "text": "BOUGHT ALL [T0037]: 14 sh at $246.78. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-17T14:45:21Z",
+   "text": "BOUGHT FDS [T0038]: 10 sh at $317.48. Must be sold by close of 2026-12-18."
   }
  ],
  "macro": [
