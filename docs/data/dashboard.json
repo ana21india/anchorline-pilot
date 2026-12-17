@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T19:57:23Z",
+ "generated_at": "2026-12-17T20:12:53Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100628.65,
+  "equity": 100643.87,
   "cash": 52026.18,
-  "cash_pct": 51.7,
-  "invested": 48602.47,
-  "return_pct": 0.629,
-  "pnl": 628.65,
-  "day_change_pct": 0.913,
+  "cash_pct": 51.69,
+  "invested": 48617.69,
+  "return_pct": 0.644,
+  "pnl": 643.87,
+  "day_change_pct": 0.929,
   "completed_trades": 11,
   "open_positions": 13,
   "win_rate": 45.5,
@@ -20,44 +20,44 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-17",
-  "total_cost_usd": 0.8976
+  "total_cost_usd": 0.8984
  },
  "positions": [
   {
    "symbol": "ACN",
    "qty": 16.0,
    "avg_entry": 219.295,
-   "price": 214.795,
-   "value": 3436.72,
-   "weight_pct": 3.42,
-   "pnl_pct": -2.05
+   "price": 216.17,
+   "value": 3458.72,
+   "weight_pct": 3.44,
+   "pnl_pct": -1.43
   },
   {
    "symbol": "ALL",
    "qty": 14.0,
    "avg_entry": 246.78,
-   "price": 252.945,
-   "value": 3541.23,
+   "price": 253.27,
+   "value": 3545.78,
    "weight_pct": 3.52,
-   "pnl_pct": 2.5
+   "pnl_pct": 2.63
   },
   {
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.41,
-   "value": 4027.73,
+   "price": 11.415,
+   "value": 4029.495,
    "weight_pct": 4.0,
-   "pnl_pct": -0.95
+   "pnl_pct": -0.91
   },
   {
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 26.92,
-   "value": 3768.8,
-   "weight_pct": 3.75,
-   "pnl_pct": 3.54
+   "price": 26.835,
+   "value": 3756.9,
+   "weight_pct": 3.73,
+   "pnl_pct": 3.21
   },
   {
    "symbol": "CRTO",
@@ -72,73 +72,73 @@
    "symbol": "CTAS",
    "qty": 18.0,
    "avg_entry": 223.09,
-   "price": 223.89,
-   "value": 4030.02,
+   "price": 223.76,
+   "value": 4027.68,
    "weight_pct": 4.0,
-   "pnl_pct": 0.36
+   "pnl_pct": 0.3
   },
   {
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 113.7,
-   "value": 3183.6,
+   "price": 113.635,
+   "value": 3181.78,
    "weight_pct": 3.16,
-   "pnl_pct": 4.52
+   "pnl_pct": 4.46
   },
   {
    "symbol": "EXK",
    "qty": 482.0,
    "avg_entry": 8.26,
-   "price": 8.335,
-   "value": 4017.47,
-   "weight_pct": 3.99,
-   "pnl_pct": 0.91
+   "price": 8.315,
+   "value": 4007.83,
+   "weight_pct": 3.98,
+   "pnl_pct": 0.67
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.525,
-   "value": 4081.525,
-   "weight_pct": 4.06,
-   "pnl_pct": 0.38
+   "price": 14.5,
+   "value": 4074.5,
+   "weight_pct": 4.05,
+   "pnl_pct": 0.21
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 136.9,
-   "value": 3559.4,
+   "price": 137.17,
+   "value": 3566.42,
    "weight_pct": 3.54,
-   "pnl_pct": 1.26
+   "pnl_pct": 1.47
   },
   {
    "symbol": "NUE",
    "qty": 13.0,
    "avg_entry": 246.806923,
-   "price": 252.17,
-   "value": 3278.21,
+   "price": 252.61,
+   "value": 3283.93,
    "weight_pct": 3.26,
-   "pnl_pct": 2.17
+   "pnl_pct": 2.35
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 40.105,
-   "value": 4130.815,
+   "price": 40.155,
+   "value": 4135.965,
    "weight_pct": 4.11,
-   "pnl_pct": 1.94
+   "pnl_pct": 2.07
   },
   {
    "symbol": "UBSI",
    "qty": 87.0,
    "avg_entry": 41.24,
-   "price": 41.37,
-   "value": 3599.19,
+   "price": 41.39,
+   "value": 3600.93,
    "weight_pct": 3.58,
-   "pnl_pct": 0.32
+   "pnl_pct": 0.36
   }
  ],
  "trades": [
@@ -175,11 +175,7 @@
     "check_note": "could not check the link (HTTP 403)"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.60 >= 0.55 (confidence 0.68 x source trust 0.44/0.50)",
-    "ok liquidity: avg daily traded value $68M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -219,11 +215,7 @@
     "check_note": "could not check the link (HTTP 403)"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.3 h old (max 20 h): Benzinga (RSS)",
-    "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
-    "ok liquidity: avg daily traded value $142M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -262,11 +254,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $1,416M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -305,11 +293,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $722M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -348,11 +332,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $1,118M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -392,11 +372,7 @@
     "check_note": "could not check the link (HTTP 403)"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 3.9 h old (max 20 h): Benzinga (RSS)",
-    "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
-    "ok liquidity: avg daily traded value $73M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -435,11 +411,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 9.0 h old (max 20 h): Tavily web news",
-    "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $1,964M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -478,11 +450,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $370M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -521,11 +489,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $249M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -564,11 +528,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $87M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -607,11 +567,7 @@
     "category": "announcement"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
-    "ok liquidity: avg daily traded value $78M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -651,11 +607,7 @@
     "check_note": "could not check the link (HTTP 403)"
    },
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 4.9 h old (max 20 h): Benzinga (RSS)",
-    "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
-    "ok liquidity: avg daily traded value $219M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "note": null,
    "learning": null,
@@ -674,8 +626,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 11.31,
-   "return_pct": 0.32,
+   "pnl": 13.05,
+   "return_pct": 0.36,
    "confidence": 0.72,
    "trust": 0.5097,
    "score": 0.734,
@@ -773,8 +725,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 36.15,
-   "return_pct": 0.91,
+   "pnl": 26.51,
+   "return_pct": 0.67,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -823,8 +775,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 14.4,
-   "return_pct": 0.36,
+   "pnl": 12.06,
+   "return_pct": 0.3,
    "confidence": 0.85,
    "trust": 0.5097,
    "score": 0.8665,
@@ -923,8 +875,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 86.31,
-   "return_pct": 2.5,
+   "pnl": 90.86,
+   "return_pct": 2.63,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -972,8 +924,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 69.720001,
-   "return_pct": 2.17,
+   "pnl": 75.440001,
+   "return_pct": 2.35,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1021,8 +973,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -72.0,
-   "return_pct": -2.05,
+   "pnl": -50.0,
+   "return_pct": -1.43,
    "confidence": 0.85,
    "trust": 0.4243,
    "score": 0.7213,
@@ -1217,8 +1169,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 137.76,
-   "return_pct": 4.52,
+   "pnl": 135.94,
+   "return_pct": 4.46,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -1367,8 +1319,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 44.46,
-   "return_pct": 1.26,
+   "pnl": 51.48,
+   "return_pct": 1.47,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -1416,8 +1368,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 128.8,
-   "return_pct": 3.54,
+   "pnl": 116.9,
+   "return_pct": 3.21,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -1700,8 +1652,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -38.83,
-   "return_pct": -0.95,
+   "pnl": -37.065,
+   "return_pct": -0.91,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1748,8 +1700,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 15.455,
-   "return_pct": 0.38,
+   "pnl": 8.43,
+   "return_pct": 0.21,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1943,8 +1895,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 78.665014,
-   "return_pct": 1.94,
+   "pnl": 83.815014,
+   "return_pct": 2.07,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -9208,6 +9160,14 @@
  },
  "macro": [
   {
+   "id": "tave-b2f49ccaf6bcc41d",
+   "at": "2026-12-17T16:54:00Z",
+   "headline": "How Much More Expensive Is Christmas Dinner In 2026 - Newsweek",
+   "url": "https://www.newsweek.com/how-much-more-expensive-is-christmas-dinner-in-2026-12836008",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "fed-8bfcff3c68583960",
    "at": "2026-12-17T16:00:00Z",
    "headline": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
@@ -9228,6 +9188,14 @@
    "at": "2026-12-17T14:00:00Z",
    "headline": "Eurosystem staff macroeconomic projections for the euro area ...",
    "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-a2b26533bd213d51",
+   "at": "2026-12-17T13:30:30Z",
+   "headline": "Gold price nears $3,700/oz after U.S. weekly jobless claims fall to 181k - Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
    "source": "tavily_econ",
    "high": false
   },
@@ -9256,6 +9224,14 @@
    "high": false
   },
   {
+   "id": "tave-411647a571512168",
+   "at": "2026-12-17T11:31:29Z",
+   "headline": "The Pre-Market Rundown: December 17, 2026 - CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/17/the-pre-market-rundown-december-17-2026.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-4ef9dd5641eb558a",
    "at": "2026-12-17T11:00:00Z",
    "headline": "US flash PMI signals abrupt economic slowdown as manufacturing output ...",
@@ -9270,6 +9246,14 @@
    "url": "https://www.vantagemarkets.com/market-analysis/fomc-minutes-explained",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-f747aa7320405b94",
+   "at": "2026-12-17T09:48:00Z",
+   "headline": "Stock Market Today: Dow, Nasdaq Futures Jump on Tech Optimism \u2014 Live Updates - WSJ",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-834d922941a79c0a",
@@ -9412,38 +9396,6 @@
    "at": "2026-12-16T16:00:00Z",
    "headline": "Billing Code 6210-01-P FEDERAL RESERVE SYSTEM 12 CFR Part ...",
    "url": "https://public-inspection.federalregister.gov/2026-25722.pdf",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-e4bbae82ed170cde",
-   "at": "2026-12-16T16:00:00Z",
-   "headline": "The gift of paid holidays : The Economics Daily",
-   "url": "https://www.bls.gov/opub/ted/2026/the-gift-of-paid-holidays.htm",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-29e0fa629387afc4",
-   "at": "2026-12-16T15:52:07Z",
-   "headline": "HEPI: Colleges\u2019 costs up 4% in FY26 | Higher Ed Dive",
-   "url": "https://www.highereddive.com/news/hepi-colleges-costs-up-4-in-fy26/885962",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-422211008f1b1093",
-   "at": "2026-12-16T15:00:00Z",
-   "headline": "Retail sales flat but core spending stronger than expected",
-   "url": "https://realeconomy.rsmus.com/retail-sales-flat-but-core-spending-stronger-than-expected",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-22fc050d29f7ebd1",
-   "at": "2026-12-16T15:00:00Z",
-   "headline": "Fuel Falls, Inflation Stalls",
-   "url": "https://niesr.ac.uk/publications/fuel-falls-inflation-stalls",
    "source": "tavily_econ",
    "high": false
   }
@@ -10080,15 +10032,15 @@
   },
   {
    "date": "2026-12-17",
-   "llm_usd": 0.3761,
-   "calls": 83,
-   "tokens_in": 102289,
-   "tokens_out": 138148,
+   "llm_usd": 0.3769,
+   "calls": 84,
+   "tokens_in": 102639,
+   "tokens_out": 138430,
    "infra_usd": 0.0,
    "hosting_usd": 0.0,
    "data_usd": 0.0,
    "email_usd": 0.0,
-   "total_usd": 0.3761
+   "total_usd": 0.3769
   }
  ],
  "cost_by_purpose": {
@@ -10099,10 +10051,10 @@
    "usd": 0.892405
   },
   "held_news_review": {
-   "calls": 6,
-   "tokens_in": 2303,
-   "tokens_out": 1796,
-   "usd": 0.005181
+   "calls": 7,
+   "tokens_in": 2653,
+   "tokens_out": 2078,
+   "usd": 0.005991
   }
  },
  "llm_model": "gemini-3.5-flash",
@@ -10114,8 +10066,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3854.59,
-   "pnl": 24.08
+   "value": 3855.17,
+   "pnl": 24.66
   },
   {
    "id": 2,
@@ -10124,8 +10076,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9071.75,
-   "pnl": 56.67
+   "value": 9073.13,
+   "pnl": 58.05
   },
   {
    "id": 3,
@@ -10134,8 +10086,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8629.14,
-   "pnl": 53.91
+   "value": 8630.44,
+   "pnl": 55.21
   },
   {
    "id": 4,
@@ -10144,8 +10096,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11153.93,
-   "pnl": 69.68
+   "value": 11155.62,
+   "pnl": 71.37
   },
   {
    "id": 5,
@@ -10154,8 +10106,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5293.28,
-   "pnl": 33.07
+   "value": 5294.08,
+   "pnl": 33.87
   },
   {
    "id": 6,
@@ -10164,8 +10116,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5158.95,
-   "pnl": 32.23
+   "value": 5159.73,
+   "pnl": 33.01
   },
   {
    "id": 7,
@@ -10174,8 +10126,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9347.38,
-   "pnl": 58.4
+   "value": 9348.79,
+   "pnl": 59.81
   },
   {
    "id": 8,
@@ -10184,8 +10136,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8685.25,
-   "pnl": 54.26
+   "value": 8686.56,
+   "pnl": 55.57
   },
   {
    "id": 9,
@@ -10194,8 +10146,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5572.4,
-   "pnl": 34.81
+   "value": 5573.25,
+   "pnl": 35.66
   },
   {
    "id": 10,
@@ -10204,8 +10156,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8911.04,
-   "pnl": 55.67
+   "value": 8912.39,
+   "pnl": 57.02
   },
   {
    "id": 11,
@@ -10214,8 +10166,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6392.82,
-   "pnl": 39.94
+   "value": 6393.78,
+   "pnl": 40.9
   },
   {
    "id": 12,
@@ -10224,8 +10176,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9727.94,
-   "pnl": 60.77
+   "value": 9729.41,
+   "pnl": 62.24
   },
   {
    "id": 13,
@@ -10234,8 +10186,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3955.92,
-   "pnl": 24.71
+   "value": 3956.52,
+   "pnl": 25.31
   },
   {
    "id": 14,
@@ -10244,8 +10196,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4874.26,
-   "pnl": 30.45
+   "value": 4875.0,
+   "pnl": 31.19
   }
  ],
  "equity_curve": [
@@ -11438,19 +11390,14 @@
    "t": "2026-12-17T19:57:23Z",
    "equity": 100628.65,
    "spy": 717.615
+  },
+  {
+   "t": "2026-12-17T20:12:53Z",
+   "equity": 100643.87,
+   "spy": 718.23
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-17T15:57:17Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
-  {
-   "at": "2026-12-17T16:39:51Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-  },
   {
    "at": "2026-12-17T16:39:51Z",
    "where": "news:globenewswire",
@@ -11488,6 +11435,16 @@
   },
   {
    "at": "2026-12-17T19:30:10Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-17T20:12:27Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-17T20:12:27Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
