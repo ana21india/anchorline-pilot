@@ -4,7 +4,7 @@
   {
    "id": "T0001",
    "ticker": "NVO",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-15T15:52:11Z",
    "session_date": "2026-12-15",
    "news": {
@@ -44,11 +44,18 @@
     "price": 39.341262,
     "filled_at": "2026-12-15T15:52:19.008732401Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "6dc35441-a2bb-4305-b200-8ff2fda8d93d",
+    "client_order_id": "anc-s-NVO-T0001-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-17T20:25:49Z",
+    "qty": 103
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-17",
-   "deadline_at_entry": "2026-12-17"
+   "deadline_at_entry": "2026-12-17",
+   "sell_n": 1
   },
   {
    "id": "T0002",
@@ -255,7 +262,7 @@
   {
    "id": "T0005",
    "ticker": "MLTX",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-15T17:09:14Z",
    "session_date": "2026-12-15",
    "news": {
@@ -300,16 +307,23 @@
     "price": 14.47,
     "filled_at": "2026-12-15T17:09:16.505204402Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "1be9dca7-7775-4f5d-8441-9f94960e7556",
+    "client_order_id": "anc-s-MLTX-T0005-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-17T20:25:49Z",
+    "qty": 281
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-17",
-   "deadline_at_entry": "2026-12-17"
+   "deadline_at_entry": "2026-12-17",
+   "sell_n": 1
   },
   {
    "id": "T0006",
    "ticker": "CNH",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-15T18:19:36Z",
    "session_date": "2026-12-15",
    "news": {
@@ -354,11 +368,18 @@
     "price": 11.52,
     "filled_at": "2026-12-15T18:19:37.488746694Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "33f2334a-a54f-441c-9c7b-c67c77423364",
+    "client_order_id": "anc-s-CNH-T0006-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-17T20:25:49Z",
+    "qty": 353
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-17",
-   "deadline_at_entry": "2026-12-17"
+   "deadline_at_entry": "2026-12-17",
+   "sell_n": 1
   },
   {
    "id": "T0007",
@@ -22769,6 +22790,14 @@
    "positions": 13,
    "open": true,
    "spy": 718.23
+  },
+  {
+   "at": "2026-12-17T20:25:49Z",
+   "equity": 100631.33,
+   "cash": 52026.18,
+   "positions": 13,
+   "open": true,
+   "spy": 718.2
   }
  ],
  "news_seen": {
@@ -24936,7 +24965,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-17T19:29:03Z",
-  "last_tick_at": "2026-12-17T20:12:53Z",
+  "last_tick_at": "2026-12-17T20:25:49Z",
   "trade_seq": 54,
   "errors": [
    {
@@ -26164,6 +26193,18 @@
   {
    "at": "2026-12-17T19:33:03Z",
    "text": "NEWS SCAN: 150 new items read, 80 passed screening, 80 judged, 1 above the quality threshold.\n- Candidate: TVTX score 0.60 - CSL Vifor and Travere Therapeutics Announce Swissmedic Approval of FILSPARI\u00ae (sparsentan) for IgA Nephropathy (Alpaca News (Fiscal.Ai))"
+  },
+  {
+   "at": "2026-12-17T20:25:49Z",
+   "text": "SELL ORDER NVO [T0001]: 103 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-17T20:25:49Z",
+   "text": "SELL ORDER MLTX [T0005]: 281 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-17T20:25:49Z",
+   "text": "SELL ORDER CNH [T0006]: 353 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "macro": [
