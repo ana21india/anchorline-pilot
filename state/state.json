@@ -1831,7 +1831,7 @@
   {
    "id": "T0038",
    "ticker": "FDS",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T14:33:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1874,7 +1874,7 @@
     "submitted_at": "2026-12-17T14:33:31Z",
     "session_date": "2026-12-17",
     "qty_filled": 10.0,
-    "qty_held": 10.0,
+    "qty_held": 0.0,
     "price": 317.48,
     "filled_at": "2026-12-17T14:34:20.371022577Z"
    },
@@ -1883,13 +1883,20 @@
     "client_order_id": "anc-s-FDS-T0038-1",
     "reason": "stop-loss hit (-4.7%)",
     "submitted_at": "2026-12-17T17:44:55Z",
-    "qty": 10
+    "qty": 10,
+    "price": 302.167,
+    "filled_qty": 10.0,
+    "filled_at": "2026-12-17T17:44:58.00126541Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -153.13,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -4.823,
+   "closed_at": "2026-12-17T17:49:45Z",
+   "closed_session": "2026-12-17",
+   "learning": "source benzinga_rss trust 0.58 -> 0.51"
   },
   {
    "id": "T0039",
@@ -2005,7 +2012,7 @@
   {
    "id": "T0041",
    "ticker": "WULF",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T15:17:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -2047,7 +2054,7 @@
     "submitted_at": "2026-12-17T15:17:32Z",
     "session_date": "2026-12-17",
     "qty_filled": 345.0,
-    "qty_held": 345.0,
+    "qty_held": 0.0,
     "price": 10.71,
     "filled_at": "2026-12-17T15:17:36.259553041Z"
    },
@@ -2056,13 +2063,20 @@
     "client_order_id": "anc-s-WULF-T0041-1",
     "reason": "stop-loss hit (-4.1%)",
     "submitted_at": "2026-12-17T17:44:55Z",
-    "qty": 345
+    "qty": 345,
+    "price": 10.27,
+    "filled_qty": 345.0,
+    "filled_at": "2026-12-17T17:44:58.190216176Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -151.8,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -4.108,
+   "closed_at": "2026-12-17T17:49:45Z",
+   "closed_session": "2026-12-17",
+   "learning": "source alpaca_fiscal.ai trust 0.51 -> 0.44"
   },
   {
    "id": "T0042",
@@ -2148,7 +2162,7 @@
    "dollar_volume": 218762317.63375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.7 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2187,7 +2201,7 @@
    "dollar_volume": 78240050.72874999,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2226,7 +2240,7 @@
    "dollar_volume": 87486848.63125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2265,7 +2279,7 @@
    "dollar_volume": 249161535.25375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2304,7 +2318,7 @@
    "dollar_volume": 370019928.68875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2343,7 +2357,7 @@
    "dollar_volume": 1964134682.057875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 6.7 h old (max 20 h): Tavily web news",
+    "ok news is 6.8 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2383,7 +2397,7 @@
    "dollar_volume": 73076027.1575,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2422,7 +2436,7 @@
    "dollar_volume": 1118178635.74875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2461,7 +2475,7 @@
    "dollar_volume": 721558889.025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2500,7 +2514,7 @@
    "dollar_volume": 1415914634.4468749,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2540,7 +2554,7 @@
    "dollar_volume": 141523361.00125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.0 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.1 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $142M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -19020,11 +19034,11 @@
    "history": []
   },
   "benzinga_rss": {
-   "trust": 0.5808,
+   "trust": 0.507,
    "prior": 0.5,
    "wins": 2,
-   "losses": 1,
-   "trades": 3,
+   "losses": 2,
+   "trades": 4,
    "history": [
     {
      "at": "2026-12-15T19:44:08Z",
@@ -19049,6 +19063,14 @@
      "return_pct": 5.803,
      "old": 0.5041,
      "new": 0.5808
+    },
+    {
+     "at": "2026-12-17T17:49:45Z",
+     "trade_id": "T0038",
+     "ticker": "FDS",
+     "return_pct": -4.823,
+     "old": 0.5808,
+     "new": 0.507
     }
    ]
   },
@@ -19069,11 +19091,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.5097,
+   "trust": 0.4394,
    "prior": 0.5,
    "wins": 3,
-   "losses": 3,
-   "trades": 6,
+   "losses": 4,
+   "trades": 7,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -19122,6 +19144,14 @@
      "return_pct": 7.944,
      "old": 0.4305,
      "new": 0.5097
+    },
+    {
+     "at": "2026-12-17T17:49:45Z",
+     "trade_id": "T0041",
+     "ticker": "WULF",
+     "return_pct": -4.108,
+     "old": 0.5097,
+     "new": 0.4394
     }
    ]
   }
@@ -22415,6 +22445,14 @@
    "positions": 15,
    "open": true,
    "spy": 716.105
+  },
+  {
+   "at": "2026-12-17T17:49:46Z",
+   "equity": 100576.68,
+   "cash": 52026.18,
+   "positions": 13,
+   "open": true,
+   "spy": 716.71
   }
  ],
  "news_seen": {
@@ -24446,7 +24484,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-17T17:21:49Z",
-  "last_tick_at": "2026-12-17T17:44:56Z",
+  "last_tick_at": "2026-12-17T17:49:46Z",
   "trade_seq": 53,
   "errors": [
    {
@@ -25533,6 +25571,14 @@
   {
    "at": "2026-12-17T17:44:55Z",
    "text": "SELL ORDER WULF [T0041]: 345 sh. Reason: stop-loss hit (-4.1%)"
+  },
+  {
+   "at": "2026-12-17T17:49:45Z",
+   "text": "TRADE CLOSED FDS [T0038]: -4.82% ($-153.13). stop-loss hit (-4.7%). source benzinga_rss trust 0.58 -> 0.51"
+  },
+  {
+   "at": "2026-12-17T17:49:45Z",
+   "text": "TRADE CLOSED WULF [T0041]: -4.11% ($-151.80). stop-loss hit (-4.1%). source alpaca_fiscal.ai trust 0.51 -> 0.44"
   }
  ],
  "macro": [
