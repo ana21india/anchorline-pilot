@@ -2162,7 +2162,7 @@
    "dollar_volume": 218762317.63375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.5 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2201,7 +2201,7 @@
    "dollar_volume": 78240050.72874999,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2240,7 +2240,7 @@
    "dollar_volume": 87486848.63125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2279,7 +2279,7 @@
    "dollar_volume": 249161535.25375,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2318,7 +2318,7 @@
    "dollar_volume": 370019928.68875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2357,7 +2357,7 @@
    "dollar_volume": 1964134682.057875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 7.5 h old (max 20 h): Tavily web news",
+    "ok news is 7.8 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2397,7 +2397,7 @@
    "dollar_volume": 73076027.1575,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.8 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2436,7 +2436,7 @@
    "dollar_volume": 1118178635.74875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2475,7 +2475,7 @@
    "dollar_volume": 721558889.025,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2514,7 +2514,7 @@
    "dollar_volume": 1415914634.4468749,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2554,7 +2554,7 @@
    "dollar_volume": 141523361.00125,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.8 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.1 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $142M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -2567,96 +2567,6 @@
   }
  ],
  "decisions": [
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "CCL.A",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "CCL Industries Inc. Declares Dividend and Sets Ex-Dividend Date",
-   "url": "https://www.moomoo.com/hans/news/post/1007567515/ccl-industries-inc-to-go-ex-dividend-on-december-16th",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "ZARE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Ares Real Estate Income Trust Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1327978/000162828026079178/0001628280-26-079178-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "BHIC",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BioScience Health Innovations, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1784440/000109690626001982/0001096906-26-001982-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "SOARW",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "SOAR AI, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226056828/0001493152-26-056828-index.htm",
-   "source": "sec_8k"
-  },
-  {
-   "at": "2026-12-15T19:44:25Z",
-   "ticker": "KYTX",
-   "reason": "screened out: price $4.58 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Biotech Stocks with Important Catalysts Advancing Key Programs",
-   "url": "https://www.quantisnow.com/insight/biotech-stocks-with-important-catalysts-advancing-key-programs-6829211",
-   "source": "tavily"
-  },
-  {
-   "at": "2026-12-15T19:45:19Z",
-   "ticker": "FE",
-   "reason": "not selected by analyst: The announcement is a routine holiday safety public relations release and contains no material financial information. It has no bearing on FirstEnergy's stock p",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "FirstEnergy Issues Holiday Electrical Safety Reminder",
-   "url": "https://www.prnewswire.com/news-releases/firstenergy-urges-families-to-keep-electrical-safety-in-play-this-holiday-season-302967109.html",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:45:19Z",
-   "ticker": "FE",
-   "reason": "not selected by analyst: Morgan Stanley maintained its Overweight rating but lowered its price target from $55 to $53. A price target reduction is generally not a positive catalyst for ",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Morgan Stanley Adjusts FirstEnergy Price Target to $53",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-firstenergy-price-target-to-53-from-55-maintains-overweight-rating-ce7850dfd88df027",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:45:19Z",
-   "ticker": "FCPT",
-   "reason": "not selected by analyst: Raymond James initiated or issued a Neutral rating on Four Corners Property Trust. Neutral ratings do not provide a strong buying catalyst or positive catalyst ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Raymond James Issues Neutral Rating for Four Corners Property Trust",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/four-corners-property-trust-inc-raymond-james-gibt-eine-neutrale-bewertung-ab-ce7850ded08efe25",
-   "source": "alpaca_fiscal.ai"
-  },
-  {
-   "at": "2026-12-15T19:45:19Z",
-   "ticker": "CAI",
-   "reason": "not selected by analyst: Bank of America maintained a Buy rating but significantly cut its price target from $38 to $22. Such a sharp reduction in target price is typically viewed negat",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "BofA Adjusts Price Target on Caris Life Sciences to $22",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-caris-life-sciences-to-22-from-38-keeps-buy-rating-ce7850dfd98cfe20",
-   "source": "alpaca_fiscal.ai"
-  },
   {
    "at": "2026-12-15T19:45:19Z",
    "ticker": "ADPT",
@@ -19024,6 +18934,105 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:47:53Z",
+   "ticker": "SUNE",
+   "reason": "screened out: price $0.90 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "SUNation Energy, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-17T18:47:53Z",
+   "ticker": "VDTA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Soni Deven (Chairman, President and CEO) bought $251,001 of VDTA stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033264/000211633626000004/0002116336-26-000004-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-17T18:47:53Z",
+   "ticker": "AREC",
+   "reason": "screened out: price $1.31 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Rosen Law Firm Encourages American Resources Corporation Investors to Inquire About Securities Class Action Investigation - AREC",
+   "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-american-resources-corporation-investors-to-inquire-about-securities-class-action-investigation---arec-302970984.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:47:53Z",
+   "ticker": "SMR",
+   "reason": "screened out: price $2.65 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "NuScale Power Corporation (SMR) Class Action Lawsuit Seeks Recovery for Investors; January 11, 2027 Deadline- Contact Kessler Topaz Meltzer & Check, LLP",
+   "url": "https://www.prnewswire.com/news-releases/nuscale-power-corporation-smr-class-action-lawsuit-seeks-recovery-for-investors-january-11-2027-deadline--contact-kessler-topaz-meltzer--check-llp-302970954.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:47:53Z",
+   "ticker": "RUBI",
+   "reason": "screened out: price $0.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Rubico Inc. Announces Agreed Terms for EUR 28.0 Million Financing of its Newbuilding Megayacht, Fully Funding the Yacht\u2019s Remaining Capital Expenditures",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423977/0/en/rubico-inc-announces-agreed-terms-for-eur-28-0-million-financing-of-its-newbuilding-megayacht-fully-funding-the-yacht-s-remaining-capital-expenditures.html",
+   "source": "globenewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:47:53Z",
+   "ticker": "TSQ",
+   "reason": "screened out: price $0.99 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Townsquare and Eagle Communications Partner to Bring Digital Advertising Solutions to Rural Communities",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423949/0/en/townsquare-and-eagle-communications-partner-to-bring-digital-advertising-solutions-to-rural-communities.html",
+   "source": "globenewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:48:01Z",
+   "ticker": "UNF",
+   "reason": "not selected by analyst: The news primarily details earnings results for Cintas (CTAS), which is not listed in the item's tickers. While Cintas reiterated its stance on acquiring UniFir",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Cintas Boosts Profit Forecast on Strong Demand, Stands Firm on UniFirst Acquisition",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/64266146/cintas-boosts-profit-forecast-on-strong-demand-stands-firm-on-unifirst-acquisition",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:48:01Z",
+   "ticker": "CLBT",
+   "reason": "not selected by analyst: Cellebrite announced an on-premises expansion (Genesis On-Premises) of its agentic AI platform for offline investigative agencies. This represents a routine pro",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Cellebrite \u00e9tend la port\u00e9e de sa plateforme d'IA agentique avec Genesis On-Premises",
+   "url": "https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-17T18:48:01Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: This article is a backward-looking market recap of a 10% stock surge that already occurred during the previous trading session following political comments rega",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day",
+   "source": "benzinga_rss",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -20690,6 +20699,22 @@
    "tokens_in": 824,
    "tokens_out": 802,
    "usd": 0.002252
+  },
+  {
+   "at": "2026-12-17T18:48:01Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1247,
+   "tokens_out": 1443,
+   "usd": 0.003982
+  },
+  {
+   "at": "2026-12-17T18:48:04Z",
+   "purpose": "held_news_review",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 379,
+   "tokens_out": 274,
+   "usd": 0.000799
   }
  ],
  "snapshots": [
@@ -22535,6 +22560,14 @@
    "positions": 13,
    "open": true,
    "spy": 717.65
+  },
+  {
+   "at": "2026-12-17T18:48:05Z",
+   "equity": 100589.36,
+   "cash": 52026.18,
+   "positions": 13,
+   "open": true,
+   "spy": 716.85
   }
  ],
  "news_seen": {
@@ -24576,7 +24609,16 @@
   "alp-146692808": "2026-12-17T18:05:35Z",
   "alp-146692807": "2026-12-17T18:05:35Z",
   "alp-146691370": "2026-12-17T18:05:41Z",
-  "alp-146691366": "2026-12-17T18:05:41Z"
+  "alp-146691366": "2026-12-17T18:05:41Z",
+  "sec-4fafb381ba5d4749": "2026-12-17T18:47:53Z",
+  "sec4-d18636282970e50a": "2026-12-17T18:47:53Z",
+  "prnewswire-be58ae122e0d0ac6": "2026-12-17T18:47:53Z",
+  "prnewswire-5f8dc96c6ef9deb0": "2026-12-17T18:47:53Z",
+  "globenewswire-29f1fe96a5270a52": "2026-12-17T18:47:53Z",
+  "globenewswire-7c0eae97e21b9c6c": "2026-12-17T18:47:53Z",
+  "benzinga_rss-3a8b898a2456fb67": "2026-12-17T18:48:01Z",
+  "prnewswire-3c364e27749d8aa9": "2026-12-17T18:48:01Z",
+  "benzinga_rss-039b53f38b9839fc": "2026-12-17T18:48:01Z"
  },
  "reports": {
   "2026-12-15": {
@@ -24599,8 +24641,8 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-17T18:03:58Z",
-  "last_tick_at": "2026-12-17T18:32:15Z",
+  "last_scan_at": "2026-12-17T18:46:40Z",
+  "last_tick_at": "2026-12-17T18:48:05Z",
   "trade_seq": 53,
   "errors": [
    {
@@ -24777,9 +24819,14 @@
     "at": "2026-12-17T18:04:53Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-17T18:47:37Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
    }
   ],
-  "screened_out": 919,
+  "screened_out": 925,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -24791,7 +24838,7 @@
    }
   },
   "digest_upto": "2026-12-16T21:01:10Z",
-  "last_held_news_at": "2026-12-17T18:05:41Z",
+  "last_held_news_at": "2026-12-17T18:48:01Z",
   "orphans": {}
  },
  "scans": [
@@ -25356,6 +25403,37 @@
     "benzinga_rss": 22,
     "alpaca_fiscal.ai": 150
    }
+  },
+  {
+   "at": "2026-12-17T18:48:01Z",
+   "fetched": 284,
+   "new_items": 9,
+   "routine_filings_skipped": 0,
+   "passed_screen": 3,
+   "evaluated": 3,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 7,
+    "regulatory": 2
+   },
+   "new_by_source": {
+    "benzinga_rss": 2,
+    "prnewswire": 3,
+    "sec_form4": 1,
+    "sec_8k": 1,
+    "globenewswire": 2
+   },
+   "by_source": {
+    "benzinga_rss": 23,
+    "tavily_econ": 8,
+    "alpaca_fiscal.ai": 150,
+    "prnewswire": 6,
+    "sec_form4": 1,
+    "sec_8k": 86,
+    "tavily": 6,
+    "fed": 2,
+    "globenewswire": 2
+   }
   }
  ],
  "alerts": [
@@ -25738,6 +25816,10 @@
   {
    "at": "2026-12-17T18:05:41Z",
    "text": "NEWS SCAN: 34 new items read, 14 passed screening, 14 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-17T18:48:01Z",
+   "text": "NEWS SCAN: 9 new items read, 3 passed screening, 3 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
@@ -26204,6 +26286,8 @@
   "alp-145817494": "2026-12-16T19:38:53Z",
   "sec-47b87225bc611c29": "2026-12-17T14:33:31Z",
   "benzinga_rss-0c4f8f4e051486bf": "2026-12-17T14:33:31Z",
-  "tav-4196216e0945840b": "2026-12-17T17:23:34Z"
+  "tav-4196216e0945840b": "2026-12-17T17:23:34Z",
+  "tav-d5b0135deb87aeef": "2026-12-17T18:48:04Z",
+  "tav-7f27a6c3ccb66436": "2026-12-17T18:48:04Z"
  }
 }
