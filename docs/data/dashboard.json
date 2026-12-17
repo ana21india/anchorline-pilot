@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T19:43:58Z",
+ "generated_at": "2026-12-17T19:57:23Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100597.77,
+  "equity": 100628.65,
   "cash": 52026.18,
-  "cash_pct": 51.72,
-  "invested": 48571.59,
-  "return_pct": 0.598,
-  "pnl": 597.77,
-  "day_change_pct": 0.882,
+  "cash_pct": 51.7,
+  "invested": 48602.47,
+  "return_pct": 0.629,
+  "pnl": 628.65,
+  "day_change_pct": 0.913,
   "completed_trades": 11,
   "open_positions": 13,
   "win_rate": 45.5,
@@ -27,37 +27,37 @@
    "symbol": "ACN",
    "qty": 16.0,
    "avg_entry": 219.295,
-   "price": 215.2,
-   "value": 3443.2,
+   "price": 214.795,
+   "value": 3436.72,
    "weight_pct": 3.42,
-   "pnl_pct": -1.87
+   "pnl_pct": -2.05
   },
   {
    "symbol": "ALL",
    "qty": 14.0,
    "avg_entry": 246.78,
-   "price": 252.5575,
-   "value": 3535.805,
-   "weight_pct": 3.51,
-   "pnl_pct": 2.34
+   "price": 252.945,
+   "value": 3541.23,
+   "weight_pct": 3.52,
+   "pnl_pct": 2.5
   },
   {
    "symbol": "CNH",
    "qty": 353.0,
    "avg_entry": 11.52,
-   "price": 11.405,
-   "value": 4025.965,
+   "price": 11.41,
+   "value": 4027.73,
    "weight_pct": 4.0,
-   "pnl_pct": -1.0
+   "pnl_pct": -0.95
   },
   {
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 26.86,
-   "value": 3760.4,
-   "weight_pct": 3.74,
-   "pnl_pct": 3.31
+   "price": 26.92,
+   "value": 3768.8,
+   "weight_pct": 3.75,
+   "pnl_pct": 3.54
   },
   {
    "symbol": "CRTO",
@@ -72,73 +72,73 @@
    "symbol": "CTAS",
    "qty": 18.0,
    "avg_entry": 223.09,
-   "price": 223.75,
-   "value": 4027.5,
+   "price": 223.89,
+   "value": 4030.02,
    "weight_pct": 4.0,
-   "pnl_pct": 0.3
+   "pnl_pct": 0.36
   },
   {
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 113.72,
-   "value": 3184.16,
-   "weight_pct": 3.17,
-   "pnl_pct": 4.54
+   "price": 113.7,
+   "value": 3183.6,
+   "weight_pct": 3.16,
+   "pnl_pct": 4.52
   },
   {
    "symbol": "EXK",
    "qty": 482.0,
    "avg_entry": 8.26,
-   "price": 8.315,
-   "value": 4007.83,
-   "weight_pct": 3.98,
-   "pnl_pct": 0.67
+   "price": 8.335,
+   "value": 4017.47,
+   "weight_pct": 3.99,
+   "pnl_pct": 0.91
   },
   {
    "symbol": "MLTX",
    "qty": 281.0,
    "avg_entry": 14.47,
-   "price": 14.545,
-   "value": 4087.145,
+   "price": 14.525,
+   "value": 4081.525,
    "weight_pct": 4.06,
-   "pnl_pct": 0.52
+   "pnl_pct": 0.38
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 136.81,
-   "value": 3557.06,
+   "price": 136.9,
+   "value": 3559.4,
    "weight_pct": 3.54,
-   "pnl_pct": 1.2
+   "pnl_pct": 1.26
   },
   {
    "symbol": "NUE",
    "qty": 13.0,
    "avg_entry": 246.806923,
-   "price": 251.425,
-   "value": 3268.525,
-   "weight_pct": 3.25,
-   "pnl_pct": 1.87
+   "price": 252.17,
+   "value": 3278.21,
+   "weight_pct": 3.26,
+   "pnl_pct": 2.17
   },
   {
    "symbol": "NVO",
    "qty": 103.0,
    "avg_entry": 39.341262,
-   "price": 40.06,
-   "value": 4126.18,
-   "weight_pct": 4.1,
-   "pnl_pct": 1.83
+   "price": 40.105,
+   "value": 4130.815,
+   "weight_pct": 4.11,
+   "pnl_pct": 1.94
   },
   {
    "symbol": "UBSI",
    "qty": 87.0,
    "avg_entry": 41.24,
-   "price": 41.38,
-   "value": 3600.06,
+   "price": 41.37,
+   "value": 3599.19,
    "weight_pct": 3.58,
-   "pnl_pct": 0.34
+   "pnl_pct": 0.32
   }
  ],
  "trades": [
@@ -176,7 +176,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.60 >= 0.55 (confidence 0.68 x source trust 0.44/0.50)",
     "ok liquidity: avg daily traded value $68M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -220,7 +220,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.0 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.3 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.87 >= 0.55 (confidence 0.75 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $142M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -263,7 +263,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,416M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -306,7 +306,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $722M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -349,7 +349,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $1,118M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -393,7 +393,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.7 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 3.9 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.81 >= 0.55 (confidence 0.70 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $73M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -436,7 +436,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 8.7 h old (max 20 h): Tavily web news",
+    "ok news is 9.0 h old (max 20 h): Tavily web news",
     "ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,964M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -479,7 +479,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 5.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.65 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $370M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -522,7 +522,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 5.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.73 >= 0.55 (confidence 0.72 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $249M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -565,7 +565,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 5.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.56 >= 0.55 (confidence 0.55 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $87M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -608,7 +608,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 5.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.51/0.50)",
     "ok liquidity: avg daily traded value $78M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -652,7 +652,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.7 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 4.9 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.72 >= 0.55 (confidence 0.62 x source trust 0.58/0.50)",
     "ok liquidity: avg daily traded value $219M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -674,8 +674,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 12.18,
-   "return_pct": 0.34,
+   "pnl": 11.31,
+   "return_pct": 0.32,
    "confidence": 0.72,
    "trust": 0.5097,
    "score": 0.734,
@@ -773,8 +773,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 26.51,
-   "return_pct": 0.67,
+   "pnl": 36.15,
+   "return_pct": 0.91,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -823,8 +823,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 11.88,
-   "return_pct": 0.3,
+   "pnl": 14.4,
+   "return_pct": 0.36,
    "confidence": 0.85,
    "trust": 0.5097,
    "score": 0.8665,
@@ -923,8 +923,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 80.885,
-   "return_pct": 2.34,
+   "pnl": 86.31,
+   "return_pct": 2.5,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -972,8 +972,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 60.035001,
-   "return_pct": 1.87,
+   "pnl": 69.720001,
+   "return_pct": 2.17,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1021,8 +1021,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -65.52,
-   "return_pct": -1.87,
+   "pnl": -72.0,
+   "return_pct": -2.05,
    "confidence": 0.85,
    "trust": 0.4243,
    "score": 0.7213,
@@ -1217,8 +1217,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 138.32,
-   "return_pct": 4.54,
+   "pnl": 137.76,
+   "return_pct": 4.52,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -1367,8 +1367,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 42.12,
-   "return_pct": 1.2,
+   "pnl": 44.46,
+   "return_pct": 1.26,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -1416,8 +1416,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 120.4,
-   "return_pct": 3.31,
+   "pnl": 128.8,
+   "return_pct": 3.54,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -1700,8 +1700,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": -40.595,
-   "return_pct": -1.0,
+   "pnl": -38.83,
+   "return_pct": -0.95,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1748,8 +1748,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 21.075,
-   "return_pct": 0.52,
+   "pnl": 15.455,
+   "return_pct": 0.38,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -1943,8 +1943,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-17",
-   "pnl": 74.030014,
-   "return_pct": 1.83,
+   "pnl": 78.665014,
+   "return_pct": 1.94,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -10114,8 +10114,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3853.41,
-   "pnl": 22.9
+   "value": 3854.59,
+   "pnl": 24.08
   },
   {
    "id": 2,
@@ -10124,8 +10124,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9068.97,
-   "pnl": 53.89
+   "value": 9071.75,
+   "pnl": 56.67
   },
   {
    "id": 3,
@@ -10134,8 +10134,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8626.49,
-   "pnl": 51.26
+   "value": 8629.14,
+   "pnl": 53.91
   },
   {
    "id": 4,
@@ -10144,8 +10144,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11150.51,
-   "pnl": 66.26
+   "value": 11153.93,
+   "pnl": 69.68
   },
   {
    "id": 5,
@@ -10154,8 +10154,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5291.65,
-   "pnl": 31.44
+   "value": 5293.28,
+   "pnl": 33.07
   },
   {
    "id": 6,
@@ -10164,8 +10164,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5157.37,
-   "pnl": 30.65
+   "value": 5158.95,
+   "pnl": 32.23
   },
   {
    "id": 7,
@@ -10174,8 +10174,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9344.51,
-   "pnl": 55.53
+   "value": 9347.38,
+   "pnl": 58.4
   },
   {
    "id": 8,
@@ -10184,8 +10184,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8682.58,
-   "pnl": 51.59
+   "value": 8685.25,
+   "pnl": 54.26
   },
   {
    "id": 9,
@@ -10194,8 +10194,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5570.69,
-   "pnl": 33.1
+   "value": 5572.4,
+   "pnl": 34.81
   },
   {
    "id": 10,
@@ -10204,8 +10204,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8908.3,
-   "pnl": 52.93
+   "value": 8911.04,
+   "pnl": 55.67
   },
   {
    "id": 11,
@@ -10214,8 +10214,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6390.86,
-   "pnl": 37.98
+   "value": 6392.82,
+   "pnl": 39.94
   },
   {
    "id": 12,
@@ -10224,8 +10224,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9724.96,
-   "pnl": 57.79
+   "value": 9727.94,
+   "pnl": 60.77
   },
   {
    "id": 13,
@@ -10234,8 +10234,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3954.71,
-   "pnl": 23.5
+   "value": 3955.92,
+   "pnl": 24.71
   },
   {
    "id": 14,
@@ -10244,8 +10244,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4872.76,
-   "pnl": 28.95
+   "value": 4874.26,
+   "pnl": 30.45
   }
  ],
  "equity_curve": [
@@ -11433,6 +11433,11 @@
    "t": "2026-12-17T19:43:58Z",
    "equity": 100597.77,
    "spy": 717.18
+  },
+  {
+   "t": "2026-12-17T19:57:23Z",
+   "equity": 100628.65,
+   "spy": 717.615
   }
  ],
  "errors": [
