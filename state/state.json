@@ -19305,7 +19305,7 @@
  "rules": {
   "active": {
    "trading_paused": false,
-   "max_position_pct": 10.0,
+   "max_position_pct": 5.0,
    "entry_max_pct": 4.5,
    "entry_min_pct": 3.0,
    "trim_trigger_pct": 9.8,
@@ -19331,8 +19331,23 @@
    "disabled_sources": [],
    "extra_guidance": ""
   },
-  "changes": [],
-  "overrides": {}
+  "changes": [
+   {
+    "at": "2026-12-18T12:20:54Z",
+    "email_subject": "Change to pilot conditions: 5% limit per stock",
+    "summary": "Set maximum position size per stock to 5% of portfolio.",
+    "changes": {
+     "max_position_pct": {
+      "old": 10.0,
+      "new": 5.0
+     }
+    },
+    "refused": []
+   }
+  ],
+  "overrides": {
+   "max_position_pct": 5.0
+  }
  },
  "emails": [
   {
@@ -19370,13 +19385,25 @@
    "auth": "pass",
    "category": "ignored",
    "action": "Not from the authorised address; logged, not acted on."
+  },
+  {
+   "received_at": "2026-12-18T12:20:49Z",
+   "from": "squad_1@pg27.mesaschool.co",
+   "subject": "Change to pilot conditions: 5% limit per stock",
+   "date": "Fri, 18 Dec 2026 04:17:21 -0800",
+   "auth": "pass",
+   "category": "condition_change",
+   "summary": "Set maximum position size per stock to 5% of portfolio.",
+   "action": "Applied: max_position_pct",
+   "replied": true
   }
  ],
  "processed_message_ids": [
   "<3eb3dc4c8658fe9f72728a40dad45957b3f17827-20079894-111880109@google.com>",
   "<4F1_P4p05tpOZSc3AqnRrQ@notifications.google.com>",
   "<3Lqh4TJI5htHttlvAizUfw@notifications.google.com>",
-  "<XvB3G_LWh3kfiqc7Kaha1g@notifications.google.com>"
+  "<XvB3G_LWh3kfiqc7Kaha1g@notifications.google.com>",
+  "<CAM5WtmZt-8LB92ScOpDpaasfZEwp5mDzn7nucUYW2bEb8XUkYg@mail.gmail.com>"
  ],
  "costs": [
   {
@@ -20946,6 +20973,14 @@
    "tokens_in": 350,
    "tokens_out": 282,
    "usd": 0.00081
+  },
+  {
+   "at": "2026-12-18T12:20:54Z",
+   "purpose": "email_triage",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 2331,
+   "tokens_out": 659,
+   "usd": 0.002347
   }
  ],
  "snapshots": [
@@ -23407,6 +23442,14 @@
    "positions": 10,
    "open": false,
    "spy": 719.07
+  },
+  {
+   "at": "2026-12-18T12:20:55Z",
+   "equity": 100615.31,
+   "cash": 64268.37,
+   "positions": 10,
+   "open": false,
+   "spy": 719.07
   }
  ],
  "news_seen": {
@@ -25574,7 +25617,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-17T19:29:03Z",
-  "last_tick_at": "2026-12-18T12:06:19Z",
+  "last_tick_at": "2026-12-18T12:20:55Z",
   "trade_seq": 54,
   "errors": [
    {
@@ -26840,6 +26883,10 @@
   {
    "at": "2026-12-17T20:39:58Z",
    "text": "TRADE CLOSED CNH [T0006]: -1.04% ($-42.36). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.50 -> 0.47"
+  },
+  {
+   "at": "2026-12-18T12:20:54Z",
+   "text": "RULE CHANGE applied from Karthik's email:\n- max_position_pct: 10.0 -> 5.0"
   }
  ],
  "macro": [
