@@ -3174,7 +3174,7 @@
    "dollar_volume": 686562011.1323,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.4 h old (max 20 h): PR Newswire",
+    "ok news is 2.5 h old (max 20 h): PR Newswire",
     "ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $687M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -24728,6 +24728,14 @@
    "positions": 17,
    "open": true,
    "spy": 727.87
+  },
+  {
+   "at": "2026-12-18T17:34:47Z",
+   "equity": 101323.56,
+   "cash": 40902.2,
+   "positions": 17,
+   "open": true,
+   "spy": 727.38
   }
  ],
  "news_seen": {
@@ -27545,7 +27553,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T17:29:10Z",
-  "last_tick_at": "2026-12-18T17:31:09Z",
+  "last_tick_at": "2026-12-18T17:34:47Z",
   "trade_seq": 66,
   "errors": [
    {
