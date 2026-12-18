@@ -1763,7 +1763,7 @@
   {
    "id": "T0036",
    "ticker": "NUE",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T13:37:36Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1805,7 +1805,7 @@
     "submitted_at": "2026-12-17T14:33:31Z",
     "session_date": "2026-12-17",
     "qty_filled": 13.0,
-    "qty_held": 13.0,
+    "qty_held": 0.0,
     "price": 246.806923,
     "filled_at": "2026-12-17T14:35:38.123920667Z"
    },
@@ -1814,13 +1814,20 @@
     "client_order_id": "anc-s-NUE-T0036-1",
     "reason": "take-profit hit (+6.3%)",
     "submitted_at": "2026-12-18T17:06:20Z",
-    "qty": 13
+    "qty": 13,
+    "price": 262.29,
+    "filled_qty": 13.0,
+    "filled_at": "2026-12-18T17:06:24.108136031Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 201.28,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 6.273,
+   "closed_at": "2026-12-18T17:20:38Z",
+   "closed_session": "2026-12-18",
+   "learning": "source prnewswire trust 0.50 -> 0.58"
   },
   {
    "id": "T0037",
@@ -3089,7 +3096,7 @@
    "dollar_volume": 39426928.74,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.72 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3128,7 +3135,7 @@
    "dollar_volume": 3617063965.0,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 2.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.70 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $3,617M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3167,7 +3174,7 @@
    "dollar_volume": 686562011.1323,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.0 h old (max 20 h): PR Newswire",
+    "ok news is 2.2 h old (max 20 h): PR Newswire",
     "ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $687M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -19699,12 +19706,21 @@
    "history": []
   },
   "prnewswire": {
-   "trust": 0.5,
+   "trust": 0.5776,
    "prior": 0.5,
-   "wins": 0,
+   "wins": 1,
    "losses": 0,
-   "trades": 0,
-   "history": []
+   "trades": 1,
+   "history": [
+    {
+     "at": "2026-12-18T17:20:38Z",
+     "trade_id": "T0036",
+     "ticker": "NUE",
+     "return_pct": 6.273,
+     "old": 0.5,
+     "new": 0.5776
+    }
+   ]
   },
   "globenewswire": {
    "trust": 0.5,
@@ -24625,6 +24641,14 @@
    "positions": 18,
    "open": true,
    "spy": 727.77
+  },
+  {
+   "at": "2026-12-18T17:20:39Z",
+   "equity": 101358.26,
+   "cash": 40902.2,
+   "positions": 17,
+   "open": true,
+   "spy": 727.84
   }
  ],
  "news_seen": {
@@ -27370,7 +27394,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T16:52:00Z",
-  "last_tick_at": "2026-12-18T17:06:20Z",
+  "last_tick_at": "2026-12-18T17:20:39Z",
   "trade_seq": 65,
   "errors": [
    {
@@ -28920,6 +28944,10 @@
   {
    "at": "2026-12-18T17:06:20Z",
    "text": "SELL ORDER NUE [T0036]: 13 sh. Reason: take-profit hit (+6.3%)"
+  },
+  {
+   "at": "2026-12-18T17:20:38Z",
+   "text": "TRADE CLOSED NUE [T0036]: +6.27% ($+201.28). take-profit hit (+6.3%). source prnewswire trust 0.50 -> 0.58"
   }
  ],
  "macro": [
