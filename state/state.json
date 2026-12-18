@@ -3308,7 +3308,7 @@
   {
    "id": "T0063",
    "ticker": "AMLX",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T15:29:29Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3339,12 +3339,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0064",
    "ticker": "LLY",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T15:29:29Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3374,12 +3375,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0065",
    "ticker": "SOFI",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T15:29:29Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3409,12 +3411,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0066",
    "ticker": "RKLB",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T17:31:08Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3444,12 +3447,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0067",
    "ticker": "CSQR",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T19:32:55Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3479,7 +3483,8 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   }
  ],
  "decisions": [
@@ -20321,7 +20326,7 @@
  "rules": {
   "active": {
    "trading_paused": false,
-   "max_position_pct": 10.0,
+   "max_position_pct": 5.0,
    "entry_max_pct": 4.5,
    "entry_min_pct": 3.0,
    "trim_trigger_pct": 9.8,
@@ -20360,11 +20365,13 @@
     },
     "refused": [],
     "effective_from": "2026-12-21",
-    "status": "scheduled",
+    "status": "in force",
     "correction": "2026-12-18T18:17:33Z: had been applied at once by mistake; restored 10.0 until 2026-12-21"
    }
   ],
-  "overrides": {},
+  "overrides": {
+   "max_position_pct": 5.0
+  },
   "scheduled": [
    {
     "effective_from": "2026-12-21",
@@ -20372,7 +20379,8 @@
      "max_position_pct": 5.0
     },
     "email_subject": "Change to pilot conditions: 5% limit per stock",
-    "logged_at": "2026-12-18T18:17:33Z"
+    "logged_at": "2026-12-18T18:17:33Z",
+    "applied_at": "2026-12-18T21:08:33Z"
    }
   ]
  },
@@ -25413,6 +25421,14 @@
    "positions": 0,
    "open": true,
    "spy": 726.53
+  },
+  {
+   "at": "2026-12-18T21:08:35Z",
+   "equity": 100958.66,
+   "cash": 100958.66,
+   "positions": 0,
+   "open": false,
+   "spy": 727.31
   }
  ],
  "news_seen": {
@@ -28348,7 +28364,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T19:28:58Z",
-  "last_tick_at": "2026-12-18T20:54:20Z",
+  "last_tick_at": "2026-12-18T21:08:35Z",
   "trade_seq": 67,
   "errors": [
    {
@@ -28615,9 +28631,13 @@
    "2026-12-17": {
     "sent_at": "2026-12-17T21:08:20Z",
     "alerts": 35
+   },
+   "2026-12-18": {
+    "sent_at": "2026-12-18T21:08:35Z",
+    "alerts": 56
    }
   },
-  "digest_upto": "2026-12-17T21:08:20Z",
+  "digest_upto": "2026-12-18T21:08:35Z",
   "last_held_news_at": "2026-12-18T20:12:10Z",
   "orphans": {}
  },
@@ -30167,6 +30187,10 @@
   {
    "at": "2026-12-18T20:40:16Z",
    "text": "TRADE CLOSED ARWR [T0062]: -1.04% ($-34.08). holding limit: 3 trading days reached. source tavily trust 0.59 -> 0.57"
+  },
+  {
+   "at": "2026-12-18T21:08:33Z",
+   "text": "RULE CHANGE now in force (scheduled from 2026-12-21): max_position_pct"
   }
  ],
  "macro": [
