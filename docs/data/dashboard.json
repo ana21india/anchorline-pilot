@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T20:13:19Z",
+ "generated_at": "2026-12-18T20:26:07Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 101052.68,
-  "cash": 40902.2,
-  "cash_pct": 40.48,
-  "invested": 60150.48,
-  "return_pct": 1.053,
-  "pnl": 1052.68,
-  "day_change_pct": 0.42,
-  "completed_trades": 15,
-  "open_positions": 17,
-  "win_rate": 53.3,
-  "realized_pnl": 368.14,
+  "equity": 100968.69,
+  "cash": 77660.1,
+  "cash_pct": 76.92,
+  "invested": 23308.59,
+  "return_pct": 0.969,
+  "pnl": 968.69,
+  "day_change_pct": 0.337,
+  "completed_trades": 19,
+  "open_positions": 13,
+  "win_rate": 52.6,
+  "realized_pnl": 411.2,
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-18",
@@ -25,156 +25,93 @@
  "positions": [
   {
    "symbol": "ACN",
-   "qty": 16.0,
+   "qty": 8.0,
    "avg_entry": 219.295,
-   "price": 223.48,
-   "value": 3575.68,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.91
-  },
-  {
-   "symbol": "ALL",
-   "qty": 14.0,
-   "avg_entry": 246.78,
-   "price": 255.675,
-   "value": 3579.45,
-   "weight_pct": 3.54,
-   "pnl_pct": 3.6
+   "price": 223.46,
+   "value": 1787.68,
+   "weight_pct": 1.77,
+   "pnl_pct": 1.9
   },
   {
    "symbol": "ARWR",
    "qty": 71.0,
    "avg_entry": 45.94,
-   "price": 45.46,
-   "value": 3227.66,
-   "weight_pct": 3.19,
-   "pnl_pct": -1.04
+   "price": 45.465,
+   "value": 3228.015,
+   "weight_pct": 3.2,
+   "pnl_pct": -1.03
   },
   {
    "symbol": "CCL",
-   "qty": 118.0,
+   "qty": 12.0,
    "avg_entry": 30.35,
-   "price": 31.61,
-   "value": 3729.98,
-   "weight_pct": 3.69,
-   "pnl_pct": 4.15
+   "price": 31.45,
+   "value": 377.4,
+   "weight_pct": 0.37,
+   "pnl_pct": 3.62
   },
   {
    "symbol": "COGT",
-   "qty": 140.0,
+   "qty": 12.0,
    "avg_entry": 26.0,
-   "price": 26.29,
-   "value": 3680.6,
-   "weight_pct": 3.64,
-   "pnl_pct": 1.11
+   "price": 26.33,
+   "value": 315.96,
+   "weight_pct": 0.31,
+   "pnl_pct": 1.27
   },
   {
    "symbol": "CRTO",
-   "qty": 149.0,
+   "qty": 84.0,
    "avg_entry": 26.44,
-   "price": 26.48,
-   "value": 3945.52,
-   "weight_pct": 3.9,
-   "pnl_pct": 0.15
+   "price": 26.49,
+   "value": 2225.16,
+   "weight_pct": 2.2,
+   "pnl_pct": 0.19
   },
   {
    "symbol": "CTAS",
-   "qty": 18.0,
+   "qty": 12.0,
    "avg_entry": 223.09,
-   "price": 225.045,
-   "value": 4050.81,
-   "weight_pct": 4.01,
-   "pnl_pct": 0.88
-  },
-  {
-   "symbol": "EWBC",
-   "qty": 28.0,
-   "avg_entry": 108.78,
-   "price": 114.305,
-   "value": 3200.54,
-   "weight_pct": 3.17,
-   "pnl_pct": 5.08
+   "price": 224.7,
+   "value": 2696.4,
+   "weight_pct": 2.67,
+   "pnl_pct": 0.72
   },
   {
    "symbol": "EXK",
-   "qty": 482.0,
+   "qty": 430.0,
    "avg_entry": 8.26,
-   "price": 8.65,
-   "value": 4169.3,
-   "weight_pct": 4.13,
-   "pnl_pct": 4.72
-  },
-  {
-   "symbol": "HUN",
-   "qty": 428.0,
-   "avg_entry": 7.86,
-   "price": 7.63,
-   "value": 3265.64,
-   "weight_pct": 3.23,
-   "pnl_pct": -2.93
+   "price": 8.61,
+   "value": 3702.3,
+   "weight_pct": 3.67,
+   "pnl_pct": 4.24
   },
   {
    "symbol": "KKR",
    "qty": 36.0,
    "avg_entry": 91.69,
-   "price": 91.69,
-   "value": 3300.84,
-   "weight_pct": 3.27,
-   "pnl_pct": 0.0
+   "price": 91.559,
+   "value": 3296.124,
+   "weight_pct": 3.26,
+   "pnl_pct": -0.14
   },
   {
    "symbol": "MRK",
-   "qty": 26.0,
+   "qty": 23.0,
    "avg_entry": 135.19,
-   "price": 136.345,
-   "value": 3544.97,
-   "weight_pct": 3.51,
-   "pnl_pct": 0.85
+   "price": 136.245,
+   "value": 3133.635,
+   "weight_pct": 3.1,
+   "pnl_pct": 0.78
   },
   {
    "symbol": "NEXT",
-   "qty": 572.0,
+   "qty": 416.0,
    "avg_entry": 6.03,
-   "price": 6.145,
-   "value": 3514.94,
-   "weight_pct": 3.48,
-   "pnl_pct": 1.91
-  },
-  {
-   "symbol": "NVO",
-   "qty": 94.0,
-   "avg_entry": 38.83,
-   "price": 38.56,
-   "value": 3624.64,
-   "weight_pct": 3.59,
-   "pnl_pct": -0.69
-  },
-  {
-   "symbol": "PBF",
-   "qty": 50.0,
-   "avg_entry": 61.6,
-   "price": 60.28,
-   "value": 3014.0,
-   "weight_pct": 2.98,
-   "pnl_pct": -2.14
-  },
-  {
-   "symbol": "UBER",
-   "qty": 52.0,
-   "avg_entry": 59.4,
-   "price": 59.895,
-   "value": 3114.54,
-   "weight_pct": 3.08,
-   "pnl_pct": 0.83
-  },
-  {
-   "symbol": "UBSI",
-   "qty": 87.0,
-   "avg_entry": 41.24,
-   "price": 41.51,
-   "value": 3611.37,
-   "weight_pct": 3.57,
-   "pnl_pct": 0.66
+   "price": 6.12,
+   "value": 2545.92,
+   "weight_pct": 2.52,
+   "pnl_pct": 1.49
   }
  ],
  "trades": [
@@ -377,17 +314,17 @@
   {
    "id": "T0062",
    "ticker": "ARWR",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-18T15:29:29Z",
    "entry_session": "2026-12-18",
    "qty": 71.0,
    "entry_price": 45.94,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -34.08,
-   "return_pct": -1.04,
+   "pnl": -33.725,
+   "return_pct": -1.03,
    "confidence": 0.68,
    "trust": 0.5,
    "score": 0.68,
@@ -420,23 +357,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "1059d19f-3365-4bde-ba3e-423890a026ed"
+    "1059d19f-3365-4bde-ba3e-423890a026ed",
+    "8e44a99f-d978-48d1-9c82-55d9f0e8ef43"
    ]
   },
   {
    "id": "T0061",
    "ticker": "KKR",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-18T15:29:29Z",
    "entry_session": "2026-12-18",
    "qty": 36.0,
    "entry_price": 91.69,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 0.0,
-   "return_pct": 0.0,
+   "pnl": -4.716,
+   "return_pct": -0.14,
    "confidence": 0.75,
    "trust": 0.4708,
    "score": 0.7062,
@@ -469,23 +407,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "6e39a419-c700-463c-9e34-58ba503059e9"
+    "6e39a419-c700-463c-9e34-58ba503059e9",
+    "aeedfc54-4b8d-466f-b4d4-c06c88233175"
    ]
   },
   {
    "id": "T0060",
    "ticker": "PBF",
-   "status": "open",
+   "status": "closed",
    "signal_at": "2026-12-18T14:47:18Z",
    "entry_session": "2026-12-18",
    "qty": 50.0,
    "entry_price": 61.6,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
+   "exit_price": 60.02,
+   "exit_reason": "holding limit: 3 trading days reached",
+   "closed_at": "2026-12-18T20:26:07Z",
    "deadline": "2026-12-18",
-   "pnl": -66.0,
-   "return_pct": -2.14,
+   "pnl": -79.0,
+   "return_pct": -2.565,
    "confidence": 0.62,
    "trust": 0.4708,
    "score": 0.5838,
@@ -515,26 +454,27 @@
     "ok cash after order ~$44,071 (reserve $10,064, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source alpaca_fiscal.ai trust 0.49 -> 0.44",
    "trims": [],
    "order_ids": [
-    "9ee54d58-d1bf-4327-afea-8d5b753efc30"
+    "9ee54d58-d1bf-4327-afea-8d5b753efc30",
+    "880d8700-a8b2-4fdb-8b7f-0a8d61edaab6"
    ]
   },
   {
    "id": "T0059",
    "ticker": "CCL",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-18T14:47:18Z",
    "entry_session": "2026-12-18",
    "qty": 118.0,
    "entry_price": 30.35,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 148.68,
-   "return_pct": 4.15,
+   "pnl": 13.2,
+   "return_pct": 3.62,
    "confidence": 0.82,
    "trust": 0.5,
    "score": 0.82,
@@ -567,23 +507,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "fa1ea431-912e-4ae5-8cb4-21bc520ca21d"
+    "fa1ea431-912e-4ae5-8cb4-21bc520ca21d",
+    "1b9fd007-6442-4224-a737-543dd5159355"
    ]
   },
   {
    "id": "T0058",
    "ticker": "UBER",
-   "status": "open",
+   "status": "closed",
    "signal_at": "2026-12-18T13:35:41Z",
    "entry_session": "2026-12-18",
    "qty": 52.0,
    "entry_price": 59.4,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
+   "exit_price": 59.9,
+   "exit_reason": "holding limit: 3 trading days reached",
+   "closed_at": "2026-12-18T20:26:07Z",
    "deadline": "2026-12-18",
-   "pnl": 25.74,
-   "return_pct": 0.83,
+   "pnl": 26.0,
+   "return_pct": 0.842,
    "confidence": 0.65,
    "trust": 0.4708,
    "score": 0.612,
@@ -613,26 +554,27 @@
     "ok cash after order ~$47,132 (reserve $10,064, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source alpaca_fiscal.ai trust 0.47 -> 0.49",
    "trims": [],
    "order_ids": [
-    "7b622bbf-1cff-4a2f-acc6-88dbd1672510"
+    "7b622bbf-1cff-4a2f-acc6-88dbd1672510",
+    "da269aab-c608-43cb-8812-f1205b6a4a94"
    ]
   },
   {
    "id": "T0057",
    "ticker": "HUN",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-18T13:35:41Z",
    "entry_session": "2026-12-18",
    "qty": 428.0,
    "entry_price": 7.86,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -98.44,
-   "return_pct": -2.93,
+   "pnl": null,
+   "return_pct": null,
    "confidence": 0.72,
    "trust": 0.5,
    "score": 0.72,
@@ -665,23 +607,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "3d85f51d-9eb4-4e4c-a20c-a045f43e982a"
+    "3d85f51d-9eb4-4e4c-a20c-a045f43e982a",
+    "d630a572-36e5-4337-b4d6-142d26d73001"
    ]
   },
   {
    "id": "T0056",
    "ticker": "NEXT",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-18T13:35:41Z",
    "entry_session": "2026-12-18",
    "qty": 572.0,
    "entry_price": 6.03,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 65.78,
-   "return_pct": 1.91,
+   "pnl": 37.44,
+   "return_pct": 1.49,
    "confidence": 0.75,
    "trust": 0.507,
    "score": 0.7605,
@@ -715,23 +658,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "ef1e1c95-cb97-4401-b3e9-440a7c4ec9d8"
+    "ef1e1c95-cb97-4401-b3e9-440a7c4ec9d8",
+    "f0906ac0-dd6d-423b-b171-3ac78ae3295f"
    ]
   },
   {
    "id": "T0055",
    "ticker": "NVO",
-   "status": "open",
+   "status": "closed",
    "signal_at": "2026-12-18T13:35:41Z",
    "entry_session": "2026-12-18",
    "qty": 94.0,
    "entry_price": 38.83,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
+   "exit_price": 38.51,
+   "exit_reason": "holding limit: 3 trading days reached",
+   "closed_at": "2026-12-18T20:26:07Z",
    "deadline": "2026-12-18",
-   "pnl": -25.38,
-   "return_pct": -0.69,
+   "pnl": -30.08,
+   "return_pct": -0.824,
    "confidence": 0.85,
    "trust": 0.507,
    "score": 0.8619,
@@ -762,26 +706,27 @@
     "ok cash after order ~$60,619 (reserve $10,064, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source benzinga_rss trust 0.51 -> 0.49",
    "trims": [],
    "order_ids": [
-    "d04a744e-db61-483e-a274-a5a640659f07"
+    "d04a744e-db61-483e-a274-a5a640659f07",
+    "96ddf99a-8533-42c5-bb78-9005497c8578"
    ]
   },
   {
    "id": "T0042",
    "ticker": "UBSI",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-17T15:17:31Z",
    "entry_session": "2026-12-17",
    "qty": 87.0,
    "entry_price": 41.24,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 23.49,
-   "return_pct": 0.66,
+   "pnl": null,
+   "return_pct": null,
    "confidence": 0.72,
    "trust": 0.5097,
    "score": 0.734,
@@ -814,7 +759,8 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "dce0470e-614e-456d-80d9-192a310c2b6c"
+    "dce0470e-614e-456d-80d9-192a310c2b6c",
+    "50f31483-2ab6-46f5-9ae3-39f93ca80505"
    ]
   },
   {
@@ -870,17 +816,17 @@
   {
    "id": "T0040",
    "ticker": "EXK",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-17T15:17:31Z",
    "entry_session": "2026-12-17",
    "qty": 482.0,
    "entry_price": 8.26,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 187.98,
-   "return_pct": 4.72,
+   "pnl": 150.5,
+   "return_pct": 4.24,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -914,23 +860,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "50e48eac-8a8b-4e6f-8e4d-ab4a5e04530d"
+    "50e48eac-8a8b-4e6f-8e4d-ab4a5e04530d",
+    "3a4785c4-364b-4e69-8bf3-87c483e57502"
    ]
   },
   {
    "id": "T0039",
    "ticker": "CTAS",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-17T15:17:31Z",
    "entry_session": "2026-12-17",
    "qty": 18.0,
    "entry_price": 223.09,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 35.19,
-   "return_pct": 0.88,
+   "pnl": 19.32,
+   "return_pct": 0.72,
    "confidence": 0.85,
    "trust": 0.5097,
    "score": 0.8665,
@@ -963,7 +910,8 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "d52ac1da-2656-47e6-bfb1-1ba26acd3f1f"
+    "d52ac1da-2656-47e6-bfb1-1ba26acd3f1f",
+    "aadfcb8a-6ede-4a28-927a-9ed3a35717ee"
    ]
   },
   {
@@ -1020,17 +968,17 @@
   {
    "id": "T0037",
    "ticker": "ALL",
-   "status": "open",
+   "status": "closed",
    "signal_at": "2026-12-17T14:33:31Z",
    "entry_session": "2026-12-17",
    "qty": 14.0,
    "entry_price": 246.78,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
+   "exit_price": 255.79,
+   "exit_reason": "holding limit: 3 trading days reached",
+   "closed_at": "2026-12-18T20:26:07Z",
    "deadline": "2026-12-18",
-   "pnl": 124.53,
-   "return_pct": 3.6,
+   "pnl": 126.14,
+   "return_pct": 3.651,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -1060,10 +1008,11 @@
     "ok cash after order ~$67,460 (reserve $10,065, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source prnewswire trust 0.58 -> 0.64",
    "trims": [],
    "order_ids": [
-    "7a0006e9-39e3-4fa6-994d-13c9325137e0"
+    "7a0006e9-39e3-4fa6-994d-13c9325137e0",
+    "6e5ffe90-d8c2-41d0-8d32-53972d6b909f"
    ]
   },
   {
@@ -1119,17 +1068,17 @@
   {
    "id": "T0035",
    "ticker": "ACN",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-17T13:37:36Z",
    "entry_session": "2026-12-17",
    "qty": 16.0,
    "entry_price": 219.295,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 66.96,
-   "return_pct": 1.91,
+   "pnl": 33.32,
+   "return_pct": 1.9,
    "confidence": 0.85,
    "trust": 0.4243,
    "score": 0.7213,
@@ -1163,7 +1112,8 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "19569a25-4a69-4604-be89-05cd018ebeae"
+    "19569a25-4a69-4604-be89-05cd018ebeae",
+    "68a207b8-7e20-4fdb-bc2c-6af11e4c91e1"
    ]
   },
   {
@@ -1315,17 +1265,17 @@
   {
    "id": "T0019",
    "ticker": "EWBC",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-16T15:23:51Z",
    "entry_session": "2026-12-16",
    "qty": 28.0,
    "entry_price": 108.78,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 154.7,
-   "return_pct": 5.08,
+   "pnl": null,
+   "return_pct": null,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -1358,7 +1308,8 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "84c2a32d-68dc-4445-8e15-8c473450b994"
+    "84c2a32d-68dc-4445-8e15-8c473450b994",
+    "5267b46d-4fff-462a-afc2-2ba94fdfce2a"
    ]
   },
   {
@@ -1465,17 +1416,17 @@
   {
    "id": "T0016",
    "ticker": "MRK",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-16T15:23:51Z",
    "entry_session": "2026-12-16",
    "qty": 26.0,
    "entry_price": 135.19,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 30.03,
-   "return_pct": 0.85,
+   "pnl": 24.265,
+   "return_pct": 0.78,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -1508,23 +1459,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "411b52d8-68d2-4d95-aab4-28f5d3023e9c"
+    "411b52d8-68d2-4d95-aab4-28f5d3023e9c",
+    "e987a344-b729-4ac1-ae49-e5220579eaaf"
    ]
   },
   {
    "id": "T0015",
    "ticker": "COGT",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-16T15:23:51Z",
    "entry_session": "2026-12-16",
    "qty": 140.0,
    "entry_price": 26.0,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 40.6,
-   "return_pct": 1.11,
+   "pnl": 3.96,
+   "return_pct": 1.27,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -1557,23 +1509,24 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "b197accd-8a32-4efa-8e6f-8756d138b595"
+    "b197accd-8a32-4efa-8e6f-8756d138b595",
+    "91d4c7af-c217-4f82-965e-949133fa1c35"
    ]
   },
   {
    "id": "T0014",
    "ticker": "CRTO",
-   "status": "open",
+   "status": "exit_pending",
    "signal_at": "2026-12-16T15:23:51Z",
    "entry_session": "2026-12-16",
    "qty": 149.0,
    "entry_price": 26.44,
    "exit_price": null,
-   "exit_reason": null,
+   "exit_reason": "holding limit: 3 trading days reached",
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 5.96,
-   "return_pct": 0.15,
+   "pnl": 4.2,
+   "return_pct": 0.19,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -1606,7 +1559,8 @@
    "learning": null,
    "trims": [],
    "order_ids": [
-    "64d6867b-1542-40dd-b089-78499b94e72b"
+    "64d6867b-1542-40dd-b089-78499b94e72b",
+    "6a7f17b6-2213-4a13-bba1-30d77e773ec9"
    ]
   },
   {
@@ -9578,6 +9532,90 @@
  ],
  "alerts": [
   {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "TRADE CLOSED PBF [T0060]: -2.56% ($-79.00). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.49 -> 0.44"
+  },
+  {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "TRADE CLOSED UBER [T0058]: +0.84% ($+26.00). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.47 -> 0.49"
+  },
+  {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "TRADE CLOSED NVO [T0055]: -0.82% ($-30.08). holding limit: 3 trading days reached. source benzinga_rss trust 0.51 -> 0.49"
+  },
+  {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "TRADE CLOSED ALL [T0037]: +3.65% ($+126.14). holding limit: 3 trading days reached. source prnewswire trust 0.58 -> 0.64"
+  },
+  {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "SELL ORDER ARWR [T0062]: 71 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "SELL ORDER KKR [T0061]: 36 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:07Z",
+   "text": "SELL ORDER PBF [T0060]: 50 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER CCL [T0059]: 118 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER UBER [T0058]: 52 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER HUN [T0057]: 428 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER NEXT [T0056]: 572 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER NVO [T0055]: 94 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER UBSI [T0042]: 87 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER EXK [T0040]: 482 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER CTAS [T0039]: 18 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER ALL [T0037]: 14 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER ACN [T0035]: 16 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER EWBC [T0019]: 28 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER MRK [T0016]: 26 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER COGT [T0015]: 140 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-18T20:26:06Z",
+   "text": "SELL ORDER CRTO [T0014]: 149 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
    "at": "2026-12-18T19:32:47Z",
    "text": "NEWS SCAN: 128 new items read, 80 passed screening, 80 judged, 1 above the quality threshold.\n- Candidate: CSQR score 0.58 - Bernstein Initiates Coverage on Csquare with Outperform Rating (Alpaca News (Fiscal.Ai))"
   },
@@ -9812,90 +9850,6 @@
   {
    "at": "2026-12-17T14:45:20Z",
    "text": "BOUGHT ACN [T0035]: 16 sh at $219.29. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-17T14:45:20Z",
-   "text": "TRADE CLOSED GEV [T0018]: +5.80% ($+175.47). take-profit hit (+6.5%). source benzinga_rss trust 0.50 -> 0.58"
-  },
-  {
-   "at": "2026-12-17T14:33:37Z",
-   "text": "TRADE CLOSED QBTS [T0021]: +7.94% ($+280.16). take-profit hit (+8.5%). source alpaca_fiscal.ai trust 0.43 -> 0.51"
-  },
-  {
-   "at": "2026-12-17T14:33:37Z",
-   "text": "TRADE CLOSED MRVL [T0010]: +9.98% ($+393.12). take-profit hit (+9.7%). source benzinga_rss trust 0.42 -> 0.50"
-  },
-  {
-   "at": "2026-12-17T14:33:31Z",
-   "text": "BUY ORDER NUE [T0036]: 13 sh at about $245.71. Checks: ok news event with link; ok news is 2.1 h old (max 20 h): PR Newswire; ok quality score 0.65 >= 0.55 (confidence 0.65 x source trust 0.50/0.50); ok liquidity: avg daily traded value $354M >= $10M; ok tradable on NYSE; ok price $245.71 >= $5; ok move since prev close +0.8%; ok size 3.2% of portfolio (cap 10.0%); ok cash after order ~$57,569 (reserve $10,065, no margin)"
-  },
-  {
-   "at": "2026-12-17T14:33:31Z",
-   "text": "BUY ORDER FDS [T0038]: 10 sh at about $318.47. Checks: ok news event with link; ok news is 0.7 h old (max 20 h): Benzinga (RSS); ok quality score 0.66 >= 0.55 (confidence 0.78 x source trust 0.42/0.50); ok liquidity: avg daily traded value $156M >= $10M; ok tradable on NYSE; ok price $318.47 >= $5; ok move since prev close +5.3%; ok size 3.2% of portfolio (cap 10.0%); ok cash after order ~$60,763 (reserve $10,065, no margin)"
-  },
-  {
-   "at": "2026-12-17T14:33:31Z",
-   "text": "BUY ORDER ACN [T0035]: 16 sh at about $219.50. Checks: ok news event with link; ok news is 1.2 h old (max 20 h): Benzinga (RSS); ok quality score 0.72 >= 0.55 (confidence 0.85 x source trust 0.42/0.50); ok liquidity: avg daily traded value $1,306M >= $10M; ok tradable on NYSE; ok price $219.50 >= $5; ok move since prev close -0.6%; ok size 3.5% of portfolio (cap 10.0%); ok cash after order ~$63,948 (reserve $10,065, no margin)"
-  },
-  {
-   "at": "2026-12-17T14:33:31Z",
-   "text": "BUY ORDER ALL [T0037]: 14 sh at about $244.93. Checks: ok news event with link; ok news is 0.4 h old (max 20 h): PR Newswire; ok quality score 0.75 >= 0.55 (confidence 0.75 x source trust 0.50/0.50); ok liquidity: avg daily traded value $402M >= $10M; ok tradable on NYSE; ok price $244.93 >= $5; ok move since prev close -0.0%; ok size 3.4% of portfolio (cap 10.0%); ok cash after order ~$67,460 (reserve $10,065, no margin)"
-  },
-  {
-   "at": "2026-12-17T14:33:31Z",
-   "text": "NOT BOUGHT GLXY [T0034]: risk gate - already up 8.7% vs previous close (> 8.0%), news likely priced in"
-  },
-  {
-   "at": "2026-12-17T14:33:28Z",
-   "text": "NEWS SCAN: 197 new items read, 44 passed screening, 44 judged, 2 above the quality threshold.\n- BIG NEWS: ALL score 0.75 - Allstate Announces $5 Billion Share Repurchase Authorization (PR Newswire)\n- Candidate: FDS score 0.66 - FactSet Kicks Off Fiscal 2027 With Strong Subscription Growth, Rising AI Adoption (Benzinga (RSS))"
-  },
-  {
-   "at": "2026-12-17T14:32:06Z",
-   "text": "ECONOMIC NEWS (high impact): Monetary Policy Summary and minutes of the Monetary Policy Committee meeting ending on 16 December 2026 - new buys pause 30 min after release"
-  },
-  {
-   "at": "2026-12-17T14:31:10Z",
-   "text": "SELL ORDER QBTS [T0021]: 412 sh. Reason: take-profit hit (+8.5%)"
-  },
-  {
-   "at": "2026-12-17T14:31:10Z",
-   "text": "SELL ORDER GEV [T0018]: 4 sh. Reason: take-profit hit (+6.5%)"
-  },
-  {
-   "at": "2026-12-17T14:31:10Z",
-   "text": "SELL ORDER MRVL [T0010]: 26 sh. Reason: take-profit hit (+9.7%)"
-  },
-  {
-   "at": "2026-12-17T13:37:37Z",
-   "text": "Daily report emailed: Anchorline pilot 2026-12-17: 8 bought, 5 sold, 3 planned \u2014 value $100,254.30"
-  },
-  {
-   "at": "2026-12-17T13:37:36Z",
-   "text": "NEWS SCAN: 297 new items read, 80 passed screening, 80 judged, 3 above the quality threshold.\n- BIG NEWS: GLXY score 0.75 - ERCOT Confirms 1.63 GW of Base Load Power Capacity at Galaxy's Helios Data Center Campus (PR Newswire)\n- Candidate: ACN score 0.72 - Accenture's Strong Bookings Fuel Stock Rally (Benzinga (RSS))\n- Candidate: NUE score 0.65 - Nucor Announces Guidance for the Fourth Quarter of 2026 Earnings (PR Newswire)"
-  },
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "text": "NEWS SCAN: 138 new items read, 80 passed screening, 80 judged, 2 above the quality threshold.\n- Candidate: STM score 0.70 - STMicroelectronics Lands Second Multibillion-Dollar AWS Deal, Targets AI Data Center Lasers (Nasdaq.com)\n- Candidate: TTC score 0.65 - The Toro Company Reports Record Fourth-Quarter and Full-Year Fiscal 2026 Financial Results (Alpaca News (Fiscal.Ai))"
-  },
-  {
-   "at": "2026-12-16T18:54:52Z",
-   "text": "NEWS SCAN: 5 new items read, 4 passed screening, 4 judged, 0 above the quality threshold."
-  },
-  {
-   "at": "2026-12-16T18:12:45Z",
-   "text": "NEWS SCAN: 58 new items read, 23 passed screening, 23 judged, 3 above the quality threshold.\n- Candidate: NDSN score 0.68 - Nordson Q4 Earnings Call Highlights (Nasdaq.com)\n- Candidate: WOR score 0.65 - Worthington Enterprises Q2 Earnings Call Highlights (Nasdaq.com)\n- Candidate: ALKS score 0.64 - Alkermes Sleep Drug Shows Clean Safety, Strong Efficacy, Stock Hits 52-Week High (Benzinga (RSS))"
-  },
-  {
-   "at": "2026-12-16T17:56:58Z",
-   "text": "TRADE CLOSED QURE [T0003]: -4.78% ($-220.50). stop-loss hit (-4.6%). source alpaca_fiscal.ai trust 0.50 -> 0.43"
-  },
-  {
-   "at": "2026-12-16T17:42:45Z",
-   "text": "SELL ORDER QURE [T0003]: 225 sh. Reason: stop-loss hit (-4.6%)"
-  },
-  {
-   "at": "2026-12-16T17:30:04Z",
-   "text": "NEWS SCAN: 59 new items read, 17 passed screening, 17 judged, 0 above the quality threshold."
   }
  ],
  "sources": {
@@ -9916,11 +9870,11 @@
    "history": []
   },
   "prnewswire": {
-   "trust": 0.5776,
+   "trust": 0.6447,
    "prior": 0.5,
-   "wins": 1,
+   "wins": 2,
    "losses": 0,
-   "trades": 1,
+   "trades": 2,
    "history": [
     {
      "at": "2026-12-18T17:20:38Z",
@@ -9929,6 +9883,14 @@
      "return_pct": 6.273,
      "old": 0.5,
      "new": 0.5776
+    },
+    {
+     "at": "2026-12-18T20:26:07Z",
+     "trade_id": "T0037",
+     "ticker": "ALL",
+     "return_pct": 3.651,
+     "old": 0.5776,
+     "new": 0.6447
     }
    ]
   },
@@ -9949,11 +9911,11 @@
    "history": []
   },
   "benzinga_rss": {
-   "trust": 0.507,
+   "trust": 0.4856,
    "prior": 0.5,
    "wins": 2,
-   "losses": 2,
-   "trades": 4,
+   "losses": 3,
+   "trades": 5,
    "history": [
     {
      "at": "2026-12-15T19:44:08Z",
@@ -9986,6 +9948,14 @@
      "return_pct": -4.823,
      "old": 0.5808,
      "new": 0.507
+    },
+    {
+     "at": "2026-12-18T20:26:07Z",
+     "trade_id": "T0055",
+     "ticker": "NVO",
+     "return_pct": -0.824,
+     "old": 0.507,
+     "new": 0.4856
     }
    ]
   },
@@ -10006,11 +9976,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4708,
+   "trust": 0.4372,
    "prior": 0.5,
-   "wins": 5,
-   "losses": 5,
-   "trades": 10,
+   "wins": 6,
+   "losses": 6,
+   "trades": 12,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -10091,6 +10061,22 @@
      "return_pct": -1.042,
      "old": 0.4975,
      "new": 0.4708
+    },
+    {
+     "at": "2026-12-18T20:26:07Z",
+     "trade_id": "T0058",
+     "ticker": "UBER",
+     "return_pct": 0.842,
+     "old": 0.4708,
+     "new": 0.4927
+    },
+    {
+     "at": "2026-12-18T20:26:07Z",
+     "trade_id": "T0060",
+     "ticker": "PBF",
+     "return_pct": -2.565,
+     "old": 0.4927,
+     "new": 0.4372
     }
    ]
   }
@@ -10308,8 +10294,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3870.83,
-   "pnl": 40.32
+   "value": 3867.62,
+   "pnl": 37.11
   },
   {
    "id": 2,
@@ -10318,8 +10304,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9109.98,
-   "pnl": 94.9
+   "value": 9102.41,
+   "pnl": 87.33
   },
   {
    "id": 3,
@@ -10328,8 +10314,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8665.5,
-   "pnl": 90.27
+   "value": 8658.3,
+   "pnl": 83.07
   },
   {
    "id": 4,
@@ -10338,8 +10324,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11200.93,
-   "pnl": 116.68
+   "value": 11191.62,
+   "pnl": 107.37
   },
   {
    "id": 5,
@@ -10348,8 +10334,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5315.58,
-   "pnl": 55.37
+   "value": 5311.17,
+   "pnl": 50.96
   },
   {
    "id": 6,
@@ -10358,8 +10344,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5180.69,
-   "pnl": 53.97
+   "value": 5176.38,
+   "pnl": 49.66
   },
   {
    "id": 7,
@@ -10368,8 +10354,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9386.76,
-   "pnl": 97.78
+   "value": 9378.96,
+   "pnl": 89.98
   },
   {
    "id": 8,
@@ -10378,8 +10364,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8721.85,
-   "pnl": 90.86
+   "value": 8714.6,
+   "pnl": 83.61
   },
   {
    "id": 9,
@@ -10388,8 +10374,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5595.88,
-   "pnl": 58.29
+   "value": 5591.23,
+   "pnl": 53.64
   },
   {
    "id": 10,
@@ -10398,8 +10384,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8948.59,
-   "pnl": 93.22
+   "value": 8941.15,
+   "pnl": 85.78
   },
   {
    "id": 11,
@@ -10408,8 +10394,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6419.76,
-   "pnl": 66.88
+   "value": 6414.42,
+   "pnl": 61.54
   },
   {
    "id": 12,
@@ -10418,8 +10404,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9768.94,
-   "pnl": 101.77
+   "value": 9760.81,
+   "pnl": 93.64
   },
   {
    "id": 13,
@@ -10428,8 +10414,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3972.59,
-   "pnl": 41.38
+   "value": 3969.29,
+   "pnl": 38.08
   },
   {
    "id": 14,
@@ -10438,8 +10424,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4894.8,
-   "pnl": 50.99
+   "value": 4890.73,
+   "pnl": 46.92
   }
  ],
  "equity_curve": [
@@ -12162,6 +12148,11 @@
    "t": "2026-12-18T20:13:19Z",
    "equity": 101052.68,
    "spy": 726.79
+  },
+  {
+   "t": "2026-12-18T20:26:07Z",
+   "equity": 100968.69,
+   "spy": 726.27
   }
  ],
  "errors": [
