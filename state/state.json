@@ -3095,17 +3095,13 @@
    "prev_close": 34.085,
    "dollar_volume": 39426928.74,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.68 >= 0.55 (confidence 0.72 x source trust 0.47/0.50)",
-    "ok liquidity: avg daily traded value $39M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0064",
@@ -3134,17 +3130,13 @@
    "prev_close": 1325.65,
    "dollar_volume": 3617063965.0,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 5.4 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.66 >= 0.55 (confidence 0.70 x source trust 0.47/0.50)",
-    "ok liquidity: avg daily traded value $3,617M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0065",
@@ -3173,17 +3165,13 @@
    "prev_close": 12.62,
    "dollar_volume": 686562011.1323,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 4.9 h old (max 20 h): PR Newswire",
-    "ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $687M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0066",
@@ -3212,17 +3200,13 @@
    "prev_close": 56.75,
    "dollar_volume": 1031183633.73875,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 2.7 h old (max 20 h): GlobeNewswire",
-    "ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50)",
-    "ok liquidity: avg daily traded value $1,031M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   },
   {
    "id": "T0067",
@@ -3251,17 +3235,13 @@
    "prev_close": 16.76,
    "dollar_volume": 21604677.309375,
    "risk_checks": [
-    "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
-    "ok quality score 0.58 >= 0.55 (confidence 0.62 x source trust 0.47/0.50)",
-    "ok liquidity: avg daily traded value $22M >= $10M",
-    "FAIL daily entry limit 8 reached"
+    "FAIL less than 60 min to close"
    ],
    "entry": {},
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "daily entry limit 8 reached"
+   "last_block": "less than 60 min to close"
   }
  ],
  "decisions": [
@@ -25026,6 +25006,14 @@
    "positions": 17,
    "open": true,
    "spy": 727.06
+  },
+  {
+   "at": "2026-12-18T20:13:19Z",
+   "equity": 101052.68,
+   "cash": 40902.2,
+   "positions": 17,
+   "open": true,
+   "spy": 726.79
   }
  ],
  "news_seen": {
@@ -27961,14 +27949,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T19:28:58Z",
-  "last_tick_at": "2026-12-18T19:57:45Z",
+  "last_tick_at": "2026-12-18T20:13:19Z",
   "trade_seq": 67,
   "errors": [
-   {
-    "at": "2026-12-15T19:01:45Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-15T19:44:15Z",
     "where": "news:globenewswire",
@@ -28213,6 +28196,11 @@
     "at": "2026-12-18T19:29:47Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-18T20:13:05Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
    }
   ],
   "screened_out": 1214,
@@ -28231,7 +28219,7 @@
    }
   },
   "digest_upto": "2026-12-17T21:08:20Z",
-  "last_held_news_at": "2026-12-18T19:32:47Z",
+  "last_held_news_at": "2026-12-18T20:12:10Z",
   "orphans": {}
  },
  "scans": [
@@ -29648,30 +29636,6 @@
  ],
  "macro": [
   {
-   "id": "tave-ee3c01f30cd3ada1",
-   "at": "2026-12-17T00:01:01Z",
-   "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-73a2e29ecd0ba5e7",
-   "at": "2026-12-17T02:00:00Z",
-   "headline": "Weak September quarter GDP should 'serve as a warning' for the December ...",
-   "url": "https://www.interest.co.nz/economy/141566/economists-say-weak-gdp-data-not-xmas-present-wanted-cite-level-fragility-growth-and",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-9609d4dac71b4e6c",
-   "at": "2026-12-17T04:00:00Z",
-   "headline": "Federal Reserve raises interest rates, signals additional hikes in 2027",
-   "url": "https://www.pachamber.org/media/30200/federal_reserve_raises_interest_rates_signals_additional_hikes_in_2027",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
    "id": "tave-10d41a9da47c8e0e",
    "at": "2026-12-17T06:00:00Z",
    "headline": "The Grinch, the hawks and the hikes",
@@ -29920,6 +29884,14 @@
    "high": true
   },
   {
+   "id": "tave-04879b1b26493f4f",
+   "at": "2026-12-18T07:00:00Z",
+   "headline": "Trump Expresses Disappointment With Fed Chair Kevin Warsh as Interest Rate Outlook Shifts - Hokanews",
+   "url": "https://t.co/D3hEbqyEvs",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-d38a835c23bf677d",
    "at": "2026-12-18T08:00:00Z",
    "headline": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - StoneX",
@@ -30112,6 +30084,14 @@
    "high": false
   },
   {
+   "id": "tave-83ee6cdc717d7f72",
+   "at": "2026-12-18T16:00:00Z",
+   "headline": "Americans' household inflation worries keep the Fed ...",
+   "url": "https://isimarkets.com/insights/americans-household-inflation-worries-keep-the-fed-hawkish-into-2027",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-e9db3fa910a053bd",
    "at": "2026-12-18T16:02:44Z",
    "headline": "Gold price heads for second weekly loss on hawkish Fed signals - Mining.com.au",
@@ -30124,6 +30104,14 @@
    "at": "2026-12-18T16:27:13Z",
    "headline": "US consumer sentiment improves in December, but inflation concerns remain - Kitco",
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/us-consumer-sentiment-improves-december-inflation-concerns-remain",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-48559a76cc043e8a",
+   "at": "2026-12-18T17:00:00Z",
+   "headline": "Inflation Finally Hit Reverse in November. The 1 Thing ...",
+   "url": "https://finance.yahoo.com/economy/articles/inflation-finally-hit-reverse-november-164844438.html",
    "source": "tavily_econ",
    "high": false
   }
