@@ -3096,7 +3096,7 @@
    "dollar_volume": 39426928.74,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.72 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3135,7 +3135,7 @@
    "dollar_volume": 3617063965.0,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.70 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $3,617M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3174,7 +3174,7 @@
    "dollar_volume": 686562011.1323,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.9 h old (max 20 h): PR Newswire",
+    "ok news is 4.1 h old (max 20 h): PR Newswire",
     "ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $687M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3213,7 +3213,7 @@
    "dollar_volume": 1031183633.73875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.8 h old (max 20 h): GlobeNewswire",
+    "ok news is 2.0 h old (max 20 h): GlobeNewswire",
     "ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,031M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -24835,6 +24835,14 @@
    "positions": 17,
    "open": true,
    "spy": 726.73
+  },
+  {
+   "at": "2026-12-18T19:14:46Z",
+   "equity": 101031.95,
+   "cash": 40902.2,
+   "positions": 17,
+   "open": true,
+   "spy": 725.97
   }
  ],
  "news_seen": {
@@ -27684,7 +27692,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T18:46:14Z",
-  "last_tick_at": "2026-12-18T19:00:32Z",
+  "last_tick_at": "2026-12-18T19:14:46Z",
   "trade_seq": 66,
   "errors": [
    {
