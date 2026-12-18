@@ -1,4 +1,5 @@
 """Read incoming email; apply pilot-condition changes from the authorised address only."""
+import datetime
 import json
 import os
 import re
@@ -47,6 +48,9 @@ cannot be expressed with these settings, list it in "unsupported". Lists must be
 Use extra_guidance for soft instructions about which news/stocks to prefer or avoid (keep any existing
 guidance that still applies). Use close_all_positions=true only if told to exit/sell all positions now.
 Use close_positions (a list of tickers, e.g. ["GOOGL"]) when told to close/sell/exit specific positions now; it is one-off.
+Today's US trading session is <<TODAY>>. If the email says the change starts LATER (e.g. "from the session of Monday
+21 December"), put the first US session it applies to in effective_date (YYYY-MM-DD). It must NOT be applied before
+then. Use null only when the change applies now / with no stated start.
 
 Portfolio context for answering questions: {context}
 
@@ -56,6 +60,7 @@ Return ONLY JSON:
 "changes":{{"<setting>":<new value>}},
 "unsupported":["..."],
 "needs_clarification":false,
+"effective_date":"YYYY-MM-DD"|null,
 "summary":"<one line: what the email asks>",
 "reply":"<short, polite plain-text reply to send back, or empty for noise>"}}"""
 
@@ -149,6 +154,84 @@ def _context(ctx):
                        "recent_trades": recent}, default=str)[:4000]
 
 
+def _future_date(v, today):
+    """The stated start date, if it is a real date after today's session; else None (= applies now)."""
+    try:
+        d = datetime.date.fromisoformat(str(v).strip()[:10]).isoformat()
+    except (TypeError, ValueError):
+        return None
+    return d if d > today else None
+
+
+def _long_date(d):
+    x = datetime.date.fromisoformat(d)
+    return f"{x:%A} {x.day} {x:%B %Y}"
+
+
+def _scheduled_reply(ctx, change, eff, limited, refused):
+    lines = [f"- {k}: {v['old']} -> {v['new']}" for k, v in change["changes"].items()]
+    end = ctx.settings["pilot"]["end_date"]
+    return ("Received and confirmed.\n\nScheduled change to the pilot conditions:\n" + "\n".join(lines) + "\n\n"
+            f"It takes effect from the US trading session of {_long_date(eff)}, and from then applies to new "
+            "purchases and to positions already held. Until then the current conditions stay in force.\n"
+            + (f"\nNote: the pilot's current window ends with the session of {_long_date(end)}; the new condition "
+               "will be in force for any session from that date on.\n" if eff > end else "")
+            + (f"\nValue limited: {'; '.join(limited)}\n" if limited else "")
+            + (f"\nNot applied: {'; '.join(refused)}\n" if refused else "")
+            + "\nThe evening report continues as usual, and this change is logged on the dashboard and in the report.")
+
+
+# One-off repair: Karthik's email of 18 Dec 2026 set a 5% limit "from the US trading session of Monday 21 December
+# 2026", but it was applied at once (before start dates were supported). Move it back to its stated start date.
+_MISAPPLIED = {"email_subject": "Change to pilot conditions: 5% limit per stock", "setting": "max_position_pct",
+               "effective_from": "2026-12-21"}
+
+
+def repair_misapplied(ctx):
+    st, fx = ctx.state, _MISAPPLIED
+    for c in st["rules"]["changes"]:
+        if (c.get("email_subject") == fx["email_subject"] and "effective_from" not in c
+                and list(c.get("changes", {})) == [fx["setting"]]):
+            new, old = c["changes"][fx["setting"]]["new"], c["changes"][fx["setting"]]["old"]
+            c.update(effective_from=fx["effective_from"], status="scheduled",
+                     correction=f"{iso()}: had been applied at once by mistake; restored {old} until {fx['effective_from']}")
+            if st["rules"]["overrides"].get(fx["setting"]) == new:
+                st["rules"]["overrides"].pop(fx["setting"])
+                ctx.rules[fx["setting"]] = ctx.settings["rules"][fx["setting"]]
+            st["rules"].setdefault("scheduled", []).append(
+                {"effective_from": fx["effective_from"], "changes": {fx["setting"]: new},
+                 "email_subject": fx["email_subject"], "logged_at": iso()})
+            ctx.notify(f"CORRECTION: {fx['setting']} back to {ctx.rules[fx['setting']]} until {fx['effective_from']}, "
+                       f"then {new} as Karthik's email said.")
+            if ctx.mail:
+                try:
+                    ctx.mail.send(os.environ.get("REPORT_TO", trusted_address()), "Re: " + fx["email_subject"],
+                                  "Correction to my earlier reply.\n\nYour email said the 5% limit per stock starts with "
+                                  f"the US trading session of {_long_date(fx['effective_from'])}. My earlier reply wrongly "
+                                  "said it applied from the next run. It is now scheduled correctly:\n"
+                                  f"- {fx['setting']}: {old} -> {new} from the session of {_long_date(fx['effective_from'])}, "
+                                  "for new purchases and positions already held.\n\nUntil then the 10% limit stays in "
+                                  "force. No position was bought, sold or trimmed because of the earlier mistake.\n\n"
+                                  "— Anchorline Pilot System (automated)")
+                except Exception as e:  # noqa: BLE001
+                    ctx.log("email:correction", e)
+
+
+def apply_scheduled(ctx):
+    """Put scheduled email changes into force once their start session has arrived."""
+    st = ctx.state
+    for s in st["rules"].get("scheduled", []):
+        if s.get("applied_at") or s["effective_from"] > ctx.session_date:
+            continue
+        st["rules"]["overrides"].update(s["changes"])
+        ctx.rules.update(s["changes"])
+        s["applied_at"] = iso()
+        for c in st["rules"]["changes"]:
+            if c.get("effective_from") == s["effective_from"] and c.get("status") == "scheduled":
+                c["status"] = "in force"
+        ctx.notify(f"RULE CHANGE now in force (scheduled from {s['effective_from']}): " + ", ".join(s["changes"]))
+
+
 def process_inbox(ctx):
     authorised = trusted_address()
     reply_to = os.environ.get("REPORT_TO", authorised)   # replies follow the configured report address
@@ -206,7 +289,7 @@ def process_inbox(ctx):
         current = ctx.rules
         system = SYSTEM.format(
             whitelist=json.dumps({k: v[0] + (f" [{v[1]}..{v[2]}]" if v[1] is not None else "") for k, v in WHITELIST.items()}),
-            current=json.dumps({k: current.get(k) for k in WHITELIST}), context=_context(ctx))
+            current=json.dumps({k: current.get(k) for k in WHITELIST}), context=_context(ctx)).replace("<<TODAY>>", ctx.session_date)
         try:
             out = ctx.llm.json("email_triage", system,
                                f"From: {m['from_name']} <{m['from_addr']}>\nSubject: {m['subject']}\n\n{m['body']}",
@@ -243,7 +326,18 @@ def process_inbox(ctx):
                     applied["close_positions"] = keep
                 else:
                     applied.pop("close_positions")
-            if applied:
+            eff = _future_date(out.get("effective_date"), ctx.session_date)
+            if applied and eff:
+                change = {"at": iso(), "email_subject": m["subject"][:200], "summary": rec["summary"],
+                          "changes": {k: {"old": current.get(k), "new": v} for k, v in applied.items()},
+                          "refused": refused, "effective_from": eff, "status": "scheduled"}
+                st["rules"]["changes"].append(change)
+                st["rules"].setdefault("scheduled", []).append(
+                    {"effective_from": eff, "changes": applied, "email_subject": m["subject"][:200], "logged_at": iso()})
+                reply = _scheduled_reply(ctx, change, eff, limited, refused)
+                rec["action"] = f"Scheduled from {eff}: " + ", ".join(applied)
+                ctx.notify(f"RULE CHANGE scheduled from {eff} (Karthik's email): " + ", ".join(applied))
+            elif applied:
                 change = {"at": iso(), "email_subject": m["subject"][:200], "summary": rec["summary"],
                           "changes": {k: {"old": current.get(k), "new": v} for k, v in applied.items()},
                           "refused": refused}

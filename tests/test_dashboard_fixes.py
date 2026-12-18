@@ -101,3 +101,57 @@ def test_zero_equity_does_not_crash(out_file, eq, last):
     assert d["summary"]["cash_pct"] == 0 or float(eq) > 0
     assert d["positions"][0]["weight_pct"] == 0 or float(eq) > 0
     report.build_report(ctx, acct, pos)
+
+
+# ---- emailed changes with a later start date
+def _karthik_5pct(ctx, eff="2026-12-21"):
+    from tests.test_fixes import _Mail, _LLM, _msg
+    from src import inbox
+    ctx.mail = _Mail([_msg("From the US trading session of Monday 21 December 2026, no single stock may be more than "
+                           "5% of the portfolio (it was 10%).", subject="Change to pilot conditions: 5% limit per stock")])
+    ctx._llm = _LLM({"category": "condition_change", "changes": {"max_position_pct": 5}, "unsupported": [],
+                     "effective_date": eff, "summary": "5% from 21 Dec", "reply": ""})
+    inbox.process_inbox(ctx)
+    return inbox
+
+
+def test_future_change_is_scheduled_not_applied():
+    ctx = make_ctx(ScriptedBroker(), session="2026-12-18")
+    inbox = _karthik_5pct(ctx)
+    assert ctx.rules["max_position_pct"] == 10 and "max_position_pct" not in ctx.state["rules"]["overrides"]
+    text = ctx.mail.sent[0]["text"]
+    assert "Monday 21 December 2026" in text and "from the next run" not in text, text
+    ctx.session_date = "2026-12-21"
+    inbox.apply_scheduled(ctx)
+    assert ctx.rules["max_position_pct"] == 5
+
+
+def test_change_with_no_start_date_still_applies_now():
+    ctx = make_ctx(ScriptedBroker(), session="2026-12-18")
+    _karthik_5pct(ctx, eff=None)
+    assert ctx.rules["max_position_pct"] == 5
+
+
+def test_past_or_today_start_date_applies_now():
+    ctx = make_ctx(ScriptedBroker(), session="2026-12-18")
+    _karthik_5pct(ctx, eff="2026-12-18")
+    assert ctx.rules["max_position_pct"] == 5
+
+
+def test_repair_moves_the_misapplied_change_back():
+    from src import inbox
+    from tests.test_fixes import _Mail
+    ctx = make_ctx(ScriptedBroker(), session="2026-12-18")
+    ctx.state["rules"]["changes"].append({"at": "2026-12-18T12:20:54Z", "email_subject": "Change to pilot conditions: 5% limit per stock",
+                                          "changes": {"max_position_pct": {"old": 10.0, "new": 5.0}}, "refused": []})
+    ctx.state["rules"]["overrides"]["max_position_pct"] = 5.0
+    ctx.rules["max_position_pct"] = 5.0
+    ctx.mail = _Mail([])
+    inbox.repair_misapplied(ctx)
+    inbox.repair_misapplied(ctx)            # second run: nothing more happens
+    inbox.apply_scheduled(ctx)
+    assert ctx.rules["max_position_pct"] == 10 and len(ctx.state["rules"]["scheduled"]) == 1
+    assert len(ctx.mail.sent) == 1 and "Correction" in ctx.mail.sent[0]["text"]
+    ctx.session_date = "2026-12-21"
+    inbox.apply_scheduled(ctx)
+    assert ctx.rules["max_position_pct"] == 5

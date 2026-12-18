@@ -108,6 +108,10 @@ def build_report(ctx, account, positions):
     L.append(f"Running cost since {prev}: {_money(cost_prev)} (LLM); hosting, broker and email are free tiers.")
     L.append("Rules in force: " + ", ".join(f"{k}={ctx.rules[k]}" for k in (
         "max_position_pct", "max_hold_trading_days", "min_cash_pct", "stop_loss_pct", "take_profit_pct", "trading_paused")))
+    for sc in st["rules"].get("scheduled", []):
+        if not sc.get("applied_at"):
+            L.append(f"Scheduled (not yet in force): " + ", ".join(f"{k}={v}" for k, v in sc["changes"].items())
+                     + f" from the session of {sc['effective_from']}")
     missed = [x for x in st["meta"].get("missed_ticks", []) if x["session"] >= prev]
     if missed:
         L.append(f"Scheduler note: {len(missed)} late/skipped run(s) since {prev} (longest gap "

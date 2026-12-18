@@ -136,6 +136,8 @@ def tick(ctx):
             st["meta"].setdefault("missed_ticks", []).append(
                 {"at": iso(), "gap_minutes": round(gap), "session": ctx.session_date})
 
+    inbox.repair_misapplied(ctx)
+    inbox.apply_scheduled(ctx)
     if ctx.mail:
         inbox.process_inbox(ctx)
     if ctx.tg:
