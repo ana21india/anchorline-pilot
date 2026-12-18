@@ -3096,7 +3096,7 @@
    "dollar_volume": 39426928.74,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.72 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3135,7 +3135,7 @@
    "dollar_volume": 3617063965.0,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.70 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $3,617M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3174,7 +3174,7 @@
    "dollar_volume": 686562011.1323,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.4 h old (max 20 h): PR Newswire",
+    "ok news is 3.7 h old (max 20 h): PR Newswire",
     "ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $687M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3213,7 +3213,7 @@
    "dollar_volume": 1031183633.73875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.3 h old (max 20 h): GlobeNewswire",
+    "ok news is 1.5 h old (max 20 h): GlobeNewswire",
     "ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,031M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3226,72 +3226,6 @@
   }
  ],
  "decisions": [
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "ticker": "OKE",
-   "reason": "not selected by analyst: Truist Securities maintained a Hold rating and an unchanged price target of $100 on ONEOK. Neutral analyst reiterations do not provide a catalyst for upward pri",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Truist Securities Maintains Hold Rating on ONEOK",
-   "url": "https://www.moomoo.com/ja/news/post/1007809837",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "ticker": "BBIO",
-   "reason": "not selected by analyst: BridgeBio Pharma's CEO sold 39,951 shares of stock according to an SEC Form 4 filing. Insider sales are routine liquidity events and do not serve as a positive ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "BridgeBio Pharma CEO Neil Kumar Sells Shares",
-   "url": "https://www.marketscreener.com/news/bridgebio-pharma-insider-sold-shares-worth-3-626-966-according-to-a-recent-sec-filing-ce7850dfde81f127",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "ticker": "DBX",
-   "reason": "not selected by analyst: Dropbox announced a leadership transition appointing Ashraf Alkarmi as CEO and moving founder Drew Houston to Executive Chairman. Executive reorganizations crea",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Dropbox Appoints Ashraf Alkarmi as CEO and Drew Houston as Executive Chairman",
-   "url": "https://www.marketscreener.com/news/dropbox-names-drew-houston-as-executive-chairman-ashraf-alkarmi-as-ceo-ce7850dcdb89f321",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "ticker": "FLG",
-   "reason": "not selected by analyst: Liberty 77 Capital disclosed a substantial $50.1 million share purchase in Flagstar Bank. While significant insider buying can be a vote of confidence, regulato",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "Liberty 77 Capital Discloses $50.1 Million Share Purchase in Flagstar Bank",
-   "url": "https://finviz.com/news/434217/why-is-flagstar-bank-stock-climbing-today",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "ticker": "GLXY",
-   "reason": "not selected by analyst: Avalanche Treasury Corp. filed an amended loan agreement with Galaxy Digital Inc. Routine debt amendments and SEC disclosures do not represent a material bullis",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Avalanche Treasury Corp. Amends Loan Agreement with Galaxy Digital Inc.",
-   "url": "https://www.moomoo.com/ja/news/flash/1007773535/avalanche-treasury-corp-unit-amends-loan-with-galaxy-digital-principal",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-16T19:38:51Z",
-   "ticker": "KN",
-   "reason": "not selected by analyst: Knowles announced its sponsorship of a marketing video series with DigiKey. Minor sponsorship PR announcements are non-material to revenue and do not drive stoc",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Knowles Sponsors DigiKey's New 'Aerospace & Exploration' Video Series",
-   "url": "https://www.prnewswire.com/news-releases/digikey-releases-new-aerospace-and-exploration-video-series-302968601.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
   {
    "at": "2026-12-16T19:38:51Z",
    "ticker": "APLD",
@@ -19725,6 +19659,72 @@
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-18T18:47:20Z",
+   "ticker": "BBOX",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Citigroup Initiates Coverage of Tritax Big Box REIT with Buy Rating",
+   "url": "https://www.marketscreener.com/news/citigroup-starts-tritax-big-box-reit-coverage-at-buy-ce7850d2d88af725",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-18T18:47:20Z",
+   "ticker": "JUNS",
+   "reason": "screened out: price $3.12 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Why Is Jupiter Neurosciences Stock Skyrocketing Friday?",
+   "url": "https://www.benzinga.com/m-a/26/12/64308958/why-is-jupiter-neurosciences-stock-skyrocketing-friday",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-18T18:47:20Z",
+   "ticker": "EJH",
+   "reason": "screened out: price $0.20 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "E-Home Household Service Holdings Limited (Nasdaq: EJH) Announces...",
+   "url": "https://www.quantisnow.com/insight/e-home-household-service-holdings-limited-nasdaq-ejh-announces-subsidiary-signs-6834756",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "ticker": "QTUM",
+   "reason": "not selected by analyst: The article is a general sector recap discussing quantum computing momentum driven by an NSA announcement from early December. It lacks a new, company-specific ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Quantum Stock Tracker: NSA Encryption Warning Sets Off a Month of Rallies",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64310897/quantum-stock-tracker-nsa-encryption-warning-sets-off-a-month-of-rallies",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "ticker": "UNF",
+   "reason": "not selected by analyst: RBC Capital reiterated a neutral Sector Perform rating on Cintas while noting risks from a cooling job market. A neutral rating reiteration is not a bullish cat",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Cintas Has Room to Run, but a Cooling Job Market Poses Risks: Analyst",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/reiteration/26/12/64310566/cintas-has-room-to-run-but-a-cooling-job-market-poses-risks-analyst",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "ticker": "FIG",
+   "reason": "not selected by analyst: KeyBanc downgraded Figma from Sector Weight to Underweight citing growth slowdowns and AI competition. Since this is a bearish downgrade, it does not meet the l",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Figma Analyst Turns Bearish: Cites Growth Slowdown as Tailwinds Fade, AI Tools Pose Stiff Competition",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64309240/figma-analyst-turns-bearish-cites-growth-slowdown-as-tailwinds-fade-ai-tools-pose-stiff-competition",
+   "source": "benzinga_rss",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -22126,6 +22126,14 @@
    "tokens_in": 235,
    "tokens_out": 332,
    "usd": 0.000901
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1193,
+   "tokens_out": 1232,
+   "usd": 0.003438
   }
  ],
  "snapshots": [
@@ -24811,6 +24819,14 @@
    "positions": 17,
    "open": true,
    "spy": 726.38
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "equity": 101142.82,
+   "cash": 40902.2,
+   "positions": 17,
+   "open": true,
+   "spy": 726.29
   }
  ],
  "news_seen": {
@@ -27623,7 +27639,14 @@
   "alp-147667720": "2026-12-18T18:04:59Z",
   "alp-147667719": "2026-12-18T18:04:59Z",
   "alp-147666612": "2026-12-18T18:04:59Z",
-  "alp-147666611": "2026-12-18T18:05:03Z"
+  "alp-147666611": "2026-12-18T18:05:03Z",
+  "sec-04b5c54e76dde185": "2026-12-18T18:47:20Z",
+  "alp-147703217": "2026-12-18T18:47:20Z",
+  "benzinga_rss-5d0ce9ae7f329b92": "2026-12-18T18:47:20Z",
+  "tav-ae7bbefad52f8f54": "2026-12-18T18:47:20Z",
+  "benzinga_rss-f277ae4ff091d47b": "2026-12-18T18:47:28Z",
+  "benzinga_rss-cd54050d36028d84": "2026-12-18T18:47:28Z",
+  "benzinga_rss-00e28a5f95fd423e": "2026-12-18T18:47:28Z"
  },
  "reports": {
   "2026-12-15": {
@@ -27652,25 +27675,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-18T18:03:32Z",
-  "last_tick_at": "2026-12-18T18:31:43Z",
+  "last_scan_at": "2026-12-18T18:46:14Z",
+  "last_tick_at": "2026-12-18T18:47:28Z",
   "trade_seq": 66,
   "errors": [
-   {
-    "at": "2026-12-15T15:51:04Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-15T16:25:37Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-15T17:08:15Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-15T17:46:41Z",
     "where": "news:globenewswire",
@@ -27905,9 +27913,24 @@
     "at": "2026-12-18T18:04:22Z",
     "where": "news:nasdaq_com",
     "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-18T18:46:24Z",
+    "where": "news:fed",
+    "error": "404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
+   },
+   {
+    "at": "2026-12-18T18:47:05Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-18T18:47:05Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
-  "screened_out": 1206,
+  "screened_out": 1209,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -27923,7 +27946,7 @@
    }
   },
   "digest_upto": "2026-12-17T21:08:20Z",
-  "last_held_news_at": "2026-12-18T18:05:03Z",
+  "last_held_news_at": "2026-12-18T18:47:28Z",
   "orphans": {}
  },
  "scans": [
@@ -28750,6 +28773,31 @@
     "benzinga_rss": 21,
     "tavily_econ": 9
    }
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "fetched": 260,
+   "new_items": 6,
+   "routine_filings_skipped": 1,
+   "passed_screen": 3,
+   "evaluated": 3,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 6
+   },
+   "new_by_source": {
+    "benzinga_rss": 4,
+    "alpaca_fiscal.ai": 1,
+    "tavily": 1
+   },
+   "by_source": {
+    "prnewswire": 3,
+    "sec_8k": 69,
+    "benzinga_rss": 21,
+    "tavily_econ": 13,
+    "alpaca_fiscal.ai": 150,
+    "tavily": 4
+   }
   }
  ],
  "alerts": [
@@ -29276,25 +29324,13 @@
   {
    "at": "2026-12-18T18:17:33Z",
    "text": "CORRECTION: max_position_pct back to 10.0 until 2026-12-21, then 5.0 as Karthik's email said."
+  },
+  {
+   "at": "2026-12-18T18:47:28Z",
+   "text": "NEWS SCAN: 6 new items read, 3 passed screening, 3 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
-  {
-   "id": "tave-3d95ea00a241e343",
-   "at": "2026-12-16T22:00:00Z",
-   "headline": "Oregon Jobs and Labor Force \u2013 December 2026 Update",
-   "url": "https://commonsenseinstituteus.org/research/oregon-jobs-and-labor-force-update-november-2026",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-efe1d8020c4ca2d1",
-   "at": "2026-12-16T22:28:00Z",
-   "headline": "US industrial production falls 0.1% in November, manufacturing output declines - India's News.Net",
-   "url": "https://www.indiasnews.net/news/279507957/us-industrial-production-falls-01-in-november-manufacturing-output-declines",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-4476a6c6e6070194",
    "at": "2026-12-16T22:52:30Z",
@@ -29672,12 +29708,28 @@
    "high": false
   },
   {
+   "id": "tave-a8329c4fb45459b1",
+   "at": "2026-12-18T11:36:00Z",
+   "headline": "Dallas-Fort Worth unemployment sits at 4.0% as Texas hits record highs for jobs and workforce - WFAA",
+   "url": "https://www.wfaa.com/article/news/local/dallas-fort-worth-unemployment-sits-at-40-as-texas-hits-record-highs-for-jobs-and-workforce/287-5bb1900d-472a-4a43-a0c7-4aa161706be6",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-5603855dfae090a2",
    "at": "2026-12-18T12:00:00Z",
    "headline": "The Week Ahead (21 December \u2013 25 December): UK GDP, US Inflation ...",
    "url": "https://www.stockopedia.com/content/the-week-ahead-21-december-25-december-uk-gdp-us-inflation-paychex-kb-home-jadestone-energy-happy-christmas-1062962",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-ddde1d3468572a5c",
+   "at": "2026-12-18T12:23:00Z",
+   "headline": "Consumer sentiment jumps in December but inflation concerns persist - Chain Store Age",
+   "url": "https://chainstoreage.com/consumer-sentiment-jumps-december-inflation-concerns-persist",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-9f60c9db839d67bb",
