@@ -725,7 +725,7 @@
   {
    "id": "T0014",
    "ticker": "CRTO",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-16T15:23:51Z",
    "session_date": "2026-12-16",
    "news": {
@@ -767,7 +767,7 @@
     "submitted_at": "2026-12-16T15:23:52Z",
     "session_date": "2026-12-16",
     "qty_filled": 149.0,
-    "qty_held": 149.0,
+    "qty_held": 0.0,
     "price": 26.44,
     "filled_at": "2026-12-16T15:23:53.98901185Z"
    },
@@ -776,18 +776,25 @@
     "client_order_id": "anc-s-CRTO-T0014-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 149
+    "qty": 149,
+    "price": 26.47,
+    "filled_qty": 149.0,
+    "filled_at": "2026-12-18T20:26:08.803688399Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 4.47,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 0.113,
+   "closed_at": "2026-12-18T20:40:13Z",
+   "closed_session": "2026-12-18",
+   "learning": "source tavily trust 0.50 -> 0.50"
   },
   {
    "id": "T0015",
    "ticker": "COGT",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-16T15:23:51Z",
    "session_date": "2026-12-16",
    "news": {
@@ -829,7 +836,7 @@
     "submitted_at": "2026-12-16T15:23:52Z",
     "session_date": "2026-12-16",
     "qty_filled": 140.0,
-    "qty_held": 140.0,
+    "qty_held": 0.0,
     "price": 26.0,
     "filled_at": "2026-12-16T15:23:53.579868981Z"
    },
@@ -838,18 +845,25 @@
     "client_order_id": "anc-s-COGT-T0015-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 140
+    "qty": 140,
+    "price": 26.32,
+    "filled_qty": 140.0,
+    "filled_at": "2026-12-18T20:26:09.547929224Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 44.8,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 1.231,
+   "closed_at": "2026-12-18T20:40:13Z",
+   "closed_session": "2026-12-18",
+   "learning": "source alpaca_fiscal.ai trust 0.44 -> 0.47"
   },
   {
    "id": "T0016",
    "ticker": "MRK",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-16T15:23:51Z",
    "session_date": "2026-12-16",
    "news": {
@@ -891,7 +905,7 @@
     "submitted_at": "2026-12-16T15:23:52Z",
     "session_date": "2026-12-16",
     "qty_filled": 26.0,
-    "qty_held": 26.0,
+    "qty_held": 0.0,
     "price": 135.19,
     "filled_at": "2026-12-16T15:23:52.925783589Z"
    },
@@ -900,13 +914,20 @@
     "client_order_id": "anc-s-MRK-T0016-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 26
+    "qty": 26,
+    "price": 136.22,
+    "filled_qty": 26.0,
+    "filled_at": "2026-12-18T20:26:08.398332807Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 26.78,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 0.762,
+   "closed_at": "2026-12-18T20:40:14Z",
+   "closed_session": "2026-12-18",
+   "learning": "source tavily trust 0.50 -> 0.52"
   },
   {
    "id": "T0017",
@@ -1050,7 +1071,7 @@
   {
    "id": "T0019",
    "ticker": "EWBC",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-16T15:23:51Z",
    "session_date": "2026-12-16",
    "news": {
@@ -1092,7 +1113,7 @@
     "submitted_at": "2026-12-16T15:23:53Z",
     "session_date": "2026-12-16",
     "qty_filled": 28.0,
-    "qty_held": 28.0,
+    "qty_held": 0.0,
     "price": 108.78,
     "filled_at": "2026-12-16T15:23:53.799236465Z"
    },
@@ -1101,13 +1122,20 @@
     "client_order_id": "anc-s-EWBC-T0019-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 28
+    "qty": 28,
+    "price": 114.14,
+    "filled_qty": 28.0,
+    "filled_at": "2026-12-18T20:26:07.545078634Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 150.08,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 4.927,
+   "closed_at": "2026-12-18T20:40:14Z",
+   "closed_session": "2026-12-18",
+   "learning": "source alpaca_fiscal.ai trust 0.47 -> 0.54"
   },
   {
    "id": "T0020",
@@ -1735,7 +1763,7 @@
   {
    "id": "T0035",
    "ticker": "ACN",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T13:37:36Z",
    "session_date": "2026-12-17",
    "news": {
@@ -1778,7 +1806,7 @@
     "submitted_at": "2026-12-17T14:33:31Z",
     "session_date": "2026-12-17",
     "qty_filled": 16.0,
-    "qty_held": 16.0,
+    "qty_held": 0.0,
     "price": 219.295,
     "filled_at": "2026-12-17T14:34:54.020137634Z"
    },
@@ -1787,13 +1815,20 @@
     "client_order_id": "anc-s-ACN-T0035-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 16
+    "qty": 16,
+    "price": 223.38,
+    "filled_qty": 16.0,
+    "filled_at": "2026-12-18T20:26:10.287747929Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 65.36,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 1.863,
+   "closed_at": "2026-12-18T20:40:14Z",
+   "closed_session": "2026-12-18",
+   "learning": "source benzinga_rss trust 0.49 -> 0.53"
   },
   {
    "id": "T0036",
@@ -2006,7 +2041,7 @@
   {
    "id": "T0039",
    "ticker": "CTAS",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T15:17:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -2048,7 +2083,7 @@
     "submitted_at": "2026-12-17T15:17:32Z",
     "session_date": "2026-12-17",
     "qty_filled": 18.0,
-    "qty_held": 18.0,
+    "qty_held": 0.0,
     "price": 223.09,
     "filled_at": "2026-12-17T15:17:34.29107212Z"
    },
@@ -2057,18 +2092,25 @@
     "client_order_id": "anc-s-CTAS-T0039-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 18
+    "qty": 18,
+    "price": 224.6,
+    "filled_qty": 18.0,
+    "filled_at": "2026-12-18T20:26:09.206931721Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 27.18,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 0.677,
+   "closed_at": "2026-12-18T20:40:15Z",
+   "closed_session": "2026-12-18",
+   "learning": "source alpaca_fiscal.ai trust 0.54 -> 0.56"
   },
   {
    "id": "T0040",
    "ticker": "EXK",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T15:17:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -2111,7 +2153,7 @@
     "submitted_at": "2026-12-17T15:17:32Z",
     "session_date": "2026-12-17",
     "qty_filled": 482.0,
-    "qty_held": 482.0,
+    "qty_held": 0.0,
     "price": 8.26,
     "filled_at": "2026-12-17T15:17:32.627782652Z"
    },
@@ -2120,13 +2162,20 @@
     "client_order_id": "anc-s-EXK-T0040-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 482
+    "qty": 482,
+    "price": 8.6,
+    "filled_qty": 482.0,
+    "filled_at": "2026-12-18T20:26:08.868241898Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 163.88,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 4.116,
+   "closed_at": "2026-12-18T20:40:15Z",
+   "closed_session": "2026-12-18",
+   "learning": "source tavily trust 0.52 -> 0.59"
   },
   {
    "id": "T0041",
@@ -2200,7 +2249,7 @@
   {
    "id": "T0042",
    "ticker": "UBSI",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-17T15:17:31Z",
    "session_date": "2026-12-17",
    "news": {
@@ -2242,7 +2291,7 @@
     "submitted_at": "2026-12-17T15:17:32Z",
     "session_date": "2026-12-17",
     "qty_filled": 87.0,
-    "qty_held": 87.0,
+    "qty_held": 0.0,
     "price": 41.24,
     "filled_at": "2026-12-17T15:17:34.556845704Z"
    },
@@ -2251,13 +2300,20 @@
     "client_order_id": "anc-s-UBSI-T0042-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 87
+    "qty": 87,
+    "price": 41.47,
+    "filled_qty": 87.0,
+    "filled_at": "2026-12-18T20:26:07.648334722Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 20.01,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 0.558,
+   "closed_at": "2026-12-18T20:40:15Z",
+   "closed_session": "2026-12-18",
+   "learning": "source alpaca_fiscal.ai trust 0.56 -> 0.57"
   },
   {
    "id": "T0043",
@@ -2768,7 +2824,7 @@
   {
    "id": "T0056",
    "ticker": "NEXT",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-18T13:35:41Z",
    "session_date": "2026-12-18",
    "news": {
@@ -2811,7 +2867,7 @@
     "submitted_at": "2026-12-18T14:47:18Z",
     "session_date": "2026-12-18",
     "qty_filled": 572.0,
-    "qty_held": 572.0,
+    "qty_held": 0.0,
     "price": 6.03,
     "filled_at": "2026-12-18T14:47:20.573379646Z"
    },
@@ -2820,18 +2876,25 @@
     "client_order_id": "anc-s-NEXT-T0056-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 572
+    "qty": 572,
+    "price": 6.12,
+    "filled_qty": 572.0,
+    "filled_at": "2026-12-18T20:26:12.247019769Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 51.48,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 1.493,
+   "closed_at": "2026-12-18T20:40:15Z",
+   "closed_session": "2026-12-18",
+   "learning": "source benzinga_rss trust 0.53 -> 0.57"
   },
   {
    "id": "T0057",
    "ticker": "HUN",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-18T13:35:41Z",
    "session_date": "2026-12-18",
    "news": {
@@ -2873,7 +2936,7 @@
     "submitted_at": "2026-12-18T14:47:19Z",
     "session_date": "2026-12-18",
     "qty_filled": 428.0,
-    "qty_held": 428.0,
+    "qty_held": 0.0,
     "price": 7.86,
     "filled_at": "2026-12-18T14:47:19.67142457Z"
    },
@@ -2882,13 +2945,20 @@
     "client_order_id": "anc-s-HUN-T0057-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 428
+    "qty": 428,
+    "price": 7.64,
+    "filled_qty": 428.0,
+    "filled_at": "2026-12-18T20:26:07.671188742Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -94.16,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -2.799,
+   "closed_at": "2026-12-18T20:40:15Z",
+   "closed_session": "2026-12-18",
+   "learning": "source prnewswire trust 0.64 -> 0.59"
   },
   {
    "id": "T0058",
@@ -2962,7 +3032,7 @@
   {
    "id": "T0059",
    "ticker": "CCL",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-18T14:47:18Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3004,7 +3074,7 @@
     "submitted_at": "2026-12-18T14:47:18Z",
     "session_date": "2026-12-18",
     "qty_filled": 118.0,
-    "qty_held": 118.0,
+    "qty_held": 0.0,
     "price": 30.35,
     "filled_at": "2026-12-18T14:47:19.730883469Z"
    },
@@ -3013,13 +3083,20 @@
     "client_order_id": "anc-s-CCL-T0059-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:06Z",
-    "qty": 118
+    "qty": 118,
+    "price": 31.44,
+    "filled_qty": 118.0,
+    "filled_at": "2026-12-18T20:26:10.025020094Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 128.62,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 3.591,
+   "closed_at": "2026-12-18T20:40:15Z",
+   "closed_session": "2026-12-18",
+   "learning": "source prnewswire trust 0.59 -> 0.65"
   },
   {
    "id": "T0060",
@@ -3093,7 +3170,7 @@
   {
    "id": "T0061",
    "ticker": "KKR",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-18T15:29:29Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3135,7 +3212,7 @@
     "submitted_at": "2026-12-18T15:29:29Z",
     "session_date": "2026-12-18",
     "qty_filled": 36.0,
-    "qty_held": 36.0,
+    "qty_held": 0.0,
     "price": 91.69,
     "filled_at": "2026-12-18T15:29:30.341102728Z"
    },
@@ -3144,18 +3221,25 @@
     "client_order_id": "anc-s-KKR-T0061-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:07Z",
-    "qty": 36
+    "qty": 36,
+    "price": 91.53,
+    "filled_qty": 36.0,
+    "filled_at": "2026-12-18T20:26:10.872682917Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -5.76,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -0.175,
+   "closed_at": "2026-12-18T20:40:16Z",
+   "closed_session": "2026-12-18",
+   "learning": "source alpaca_fiscal.ai trust 0.57 -> 0.57"
   },
   {
    "id": "T0062",
    "ticker": "ARWR",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-18T15:29:29Z",
    "session_date": "2026-12-18",
    "news": {
@@ -3197,7 +3281,7 @@
     "submitted_at": "2026-12-18T15:29:30Z",
     "session_date": "2026-12-18",
     "qty_filled": 71.0,
-    "qty_held": 71.0,
+    "qty_held": 0.0,
     "price": 45.94,
     "filled_at": "2026-12-18T15:29:31.694448914Z"
    },
@@ -3206,13 +3290,20 @@
     "client_order_id": "anc-s-ARWR-T0062-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-18T20:26:07Z",
-    "qty": 71
+    "qty": 71,
+    "price": 45.46,
+    "filled_qty": 71.0,
+    "filled_at": "2026-12-18T20:26:07.992438325Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -34.08,
    "deadline_date": "2026-12-18",
    "deadline_at_entry": "2026-12-18",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -1.045,
+   "closed_at": "2026-12-18T20:40:16Z",
+   "closed_session": "2026-12-18",
+   "learning": "source tavily trust 0.59 -> 0.57"
   },
   {
    "id": "T0063",
@@ -19911,11 +20002,11 @@
    "history": []
   },
   "prnewswire": {
-   "trust": 0.6447,
+   "trust": 0.6527,
    "prior": 0.5,
-   "wins": 2,
-   "losses": 0,
-   "trades": 2,
+   "wins": 3,
+   "losses": 1,
+   "trades": 4,
    "history": [
     {
      "at": "2026-12-18T17:20:38Z",
@@ -19932,6 +20023,22 @@
      "return_pct": 3.651,
      "old": 0.5776,
      "new": 0.6447
+    },
+    {
+     "at": "2026-12-18T20:40:15Z",
+     "trade_id": "T0057",
+     "ticker": "HUN",
+     "return_pct": -2.799,
+     "old": 0.6447,
+     "new": 0.5861
+    },
+    {
+     "at": "2026-12-18T20:40:15Z",
+     "trade_id": "T0059",
+     "ticker": "CCL",
+     "return_pct": 3.591,
+     "old": 0.5861,
+     "new": 0.6527
     }
    ]
   },
@@ -19944,19 +20051,52 @@
    "history": []
   },
   "tavily": {
-   "trust": 0.5,
+   "trust": 0.5664,
    "prior": 0.5,
-   "wins": 0,
-   "losses": 0,
-   "trades": 0,
-   "history": []
+   "wins": 3,
+   "losses": 1,
+   "trades": 4,
+   "history": [
+    {
+     "at": "2026-12-18T20:40:13Z",
+     "trade_id": "T0014",
+     "ticker": "CRTO",
+     "return_pct": 0.113,
+     "old": 0.5,
+     "new": 0.503
+    },
+    {
+     "at": "2026-12-18T20:40:14Z",
+     "trade_id": "T0016",
+     "ticker": "MRK",
+     "return_pct": 0.762,
+     "old": 0.503,
+     "new": 0.5229
+    },
+    {
+     "at": "2026-12-18T20:40:15Z",
+     "trade_id": "T0040",
+     "ticker": "EXK",
+     "return_pct": 4.116,
+     "old": 0.5229,
+     "new": 0.5932
+    },
+    {
+     "at": "2026-12-18T20:40:16Z",
+     "trade_id": "T0062",
+     "ticker": "ARWR",
+     "return_pct": -1.045,
+     "old": 0.5932,
+     "new": 0.5664
+    }
+   ]
   },
   "benzinga_rss": {
-   "trust": 0.4856,
+   "trust": 0.5665,
    "prior": 0.5,
-   "wins": 2,
+   "wins": 4,
    "losses": 3,
-   "trades": 5,
+   "trades": 7,
    "history": [
     {
      "at": "2026-12-15T19:44:08Z",
@@ -19997,6 +20137,22 @@
      "return_pct": -0.824,
      "old": 0.507,
      "new": 0.4856
+    },
+    {
+     "at": "2026-12-18T20:40:14Z",
+     "trade_id": "T0035",
+     "ticker": "ACN",
+     "return_pct": 1.863,
+     "old": 0.4856,
+     "new": 0.5297
+    },
+    {
+     "at": "2026-12-18T20:40:15Z",
+     "trade_id": "T0056",
+     "ticker": "NEXT",
+     "return_pct": 1.493,
+     "old": 0.5297,
+     "new": 0.5665
     }
    ]
   },
@@ -20017,11 +20173,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4372,
+   "trust": 0.5703,
    "prior": 0.5,
-   "wins": 6,
-   "losses": 6,
-   "trades": 12,
+   "wins": 10,
+   "losses": 7,
+   "trades": 17,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -20118,6 +20274,46 @@
      "return_pct": -2.565,
      "old": 0.4927,
      "new": 0.4372
+    },
+    {
+     "at": "2026-12-18T20:40:13Z",
+     "trade_id": "T0015",
+     "ticker": "COGT",
+     "return_pct": 1.231,
+     "old": 0.4372,
+     "new": 0.4683
+    },
+    {
+     "at": "2026-12-18T20:40:14Z",
+     "trade_id": "T0019",
+     "ticker": "EWBC",
+     "return_pct": 4.927,
+     "old": 0.4683,
+     "new": 0.5425
+    },
+    {
+     "at": "2026-12-18T20:40:15Z",
+     "trade_id": "T0039",
+     "ticker": "CTAS",
+     "return_pct": 0.677,
+     "old": 0.5425,
+     "new": 0.5603
+    },
+    {
+     "at": "2026-12-18T20:40:15Z",
+     "trade_id": "T0042",
+     "ticker": "UBSI",
+     "return_pct": 0.558,
+     "old": 0.5603,
+     "new": 0.575
+    },
+    {
+     "at": "2026-12-18T20:40:16Z",
+     "trade_id": "T0061",
+     "ticker": "KKR",
+     "return_pct": -0.175,
+     "old": 0.575,
+     "new": 0.5703
     }
    ]
   }
@@ -25201,6 +25397,14 @@
    "positions": 10,
    "open": true,
    "spy": 726.27
+  },
+  {
+   "at": "2026-12-18T20:40:17Z",
+   "equity": 100958.66,
+   "cash": 100958.66,
+   "positions": 0,
+   "open": true,
+   "spy": 726.94
   }
  ],
  "news_seen": {
@@ -28136,7 +28340,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T19:28:58Z",
-  "last_tick_at": "2026-12-18T20:26:07Z",
+  "last_tick_at": "2026-12-18T20:40:17Z",
   "trade_seq": 67,
   "errors": [
    {
@@ -29903,6 +30107,58 @@
   {
    "at": "2026-12-18T20:26:07Z",
    "text": "TRADE CLOSED PBF [T0060]: -2.56% ($-79.00). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.49 -> 0.44"
+  },
+  {
+   "at": "2026-12-18T20:40:13Z",
+   "text": "TRADE CLOSED CRTO [T0014]: +0.11% ($+4.47). holding limit: 3 trading days reached. source tavily trust 0.50 -> 0.50"
+  },
+  {
+   "at": "2026-12-18T20:40:13Z",
+   "text": "TRADE CLOSED COGT [T0015]: +1.23% ($+44.80). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.44 -> 0.47"
+  },
+  {
+   "at": "2026-12-18T20:40:14Z",
+   "text": "TRADE CLOSED MRK [T0016]: +0.76% ($+26.78). holding limit: 3 trading days reached. source tavily trust 0.50 -> 0.52"
+  },
+  {
+   "at": "2026-12-18T20:40:14Z",
+   "text": "TRADE CLOSED EWBC [T0019]: +4.93% ($+150.08). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.47 -> 0.54"
+  },
+  {
+   "at": "2026-12-18T20:40:14Z",
+   "text": "TRADE CLOSED ACN [T0035]: +1.86% ($+65.36). holding limit: 3 trading days reached. source benzinga_rss trust 0.49 -> 0.53"
+  },
+  {
+   "at": "2026-12-18T20:40:15Z",
+   "text": "TRADE CLOSED CTAS [T0039]: +0.68% ($+27.18). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.54 -> 0.56"
+  },
+  {
+   "at": "2026-12-18T20:40:15Z",
+   "text": "TRADE CLOSED EXK [T0040]: +4.12% ($+163.88). holding limit: 3 trading days reached. source tavily trust 0.52 -> 0.59"
+  },
+  {
+   "at": "2026-12-18T20:40:15Z",
+   "text": "TRADE CLOSED UBSI [T0042]: +0.56% ($+20.01). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.56 -> 0.57"
+  },
+  {
+   "at": "2026-12-18T20:40:15Z",
+   "text": "TRADE CLOSED NEXT [T0056]: +1.49% ($+51.48). holding limit: 3 trading days reached. source benzinga_rss trust 0.53 -> 0.57"
+  },
+  {
+   "at": "2026-12-18T20:40:15Z",
+   "text": "TRADE CLOSED HUN [T0057]: -2.80% ($-94.16). holding limit: 3 trading days reached. source prnewswire trust 0.64 -> 0.59"
+  },
+  {
+   "at": "2026-12-18T20:40:15Z",
+   "text": "TRADE CLOSED CCL [T0059]: +3.59% ($+128.62). holding limit: 3 trading days reached. source prnewswire trust 0.59 -> 0.65"
+  },
+  {
+   "at": "2026-12-18T20:40:16Z",
+   "text": "TRADE CLOSED KKR [T0061]: -0.17% ($-5.76). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.57 -> 0.57"
+  },
+  {
+   "at": "2026-12-18T20:40:16Z",
+   "text": "TRADE CLOSED ARWR [T0062]: -1.04% ($-34.08). holding limit: 3 trading days reached. source tavily trust 0.59 -> 0.57"
   }
  ],
  "macro": [
