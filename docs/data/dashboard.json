@@ -1,54 +1,63 @@
 {
- "generated_at": "2026-12-18T14:28:58Z",
+ "generated_at": "2026-12-18T14:47:25Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-18",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100630.71,
-  "cash": 64268.37,
-  "cash_pct": 63.87,
-  "invested": 36362.34,
-  "return_pct": 0.631,
-  "pnl": 630.71,
-  "day_change_pct": 0.001,
+  "equity": 100613.77,
+  "cash": 44055.01,
+  "cash_pct": 43.79,
+  "invested": 56558.76,
+  "return_pct": 0.614,
+  "pnl": 613.77,
+  "day_change_pct": -0.016,
   "completed_trades": 14,
-  "open_positions": 10,
+  "open_positions": 16,
   "win_rate": 50.0,
   "realized_pnl": 166.86,
   "target_trades": 20,
-  "market_open": false,
+  "market_open": true,
   "session_date": "2026-12-18",
-  "total_cost_usd": 0.9762
+  "total_cost_usd": 1.0368
  },
  "positions": [
   {
    "symbol": "ACN",
    "qty": 16.0,
    "avg_entry": 219.295,
-   "price": 220.0,
-   "value": 3520.0,
-   "weight_pct": 3.5,
-   "pnl_pct": 0.32
+   "price": 217.135,
+   "value": 3474.16,
+   "weight_pct": 3.45,
+   "pnl_pct": -0.98
   },
   {
    "symbol": "ALL",
    "qty": 14.0,
    "avg_entry": 246.78,
-   "price": 251.97,
-   "value": 3527.58,
-   "weight_pct": 3.51,
-   "pnl_pct": 2.1
+   "price": 255.73,
+   "value": 3580.22,
+   "weight_pct": 3.56,
+   "pnl_pct": 3.63
+  },
+  {
+   "symbol": "CCL",
+   "qty": 118.0,
+   "avg_entry": 30.35,
+   "price": 30.34,
+   "value": 3580.12,
+   "weight_pct": 3.56,
+   "pnl_pct": -0.03
   },
   {
    "symbol": "COGT",
    "qty": 140.0,
    "avg_entry": 26.0,
-   "price": 26.94,
-   "value": 3771.6,
-   "weight_pct": 3.75,
-   "pnl_pct": 3.62
+   "price": 26.605,
+   "value": 3724.7,
+   "weight_pct": 3.7,
+   "pnl_pct": 2.33
   },
   {
    "symbol": "CRTO",
@@ -63,72 +72,215 @@
    "symbol": "CTAS",
    "qty": 18.0,
    "avg_entry": 223.09,
-   "price": 227.67,
-   "value": 4098.06,
-   "weight_pct": 4.07,
-   "pnl_pct": 2.05
+   "price": 223.15,
+   "value": 4016.7,
+   "weight_pct": 3.99,
+   "pnl_pct": 0.03
   },
   {
    "symbol": "EWBC",
    "qty": 28.0,
    "avg_entry": 108.78,
-   "price": 113.12,
-   "value": 3167.36,
-   "weight_pct": 3.15,
-   "pnl_pct": 3.99
+   "price": 114.395,
+   "value": 3203.06,
+   "weight_pct": 3.18,
+   "pnl_pct": 5.16
   },
   {
    "symbol": "EXK",
    "qty": 482.0,
    "avg_entry": 8.26,
-   "price": 7.95,
-   "value": 3831.9,
-   "weight_pct": 3.81,
-   "pnl_pct": -3.75
+   "price": 8.225,
+   "value": 3964.45,
+   "weight_pct": 3.94,
+   "pnl_pct": -0.42
+  },
+  {
+   "symbol": "HUN",
+   "qty": 428.0,
+   "avg_entry": 7.86,
+   "price": 7.845,
+   "value": 3357.66,
+   "weight_pct": 3.34,
+   "pnl_pct": -0.19
   },
   {
    "symbol": "MRK",
    "qty": 26.0,
    "avg_entry": 135.19,
-   "price": 138.26,
-   "value": 3594.76,
-   "weight_pct": 3.57,
-   "pnl_pct": 2.27
+   "price": 135.57,
+   "value": 3524.82,
+   "weight_pct": 3.5,
+   "pnl_pct": 0.28
+  },
+  {
+   "symbol": "NEXT",
+   "qty": 572.0,
+   "avg_entry": 6.03,
+   "price": 6.03,
+   "value": 3449.16,
+   "weight_pct": 3.43,
+   "pnl_pct": 0.0
   },
   {
    "symbol": "NUE",
    "qty": 13.0,
    "avg_entry": 246.806923,
-   "price": 255.12,
-   "value": 3316.56,
-   "weight_pct": 3.3,
-   "pnl_pct": 3.37
+   "price": 254.58,
+   "value": 3309.54,
+   "weight_pct": 3.29,
+   "pnl_pct": 3.15
+  },
+  {
+   "symbol": "NVO",
+   "qty": 94.0,
+   "avg_entry": 38.83,
+   "price": 38.832,
+   "value": 3650.208,
+   "weight_pct": 3.63,
+   "pnl_pct": 0.01
+  },
+  {
+   "symbol": "PBF",
+   "qty": 50.0,
+   "avg_entry": 61.6,
+   "price": 61.36,
+   "value": 3068.0,
+   "weight_pct": 3.05,
+   "pnl_pct": -0.39
+  },
+  {
+   "symbol": "UBER",
+   "qty": 52.0,
+   "avg_entry": 59.4,
+   "price": 59.392,
+   "value": 3088.384,
+   "weight_pct": 3.07,
+   "pnl_pct": -0.01
   },
   {
    "symbol": "UBSI",
    "qty": 87.0,
    "avg_entry": 41.24,
-   "price": 41.27,
-   "value": 3590.49,
-   "weight_pct": 3.57,
-   "pnl_pct": 0.07
+   "price": 41.65,
+   "value": 3623.55,
+   "weight_pct": 3.6,
+   "pnl_pct": 0.99
   }
  ],
  "trades": [
   {
-   "id": "T0058",
-   "ticker": "UBER",
-   "status": "queued",
-   "signal_at": "2026-12-18T13:35:41Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
+   "id": "T0060",
+   "ticker": "PBF",
+   "status": "open",
+   "signal_at": "2026-12-18T14:47:18Z",
+   "entry_session": "2026-12-18",
+   "qty": 50.0,
+   "entry_price": 61.6,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-18",
+   "pnl": -12.0,
+   "return_pct": -0.39,
+   "confidence": 0.62,
+   "trust": 0.4708,
+   "score": 0.5838,
+   "event_type": "upgrade",
+   "sector": "Energy",
+   "rationale": "Mizuho upgraded PBF Energy from Neutral to Outperform with a target price of $74 per share. Upgrades to an Outperform equivalent rating from major sell-side firms tend to drive positive institutional buying interest over 1-3 trading days.",
+   "key_risk": "Volatile refining margins and crude oil prices could cap short-term gains.",
+   "news": {
+    "id": "alp-147490953",
+    "source_key": "alpaca_fiscal.ai",
+    "source_name": "Alpaca News (Fiscal.Ai)",
+    "headline": "Mizuho Securities Upgrades PBF Energy to Outperform",
+    "summary": "Mizuho Securities has upgraded PBF Energy Inc. from Neutral to Outperform, setting a price target of $74 per share.",
+    "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-pbf-energy-to-outperform-from-neutral-74-price-target-ce7850d2d88df426",
+    "published_at": "2026-12-18T14:32:46Z",
+    "category": "announcement"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.2 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok quality score 0.58 >= 0.55 (confidence 0.62 x source trust 0.47/0.50)",
+    "ok liquidity: avg daily traded value $120M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $61.23 >= $5",
+    "ok move since prev close +4.6%",
+    "ok size 3.0% of portfolio (cap 5.0%)",
+    "ok cash after order ~$44,071 (reserve $10,064, no margin)"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": [
+    "9ee54d58-d1bf-4327-afea-8d5b753efc30"
+   ]
+  },
+  {
+   "id": "T0059",
+   "ticker": "CCL",
+   "status": "open",
+   "signal_at": "2026-12-18T14:47:18Z",
+   "entry_session": "2026-12-18",
+   "qty": 118.0,
+   "entry_price": 30.35,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": "2026-12-18",
+   "pnl": -1.18,
+   "return_pct": -0.03,
+   "confidence": 0.82,
+   "trust": 0.5,
+   "score": 0.82,
+   "event_type": "earnings",
+   "sector": "Consumer Cyclical",
+   "rationale": "Carnival reported Q4 and full-year 2026 financial results that outperformed previous management guidance, posting record full-year revenue, net yields, and adjusted net income. In addition to strong operating performance, the company raised its quarterly dividend by 33% and highlighted significant ongoing share buybacks. This combined operational beat and capital return increase provides a solid catalyst for near-term upward momentum.",
+   "key_risk": "Broader economic softening or high interest rates putting pressure on consumer discretionary spending.",
+   "news": {
+    "id": "prnewswire-ca61ce7f9fd19a34",
+    "source_key": "prnewswire",
+    "source_name": "PR Newswire",
+    "headline": "CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NET INCOME",
+    "summary": "Returns $2.2 billion to shareholders through share repurchases and dividends; increases quarterly dividend by 33% MIAMI, Dec. 18, 2026 /PRNewswire/ -- Carnival Corporation (NYSE: CCL) announced financial results for the fourth quarter and full year 2026 and provided an outlook for the...",
+    "url": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html",
+    "published_at": "2026-12-18T14:15:00Z",
+    "category": "announcement"
+   },
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 0.5 h old (max 20 h): PR Newswire",
+    "ok quality score 0.82 >= 0.55 (confidence 0.82 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $530M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $30.36 >= $5",
+    "ok move since prev close +3.5%",
+    "ok size 3.6% of portfolio (cap 5.0%)",
+    "ok cash after order ~$57,036 (reserve $10,064, no margin)"
+   ],
+   "note": null,
+   "learning": null,
+   "trims": [],
+   "order_ids": [
+    "fa1ea431-912e-4ae5-8cb4-21bc520ca21d"
+   ]
+  },
+  {
+   "id": "T0058",
+   "ticker": "UBER",
+   "status": "open",
+   "signal_at": "2026-12-18T13:35:41Z",
+   "entry_session": "2026-12-18",
+   "qty": 52.0,
+   "entry_price": 59.4,
+   "exit_price": null,
+   "exit_reason": null,
+   "closed_at": null,
+   "deadline": "2026-12-18",
+   "pnl": -0.416,
+   "return_pct": -0.01,
    "confidence": 0.65,
    "trust": 0.4708,
    "score": 0.612,
@@ -146,26 +298,38 @@
     "published_at": "2026-12-18T13:02:36Z",
     "category": "announcement"
    },
-   "risk_checks": [],
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok quality score 0.61 >= 0.55 (confidence 0.65 x source trust 0.47/0.50)",
+    "ok liquidity: avg daily traded value $1,746M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $59.33 >= $5",
+    "ok move since prev close +0.7%",
+    "ok size 3.1% of portfolio (cap 5.0%)",
+    "ok cash after order ~$47,132 (reserve $10,064, no margin)"
+   ],
    "note": null,
    "learning": null,
    "trims": [],
-   "order_ids": []
+   "order_ids": [
+    "7b622bbf-1cff-4a2f-acc6-88dbd1672510"
+   ]
   },
   {
    "id": "T0057",
    "ticker": "HUN",
-   "status": "queued",
+   "status": "open",
    "signal_at": "2026-12-18T13:35:41Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
+   "entry_session": "2026-12-18",
+   "qty": 428.0,
+   "entry_price": 7.86,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-18",
+   "pnl": -6.42,
+   "return_pct": -0.19,
    "confidence": 0.72,
    "trust": 0.5,
    "score": 0.72,
@@ -183,26 +347,38 @@
     "published_at": "2026-12-18T13:00:00Z",
     "category": "announcement"
    },
-   "risk_checks": [],
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 1.8 h old (max 20 h): PR Newswire",
+    "ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50)",
+    "ok liquidity: avg daily traded value $25M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $7.86 >= $5",
+    "ok move since prev close +1.9%",
+    "ok size 3.3% of portfolio (cap 5.0%)",
+    "ok cash after order ~$50,217 (reserve $10,064, no margin)"
+   ],
    "note": null,
    "learning": null,
    "trims": [],
-   "order_ids": []
+   "order_ids": [
+    "3d85f51d-9eb4-4e4c-a20c-a045f43e982a"
+   ]
   },
   {
    "id": "T0056",
    "ticker": "NEXT",
-   "status": "queued",
+   "status": "open",
    "signal_at": "2026-12-18T13:35:41Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
+   "entry_session": "2026-12-18",
+   "qty": 572.0,
+   "entry_price": 6.03,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-18",
+   "pnl": 0.0,
+   "return_pct": 0.0,
    "confidence": 0.75,
    "trust": 0.507,
    "score": 0.7605,
@@ -221,26 +397,38 @@
     "category": "announcement",
     "check_note": "could not check the link (HTTP 403)"
    },
-   "risk_checks": [],
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 2.9 h old (max 20 h): Benzinga (RSS)",
+    "ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50)",
+    "ok liquidity: avg daily traded value $18M >= $10M",
+    "ok tradable on NASDAQ",
+    "ok price $6.04 >= $5",
+    "ok move since prev close +6.5%",
+    "ok size 3.4% of portfolio (cap 5.0%)",
+    "ok cash after order ~$53,581 (reserve $10,064, no margin)"
+   ],
    "note": null,
    "learning": null,
    "trims": [],
-   "order_ids": []
+   "order_ids": [
+    "ef1e1c95-cb97-4401-b3e9-440a7c4ec9d8"
+   ]
   },
   {
    "id": "T0055",
    "ticker": "NVO",
-   "status": "queued",
+   "status": "open",
    "signal_at": "2026-12-18T13:35:41Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
+   "entry_session": "2026-12-18",
+   "qty": 94.0,
+   "entry_price": 38.83,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-18",
+   "pnl": 0.188,
+   "return_pct": 0.01,
    "confidence": 0.85,
    "trust": 0.507,
    "score": 0.8619,
@@ -259,11 +447,23 @@
     "category": "announcement",
     "check_note": "could not check the link (HTTP 403)"
    },
-   "risk_checks": [],
+   "risk_checks": [
+    "ok news event with link",
+    "ok news is 3.2 h old (max 20 h): Benzinga (RSS)",
+    "ok quality score 0.86 >= 0.55 (confidence 0.85 x source trust 0.51/0.50)",
+    "ok liquidity: avg daily traded value $454M >= $10M",
+    "ok tradable on NYSE",
+    "ok price $38.83 >= $5",
+    "ok move since prev close -3.5%",
+    "ok size 3.6% of portfolio (cap 5.0%)",
+    "ok cash after order ~$60,619 (reserve $10,064, no margin)"
+   ],
    "note": null,
    "learning": null,
    "trims": [],
-   "order_ids": []
+   "order_ids": [
+    "d04a744e-db61-483e-a274-a5a640659f07"
+   ]
   },
   {
    "id": "T0042",
@@ -277,8 +477,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 2.61,
-   "return_pct": 0.07,
+   "pnl": 35.67,
+   "return_pct": 0.99,
    "confidence": 0.72,
    "trust": 0.5097,
    "score": 0.734,
@@ -376,8 +576,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": -149.42,
-   "return_pct": -3.75,
+   "pnl": -16.87,
+   "return_pct": -0.42,
    "confidence": 0.85,
    "trust": 0.5,
    "score": 0.85,
@@ -426,8 +626,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 82.44,
-   "return_pct": 2.05,
+   "pnl": 1.08,
+   "return_pct": 0.03,
    "confidence": 0.85,
    "trust": 0.5097,
    "score": 0.8665,
@@ -526,8 +726,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 72.66,
-   "return_pct": 2.1,
+   "pnl": 125.3,
+   "return_pct": 3.63,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -575,8 +775,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 108.070001,
-   "return_pct": 3.37,
+   "pnl": 101.050001,
+   "return_pct": 3.15,
    "confidence": 0.65,
    "trust": 0.5,
    "score": 0.65,
@@ -624,8 +824,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 11.28,
-   "return_pct": 0.32,
+   "pnl": -34.56,
+   "return_pct": -0.98,
    "confidence": 0.85,
    "trust": 0.4243,
    "score": 0.7213,
@@ -820,8 +1020,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 121.52,
-   "return_pct": 3.99,
+   "pnl": 157.22,
+   "return_pct": 5.16,
    "confidence": 0.58,
    "trust": 0.5041,
    "score": 0.5848,
@@ -970,8 +1170,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 79.82,
-   "return_pct": 2.27,
+   "pnl": 9.88,
+   "return_pct": 0.28,
    "confidence": 0.75,
    "trust": 0.5,
    "score": 0.75,
@@ -1019,8 +1219,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-18",
-   "pnl": 131.6,
-   "return_pct": 3.62,
+   "pnl": 84.7,
+   "return_pct": 2.33,
    "confidence": 0.75,
    "trust": 0.5041,
    "score": 0.7561,
@@ -1583,6 +1783,1110 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "SO",
+   "reason": "not selected by analyst: Mizuho Securities reduced its price target for Southern Company from $106 to $100. A price target cut is negative news and does not provide an upside catalyst f",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Mizuho Securities Adjusts Southern Company Price Target to $100 From $106",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-southern-company-price-target-to-100-from-106-ce7850d2d88ff324",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "SO",
+   "reason": "not selected by analyst: The announcement of $250,000 in year-end grants by the Georgia Power Foundation is a routine corporate social responsibility initiative. It is financially immat",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Georgia Power Foundation Celebrates 40th Anniversary with Year-End Grants",
+   "url": "https://finviz.com/news/435206/georgia-power-foundation-celebrates-40-years-of-investing-in-georgia-communities",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "VZ",
+   "reason": "not selected by analyst: Goldman Sachs raised its price target for Verizon from $47 to $55. However, standalone price target tweaks without details of a major rating upgrade or specific",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Goldman Sachs Raises Verizon Price Target to $55",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-verizon-communications-price-target-to-55-from-47-ce7850d2d980fe27",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "VZ",
+   "reason": "not selected by analyst: Verizon faces regulatory pushback from the Michigan Public Service Commission regarding its attempt to discontinue legacy copper service. Regulatory friction cr",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Verizon Faces Regulatory Scrutiny Over Proposed Copper Service Retirement",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424299/0/en/michigan-broadband-keeps-landlines-ringing.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "PPL",
+   "reason": "not selected by analyst: Mizuho Securities reduced its price target on PPL Corporation from $38 to $34. Downward price target adjustments are bearish signals and not suitable long catal",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Mizuho Securities Adjusts PPL Price Target to $34 From $38",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-ppl-price-target-to-34-from-38-ce7850d2d881f122",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "RLAY",
+   "reason": "not selected by analyst: Relay Therapeutics CEO Sanjiv Patel disclosed selling over $3.2 million worth of company shares. Insider selling is generally viewed as neutral to negative and ",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Relay Therapeutics Insider Sold Shares Worth $3,211,727",
+   "url": "https://www.moomoo.com/ja/news/post/1008024341/relay-therapeutics-insider-sold-shares-worth-3211727-according-to-a",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "MAR",
+   "reason": "not selected by analyst: Wells Fargo marginally increased its price target on Marriott International from $463 to $469. This represents a minor routine analyst target tweak without a ra",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "Wells Fargo Adjusts Price Target on Marriott International to $469 From $463",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-marriott-international-to-469-from-463-ce7850d2d889ff21",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "TMUS",
+   "reason": "not selected by analyst: Goldman Sachs lowered its price target on T-Mobile US from $200 to $195. A price target reduction is a negative analyst revision and not a catalyst for long pos",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Goldman Sachs Adjusts Price Target on T-Mobile US",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-t-mobile-us-to-195-from-200-ce7850d2d889f124",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "TMUS",
+   "reason": "not selected by analyst: T-Mobile issued a routine press release detailing operational preparations for winter weather. Standard corporate communications about logistics and weather rea",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "T-Mobile Outlines Winter Weather Preparedness Measures",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70426776-t-mobile-ready-for-winter-how-t-mobile-prepares-and-helps-keep-communities-connected-200.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "CAT",
+   "reason": "not selected by analyst: Bernstein reduced its price target on Caterpillar substantially from $664 to $575. Downward price target revisions are bearish signals for short-term price move",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "AEE",
+   "reason": "not selected by analyst: Mizuho lowered its price target on Ameren to $118 from $123. A price target reduction is a negative research note and does not provide a catalyst for price upsi",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Mizuho Adjusts Price Target on Ameren to $118",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-ameren-to-118-from-123-ce7850d2d881ff27",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "COST",
+   "reason": "not selected by analyst: Costco's Taiwan subsidiary indicated potential retail price increases for electronics and furniture due to rising operational costs. Routine regional price adju",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
+   "url": "https://news.pchome.com.tw/cat/finance",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "JEF",
+   "reason": "not selected by analyst: Oppenheimer lowered its price target for Jefferies Financial Group to $65 from $71 while keeping an Outperform rating. Negative price target revisions are not b",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Oppenheimer Adjusts Price Target on Jefferies Financial to $65 From $71",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-jefferies-financial-to-65-from-71-keeps-outperform-rating-ce7850d2d88afe23",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "FUL",
+   "reason": "not selected by analyst: Analyst Patrick Cunningham maintained a Buy rating on H.B. Fuller and raised the price target slightly from $63 to $65. Minor price target adjustments without a",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Analyst Raises Price Target on H.B. Fuller",
+   "url": "https://www.moomoo.com/hans/news/post/1008038383/citi-maintains-hb-fuller-fulus-with-buy-rating-raises-target",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "EQT",
+   "reason": "not selected by analyst: An analyst downgrade from Outperform to Neutral is a bearish or neutral event and not suitable for long positions.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Mizuho Downgrades EQT Corporation to Neutral",
+   "url": "https://www.marketscreener.com/news/mizuho-downgrades-eqt-to-neutral-from-outperform-price-target-is-56-ce7850d2d881f121",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "D",
+   "reason": "not selected by analyst: Mizuho reduced Dominion Energy's price target, which is not a positive catalyst for a long entry.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Mizuho Adjusts Price Target on Dominion Energy to $65 From $68",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-dominion-energy-to-65-from-68-ce7850d2d881f123",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "VLO",
+   "reason": "not selected by analyst: Mizuho upgraded Valero Energy to Outperform, but the report lacks a concrete fundamental driver or detailed thesis in the summary to warrant a high-confidence l",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Mizuho Securities Upgrades Valero Energy to Outperform",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-valero-energy-to-outperform-from-neutral-409-price-target-ce7850d2d88df625",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "MP",
+   "reason": "not selected by analyst: Routine board of director appointments do not constitute material price-driving news events under pilot guidelines.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "MP Materials Elects Joseph W. Gorder to Board of Directors",
+   "url": "https://businessnewsthisweek.com/business/mp-materials-elects-joseph-w-gorder-to-board/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "PNW",
+   "reason": "not selected by analyst: BMO Capital lowered its price target on Pinnacle West Capital, which is a negative signal and not actionable for a long position.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "BMO Capital Adjusts Pinnacle West Capital Price Target to $103 From $108",
+   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-pinnacle-west-capital-price-target-to-103-from-108-ce7850d2d889f024",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "EVR",
+   "reason": "not selected by analyst: Evercore acting as a financial advisor on a client acquisition is part of routine investment banking operations and rarely drives a significant short-term price",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Evercore Serves as Financial Advisor to Fetch in $1.2 Billion Acquisition by The Progressive Corporation",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "GLXY",
+   "reason": "not selected by analyst: ERCOT confirmed studied load classifications for Galaxy Digital's Caspian and Selene data center projects. While positive for project development, grid study mi",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_1efa6b67-11fb-42cc-b0b3-875de684ddd6",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "HUBB",
+   "reason": "not selected by analyst: Bernstein lowered Hubbell's price target to $514 from $560. Downward price target adjustments are not actionable for a long-only strategy.",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Bernstein Adjusts Hubbell Price Target to $514 From $560",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-hubbell-price-target-to-514-from-560-ce7850d2d889f520",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "USB",
+   "reason": "not selected by analyst: Oppenheimer raised U.S. Bancorp's target price from $74 to $79 while maintaining an Outperform rating. A routine price target bump on an existing buy recommenda",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "Oppenheimer Adjusts Price Target on U.S. Bancorp",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-u-s-bancorp-to-79-from-74-keeps-outperform-rating-ce7850d2d88df72d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "TRMB",
+   "reason": "not selected by analyst: Bernstein raised Trimble's price target modestly from $67 to $72. Standalone target price tweaks without actionable rating changes or concrete catalysts rarely ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Bernstein Adjusts Trimble Price Target to $72 From $67",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-trimble-price-target-to-72-from-67-ce7850d2d889f621",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "LYB",
+   "reason": "not selected by analyst: Citigroup lowered its price target for LyondellBasell from $62 to $50 while maintaining a Neutral rating. Lower target prices are bearish or neutral and do not ",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Citigroup Adjusts Price Target on LyondellBasell Industries to $50 From $62",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-lyondellbasell-industries-to-50-from-62-ce7850d2d889f623",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "MA",
+   "reason": "not selected by analyst: BMO Capital raised its price target for Mastercard from $702 to $740 without a rating upgrade. Routine price target adjustments without major accompanying funda",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "BMO Capital Adjusts Mastercard Price Target to $740 From $702",
+   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-mastercard-price-target-to-740-from-702-ce7850d2d980fe20",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "SYF",
+   "reason": "not selected by analyst: BMO Capital lowered its price target on Synchrony Financial from $81 to $72, which is a bearish catalyst.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BMO Capital Adjusts Price Target on Synchrony Financial",
+   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-synchrony-financial-to-72-from-81-ce7850d2d888f62d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "ticker": "PCAR",
+   "reason": "not selected by analyst: Bernstein trimmed its price target marginally from $121 to $120. A minor downward target adjustment is not a positive catalyst for a long position.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Bernstein Adjusts PACCAR Price Target to $120 From $121",
+   "url": "https://www.marketscreener.com/news/bernstein-adjusts-paccar-price-target-to-120-from-121-ce7850d2d889f72c",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "NTRS",
+   "reason": "not selected by analyst: BMO Capital reduced Northern Trust's price target to $175 from $190. Price target reductions typically exert modest downward pressure on the stock.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BMO Capital Adjusts Price Target on Northern Trust to $175 From $190",
+   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-northern-trust-to-175-from-190-ce7850d2d88af023",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "WYNN",
+   "reason": "not selected by analyst: Macquarie lowered its price target on Wynn Resorts from $128 to $120. A target price cut is negative to neutral and does not support a short-term long position.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Macquarie Adjusts Price Target on Wynn Resorts to $120 From $128",
+   "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-wynn-resorts-to-120-from-128-ce7850d2d888ff25",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MBX",
+   "reason": "not selected by analyst: The news indicates a routine price target adjustment without detailing an explicit rating upgrade or underlying catalyst. Routine target adjustments without sig",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "MBX Biosciences Price Target Adjusted by HC Wainwright & Co.",
+   "url": "https://www.moomoo.com/hant/news/post/1008039762",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "CLF",
+   "reason": "not selected by analyst: Cleveland-Cliffs extended its asset-based credit facility maturity date to December 2031. Routine credit extensions reflect prudent financial management but do ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Cleveland-Cliffs Amends and Extends Asset-Based Lending Credit Facility",
+   "url": "https://www.marketscreener.com/news/cleveland-cliffs-amends-extends-asset-based-lending-credit-facility-until-december-2031-ce7850d2d88bf326",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "TYL",
+   "reason": "not selected by analyst: Wells Fargo raised its price target on Tyler Technologies to $500 from $430. While positive, standalone price target increases without an upgrade or operational",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Wells Fargo Adjusts Price Target on Tyler Technologies to $500 From $430",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-tyler-technologies-to-500-from-430-ce7850d2d889f12c",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "BLTE",
+   "reason": "not selected by analyst: HC Wainwright reaffirmed its Buy rating and maintained its price target for Belite Bio. Routine rating reaffirmations without new clinical data or catalysts typ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "HC Wainwright & Co. Reaffirms Buy Rating for Belite Bio",
+   "url": "https://www.moomoo.com/ja/news/post/1008034078",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "FDS",
+   "reason": "not selected by analyst: BMO Capital reduced its price target on FactSet Research Systems to $333 from $352. A price target cut is negative to neutral and does not justify a long positi",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BMO Capital Adjusts FactSet Research Systems Price Target",
+   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-factset-research-systems-price-target-to-333-from-352-ce7850d2d889f123",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "FDS",
+   "reason": "not selected by analyst: Goldman Sachs adjusted its price target for FactSet Research Systems to $244 from $237. Minor price target adjustments without a rating upgrade represent weak c",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Goldman Sachs Adjusts FactSet Research Systems Price Target",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-factset-research-systems-price-target-to-244-from-237-ce7850d2d888f32d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "ARE",
+   "reason": "not selected by analyst: Mizuho Securities downgraded Alexandria Real Estate Equities to Underweight. An analyst downgrade is a bearish signal and does not offer a long trading opportun",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Mizuho Securities Downgrades Alexandria Real Estate Equities to Underweight",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/alexandria-real-estate-equities-inc-mizuho-securities-stuft-von-neutral-auf-verkaufen-zurueck-ce7850d2d980f521",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "UDR",
+   "reason": "not selected by analyst: Piper Sandler raised its price target on UDR from $36 to $39, but routine minor target adjustments without a rating change or underlying structural event do not",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Piper Sandler Adjusts UDR Price Target to $39 From $36",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-udr-price-target-to-39-from-36-ce7850d2d88af121",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "WULF",
+   "reason": "not selected by analyst: Oppenheimer lowered its price target for TeraWulf from $25 to $20. Because the likely price impact of a target price reduction is negative or neutral, this item",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Oppenheimer Adjusts Price Target on TeraWulf to $20 From $25",
+   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-terawulf-to-20-from-25-keeps-outperform-rating-ce7850d2d88df727",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "APP",
+   "reason": "not selected by analyst: Macquarie raised its price target on AppLovin from $470 to $530, but maintained its existing recommendation without announcing a new fundamental event or earnin",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Macquarie Adjusts Price Target on AppLovin to $530 From $470",
+   "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-applovin-to-530-from-470-ce7850d2d88bf723",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "WTRG",
+   "reason": "not selected by analyst: The 8-K filing indicates entry into a definitive financial agreement and creation of a financial obligation, which represents routine corporate debt management ",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Essential Utilities, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/78128/000155278126000576/0001552781-26-000576-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "DK",
+   "reason": "not selected by analyst: Mizuho upgraded Delek US to Outperform, but the summary does not detail any concrete catalyst, structural thesis shift, or financial estimate revisions. Analyst",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Mizuho Securities Upgrades Delek US to Outperform",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-delek-us-to-outperform-from-neutral-ce7850d2d88df725",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MU",
+   "reason": "not selected by analyst: The filing notice confirms Micron filed an 8-K regarding earnings results, but provides no specific financial figures or forward guidance details. Without mater",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "MICRON TECHNOLOGY INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "BB",
+   "reason": "not selected by analyst: RBC Capital raised its price target on BlackBerry from $9 to $11, but maintained a neutral 'Sector Perform' rating. Minor price target increases without an outr",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "RBC Capital Markets Adjusts BlackBerry Price Target to $11",
+   "url": "https://www.marketscreener.com/news/rbc-capital-adjusts-price-target-on-blackberry-to-11-from-9-keeps-sector-perform-rating-ce7850d2d989fe26",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "PEB",
+   "reason": "not selected by analyst: The 8-K filing consists solely of a Regulation FD disclosure (Item 7.01) with no details on material events or financial metrics. Routine disclosures without pr",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "Pebblebrook Hotel Trust filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000081/0001474098-26-000081-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "VVV",
+   "reason": "not selected by analyst: Valvoline was named to Newsweek's ESG award list for 2027. While positive for corporate reputation, routine media awards and ESG recognitions do not generate ma",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Valvoline Inc. Named One of America's Most Responsible Companies for 2027 by Newsweek",
+   "url": "https://www.businesswire.com/newsroom/industry/automotive",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "NHP",
+   "reason": "not selected by analyst: The 8-K filing reports an unregistered sale of equity securities (Item 3.02), which typically implies share dilution. Private equity issuances are generally neu",
+   "score": null,
+   "confidence": 0.05,
+   "headline": "National Healthcare Properties, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561032/000114036126048570/0001140361-26-048570-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "EXPE",
+   "reason": "not selected by analyst: Wells Fargo and Citic Securities adjusted price targets for Expedia Group, but the report does not state whether the targets were raised or lowered, nor does it",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Wells Fargo and Citic Securities Adjust Expedia Group Price Targets",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-expedia-group-price-target-to-247-from-278-ce7850d2d888f427",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "PRGS",
+   "reason": "not selected by analyst: The 8-K filing indicates the release of financial results (Item 2.02), but no specific earnings figures or performance guidance are provided in the summary. Wit",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "PROGRESS SOFTWARE CORP /MA filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/0000876167-26-000145-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MMS",
+   "reason": "not selected by analyst: Maximus appointed Kevin Robbins to its Board of Directors. Routine board additions do not drive short-term equity repricing per trading guidelines.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Maximus Inc. Appoints Kevin Robbins to Board of Directors",
+   "url": "https://www.businesswire.com/newsroom",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "AX",
+   "reason": "not selected by analyst: Axos Financial filed an 8-K under Item 8.01 (Other Events). Generic procedural filings without specified material positive financial events are not actionable.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Axos Financial, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/0001299709-26-000094-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "CP",
+   "reason": "not selected by analyst: The Canadian government announced funding for a logistics hub connecting to Canadian Pacific Kansas City and CN Railway. While structurally positive for future ",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Government of Canada Announces Investment in CentrePort Canada Rail Infrastructure",
+   "url": "https://www.newswire.ca/news-releases/the-government-of-canada-invests-74-5-million-to-support-trade-diversification-and-unlock-private-sector-investments-829525391.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "BROS",
+   "reason": "not selected by analyst: Dutch Bros filed a Regulation FD 8-K disclosure. Standard disclosures of presentation materials or minor updates without explicit earnings beat news are non-act",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Dutch Bros Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000214/0001866581-26-000214-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "SPG",
+   "reason": "not selected by analyst: Piper Sandler raised its price target for Simon Property Group from $254 to $262. Minor target price tweaks without a rating upgrade or new major catalyst rarel",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Piper Sandler Adjusts Simon Property Price Target to $262 From $254",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-simon-property-price-target-to-262-from-254-ce7850d2d888ff2d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "GRBK",
+   "reason": "not selected by analyst: Green Brick Partners filed an 8-K regarding a material definitive agreement and creation of a direct financial obligation. Routine credit facility adjustments a",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Green Brick Partners, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026080060/0001628280-26-080060-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "ARE",
+   "reason": "not selected by analyst: Aecon Group announced an Indigenous-led partnership with Voyageur Services. The announcement provides insufficient details regarding immediate financial impact ",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Voyageur Services and Aecon Announce Indigenous-Led Partnership",
+   "url": "https://www.einnews.com/pr_news/963311810/voyageur-services-and-aecon-form-indigenous-led-partnership-for-integrated-solutions-for-civil-energy-defence-projects",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MKTX",
+   "reason": "not selected by analyst: MarketAxess Holdings filed an 8-K reporting items including the termination of a material definitive agreement and changes in control. The filing lacks clear de",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "MARKETAXESS HOLDINGS INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/0001193125-26-502190-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "SHW",
+   "reason": "not selected by analyst: Citigroup raised its price target on Sherwin-Williams to $410 from $370. However, standalone price target tweaks without a accompanying rating upgrade or concre",
+   "score": null,
+   "confidence": 0.35,
+   "headline": "Citigroup Adjusts Price Target on Sherwin-Williams to $410 From $370",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-sherwin-williams-to-410-from-370-ce7850d2d888ff24",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MU",
+   "reason": "not selected by analyst: The report highlights pre-market stock declines in semiconductor stocks driven by Micron's commentary on export restrictions and soft China demand. Broad market",
+   "score": null,
+   "confidence": 0.15,
+   "headline": "Why Is SK hynix Stock Falling Friday?",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64287751/why-is-sk-hynix-stock-falling-friday",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "ICE",
+   "reason": "not selected by analyst: Intercontinental Exchange filed a routine Form 8-K reporting the completion of an acquisition or disposition of assets. Without financial terms or explicit posi",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Intercontinental Exchange, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MGM",
+   "reason": "not selected by analyst: Macquarie lowered its price target on MGM Resorts from $46 to $44. This is a negative revision and does not serve as a bullish catalyst.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
+   "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-mgm-resorts-international-to-44-from-46-ce7850d2d88af126",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "JNJ",
+   "reason": "not selected by analyst: Nanobiotix reported trial timeline updates for a partnered drug with Johnson & Johnson extending out to 2028. This long-dated timeline provides no near-term fin",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Nanobiotix Faces 2028 Wait for Johnson & Johnson-Partnered Cancer Drug",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64287756/nanobiotix-faces-2028-wait-for-johnson-johnson-partnered-cancer-drug",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "BYND",
+   "reason": "not selected by analyst: Beyond Meat filed an 8-K concerning exit or disposal activities (restructuring/charges). Cost restructuring filings often imply underlying business distress and",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BEYOND MEAT, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/0001193125-26-502211-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "GEN",
+   "reason": "not selected by analyst: Evercore ISI made a minor price target increase to $39 from $38. Incremental price target tweaks without a concrete rating upgrade or major catalyst typically l",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
+   "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-gen-digital-to-39-from-38-ce7850d2d888f125",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: This article discusses market commentary by Bill Ackman from two days prior and recaps yesterday's price rally. The 12% move in NVDA has already occurred, makin",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Bill Ackman Says Stocks Are 'Stupid Cheap': The Last 4 Market Bottoms Came Within 6 Trading Days of His Calls, This Chart Shows",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64287845/bill-ackman-stocks-cheap-track-record-market-bottom",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "FLEX",
+   "reason": "not selected by analyst: The filing is a standard Regulation FD disclosure 8-K without details of a material positive catalyst. Routine disclosures without press release details are not",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "FLEX LTD. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526502212/0001193125-26-502212-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "ED",
+   "reason": "not selected by analyst: Mizuho lowered its price target on Consolidated Edison to $117 from $124. Price target cuts are generally bearish or neutral and do not present a long catalyst.",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "Mizuho Adjusts Price Target on Consolidated Edison to $117 From $124",
+   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-consolidated-edison-to-117-from-124-ce7850d2d881f022",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "CNEY",
+   "reason": "not selected by analyst: CN Energy experienced a sharp price move without any clear, fundamental corporate announcement explaining the surge following a recent equity offering. Price-mo",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "CN Energy Stock Hits 52-Week High \u2014 What's Going On?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64288248/cn-energy-stock-hits-52-week-high-whats-going-on",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "CCL",
+   "reason": "not selected by analyst: This is a routine SEC 8-K procedural filing accompanying Carnival's earnings release. The primary news event and details are covered in the main press release i",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Carnival Corp Ltd. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "BKD",
+   "reason": "not selected by analyst: BofA Securities cut its price target on Brookdale Senior Living from $16 to $14. A price target reduction is a negative analyst action and does not support a lo",
+   "score": null,
+   "confidence": 0.1,
+   "headline": "BofA Securities Adjusts Brookdale Senior Living Price Target",
+   "url": "https://www.moomoo.com/hans/news/post/1008054885",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "MU",
+   "reason": "not selected by analyst: This item is an opinion commentary piece on Seeking Alpha discussing Micron's previously released fiscal Q1 earnings. Per policy guidelines, general commentary ",
+   "score": null,
+   "confidence": 0.3,
+   "headline": "Micron Earnings: Nice Beat, But Mind The Next Cyclical Downturn (NASDAQ:MU) | Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4978815-micron-earnings-nice-beat-but-mind-the-next-cyclical-downturn",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "RKLB",
+   "reason": "not selected by analyst: Rocket Lab announced the completion of its Iridium acquisition, but the stock is already fading in premarket trading following an initial surge on Thursday. Whi",
+   "score": null,
+   "confidence": 0.4,
+   "headline": "Rocket Lab's Iridium Takeover Could Nearly Double Revenue \u2014 And Its Stock Price, Analyst Says",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64288800/rocket-labs-iridium-takeover-could-nearly-double-revenue-and-its-stock-price-analyst-says",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "PPLI",
+   "reason": "not selected by analyst: The company filed a generic Item 8.01 8-K filing with no details provided in the summary. Standard procedural SEC filings without explicitly material financial ",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "People Inc filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800227/000110465926138922/0001104659-26-138922-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "GPOR",
+   "reason": "not selected by analyst: Mizuho downgraded Gulfport Energy from outperform to neutral, which is a negative catalyst. As our strategy focuses exclusively on long setups, downgrades are m",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Mizuho Securities Downgrades Gulfport Energy to Neutral",
+   "url": "https://www.moomoo.com/ja/news/post/1008053234",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "EFX",
+   "reason": "not selected by analyst: This item is an opinion piece assessing limited upside potential for Equifax. Generic commentary and opinion articles are not actionable events for standard pil",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Equifax: Strong Data Assets, But Limited Upside (NYSE:EFX)",
+   "url": "https://seekingalpha.com/article/4978953-equifax-strong-data-assets-but-limited-upside",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "CCL",
+   "reason": "not selected by analyst: Carnival announced a planned leadership transition including the retirement of an executive. Executive leadership changes without accompanying positive earnings",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Carnival Corporation Announces Executive Leadership Changes",
+   "url": "https://www.prnewswire.com/news-releases/carnival-corporation-announces-executive-leadership-changes-302971423.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: The report discusses political developments and recaps prior price moves rather than introducing a new company-specific catalyst for NVIDIA. Price-move recaps a",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "Trump's Impeachment Odds Top 50% After Epstein Veto Defeat: The Last 3 Times, Stocks Did Something Surprising",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64289590/trump-impeachment-odds-stock-market-epstein-files-veto",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:47:15Z",
+   "ticker": "DMC",
+   "reason": "not selected by analyst: The 8-K filing contains only generic Regulation FD disclosure and exhibit items without disclosing any concrete financial material event. Routine regulatory fil",
+   "score": null,
+   "confidence": 0.0,
+   "headline": "DEL MONTE CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1047340/000104734026000058/0001047340-26-000058-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "SER",
+   "reason": "screened out: price $1.98 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Serina Therapeutics Shows 30-Hour Peak Drug Level in Early Data, Hinting At Longer-Lasting Parkinson\u2019s Option",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64287578/serina-therapeutics-shows-30-hour-peak-drug-level-in-early-data-hinting-at-longer-lasting-parkinsons-option",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "LGCY",
+   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Legacy Education Inc. to Be Listed on The Nasdaq Global Market",
+   "url": "https://www.prnewswire.com/news-releases/legacy-education-inc-to-be-listed-on-the-nasdaq-global-market-302971424.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "ABR",
+   "reason": "screened out: price $0.81 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ABR UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Arbor Realty Trust (NYSE: ABR) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
+   "url": "https://www.prnewswire.com/news-releases/abr-upcoming-deadline-faruqi--faruqi-llp-reminds-arbor-realty-trust-nyse-abr-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302970507.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "GMHS",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Anamana Gross Bookings Top $1.8 Million in November, Up From Over $100,000 in July",
+   "url": "https://www.prnewswire.com/news-releases/anamana-gross-bookings-top-1-8-million-in-november-up-from-over-100-000-in-july-302970061.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "SCHL",
+   "reason": "screened out: average daily traded value $9.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "SCHOLASTIC CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/0000866729-26-000029-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "CTSO",
+   "reason": "screened out: price $3.30 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Cytosorbents Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926138905/0001104659-26-138905-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "IAUX",
+   "reason": "screened out: price $1.02 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "i-80 Gold Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000119312526502189/0001193125-26-502189-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "HOWL",
+   "reason": "screened out: price $1.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Werewolf Therapeutics, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526502197/0001193125-26-502197-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "KPTIQ",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Karyopharm Therapeutics Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526502199/0001193125-26-502199-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "LILAP",
+   "reason": "screened out: average daily traded value $1.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Liberty Latin America Ltd. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000178/0001712184-26-000178-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "AXM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Axiom Solutions International, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526502209/0001193125-26-502209-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "NA",
+   "reason": "screened out: price $1.21 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "National Bank Investments Announces December 2026 Cash Distributions for NBI ETFs",
+   "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-nbi-etfs-and-etf-series-of-nbi-funds-cash-distributions-for-december-2026-859646749.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "NA",
+   "reason": "screened out: price $1.21 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "National Bank Investments Announces Updated 2026 Annual Reinvested Capital Gains and Income Distributions",
+   "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-updated-estimated-2026-annual-reinvested-distributions-for-nbi-etfs-and-etf-series-of-nbi-funds-871068499.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-18T14:44:30Z",
+   "ticker": "LUN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Aff\u00e4rsv\u00e4rlden Portfolio Adds Lundin Mining as New Holding",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Frekordkvartal-for-micron-okar-aterkopen-med-36-miljarder-2026-12-18",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-18T13:35:41Z",
    "ticker": "AEG",
@@ -7678,1141 +8982,69 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "GEHC",
-   "reason": "not selected by analyst: GE HealthCare entered a 10-year strategic commercial partnership with Tufts Medicine. Although a solid enterprise deal, long-term hospital partnerships rarely p",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance",
-   "url": "https://www.businesswire.com/newsroom/industry/health",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "MCHP",
-   "reason": "not selected by analyst: Wells Fargo lowered its price target on Microchip Technology from $70 to $60. Price target cuts represent negative sentiment and are not actionable for a long-o",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Wells Fargo Adjusts Microchip Technology Price Target to $60 From $70",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-microchip-technology-price-target-to-60-from-70-ce7850ddd889f62c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "TOST",
-   "reason": "not selected by analyst: Toast expanded its partnership with Vertex Hospitality Group to cover 33 additional locations. While positive, 33 locations represent a negligible portion of To",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Toast Expands Partnership with Vertex Hospitality Group",
-   "url": "https://www.fidelity.com/news/article/technology/202612170800BIZWIRE_USPR_____20261217_BW455692",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "DGX",
-   "reason": "not selected by analyst: Quest Diagnostics integrated its laboratory services into the Apple Health app nationwide. While a positive user access feature, routine app integrations genera",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_0441378c-393f-4ea1-8478-8552552ef451",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "VTRS",
-   "reason": "not selected by analyst: Viatris announced it will present at the upcoming J.P. Morgan Healthcare Conference in January. Routine scheduling announcements for upcoming conferences do not",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/viatris-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302969968.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PH",
-   "reason": "not selected by analyst: BNP Paribas trimmed its price target for Parker-Hannifin to $1,260 from $1,280. A price target reduction is a negative catalyst and does not meet criteria for a",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "BNP Paribas Adjusts Parker-Hannifin Price Target to $1,260",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-parker-hannifin-price-target-to-1-260-from-1-280-ce7850ddd88aff22",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "CART",
-   "reason": "not selected by analyst: Senator Elizabeth Warren initiated an inquiry into DoorDash's potential takeover bid for Instacart. Regulatory scrutiny introduces antitrust uncertainty and pot",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Elizabeth Warren Investigates DoorDash's Billion-Dollar Bid for Instacart",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "COST",
-   "reason": "not selected by analyst: Executive Vice President Gary Millerchip sold $2.06 million worth of Costco shares. Insider selling is routine and generally carries neutral to slightly negativ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Costco Executive Vice President Sells $2.06 Million in Shares",
-   "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-056-092-according-to-a-recent-sec-filing-ce7850dcd18efe26",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "REGN",
-   "reason": "not selected by analyst: BMO Capital raised its price target on Regeneron to $1,200 from $1,050. However, standalone target price tweaks without a fresh fundamental catalyst or formal r",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "BMO Capital Adjusts Regeneron Pharmaceuticals Price Target to $1,200 From $1,050",
-   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-regeneron-pharmaceuticals-price-target-to-1-200-from-1-050-ce7850ddd881f523",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "CNP",
-   "reason": "not selected by analyst: BofA Securities lowered its price target slightly while keeping a Neutral rating, which is not actionable for a long trade.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "BofA Adjusts Price Target on CenterPoint Energy to $38 From $39, Keeps Neutral Rating",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-centerpoint-energy-to-38-from-39-keeps-neutral-rating-ce7850ddd88ef126",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "BRO",
-   "reason": "not selected by analyst: Jefferies raised its price target from $68 to $72, but standard price target tweaks without a fundamental rating upgrade or underlying major catalyst rarely cre",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Jefferies & Co. Adjusts Brown & Brown Price Target to $72 From $68",
-   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-brown-brown-price-target-to-72-from-68-ce7850ddd88df125",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "CROX",
-   "reason": "not selected by analyst: Completing a retail connectivity proof-of-concept in Mexico is an routine internal IT implementation that will not materially move Crocs' financial results or v",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Crocs Adopts Veea SecureConnect Platform in Mexico",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423634/0/en/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "GPN",
-   "reason": "not selected by analyst: Autonomous Research lowered its price target by less than 1% from $112 to $111, which represents a minor tweak without any major rating change.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Autonomous Research Adjusts Global Payments Price Target",
-   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-global-payments-price-target-to-111-from-112-ce7850ddd88df621",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "MKC",
-   "reason": "not selected by analyst: Introducing minor seasonal product line expansions is standard operational business for a consumer foods company. This product update is unlikely to have a meas",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "McCormick Expands Holiday Finishing Sugar Lineup",
-   "url": "https://mystringbean.com/assets/grocery-finds",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "TWST",
-   "reason": "not selected by analyst: Announcements of upcoming presentations at investor conferences are routine corporate events and typically do not drive stock price moves. Any material news wou",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "KLAC",
-   "reason": "not selected by analyst: Wells Fargo reduced its price target on KLA Corporation from $210 to $180. A price target cut is a bearish indicator and not actionable for a long strategy.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Wells Fargo Adjusts KLA Price Target to $180 From $210",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-kla-price-target-to-180-from-210-ce7850ddd889f326",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PANW",
-   "reason": "not selected by analyst: Palo Alto Networks announced its intent to acquire Clutch Security. Acquiring tech companies often creates short-term cash/dilution overhang for the buyer, so i",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
-   "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ATR",
-   "reason": "not selected by analyst: Decoy Therapeutics selected Aptar Pharma for drug delivery device manufacturing for an early-stage pan-coronavirus nasal drug program. While positive, the finan",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "Decoy Therapeutics Selects Aptar Pharma for Pan-Coronavirus Nasal Drug Delivery Program",
-   "url": "https://www.morningstar.com/news/globe-newswire/9897685/decoy-therapeutics-selects-aptar-pharma-to-advance-nasal-drug-delivery-for-pan-coronavirus-program",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PANW",
-   "reason": "not selected by analyst: Capital One reiterated a Sell rating on Palo Alto Networks. Negative analyst ratings do not align with long-side catalyst strategies.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Capital One Securities Maintains Sell Rating on Palo Alto Networks",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/palo-alto-networks-inc-capital-one-securities-bleibt-ein-verkaufen-rating-ce7850dddb88f622",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "NDAQ",
-   "reason": "not selected by analyst: Keefe, Bruyette & Woods upgraded Nasdaq to Outperform with a $130 price target. However, the summary lacks a specific, concrete fundamental catalyst driving the",
-   "score": null,
-   "confidence": 0.45,
-   "headline": "Keefe, Bruyette & Woods Upgrades Nasdaq to Outperform",
-   "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-upgrades-nasdaq-to-outperform-from-market-perform-price-target-is-130-ce7850ddd98ffe2c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "CAG",
-   "reason": "not selected by analyst: Conagra Brands announced a routine quarterly dividend of $0.175 per share. Routine dividend declarations are expected corporate actions and rarely serve as pric",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Conagra Brands Announces Quarterly Dividend Payment",
-   "url": "https://www.prnewswire.com/news-releases/conagra-brands-announces-quarterly-dividend-payment-302969412.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "IR",
-   "reason": "not selected by analyst: BNP Paribas slightly increased its price target on Ingersoll Rand from $84 to $86. Minor price target adjustments without a rating upgrade or major thematic cat",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "BNP Paribas Adjusts Price Target on Ingersoll Rand",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-ingersoll-rand-to-86-from-84-ce7850ddd88af32c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "VRT",
-   "reason": "not selected by analyst: Rothschild & Co Redburn significantly cut Vertiv's price target from $255 down to $190. A sharp price target cut creates negative sentiment and is not actionabl",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Rothschild & Co Redburn Adjusts Vertiv Price Target to $190 From $255",
-   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-vertiv-price-target-to-190-from-255-ce7850ddd888f624",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "TENB",
-   "reason": "not selected by analyst: Tenable introduced a new AI model selection feature for its platform. Minor incremental product updates typically fail to generate substantial revenue changes o",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Tenable Announces New AI Model Selection Capability for Tenable One",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423552/0/en/tenable-brings-ai-model-independence-to-exposure-management.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PNC",
-   "reason": "not selected by analyst: JPMorgan Chase issued a Neutral rating on PNC Financial. A neutral analyst coverage assignment provides no bullish momentum to drive the stock higher.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "JPMorgan Chase Issues Neutral Rating for The PNC Financial Services Group, Inc.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/the-pnc-financial-services-group-inc-jpmorgan-chase-gibt-neutrale-bewertung-ab-ce7850dddb88f624",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "BLK",
-   "reason": "not selected by analyst: Morgan Stanley maintained its Overweight rating but lowered its price target for BlackRock from $1,531 to $1,435. A price target reduction is not a positive dri",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Morgan Stanley Adjusts BlackRock Price Target to $1,435",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-blackrock-price-target-to-1-435-from-1-531-maintains-overweight-rating-ce7850ddd88fff25",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "LFST",
-   "reason": "not selected by analyst: LifeStance Health published a survey regarding holiday mental health stress. Promotional survey releases are routine public relations efforts and do not constit",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "LifeStance Health Releases Survey Findings on Holiday Mental Health Pressures",
-   "url": "https://www.prnewswire.com/news-releases/health-latest-news/mental-health-list/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "OGC",
-   "reason": "not selected by analyst: OceanaGold refinanced and upsized its revolving credit facility to $300 million with better terms. Although this improves balance sheet flexibility, routine liq",
-   "score": null,
-   "confidence": 0.25,
-   "headline": "OceanaGold Refinances and Upsizes Credit Facility to $300 Million",
-   "url": "https://www.prnewswire.com/news-releases/oceanagold-refinances-and-upsizes-credit-facility-to-300-million-at-improved-terms-889972332.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "LDOS",
-   "reason": "not selected by analyst: Leidos appointed a new Chief Strategy and Development Officer effective in 2027. Routine executive appointments do not provide the concrete near-term revenue or",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Leidos Appoints Michael Sion as Chief Strategy and Development Officer",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/leidos-names-michal-sion-new-strategy-and-development-officer-1036845769",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PYPL",
-   "reason": "not selected by analyst: Autonomous Research lowered its price target on PayPal from $51 to $46. This is a negative analyst revision, making it unsuited for a long-only catalyst strateg",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Autonomous Research Adjusts PayPal Price Target to $46 From $51",
-   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-paypal-price-target-to-46-from-51-ce7850ddd88df427",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PJT",
-   "reason": "not selected by analyst: PJT Partners served as financial advisor to Morgan Stanley Infrastructure Partners in an investment deal. Advisory announcements are routine operational events ",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "PJT Partners Served as Financial Advisor to Morgan Stanley Infrastructure Partners in Colovore Investment",
-   "url": "https://finviz.com/news/434796/morgan-stanley-infrastructure-partners-invests-in-us-data-center-owner-and-developer-colovore",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "CAI",
-   "reason": "not selected by analyst: Caris Life Sciences announced a journal study showing its technology identified 70 misdiagnosed tumors. While positive scientifically, journal publications are ",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Caris GPSai Identifies 70 Misdiagnosed Tumors in Study of Triple-Negative Breast Cancer Cases",
-   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/computer-electronics-list/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "DXCM",
-   "reason": "not selected by analyst: Rothschild & Co Redburn raised its price target on DexCom from $100 to $105, which represents routine analyst price target maintenance rather than a major ratin",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Rothschild & Co Redburn Adjusts DexCom Price Target to $105 From $100",
-   "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-dexcom-price-target-to-105-from-100-ce7850ddd888f524",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "NDSN",
-   "reason": "not selected by analyst: Needham made a minor price target adjustment from $375 to $380 while keeping a Buy rating. Small, routine analyst updates without a thesis change typically do n",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Needham Adjusts Price Target on Nordson to $380 From $375",
-   "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-nordson-to-380-from-375-ce7850ddd981f021",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PFE",
-   "reason": "not selected by analyst: Argus reduced its price target on Pfizer from $40 to $34, representing a negative analyst revision.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Argus Adjusts Pfizer Price Target to $34",
-   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-pfizer-to-34-from-40-ce7850ddd88ef123",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PTCT",
-   "reason": "not selected by analyst: Routine announcement of management presenting at an upcoming investor conference, which carries no immediate structural price catalyst.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "PTC Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/health-latest-news/medical-pharmaceuticals-list/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "KEY",
-   "reason": "not selected by analyst: JPMorgan cut its price target on KeyCorp from $23.50 to $21.50, which is not a positive catalyst.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "JPMorgan Adjusts KeyCorp Price Target to $21.50 From $23.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-keycorp-price-target-to-21-50-from-23-50-ce7850ddd88ef12d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "BAC",
-   "reason": "not selected by analyst: JPMorgan lowered its price target on Bank of America from $59.50 to $56.50, which is a negative analyst action.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-bank-of-america-to-56-50-from-59-50-ce7850dddb8bf02c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "OSK",
-   "reason": "not selected by analyst: Oshkosh Defense selecting Hiab as a supplier for the U.S. Army's CAML-M program shows progress, but no new financial contract award or monetary value was disclo",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "Oshkosh Defense Selects Hiab for U.S. Army's CAML-M Program",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_5d7807f9-021b-4ab8-943a-60380ec7c7b0",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ISRG",
-   "reason": "not selected by analyst: Baird trimmed its price target on Intuitive Surgical from $550 to $530. A lowered price target is a bearish catalyst and not actionable for a long setup.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Baird Adjusts Intuitive Surgical Price Target to $530 From $550",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-intuitive-surgical-price-target-to-530-from-550-ce7850ddd881f62d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ZBH",
-   "reason": "not selected by analyst: Baird lowered its price target on Zimmer Biomet from $114 to $112, which represents a negative analyst adjustment.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Baird Adjusts Price Target on Zimmer Biomet",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-zimmer-biomet-to-112-from-114-ce7850ddd881f022",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "TFC",
-   "reason": "not selected by analyst: JPMorgan cut its price target on Truist Financial from $51.50 to $48.50. Negative analyst revisions are ineligible for long positions.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "JPMorgan Adjusts Price Target on Truist Financial to $48.50 From $51.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-truist-financial-to-48-50-from-51-50-ce7850dddb8bff2c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "KHC",
-   "reason": "not selected by analyst: Kraft Heinz announced a $700 million long-term investment initiative in North America. While positive for long-term capacity, capital expenditure plans rarely a",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Kraft Heinz Announces $700 Million Investment and Creation of Over 400 Jobs in North America",
-   "url": "https://www.marketscreener.com/news/kraft-heinz-creates-more-than-400-north-american-jobs-as-part-of-700-million-investment-ce7850ddd88fff2c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "MIR",
-   "reason": "not selected by analyst: An analyst site visit to discuss strategy is routine investor relations. Without concrete new financial targets or contract wins, it is unlikely to drive signif",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Mirion Technologies Hosts Site Visit at Paragon Facility in Texas",
-   "url": "https://www.moomoo.com/ja/news/post/1007896821",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "EQPT",
-   "reason": "not selected by analyst: Inclusion on a Forbes regional list is minor PR and does not present a material financial catalyst for short-term price movement.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "EquipmentShare Named to Forbes' 'America's Best-In-State Companies 2027' List",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "OKLO",
-   "reason": "not selected by analyst: Oklo and Lightbridge expanded an existing memorandum of understanding (MOU) to explore fuel supply and recycling opportunities. Non-binding MOUs lack definitive",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Oklo and Lightbridge Expand Nuclear Fuel Collaboration",
-   "url": "https://www.businesswire.com/newsroom/industry/energy",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "CFG",
-   "reason": "not selected by analyst: JPMorgan cut its price target on Citizens Financial Group from $72.50 to $66.50. Lowered analyst targets are not actionable for long positions.",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "JPMorgan Adjusts Citizens Financial Price Target to $66.50 From $72.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-citizens-financial-price-target-to-66-50-from-72-50-ce7850dddb8bf121",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "WM",
-   "reason": "not selected by analyst: Bernstein raised its price target on Waste Management slightly from $270 to $280. A minor price target tweak without a full rating upgrade or new catalyst is in",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Bernstein Adjusts Price Target on Waste Management to $280 From $270",
-   "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-waste-management-to-280-from-270-ce7850ddd881f02d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "FIG",
-   "reason": "not selected by analyst: Morgan Stanley significantly reduced its price target on Figma from $33 to $20. Negative analyst target revisions are not actionable long opportunities.",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Morgan Stanley Adjusts Price Target on Figma to $20 From $33",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-figma-to-20-from-33-ce7850ddd88ef421",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "HBAN",
-   "reason": "not selected by analyst: JPMorgan lowered its price target on Huntington Bancshares from $18.00 to $16.50. Target price cuts are bearish or neutral and do not support a long thesis.",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "JPMorgan Adjusts Huntington Bancshares Price Target to $16.50 From $18.00",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-huntington-bancshares-price-target-to-16-50-from-18-ce7850ddd88ef02d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "SLG",
-   "reason": "not selected by analyst: Routine quarterly dividend declaration by SL Green Realty Corp. This is a standard corporate action and does not represent a new positive price catalyst.",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "SL Green Realty Corp. Declares Quarterly Common and Preferred Stock Dividends",
-   "url": "https://www.morningstar.com/news/globe-newswire/9897983/sl-green-realty-corp-announces-common-stock-and-preferred-stock-dividends",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ANET",
-   "reason": "not selected by analyst: UBS named Arista Networks a top pick for AI infrastructure with a target price of $243.80. While favorable analyst coverage is positive, general analyst top-pic",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "UBS Identifies Arista Networks as a Top Pick for AI Infrastructure",
-   "url": "https://www.milanofinanza.it/news/ubs-svela-11-azioni-top-per-il-2027-upside-potenziale-fino-al-68-202612171134481583",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "HSIC",
-   "reason": "not selected by analyst: Baird adjusted Henry Schein's price target downward from $107 to $106. Price target cuts are neutral to bearish and fail to meet long-only catalyst criteria.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Baird Adjusts Henry Schein Price Target to $106 From $107",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-henry-schein-price-target-to-106-from-107-ce7850ddd881f525",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ALGN",
-   "reason": "not selected by analyst: Baird trimmed its price target on Align Technology from $162 to $158. Lower price targets indicate negative analyst sentiment and do not support a long position",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Baird Adjusts Align Technology Price Target to $158 From $162",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-align-technology-price-target-to-158-from-162-ce7850ddd881f623",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "AIR",
-   "reason": "not selected by analyst: Airbus secured a contract with the German armed forces for two early-warning satellites. However, specific financial terms and values were not disclosed, and US",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Airbus Wins German Armed Forces Contract for Missile Detection Satellites",
-   "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ING",
-   "reason": "not selected by analyst: ING Bank \u015al\u0105ski decided to exercise early repayment on a 1.5 billion EUR loan to parent company ING Bank N.V. This is a routine capital management and intercomp",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "ING Bank \u015al\u0105ski S.A. Announces Early Repayment of Senior Non-Preferred Loan to ING Bank N.V.",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-282026-decyzja-zarzadu-banku-w-sprawie-splaty",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "ONC",
-   "reason": "not selected by analyst: BeOne Medicines announced regional public funding in Ontario for TEVIMBRA in first-line nasopharyngeal carcinoma. While positive for commercial footprint in Can",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "BeOne Medicines Announces Public Funding for TEVIMBRA in Ontario",
-   "url": "https://www.newswire.ca/fr/news-releases/tevimbra-md-est-maintenant-rembourse-par-le-regime-public-en-ontario-pour-le-traitement-de-premiere-intention-du-carcinome-nasopharynge-recurrent-ou-metastatique-832959084.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "PJT",
-   "reason": "not selected by analyst: This is an opinion recap article discussing a past revenue decline of 14% due to delayed deal completions. It offers no new actionable catalyst.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "PJT Partners: 3 Key Takeaways for Long-Term Investors",
-   "url": "https://www.nasdaq.com/articles/pjt-partners-3-key-takeaways-long-term-investors",
-   "source": "tavily",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "AMX",
-   "reason": "not selected by analyst: Veea announced commercial adoption of its service across 16 businesses via Telcel, a subsidiary of Am\u00e9rica M\u00f3vil. Given Am\u00e9rica M\u00f3vil's massive enterprise scale",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Veea Inc. Announces Commercial Adoption of SecureConnect via Telcel",
-   "url": "https://www.morningstar.com/news/globe-newswire/9898147/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "NVDA",
-   "reason": "not selected by analyst: This item is a legal solicitation reminding investors of a class action lawsuit deadline. It contains no new operational or financial news relevant for paper tr",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "NVDA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds NVIDIA (NASDAQ: NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
-   "url": "https://www.prnewswire.com/news-releases/nvda-shareholder-action-reminder-faruqi--faruqi-llp-reminds-nvidia-nasdaq-nvda-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302970388.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "SEDG",
-   "reason": "not selected by analyst: Morgan Stanley downgraded SolarEdge to Underweight with a low price target. Brokerage downgrades point to downward pressure, making this unsuitable for long pos",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Morgan Stanley Downgrades SolarEdge Technologies to Underweight",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/solaredge-technologies-inc-von-morgan-stanley-auf-verkauf-zurueckgestuft-ce7850ddd98df120",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:59:31Z",
-   "ticker": "GIS",
-   "reason": "not selected by analyst: Although General Mills beat Q2 adjusted EPS estimates, revenue missed expectations and management warned of ongoing volume declines and rising cost pressures. T",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Cheerios Maker General Mills Warns of Mounting Cost Pressure",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64253508/cheerios-maker-general-mills-warns-of-mounting-cost-pressure",
-   "source": "benzinga_rss",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "TENX",
-   "reason": "screened out: price $1.05 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "TENX SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Tenax Therapeutics (NASDAQ: TENX) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
-   "url": "https://www.prnewswire.com/news-releases/tenx-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tenax-therapeutics-nasdaq-tenx-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302970503.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "CMCL",
-   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Insider buying: Gapare Victor (director) bought $249,998 of CMCL stock in the open market",
-   "url": "https://www.sec.gov/Archives/edgar/data/766011/000211898326000003/0002118983-26-000003-index.htm",
-   "source": "sec_form4",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "RMS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "J.P. Morgan Lowers Price Target for Herm\u00e8s",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-hermes-jpm-riduce-target-price-202612171316029674",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "LONN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Lonza Receives Price Target Increase from Octavian",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-smi-von-schwergewichten-in-erholung-gebremst-1036845461",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "DHL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BofA Securities Updates DHL Group Estimates Amid Strong Fourth-Quarter Outlook",
-   "url": "https://www.moomoo.com/hant/news/post/1007908009/global-equities-roundup-market-talk",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "DRTS",
-   "reason": "screened out: average daily traded value $4.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "OMASP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "OmaSp Appoints Markus Lauri as Chief Business Officer",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423493/0/en/markus-lauri-appointed-as-chief-business-officer-at-oma-savings-bank-plc.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "OMASP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "OmaSp to Discontinue Individual Pillar III Disclosure Reports",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423487/0/en/oma-savings-bank-plc-no-longer-publishing-pillar-iii-disclosure-reporting.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:57:34Z",
-   "ticker": "ATRAV",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Mikkel Lohmann Davidsen appointed to lead Atria Denmark",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_bafe344d-4050-4285-83b0-360240939697",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "FISV",
-   "reason": "not selected by analyst: Autonomous Research upgraded Fiserv to Outperform, but the report summary lacks a concrete operational or financial catalyst backing the change. Analyst rating ",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "Autonomous Research Upgrades Fiserv to Outperform",
-   "url": "https://www.marketscreener.com/news/autonomous-research-upgrades-fiserv-to-outperform-57-price-target-ce7850ddd981ff2c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "VCTR",
-   "reason": "not selected by analyst: Morgan Stanley maintained its Equalweight rating on Victory Capital while raising the price target from $109 to $123. A price target increase without an upgrade",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Morgan Stanley Adjusts Victory Capital Price Target to $123",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-victory-capital-pt-to-123-from-109-maintains-equalweight-rating-ce7850ddd88ef22d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "THO",
-   "reason": "not selected by analyst: THOR Industries signed a non-binding letter of intent as the buyer. Acquisition announcements by acquirers often carry capital deployment risk and short-term pr",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "THOR Industries Signs Letter of Intent to Acquire Carthago Reisemobilbau GmbH",
-   "url": "https://www.prnewswire.com/news-releases/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe-302969528.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "CCL",
-   "reason": "not selected by analyst: A minor price target tweak from $33 to $34 without an explicit rating upgrade is routine and insufficient to drive price action.",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Barclays Adjusts Carnival Price Target to $34 From $33",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-carnival-price-target-to-34-from-33-ce7850ddd980f323",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "PLNT",
-   "reason": "not selected by analyst: Local charity campaigns have no measurable impact on corporate earnings or stock price performance.",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "Planet Fitness Franchise Groups Conclude 2026 'Sack Hunger' Campaign",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423621/0/en/central-ohio-planet-fitness-franchise-groups-and-ohio-state-athletics-donate-16-250-meals-through-sack-hunger-campaign.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "R",
-   "reason": "not selected by analyst: The appointment of a new board director is a routine governance action and does not constitute a material financial catalyst.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Ryder System, Inc. Elects Carlos A. Rodriguez to Its Board of Directors",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "TDS",
-   "reason": "not selected by analyst: Shareholder Hawk Ridge Capital urged board action to sell assets, but this is an unsolicited proposal without company commitment. Unsolicited activist letters a",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets",
-   "url": "https://www.moomoo.com/news/post/1007902276/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "FSLR",
-   "reason": "not selected by analyst: BNP Paribas lowered its price target on First Solar to $252 from $302. This downward revision is negative and not actionable for a long setup.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "BNP Paribas Adjusts First Solar Price Target to $252 From $302",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-first-solar-price-target-to-252-from-302-ce7850ddd881f223",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "VLTO",
-   "reason": "not selected by analyst: BNP Paribas increased its price target on Veralto from $130 to $145. Routine price target revisions without a rating change or specific corporate catalyst are n",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "BNP Paribas Adjusts Price Target on Veralto to $145 From $130",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-veralto-to-145-from-130-ce7850ddd888f625",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "SRE",
-   "reason": "not selected by analyst: Bank of America raised its price target on Sempra to $92 from $88 while keeping a Buy rating. Minor price target tweaks without an upgrade or underlying materia",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "BofA Adjusts Price Target on Sempra to $92 From $88, Keeps Buy Rating",
-   "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-sempra-to-92-from-88-keeps-buy-rating-ce7850ddd88ef22c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "CASY",
-   "reason": "not selected by analyst: Capital One Securities reiterated a Sell rating on Casey's General Stores. Bearish analyst ratings do not qualify for long positions.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Capital One Securities Reaffirms Sell Rating on Casey's General Stores",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/casey-s-general-stores-inc-capital-one-securities-bekraeftigt-seine-verkaufsbewertung-ce7850dddb88f524",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "USB",
-   "reason": "not selected by analyst: JPMorgan cut its price target on U.S. Bancorp from $65.50 to $62.00. This is a negative analyst revision and not actionable for a long-only strategy.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "JPMorgan Adjusts U.S. Bancorp Price Target to $62 From $65.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-u-s-bancorp-price-target-to-62-from-65-50-ce7850ddd88eff26",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "WK",
-   "reason": "not selected by analyst: EY and Workiva announced a strategic alliance focused on AI transformation for CFOs and finance teams. While partnering with a Big Four firm is positive for Wor",
-   "score": null,
-   "confidence": 0.4,
-   "headline": "EY and Workiva Announce Strategic Alliance",
-   "url": "https://www.prnewswire.com/news-releases/ey-announces-alliance-with-workiva-to-help-cfos-accelerate-ai-transformation-with-trust-and-control-302969765.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "CASY",
-   "reason": "not selected by analyst: Capital One raised its price target on Casey's General Stores modestly to $722 from $711. Minor target price tweaks without concrete rating upgrades or major ca",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Capital One Securities Adjusts Casey's General Stores Price Target to $722 From $711",
-   "url": "https://www.marketscreener.com/news/capital-one-securities-adjusts-casey-s-general-stores-price-target-to-722-from-711-ce7850ddd88efe27",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "ZBRA",
-   "reason": "not selected by analyst: BNP Paribas lowered its price target on Zebra Technologies from $455 to $425. Negative price target adjustments are not actionable for a long position.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "BNP Paribas Adjusts Price Target on Zebra Technologies to $425 From $455",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-zebra-technologies-to-425-from-455-ce7850ddd889f22d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "WYNN",
-   "reason": "not selected by analyst: Barclays lowered its price target on Wynn Resorts from $120 to $111. Negative analyst revisions do not present a long opportunity.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Barclays Adjusts Wynn Resorts Price Target",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-wynn-resorts-price-target-to-111-from-120-ce7850ddd980f021",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "WYNN",
-   "reason": "not selected by analyst: Wells Fargo reduced its price target on Wynn Resorts from $122 to $118. Price target cuts are inherently bearish or neutral, making this inappropriate for a lon",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Wells Fargo Adjusts Wynn Resorts Price Target",
-   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-wynn-resorts-price-target-to-118-from-122-ce7850ddd889f327",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "WK",
-   "reason": "not selected by analyst: Workiva announced new agentic AI product capabilities for regulatory reporting. Routine software feature releases rarely act as strong immediate price catalysts",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Workiva Announces New Agentic AI Capabilities for Regulatory Reporting",
-   "url": "https://finviz.com/news/434799/workiva-expands-the-role-of-agentic-ai-in-regulatory-work",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "MDA",
-   "reason": "not selected by analyst: MDA Space announced a multi-year radar data agreement with a new customer in India. While contract wins are positive, no financial terms or deal values were dis",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "MDA Space Signs Multi-Year Radar Data Contract with New India Customer",
-   "url": "https://stockhouse.com/news/newswire/2026/12/17/mda-space-signs-multi-year-radar-data-contract-with-new-india-customer",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "IVZ",
-   "reason": "not selected by analyst: Invesco Global Equity Income is merging into a BlackRock fund trust. Restructuring of minor investment fund vehicles is common asset management housekeeping and",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Invesco Global Equity Income to Merge With BlackRock Income and Growth Investment",
-   "url": "https://www.marketscreener.com/news/invesco-global-equity-income-to-merge-with-blackrock-income-and-growth-investment-ce7850ddd98bf720",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-17T15:17:31Z",
-   "ticker": "IRDM",
-   "reason": "not selected by analyst: Rocket Lab completed its acquisition of Iridium Communications. Completion of a previously announced buyout usually means arbitrage spreads are already closed a",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
-   "url": "https://www.newswire.ca/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-831292880.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
   }
  ],
  "decision_counts": {
-  "Analyst: no clear catalyst": 780,
-  "Screened out (price / liquidity)": 715,
+  "Analyst: no clear catalyst": 858,
+  "Screened out (price / liquidity)": 729,
   "Below quality threshold": 4,
   "Blocked by risk gate": 1
  },
  "scan_totals": {
-  "scans": 25,
-  "items_read": 3039,
-  "judged": 1066,
-  "above_threshold": 57,
-  "traded": 24,
+  "scans": 26,
+  "items_read": 3221,
+  "judged": 1146,
+  "above_threshold": 59,
+  "traded": 30,
   "by_category": {
-   "announcement": 2054,
-   "regulatory": 499,
+   "announcement": 2214,
+   "regulatory": 521,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 1893,
-   "benzinga_rss": 165,
+   "alpaca_fiscal.ai": 2039,
+   "benzinga_rss": 172,
    "globenewswire": 2,
    "nasdaq_com": 32,
-   "prnewswire": 88,
-   "sec_8k": 494,
+   "prnewswire": 93,
+   "sec_8k": 516,
    "sec_form4": 8,
-   "tavily": 66
+   "tavily": 68
   }
  },
  "macro": [
+  {
+   "id": "tave-becc0e9266bebd71",
+   "at": "2026-12-18T13:38:51Z",
+   "headline": "Fed's Williams says current outlook suggests higher interest rates",
+   "url": "https://cryptobriefing.com/feds-williams-says-current-outlook-suggests-higher-interest-rates",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-9f60c9db839d67bb",
+   "at": "2026-12-18T13:00:00Z",
+   "headline": "Will the Fed Raise Interest Rates Again in January 2027?",
+   "url": "https://coinpaper.com/40723/will-the-fed-raise-interest-rates-again-in-january-2027",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-d48aa0fc0dc00dca",
+   "at": "2026-12-18T11:00:12Z",
+   "headline": "Federal Reserve's Dot Plot Muddles the Message on Inflation - Bloomberg",
+   "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/federal-reserve-s-dot-plot-muddles-the-message-on-inflation",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-60a50922e8c8fd73",
+   "at": "2026-12-18T11:00:00Z",
+   "headline": "Kevin Warsh Has a Chance to Make the Fed Follow the Law",
+   "url": "https://thedailyeconomy.org/article/kevin-warsh-has-a-chance-to-make-the-fed-follow-the-law",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-a6ee22137a5956bc",
    "at": "2026-12-18T10:24:07Z",
@@ -8830,6 +9062,30 @@
    "high": false
   },
   {
+   "id": "tave-7800bb86738941b4",
+   "at": "2026-12-18T10:00:00Z",
+   "headline": "An Independent Federal Reserve Still Needs Accountability",
+   "url": "https://www.nationalreview.com/article/an-independent-federal-reserve-still-needs-accountability",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-b5169329b47e1293",
+   "at": "2026-12-18T09:00:00Z",
+   "headline": "Polymarket Puts 82.5% Odds on a January Fed Rate Hike",
+   "url": "https://financefeeds.com/fed-hike-in-january-polymarket-bettors-put-the-probability-at-82-5",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-70a9cd54d7b057f7",
+   "at": "2026-12-18T06:00:00Z",
+   "headline": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro?",
+   "url": "https://www.stonex.com/en-gb/news-and-analysis/eur-usd-forecast-is-fed-ecb-policy-divergence-weighing-on-the-euro",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-5d0a74c7f15eb5d8",
    "at": "2026-12-18T03:26:04Z",
    "headline": "Gold set for second weekly fall as Fed rate concerns loom - CNBC",
@@ -8842,6 +9098,22 @@
    "at": "2026-12-18T02:30:38Z",
    "headline": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains - Mining.com",
    "url": "https://www.mining.com/web/gold-price-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains/",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-c4a3e53a2f75f7a5",
+   "at": "2026-12-17T23:00:00Z",
+   "headline": "What stock market pessimists may be missing - Individual Investor | Invesco",
+   "url": "https://www.invesco.com/hk/en/insights/markets-economy/what-stock-market-pessimists-may-be-missing.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-840a5d9ad4fefd79",
+   "at": "2026-12-17T22:00:00Z",
+   "headline": "IMF Executive Board Concludes First Review of the 36- ...",
+   "url": "https://www.imf.org/en/news/articles/2026/12/17/pr26415-bolivia-imf-concludes-1st-rev-of-36-month-eff-arrangement",
    "source": "tavily_econ",
    "high": false
   },
@@ -8980,78 +9252,6 @@
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-bb979a1b42b35460",
-   "at": "2026-12-17T08:00:00Z",
-   "headline": "There is no dynamism in the US labour market",
-   "url": "https://www.fxstreet.com/analysis/there-is-no-dynamism-in-the-us-labour-market-202612170813",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-74d5ded2e61ec0ad",
-   "at": "2026-12-17T08:00:00Z",
-   "headline": "Cross currents in the US economy and outlook for monetary policy",
-   "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-c70c774a8e6a0f03",
-   "at": "2026-12-17T07:00:00Z",
-   "headline": "Federal Reserve Board - Calendar",
-   "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-4dbeb55d5306f46c",
-   "at": "2026-12-17T06:00:00Z",
-   "headline": "Nasdaq 100 forecast: What does today\u2019s CPI mean for US stocks?",
-   "url": "https://www.stonex.com/en-gb/news-and-analysis/nasdaq-100-forecast-what-does-today-s-cpi-mean-for-us-stocks",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-10d41a9da47c8e0e",
-   "at": "2026-12-17T06:00:00Z",
-   "headline": "The Grinch, the hawks and the hikes",
-   "url": "https://www.ebnet.co.za/the-grinch-the-hawks-and-the-hikes",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-9609d4dac71b4e6c",
-   "at": "2026-12-17T04:00:00Z",
-   "headline": "Federal Reserve raises interest rates, signals additional hikes in 2027",
-   "url": "https://www.pachamber.org/media/30200/federal_reserve_raises_interest_rates_signals_additional_hikes_in_2027",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-73a2e29ecd0ba5e7",
-   "at": "2026-12-17T02:00:00Z",
-   "headline": "Weak September quarter GDP should 'serve as a warning' for the December ...",
-   "url": "https://www.interest.co.nz/economy/141566/economists-say-weak-gdp-data-not-xmas-present-wanted-cite-level-fragility-growth-and",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-ee3c01f30cd3ada1",
-   "at": "2026-12-17T00:01:01Z",
-   "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-6f257b3fd55e4915",
-   "at": "2026-12-17T00:00:00Z",
-   "headline": "FEDERAL RESERVE SYSTEM\u2014Fed makes...",
-   "url": "https://www.vitallaw.com/news/federal-reserve-system-fed-makes-adjustment-to-regs-a-and-d-following-rate-hike/blw01175448df79e0470dbcf13f526d25016d",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9073,6 +9273,58 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-18T14:47:25Z",
+   "text": "BOUGHT PBF [T0060]: 50 sh at $61.60. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-18T14:47:25Z",
+   "text": "BOUGHT CCL [T0059]: 118 sh at $30.35. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-18T14:47:25Z",
+   "text": "BOUGHT UBER [T0058]: 52 sh at $59.40. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-18T14:47:25Z",
+   "text": "BOUGHT HUN [T0057]: 428 sh at $7.86. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-18T14:47:25Z",
+   "text": "BOUGHT NEXT [T0056]: 572 sh at $6.03. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-18T14:47:25Z",
+   "text": "BOUGHT NVO [T0055]: 94 sh at $38.83. Must be sold by close of 2026-12-18."
+  },
+  {
+   "at": "2026-12-18T14:47:19Z",
+   "text": "BUY ORDER PBF [T0060]: 50 sh at about $61.23. Checks: ok news event with link; ok news is 0.2 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.58 >= 0.55 (confidence 0.62 x source trust 0.47/0.50); ok liquidity: avg daily traded value $120M >= $10M; ok tradable on NYSE; ok price $61.23 >= $5; ok move since prev close +4.6%; ok size 3.0% of portfolio (cap 5.0%); ok cash after order ~$44,071 (reserve $10,064, no margin)"
+  },
+  {
+   "at": "2026-12-18T14:47:19Z",
+   "text": "BUY ORDER UBER [T0058]: 52 sh at about $59.33. Checks: ok news event with link; ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.61 >= 0.55 (confidence 0.65 x source trust 0.47/0.50); ok liquidity: avg daily traded value $1,746M >= $10M; ok tradable on NYSE; ok price $59.33 >= $5; ok move since prev close +0.7%; ok size 3.1% of portfolio (cap 5.0%); ok cash after order ~$47,132 (reserve $10,064, no margin)"
+  },
+  {
+   "at": "2026-12-18T14:47:19Z",
+   "text": "BUY ORDER HUN [T0057]: 428 sh at about $7.86. Checks: ok news event with link; ok news is 1.8 h old (max 20 h): PR Newswire; ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50); ok liquidity: avg daily traded value $25M >= $10M; ok tradable on NYSE; ok price $7.86 >= $5; ok move since prev close +1.9%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$50,217 (reserve $10,064, no margin)"
+  },
+  {
+   "at": "2026-12-18T14:47:18Z",
+   "text": "BUY ORDER NEXT [T0056]: 572 sh at about $6.04. Checks: ok news event with link; ok news is 2.9 h old (max 20 h): Benzinga (RSS); ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.51/0.50); ok liquidity: avg daily traded value $18M >= $10M; ok tradable on NASDAQ; ok price $6.04 >= $5; ok move since prev close +6.5%; ok size 3.4% of portfolio (cap 5.0%); ok cash after order ~$53,581 (reserve $10,064, no margin)"
+  },
+  {
+   "at": "2026-12-18T14:47:18Z",
+   "text": "BUY ORDER CCL [T0059]: 118 sh at about $30.36. Checks: ok news event with link; ok news is 0.5 h old (max 20 h): PR Newswire; ok quality score 0.82 >= 0.55 (confidence 0.82 x source trust 0.50/0.50); ok liquidity: avg daily traded value $530M >= $10M; ok tradable on NYSE; ok price $30.36 >= $5; ok move since prev close +3.5%; ok size 3.6% of portfolio (cap 5.0%); ok cash after order ~$57,036 (reserve $10,064, no margin)"
+  },
+  {
+   "at": "2026-12-18T14:47:18Z",
+   "text": "BUY ORDER NVO [T0055]: 94 sh at about $38.83. Checks: ok news event with link; ok news is 3.2 h old (max 20 h): Benzinga (RSS); ok quality score 0.86 >= 0.55 (confidence 0.85 x source trust 0.51/0.50); ok liquidity: avg daily traded value $454M >= $10M; ok tradable on NYSE; ok price $38.83 >= $5; ok move since prev close -3.5%; ok size 3.6% of portfolio (cap 5.0%); ok cash after order ~$60,619 (reserve $10,064, no margin)"
+  },
+  {
+   "at": "2026-12-18T14:47:16Z",
+   "text": "NEWS SCAN: 182 new items read, 80 passed screening, 80 judged, 2 above the quality threshold.\n- BIG NEWS: CCL score 0.82 - CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NE (PR Newswire)\n- Candidate: PBF score 0.58 - Mizuho Securities Upgrades PBF Energy to Outperform (Alpaca News (Fiscal.Ai))"
+  },
   {
    "at": "2026-12-18T13:35:42Z",
    "text": "Daily report emailed: Anchorline pilot 2026-12-18: 8 bought, 8 sold, 4 planned \u2014 value $100,619.82"
@@ -9340,58 +9592,6 @@
   {
    "at": "2026-12-16T15:23:59Z",
    "text": "BOUGHT GEV [T0018]: 4 sh at $755.94. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-16T15:23:59Z",
-   "text": "BOUGHT WULF [T0017]: 355 sh at $9.59. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-16T15:23:59Z",
-   "text": "BOUGHT MRK [T0016]: 26 sh at $135.19. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-16T15:23:59Z",
-   "text": "BOUGHT COGT [T0015]: 140 sh at $26.00. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-16T15:23:59Z",
-   "text": "BOUGHT CRTO [T0014]: 149 sh at $26.44. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-16T15:23:53Z",
-   "text": "BUY ORDER EWBC [T0019]: 28 sh at about $108.25. Checks: ok news event with link; ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50); ok liquidity: avg daily traded value $131M >= $10M; ok tradable on NASDAQ; ok price $108.25 >= $5; ok move since prev close -0.2%; ok size 3.0% of portfolio (cap 10.0%); ok cash after order ~$58,491 (reserve $9,969, no margin)"
-  },
-  {
-   "at": "2026-12-16T15:23:52Z",
-   "text": "BUY ORDER GEV [T0018]: 4 sh at about $754.96. Checks: ok news event with link; ok news is 2.5 h old (max 20 h): Benzinga (RSS); ok quality score 0.61 >= 0.55 (confidence 0.72 x source trust 0.42/0.50); ok liquidity: avg daily traded value $2,441M >= $10M; ok tradable on NYSE; ok price $754.96 >= $5; ok move since prev close +6.9%; ok size 3.0% of portfolio (cap 10.0%); ok cash after order ~$61,522 (reserve $9,969, no margin)"
-  },
-  {
-   "at": "2026-12-16T15:23:52Z",
-   "text": "BUY ORDER WULF [T0017]: 355 sh at about $9.59. Checks: ok news event with link; ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.69 >= 0.55 (confidence 0.68 x source trust 0.50/0.50); ok liquidity: avg daily traded value $443M >= $10M; ok tradable on NASDAQ; ok price $9.59 >= $5; ok move since prev close +4.5%; ok size 3.4% of portfolio (cap 10.0%); ok cash after order ~$64,542 (reserve $9,969, no margin)"
-  },
-  {
-   "at": "2026-12-16T15:23:52Z",
-   "text": "BUY ORDER MRK [T0016]: 26 sh at about $135.18. Checks: ok news event with link; ok news is 2.9 h old (max 20 h): Tavily web news; ok quality score 0.75 >= 0.55 (confidence 0.75 x source trust 0.50/0.50); ok liquidity: avg daily traded value $1,311M >= $10M; ok tradable on NYSE; ok price $135.18 >= $5; ok move since prev close -0.6%; ok size 3.5% of portfolio (cap 10.0%); ok cash after order ~$67,946 (reserve $9,969, no margin)"
-  },
-  {
-   "at": "2026-12-16T15:23:52Z",
-   "text": "BUY ORDER COGT [T0015]: 140 sh at about $25.98. Checks: ok news event with link; ok news is 0.9 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.76 >= 0.55 (confidence 0.75 x source trust 0.50/0.50); ok liquidity: avg daily traded value $161M >= $10M; ok tradable on NASDAQ; ok price $25.98 >= $5; ok move since prev close -1.6%; ok size 3.6% of portfolio (cap 10.0%); ok cash after order ~$71,461 (reserve $9,969, no margin)"
-  },
-  {
-   "at": "2026-12-16T15:23:52Z",
-   "text": "BUY ORDER CRTO [T0014]: 149 sh at about $26.43. Checks: ok news event with link; ok news is 2.4 h old (max 20 h): Tavily web news; ok quality score 0.85 >= 0.55 (confidence 0.85 x source trust 0.50/0.50); ok liquidity: avg daily traded value $71M >= $10M; ok tradable on NASDAQ; ok price $26.43 >= $5; ok move since prev close +5.5%; ok size 4.0% of portfolio (cap 10.0%); ok cash after order ~$75,098 (reserve $9,969, no margin)"
-  },
-  {
-   "at": "2026-12-16T15:23:51Z",
-   "text": "NEWS SCAN: 172 new items read, 80 passed screening, 80 judged, 6 above the quality threshold.\n- BIG NEWS: CRTO score 0.85 - Criteo Signs Put Option for $27.50-a-Share AppLovin Merger (Tavily web news)\n- BIG NEWS: COGT score 0.76 - Cogent Biosciences Says Ekitne Added to NCCN Guidelines as Preferred Second-Line Gastrointestinal Stromal Tumo (Alpaca News (Fiscal.Ai))\n- BIG NEWS: MRK score 0.75 - Merck\u2019s LIPFENDRA\u00ae (enlicitide) Coadministered with Rosuvastatin Met All Primary and Key Secondary Endpoints i (Tavily web news)\n- Candidate: WULF score 0.69 - TeraWulf Completes 168 MW AI Data Center Expansion at Lake Mariner (Alpaca News (Fiscal.Ai))\n- Candidate: GEV score 0.61 - GE Vernova Doubles Dividend, Names CEO Scott Strazik Board Chair (Benzinga (RSS))"
-  },
-  {
-   "at": "2026-12-16T14:39:55Z",
-   "text": "TRADE CLOSED STM [T0004]: +7.95% ($+321.00). take-profit hit (+8.0%). source alpaca_fiscal.ai trust 0.42 -> 0.50"
-  },
-  {
-   "at": "2026-12-16T14:39:55Z",
-   "text": "TRADE CLOSED DIS [T0002]: -5.18% ($-210.18). stop-loss hit (-5.2%). source alpaca_fiscal.ai trust 0.50 -> 0.42"
   }
  ],
  "sources": {
@@ -9752,29 +9952,29 @@
   },
   {
    "date": "2026-12-18",
-   "llm_usd": 0.0779,
-   "calls": 15,
-   "tokens_in": 20439,
-   "tokens_out": 28688,
+   "llm_usd": 0.1384,
+   "calls": 30,
+   "tokens_in": 37637,
+   "tokens_out": 50836,
    "infra_usd": 0.0,
    "hosting_usd": 0.0,
    "data_usd": 0.0,
    "email_usd": 0.0,
-   "total_usd": 0.0779
+   "total_usd": 0.1384
   }
  ],
  "cost_by_purpose": {
   "signal_scan": {
-   "calls": 203,
-   "tokens_in": 258028,
-   "tokens_out": 356202,
-   "usd": 0.967909
+   "calls": 217,
+   "tokens_in": 274888,
+   "tokens_out": 377963,
+   "usd": 1.02737
   },
   "held_news_review": {
-   "calls": 7,
-   "tokens_in": 2653,
-   "tokens_out": 2078,
-   "usd": 0.005991
+   "calls": 8,
+   "tokens_in": 2991,
+   "tokens_out": 2465,
+   "usd": 0.00706
   },
   "email_triage": {
    "calls": 1,
@@ -9792,8 +9992,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3854.67,
-   "pnl": 24.16
+   "value": 3854.02,
+   "pnl": 23.51
   },
   {
    "id": 2,
@@ -9802,8 +10002,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9071.94,
-   "pnl": 56.86
+   "value": 9070.41,
+   "pnl": 55.33
   },
   {
    "id": 3,
@@ -9812,8 +10012,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8629.31,
-   "pnl": 54.08
+   "value": 8627.86,
+   "pnl": 52.63
   },
   {
    "id": 4,
@@ -9822,8 +10022,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11154.16,
-   "pnl": 69.91
+   "value": 11152.28,
+   "pnl": 68.03
   },
   {
    "id": 5,
@@ -9832,8 +10032,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5293.39,
-   "pnl": 33.18
+   "value": 5292.5,
+   "pnl": 32.29
   },
   {
    "id": 6,
@@ -9842,8 +10042,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5159.05,
-   "pnl": 32.33
+   "value": 5158.19,
+   "pnl": 31.47
   },
   {
    "id": 7,
@@ -9852,8 +10052,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9347.57,
-   "pnl": 58.59
+   "value": 9345.99,
+   "pnl": 57.01
   },
   {
    "id": 8,
@@ -9862,8 +10062,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8685.43,
-   "pnl": 54.44
+   "value": 8683.97,
+   "pnl": 52.98
   },
   {
    "id": 9,
@@ -9872,8 +10072,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5572.52,
-   "pnl": 34.93
+   "value": 5571.58,
+   "pnl": 33.99
   },
   {
    "id": 10,
@@ -9882,8 +10082,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8911.22,
-   "pnl": 55.85
+   "value": 8909.72,
+   "pnl": 54.35
   },
   {
    "id": 11,
@@ -9892,8 +10092,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6392.95,
-   "pnl": 40.07
+   "value": 6391.87,
+   "pnl": 38.99
   },
   {
    "id": 12,
@@ -9902,8 +10102,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9728.14,
-   "pnl": 60.97
+   "value": 9726.5,
+   "pnl": 59.33
   },
   {
    "id": 13,
@@ -9912,8 +10112,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3956.0,
-   "pnl": 24.79
+   "value": 3955.34,
+   "pnl": 24.13
   },
   {
    "id": 14,
@@ -9922,8 +10122,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4874.36,
-   "pnl": 30.55
+   "value": 4873.54,
+   "pnl": 29.73
   }
  ],
  "equity_curve": [
@@ -11521,20 +11721,15 @@
    "t": "2026-12-18T14:28:58Z",
    "equity": 100630.71,
    "spy": 719.07
+  },
+  {
+   "t": "2026-12-18T14:47:25Z",
+   "equity": 100613.77,
+   "spy": 718.515
   }
  ],
  "errors": [
   {
-   "at": "2026-12-17T18:04:53Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
-  {
-   "at": "2026-12-17T18:47:37Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-  },
-  {
    "at": "2026-12-17T19:30:10Z",
    "where": "news:nasdaq_com",
    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
@@ -11571,6 +11766,16 @@
   },
   {
    "at": "2026-12-18T13:32:31Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-18T14:44:19Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-18T14:44:19Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
