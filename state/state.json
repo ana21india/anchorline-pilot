@@ -3096,7 +3096,7 @@
    "dollar_volume": 39426928.74,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.72 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3135,7 +3135,7 @@
    "dollar_volume": 3617063965.0,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 3.8 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.66 >= 0.55 (confidence 0.70 x source trust 0.47/0.50)",
     "ok liquidity: avg daily traded value $3,617M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3174,7 +3174,7 @@
    "dollar_volume": 686562011.1323,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 3.0 h old (max 20 h): PR Newswire",
+    "ok news is 3.2 h old (max 20 h): PR Newswire",
     "ok quality score 0.58 >= 0.55 (confidence 0.58 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $687M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -3213,7 +3213,7 @@
    "dollar_volume": 1031183633.73875,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.8 h old (max 20 h): GlobeNewswire",
+    "ok news is 1.0 h old (max 20 h): GlobeNewswire",
     "ok quality score 0.72 >= 0.55 (confidence 0.72 x source trust 0.50/0.50)",
     "ok liquidity: avg daily traded value $1,031M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -19927,7 +19927,7 @@
  "rules": {
   "active": {
    "trading_paused": false,
-   "max_position_pct": 5.0,
+   "max_position_pct": 10.0,
    "entry_max_pct": 4.5,
    "entry_min_pct": 3.0,
    "trim_trigger_pct": 9.8,
@@ -19964,12 +19964,23 @@
       "new": 5.0
      }
     },
-    "refused": []
+    "refused": [],
+    "effective_from": "2026-12-21",
+    "status": "scheduled",
+    "correction": "2026-12-18T18:17:33Z: had been applied at once by mistake; restored 10.0 until 2026-12-21"
    }
   ],
-  "overrides": {
-   "max_position_pct": 5.0
-  }
+  "overrides": {},
+  "scheduled": [
+   {
+    "effective_from": "2026-12-21",
+    "changes": {
+     "max_position_pct": 5.0
+    },
+    "email_subject": "Change to pilot conditions: 5% limit per stock",
+    "logged_at": "2026-12-18T18:17:33Z"
+   }
+  ]
  },
  "emails": [
   {
@@ -24784,6 +24795,14 @@
    "positions": 17,
    "open": true,
    "spy": 726.065
+  },
+  {
+   "at": "2026-12-18T18:17:35Z",
+   "equity": 101118.72,
+   "cash": 40902.2,
+   "positions": 17,
+   "open": true,
+   "spy": 725.745
   }
  ],
  "news_seen": {
@@ -27626,7 +27645,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-18T18:03:32Z",
-  "last_tick_at": "2026-12-18T18:05:07Z",
+  "last_tick_at": "2026-12-18T18:17:35Z",
   "trade_seq": 66,
   "errors": [
    {
@@ -29245,6 +29264,10 @@
   {
    "at": "2026-12-18T18:05:03Z",
    "text": "NEWS SCAN: 25 new items read, 13 passed screening, 13 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-18T18:17:33Z",
+   "text": "CORRECTION: max_position_pct back to 10.0 until 2026-12-21, then 5.0 as Karthik's email said."
   }
  ],
  "macro": [
