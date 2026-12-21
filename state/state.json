@@ -29070,6 +29070,14 @@
    "positions": 7,
    "open": true,
    "spy": 731.27
+  },
+  {
+   "at": "2026-12-21T20:54:33Z",
+   "equity": 101114.69,
+   "cash": 76327.9,
+   "positions": 7,
+   "open": true,
+   "spy": 731.3
   }
  ],
  "news_seen": {
@@ -32714,19 +32722,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-21T19:32:07Z",
-  "last_tick_at": "2026-12-21T20:43:30Z",
+  "last_tick_at": "2026-12-21T20:54:33Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-17T17:22:50Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-17T17:22:50Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-17T18:04:53Z",
     "where": "news:nasdaq_com",
@@ -32966,6 +32964,16 @@
     "at": "2026-12-21T20:16:00Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-21T20:54:10Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-21T20:54:10Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 1556,
@@ -32988,7 +32996,7 @@
    }
   },
   "digest_upto": "2026-12-18T21:08:35Z",
-  "last_held_news_at": "2026-12-21T20:15:09Z",
+  "last_held_news_at": "2026-12-21T20:53:14Z",
   "orphans": {}
  },
  "scans": [
@@ -34904,14 +34912,6 @@
  ],
  "macro": [
   {
-   "id": "tave-9353815573b98f0f",
-   "at": "2026-12-17T12:00:00Z",
-   "headline": "Cash-strapped Americans are enduring the most expensive December in history, expert fears - New York Post",
-   "url": "https://nypost.com/2026/12/17/lifestyle/americans-are-experiencing-the-most-expensive-december-expert-says/",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
    "id": "tave-dfce090d658de00f",
    "at": "2026-12-17T12:00:06Z",
    "headline": "Monetary Policy Summary and minutes of the Monetary Policy Committee meeting ending on 16 December 2026",
@@ -35350,6 +35350,14 @@
    "url": "https://global.morningstar.com/en-eu/economy/interest-rate-hikes-cuts-or-pause-what-expect-us-fed-2027",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-4006f23e108ab7b3",
+   "at": "2026-12-21T11:00:30Z",
+   "headline": "Market Minute: Why is the public so dour on the economy? Look at real wages.",
+   "url": "https://realeconomy.rsmus.com/market-minute-real-wages-inflation-and-the-direction-of-policy",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-1f600886786bb76d",

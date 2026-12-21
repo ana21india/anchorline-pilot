@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T20:43:30Z",
+ "generated_at": "2026-12-21T20:54:33Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 101128.14,
+  "equity": 101114.69,
   "cash": 76327.9,
-  "cash_pct": 75.48,
-  "invested": 24800.24,
-  "return_pct": 1.128,
-  "pnl": 1128.14,
-  "day_change_pct": 0.169,
+  "cash_pct": 75.49,
+  "invested": 24786.79,
+  "return_pct": 1.115,
+  "pnl": 1114.69,
+  "day_change_pct": 0.156,
   "completed_trades": 33,
   "open_positions": 7,
   "win_rate": 60.6,
@@ -27,64 +27,64 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 34.185,
-   "value": 3418.5,
-   "weight_pct": 3.38,
-   "pnl_pct": 3.69
+   "price": 33.99,
+   "value": 3399.0,
+   "weight_pct": 3.36,
+   "pnl_pct": 3.09
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.165,
-   "value": 3341.295,
-   "weight_pct": 3.3,
-   "pnl_pct": 0.17
+   "price": 27.215,
+   "value": 3347.445,
+   "weight_pct": 3.31,
+   "pnl_pct": 0.35
   },
   {
    "symbol": "MDGL",
    "qty": 7.0,
    "avg_entry": 466.98,
-   "price": 459.815,
-   "value": 3218.705,
-   "weight_pct": 3.18,
-   "pnl_pct": -1.53
+   "price": 460.4,
+   "value": 3222.8,
+   "weight_pct": 3.19,
+   "pnl_pct": -1.41
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.79,
-   "value": 3991.68,
-   "weight_pct": 3.95,
-   "pnl_pct": 0.65
+   "price": 20.865,
+   "value": 4006.08,
+   "weight_pct": 3.96,
+   "pnl_pct": 1.02
   },
   {
    "symbol": "NTRA",
    "qty": 11.0,
    "avg_entry": 324.04,
-   "price": 326.94,
-   "value": 3596.34,
-   "weight_pct": 3.56,
-   "pnl_pct": 0.9
+   "price": 325.56,
+   "value": 3581.16,
+   "weight_pct": 3.54,
+   "pnl_pct": 0.47
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 37.8,
-   "value": 3666.6,
-   "weight_pct": 3.63,
-   "pnl_pct": 3.48
+   "price": 37.74,
+   "value": 3660.78,
+   "weight_pct": 3.62,
+   "pnl_pct": 3.31
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.63,
-   "value": 3567.12,
+   "price": 148.73,
+   "value": 3569.52,
    "weight_pct": 3.53,
-   "pnl_pct": 1.7
+   "pnl_pct": 1.76
   }
  ],
  "trades": [
@@ -299,8 +299,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 121.5,
-   "return_pct": 3.69,
+   "pnl": 102.0,
+   "return_pct": 3.09,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -349,8 +349,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 5.535,
-   "return_pct": 0.17,
+   "pnl": 11.685,
+   "return_pct": 0.35,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -398,8 +398,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 123.19,
-   "return_pct": 3.48,
+   "pnl": 117.37,
+   "return_pct": 3.31,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -447,8 +447,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 31.9,
-   "return_pct": 0.9,
+   "pnl": 16.72,
+   "return_pct": 0.47,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -497,8 +497,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -50.155,
-   "return_pct": -1.53,
+   "pnl": -46.06,
+   "return_pct": -1.41,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -689,8 +689,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 59.449992,
-   "return_pct": 1.7,
+   "pnl": 61.849992,
+   "return_pct": 1.76,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -739,8 +739,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 25.910016,
-   "return_pct": 0.65,
+   "pnl": 40.310016,
+   "return_pct": 1.02,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -9769,6 +9769,14 @@
    "high": false
   },
   {
+   "id": "tave-4006f23e108ab7b3",
+   "at": "2026-12-21T11:00:30Z",
+   "headline": "Market Minute: Why is the public so dour on the economy? Look at real wages.",
+   "url": "https://realeconomy.rsmus.com/market-minute-real-wages-inflation-and-the-direction-of-policy",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-ed6a2a3f6b400521",
    "at": "2026-12-21T09:40:18Z",
    "headline": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 | Morningstar Europe",
@@ -9967,14 +9975,6 @@
    "url": "https://chainstoreage.com/consumer-sentiment-jumps-december-inflation-concerns-persist",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-5603855dfae090a2",
-   "at": "2026-12-18T12:00:00Z",
-   "headline": "The Week Ahead (21 December \u2013 25 December): UK GDP, US Inflation ...",
-   "url": "https://www.stockopedia.com/content/the-week-ahead-21-december-25-december-uk-gdp-us-inflation-paychex-kb-home-jadestone-energy-happy-christmas-1062962",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -10890,8 +10890,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3873.72,
-   "pnl": 43.21
+   "value": 3873.21,
+   "pnl": 42.7
   },
   {
    "id": 2,
@@ -10900,8 +10900,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9116.78,
-   "pnl": 101.7
+   "value": 9115.57,
+   "pnl": 100.49
   },
   {
    "id": 3,
@@ -10910,8 +10910,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8671.97,
-   "pnl": 96.74
+   "value": 8670.82,
+   "pnl": 95.59
   },
   {
    "id": 4,
@@ -10920,8 +10920,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11209.3,
-   "pnl": 125.05
+   "value": 11207.8,
+   "pnl": 123.55
   },
   {
    "id": 5,
@@ -10930,8 +10930,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5319.55,
-   "pnl": 59.34
+   "value": 5318.85,
+   "pnl": 58.64
   },
   {
    "id": 6,
@@ -10940,8 +10940,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5184.56,
-   "pnl": 57.84
+   "value": 5183.87,
+   "pnl": 57.15
   },
   {
    "id": 7,
@@ -10950,8 +10950,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9393.77,
-   "pnl": 104.79
+   "value": 9392.52,
+   "pnl": 103.54
   },
   {
    "id": 8,
@@ -10960,8 +10960,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8728.36,
-   "pnl": 97.37
+   "value": 8727.2,
+   "pnl": 96.21
   },
   {
    "id": 9,
@@ -10970,8 +10970,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5600.06,
-   "pnl": 62.47
+   "value": 5599.32,
+   "pnl": 61.73
   },
   {
    "id": 10,
@@ -10980,8 +10980,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8955.27,
-   "pnl": 99.9
+   "value": 8954.08,
+   "pnl": 98.71
   },
   {
    "id": 11,
@@ -10990,8 +10990,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6424.55,
-   "pnl": 71.67
+   "value": 6423.69,
+   "pnl": 70.81
   },
   {
    "id": 12,
@@ -11000,8 +11000,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9776.23,
-   "pnl": 109.06
+   "value": 9774.93,
+   "pnl": 107.76
   },
   {
    "id": 13,
@@ -11010,8 +11010,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3975.56,
-   "pnl": 44.35
+   "value": 3975.03,
+   "pnl": 43.82
   },
   {
    "id": 14,
@@ -11020,8 +11020,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4898.46,
-   "pnl": 54.65
+   "value": 4897.8,
+   "pnl": 53.99
   }
  ],
  "equity_curve": [
@@ -14259,20 +14259,15 @@
    "t": "2026-12-21T20:43:30Z",
    "equity": 101128.14,
    "spy": 731.27
+  },
+  {
+   "t": "2026-12-21T20:54:33Z",
+   "equity": 101114.69,
+   "spy": 731.3
   }
  ],
  "errors": [
   {
-   "at": "2026-12-21T17:24:02Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-  },
-  {
-   "at": "2026-12-21T17:24:02Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
-  {
    "at": "2026-12-21T18:07:02Z",
    "where": "news:nasdaq_com",
    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
@@ -14309,6 +14304,16 @@
   },
   {
    "at": "2026-12-21T20:16:00Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-21T20:54:10Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-21T20:54:10Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
