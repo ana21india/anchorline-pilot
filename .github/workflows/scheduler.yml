@@ -27,7 +27,7 @@ jobs:
       - name: Stop after the pilot is over
         id: stop
         run: |
-          if [ "$(date -u +%F)" \> "2026-12-24" ]; then echo "pilot over, chain ends"; echo "done=1" >> "$GITHUB_OUTPUT"; fi
+          if [ "$(date -u +%F)" \> "2026-12-31" ]; then echo "pilot over, chain ends"; echo "done=1" >> "$GITHUB_OUTPUT"; fi
       - name: Start a Pilot tick now
         if: steps.stop.outputs.done != '1'
         run: |
