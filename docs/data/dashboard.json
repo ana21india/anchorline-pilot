@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T02:50:38Z",
+ "generated_at": "2026-12-21T03:04:49Z",
  "pilot": {
   "start_date": "2026-12-14",
-  "end_date": "2026-12-18",
+  "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
@@ -10081,6 +10081,18 @@
    "data_usd": 0.0,
    "email_usd": 0.0,
    "total_usd": 0.338
+  },
+  {
+   "date": "2026-12-21",
+   "llm_usd": 0.0,
+   "calls": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "infra_usd": 0.0,
+   "hosting_usd": 0.0,
+   "data_usd": 0.0,
+   "email_usd": 0.0,
+   "total_usd": 0.0
   }
  ],
  "cost_by_purpose": {
@@ -13104,6 +13116,11 @@
   },
   {
    "t": "2026-12-21T02:50:38Z",
+   "equity": 100957.33,
+   "spy": 727.18
+  },
+  {
+   "t": "2026-12-21T03:04:49Z",
    "equity": 100957.33,
    "spy": 727.18
   }
