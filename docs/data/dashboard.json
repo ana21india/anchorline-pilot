@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-21T14:33:58Z",
+ "generated_at": "2026-12-21T14:47:07Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100957.33,
-  "cash": 100957.33,
-  "cash_pct": 100.0,
-  "invested": 0.0,
-  "return_pct": 0.957,
-  "pnl": 957.33,
-  "day_change_pct": 0.0,
+  "equity": 101031.18,
+  "cash": 90102.05,
+  "cash_pct": 89.18,
+  "invested": 10929.13,
+  "return_pct": 1.031,
+  "pnl": 1031.18,
+  "day_change_pct": 0.073,
   "completed_trades": 32,
-  "open_positions": 0,
+  "open_positions": 3,
   "win_rate": 62.5,
   "realized_pnl": 959.86,
   "target_trades": 20,
@@ -22,7 +22,35 @@
   "session_date": "2026-12-21",
   "total_cost_usd": 1.3281
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "ALM",
+   "qty": 396.0,
+   "avg_entry": 8.54,
+   "price": 8.5473,
+   "value": 3384.7308,
+   "weight_pct": 3.35,
+   "pnl_pct": 0.08
+  },
+  {
+   "symbol": "NESR",
+   "qty": 192.0,
+   "avg_entry": 20.655052,
+   "price": 20.93,
+   "value": 4018.56,
+   "weight_pct": 3.98,
+   "pnl_pct": 1.33
+  },
+  {
+   "symbol": "VST",
+   "qty": 24.0,
+   "avg_entry": 146.152917,
+   "price": 146.91,
+   "value": 3525.84,
+   "weight_pct": 3.49,
+   "pnl_pct": 0.52
+  }
+ ],
  "trades": [
   {
    "id": "T0071",
@@ -73,17 +101,17 @@
   {
    "id": "T0070",
    "ticker": "ALM",
-   "status": "entry_pending",
+   "status": "open",
    "signal_at": "2026-12-21T13:38:08Z",
    "entry_session": "2026-12-21",
-   "qty": null,
-   "entry_price": null,
+   "qty": 396.0,
+   "entry_price": 8.54,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-23",
+   "pnl": 2.8908,
+   "return_pct": 0.08,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -123,17 +151,17 @@
   {
    "id": "T0069",
    "ticker": "VST",
-   "status": "entry_pending",
+   "status": "open",
    "signal_at": "2026-12-21T13:38:08Z",
    "entry_session": "2026-12-21",
-   "qty": null,
-   "entry_price": null,
+   "qty": 24.0,
+   "entry_price": 146.152917,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-23",
+   "pnl": 18.169992,
+   "return_pct": 0.52,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -173,17 +201,17 @@
   {
    "id": "T0068",
    "ticker": "NESR",
-   "status": "entry_pending",
+   "status": "open",
    "signal_at": "2026-12-21T13:38:08Z",
    "entry_session": "2026-12-21",
-   "qty": null,
-   "entry_price": null,
+   "qty": 192.0,
+   "entry_price": 20.655052,
    "exit_price": null,
    "exit_reason": null,
    "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
+   "deadline": "2026-12-23",
+   "pnl": 52.790016,
+   "return_pct": 1.33,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -9151,8 +9179,8 @@
   }
  ],
  "decision_counts": {
-  "Analyst: no clear catalyst": 866,
-  "Screened out (price / liquidity)": 805,
+  "Screened out (price / liquidity)": 653,
+  "Analyst: no clear catalyst": 843,
   "Blocked by risk gate": 2,
   "Below quality threshold": 2
  },
@@ -9210,6 +9238,14 @@
    "url": "https://www.instagram.com/p/DhM8hVMlmCu",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-e01f289245aa4118",
+   "at": "2026-12-21T04:15:23Z",
+   "headline": "Harinder Sahu on Instagram: \"\ud83d\udcca JANUARY 2027 MARKET WATCH! \ud83c\uddfa\ud83c\uddf8 \ud83d\udea8 January could bring major volatility to the US financial markets! \u2026\"",
+   "url": "https://www.instagram.com/p/DhMmK1HT1xy",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-48559a76cc043e8a",
@@ -9410,14 +9446,6 @@
    "url": "https://www.nationalreview.com/article/an-independent-federal-reserve-still-needs-accountability",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-9c86ace46f5d57c0",
-   "at": "2026-12-18T09:00:00Z",
-   "headline": "Asia FX Weekly",
-   "url": "https://www.mufgresearch.com/fx/asia-fx-weekly-18-december-2026",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9439,6 +9467,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-21T14:45:52Z",
+   "text": "BOUGHT ALM [T0070]: 396 sh at $8.54. Must be sold by close of 2026-12-23."
+  },
+  {
+   "at": "2026-12-21T14:45:52Z",
+   "text": "BOUGHT VST [T0069]: 24 sh at $146.15. Must be sold by close of 2026-12-23."
+  },
+  {
+   "at": "2026-12-21T14:45:52Z",
+   "text": "BOUGHT NESR [T0068]: 192 sh at $20.66. Must be sold by close of 2026-12-23."
+  },
   {
    "at": "2026-12-21T14:33:51Z",
    "text": "BUY ORDER ALM [T0070]: 396 sh at about $8.45. Checks: ok news event with link; ok news is 2.0 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.71 >= 0.55 (confidence 0.62 x source trust 0.57/0.50); ok liquidity: avg daily traded value $40M >= $10M; ok tradable on NASDAQ; ok price $8.45 >= $5; ok move since prev close +7.0%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$90,200 (reserve $10,096, no margin)"
@@ -9746,18 +9786,6 @@
   {
    "at": "2026-12-17T20:25:49Z",
    "text": "SELL ORDER MLTX [T0005]: 281 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-17T20:25:49Z",
-   "text": "SELL ORDER NVO [T0001]: 103 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-17T19:33:03Z",
-   "text": "NEWS SCAN: 150 new items read, 80 passed screening, 80 judged, 1 above the quality threshold.\n- Candidate: TVTX score 0.60 - CSL Vifor and Travere Therapeutics Announce Swissmedic Approval of FILSPARI\u00ae (sparsentan) for IgA Nephropathy (Alpaca News (Fiscal.Ai))"
-  },
-  {
-   "at": "2026-12-17T18:48:01Z",
-   "text": "NEWS SCAN: 9 new items read, 3 passed screening, 3 judged, 0 above the quality threshold."
   }
  ],
  "sources": {
@@ -10325,8 +10353,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3867.18,
-   "pnl": 36.67
+   "value": 3870.01,
+   "pnl": 39.5
   },
   {
    "id": 2,
@@ -10335,8 +10363,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9101.38,
-   "pnl": 86.3
+   "value": 9108.04,
+   "pnl": 92.96
   },
   {
    "id": 3,
@@ -10345,8 +10373,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8657.32,
-   "pnl": 82.09
+   "value": 8663.66,
+   "pnl": 88.43
   },
   {
    "id": 4,
@@ -10355,8 +10383,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11190.36,
-   "pnl": 106.11
+   "value": 11198.55,
+   "pnl": 114.3
   },
   {
    "id": 5,
@@ -10365,8 +10393,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5310.57,
-   "pnl": 50.36
+   "value": 5314.45,
+   "pnl": 54.24
   },
   {
    "id": 6,
@@ -10375,8 +10403,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5175.8,
-   "pnl": 49.08
+   "value": 5179.58,
+   "pnl": 52.86
   },
   {
    "id": 7,
@@ -10385,8 +10413,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9377.91,
-   "pnl": 88.93
+   "value": 9384.77,
+   "pnl": 95.79
   },
   {
    "id": 8,
@@ -10395,8 +10423,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8713.62,
-   "pnl": 82.63
+   "value": 8719.99,
+   "pnl": 89.0
   },
   {
    "id": 9,
@@ -10405,8 +10433,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5590.6,
-   "pnl": 53.01
+   "value": 5594.69,
+   "pnl": 57.1
   },
   {
    "id": 10,
@@ -10415,8 +10443,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8940.15,
-   "pnl": 84.78
+   "value": 8946.68,
+   "pnl": 91.31
   },
   {
    "id": 11,
@@ -10425,8 +10453,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6413.7,
-   "pnl": 60.82
+   "value": 6418.39,
+   "pnl": 65.51
   },
   {
    "id": 12,
@@ -10435,8 +10463,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9759.72,
-   "pnl": 92.55
+   "value": 9766.86,
+   "pnl": 99.69
   },
   {
    "id": 13,
@@ -10445,8 +10473,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3968.84,
-   "pnl": 37.63
+   "value": 3971.75,
+   "pnl": 40.54
   },
   {
    "id": 14,
@@ -10455,8 +10483,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4890.18,
-   "pnl": 46.37
+   "value": 4893.76,
+   "pnl": 49.95
   }
  ],
  "equity_curve": [
@@ -13564,19 +13592,14 @@
    "t": "2026-12-21T14:33:58Z",
    "equity": 100957.33,
    "spy": 732.17
+  },
+  {
+   "t": "2026-12-21T14:47:07Z",
+   "equity": 101031.18,
+   "spy": 730.43
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-18T18:46:24Z",
-   "where": "news:fed",
-   "error": "404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
-  },
-  {
-   "at": "2026-12-18T18:47:05Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-  },
   {
    "at": "2026-12-18T18:47:05Z",
    "where": "news:globenewswire",
@@ -13614,6 +13637,16 @@
   },
   {
    "at": "2026-12-21T14:32:29Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-21T14:46:38Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-21T14:46:38Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }

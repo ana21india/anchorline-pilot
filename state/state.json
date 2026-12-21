@@ -3489,7 +3489,7 @@
   {
    "id": "T0068",
    "ticker": "NESR",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3529,16 +3529,22 @@
     "qty_ordered": 192,
     "est_price": 20.49,
     "submitted_at": "2026-12-21T14:33:51Z",
-    "session_date": "2026-12-21"
+    "session_date": "2026-12-21",
+    "qty_filled": 192.0,
+    "qty_held": 192.0,
+    "price": 20.655052,
+    "filled_at": "2026-12-21T14:37:41.839803323Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-23",
+   "deadline_at_entry": "2026-12-23"
   },
   {
    "id": "T0069",
    "ticker": "VST",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3579,16 +3585,22 @@
     "qty_ordered": 24,
     "est_price": 144.96,
     "submitted_at": "2026-12-21T14:33:51Z",
-    "session_date": "2026-12-21"
+    "session_date": "2026-12-21",
+    "qty_filled": 24.0,
+    "qty_held": 24.0,
+    "price": 146.152917,
+    "filled_at": "2026-12-21T14:37:17.191063712Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-23",
+   "deadline_at_entry": "2026-12-23"
   },
   {
    "id": "T0070",
    "ticker": "ALM",
-   "status": "entry_pending",
+   "status": "open",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3629,11 +3641,17 @@
     "qty_ordered": 396,
     "est_price": 8.445,
     "submitted_at": "2026-12-21T14:33:51Z",
-    "session_date": "2026-12-21"
+    "session_date": "2026-12-21",
+    "qty_filled": 396.0,
+    "qty_held": 396.0,
+    "price": 8.54,
+    "filled_at": "2026-12-21T14:36:29.189994625Z"
    },
    "exit": {},
    "trims": [],
-   "realized_pnl": 0.0
+   "realized_pnl": 0.0,
+   "deadline_date": "2026-12-23",
+   "deadline_at_entry": "2026-12-23"
   },
   {
    "id": "T0071",
@@ -27964,6 +27982,14 @@
    "positions": 0,
    "open": true,
    "spy": 732.17
+  },
+  {
+   "at": "2026-12-21T14:47:07Z",
+   "equity": 101031.18,
+   "cash": 90102.05,
+   "positions": 3,
+   "open": true,
+   "spy": 730.43
   }
  ],
  "news_seen": {
@@ -31248,19 +31274,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-21T14:31:42Z",
-  "last_tick_at": "2026-12-21T14:33:58Z",
+  "last_tick_at": "2026-12-21T14:47:07Z",
   "trade_seq": 71,
   "errors": [
-   {
-    "at": "2026-12-16T15:21:16Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-16T16:03:46Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-16T16:46:19Z",
     "where": "news:globenewswire",
@@ -31500,6 +31516,16 @@
     "at": "2026-12-21T14:32:29Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-21T14:46:38Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-21T14:46:38Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 1438,
@@ -31522,7 +31548,7 @@
    }
   },
   "digest_upto": "2026-12-18T21:08:35Z",
-  "last_held_news_at": "2026-12-18T20:12:10Z",
+  "last_held_news_at": "2026-12-21T14:45:52Z",
   "orphans": {}
  },
  "scans": [
@@ -33159,17 +33185,21 @@
   {
    "at": "2026-12-21T14:33:51Z",
    "text": "BUY ORDER ALM [T0070]: 396 sh at about $8.45. Checks: ok news event with link; ok news is 2.0 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.71 >= 0.55 (confidence 0.62 x source trust 0.57/0.50); ok liquidity: avg daily traded value $40M >= $10M; ok tradable on NASDAQ; ok price $8.45 >= $5; ok move since prev close +7.0%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$90,200 (reserve $10,096, no margin)"
+  },
+  {
+   "at": "2026-12-21T14:45:52Z",
+   "text": "BOUGHT NESR [T0068]: 192 sh at $20.66. Must be sold by close of 2026-12-23."
+  },
+  {
+   "at": "2026-12-21T14:45:52Z",
+   "text": "BOUGHT VST [T0069]: 24 sh at $146.15. Must be sold by close of 2026-12-23."
+  },
+  {
+   "at": "2026-12-21T14:45:52Z",
+   "text": "BOUGHT ALM [T0070]: 396 sh at $8.54. Must be sold by close of 2026-12-23."
   }
  ],
  "macro": [
-  {
-   "id": "tave-bb979a1b42b35460",
-   "at": "2026-12-17T08:00:00Z",
-   "headline": "There is no dynamism in the US labour market",
-   "url": "https://www.fxstreet.com/analysis/there-is-no-dynamism-in-the-us-labour-market-202612170813",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-c6673e11142c2e23",
    "at": "2026-12-17T09:00:00Z",
@@ -33607,6 +33637,14 @@
    "at": "2026-12-18T17:00:00Z",
    "headline": "Inflation Finally Hit Reverse in November. The 1 Thing ...",
    "url": "https://finance.yahoo.com/economy/articles/inflation-finally-hit-reverse-november-164844438.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e01f289245aa4118",
+   "at": "2026-12-21T04:15:23Z",
+   "headline": "Harinder Sahu on Instagram: \"\ud83d\udcca JANUARY 2027 MARKET WATCH! \ud83c\uddfa\ud83c\uddf8 \ud83d\udea8 January could bring major volatility to the US financial markets! \u2026\"",
+   "url": "https://www.instagram.com/p/DhMmK1HT1xy",
    "source": "tavily_econ",
    "high": false
   },
