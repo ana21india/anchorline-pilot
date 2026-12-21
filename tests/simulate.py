@@ -350,6 +350,8 @@ def chaos_checks(st, mail, broker, tg, closed, max_weight, min_cash, lost_at, ba
 def main():
     state_mod.set_clock(lambda: SIM["now"].astimezone(timezone.utc))
     settings = state_mod.load_settings()
+    # the simulated scenario is the case week; the live end date can move without changing what is tested
+    settings["pilot"]["end_date"] = os.environ.get("SIM_PILOT_END", "2026-12-18")
     st = state_mod.load_state(settings)
     broker, mail = FakeBroker(), FakeMail()
     llm = FakeLLM(st)
