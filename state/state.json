@@ -4056,7 +4056,7 @@
    "dollar_volume": 288283646.3264,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.60 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $288M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4096,7 +4096,7 @@
    "dollar_volume": 54534523.343333334,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.5 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.63 >= 0.55 (confidence 0.55 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $55M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4136,7 +4136,7 @@
    "dollar_volume": 38711027.056666665,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 2.0 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.2 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.93 >= 0.55 (confidence 0.82 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4176,7 +4176,7 @@
    "dollar_volume": 293021238.78000003,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.2 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.4 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.70 >= 0.55 (confidence 0.62 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $293M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -28874,6 +28874,14 @@
    "positions": 7,
    "open": true,
    "spy": 730.765
+  },
+  {
+   "at": "2026-12-21T19:03:21Z",
+   "equity": 101059.67,
+   "cash": 76327.9,
+   "positions": 7,
+   "open": true,
+   "spy": 730.12
   }
  ],
  "news_seen": {
@@ -32435,7 +32443,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-21T18:49:06Z",
-  "last_tick_at": "2026-12-21T18:50:48Z",
+  "last_tick_at": "2026-12-21T19:03:21Z",
   "trade_seq": 81,
   "errors": [
    {
