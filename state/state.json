@@ -4031,7 +4031,7 @@
   {
    "id": "T0078",
    "ticker": "GEHC",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4061,12 +4061,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0079",
    "ticker": "PVLA",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4097,12 +4098,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0080",
    "ticker": "MLYS",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:25:01Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4133,12 +4135,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0081",
    "ticker": "MTZ",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T18:08:14Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4169,12 +4172,13 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   },
   {
    "id": "T0082",
    "ticker": "ASTS",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T19:35:52Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4205,7 +4209,8 @@
    "exit": {},
    "trims": [],
    "realized_pnl": 0.0,
-   "last_block": "less than 60 min to close"
+   "last_block": "less than 60 min to close",
+   "note": "Queued signal not executed in its session; expired (news is now stale)."
   }
  ],
  "decisions": [
@@ -29086,6 +29091,14 @@
    "positions": 7,
    "open": true,
    "spy": 731.795
+  },
+  {
+   "at": "2026-12-21T21:12:21Z",
+   "equity": 101053.35,
+   "cash": 76327.9,
+   "positions": 7,
+   "open": false,
+   "spy": 731.93
   }
  ],
  "news_seen": {
@@ -32730,7 +32743,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-21T19:32:07Z",
-  "last_tick_at": "2026-12-21T20:58:01Z",
+  "last_tick_at": "2026-12-21T21:12:21Z",
   "trade_seq": 82,
   "errors": [
    {
@@ -33001,9 +33014,13 @@
    "2026-12-18": {
     "sent_at": "2026-12-18T21:08:35Z",
     "alerts": 56
+   },
+   "2026-12-21": {
+    "sent_at": "2026-12-21T21:12:21Z",
+    "alerts": 21
    }
   },
-  "digest_upto": "2026-12-18T21:08:35Z",
+  "digest_upto": "2026-12-21T21:12:21Z",
   "last_held_news_at": "2026-12-21T20:53:14Z",
   "orphans": {}
  },

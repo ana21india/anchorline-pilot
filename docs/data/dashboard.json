@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-21T20:58:01Z",
+ "generated_at": "2026-12-21T21:12:21Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 101061.63,
+  "equity": 101053.35,
   "cash": 76327.9,
   "cash_pct": 75.53,
-  "invested": 24733.73,
-  "return_pct": 1.062,
-  "pnl": 1061.63,
-  "day_change_pct": 0.103,
+  "invested": 24725.45,
+  "return_pct": 1.053,
+  "pnl": 1053.35,
+  "day_change_pct": 0.095,
   "completed_trades": 33,
   "open_positions": 7,
   "win_rate": 60.6,
   "realized_pnl": 813.34,
   "target_trades": 20,
-  "market_open": true,
-  "session_date": "2026-12-21",
+  "market_open": false,
+  "session_date": "2026-12-22",
   "total_cost_usd": 1.5379
  },
  "positions": [
@@ -27,266 +27,67 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 34.015,
-   "value": 3401.5,
+   "price": 34.01,
+   "value": 3401.0,
    "weight_pct": 3.37,
-   "pnl_pct": 3.17
+   "pnl_pct": 3.15
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.125,
-   "value": 3336.375,
+   "price": 27.12,
+   "value": 3335.76,
    "weight_pct": 3.3,
-   "pnl_pct": 0.02
+   "pnl_pct": 0.0
   },
   {
    "symbol": "MDGL",
    "qty": 7.0,
    "avg_entry": 466.98,
-   "price": 459.19,
-   "value": 3214.33,
-   "weight_pct": 3.18,
-   "pnl_pct": -1.67
+   "price": 459.97,
+   "value": 3219.79,
+   "weight_pct": 3.19,
+   "pnl_pct": -1.5
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.735,
-   "value": 3981.12,
-   "weight_pct": 3.94,
-   "pnl_pct": 0.39
+   "price": 20.71,
+   "value": 3976.32,
+   "weight_pct": 3.93,
+   "pnl_pct": 0.27
   },
   {
    "symbol": "NTRA",
    "qty": 11.0,
    "avg_entry": 324.04,
-   "price": 325.25,
-   "value": 3577.75,
+   "price": 325.06,
+   "value": 3575.66,
    "weight_pct": 3.54,
-   "pnl_pct": 0.37
+   "pnl_pct": 0.32
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 37.69,
-   "value": 3655.93,
-   "weight_pct": 3.62,
-   "pnl_pct": 3.17
+   "price": 37.56,
+   "value": 3643.32,
+   "weight_pct": 3.61,
+   "pnl_pct": 2.82
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.65,
-   "value": 3567.6,
-   "weight_pct": 3.53,
-   "pnl_pct": 1.71
+   "price": 148.9,
+   "value": 3573.6,
+   "weight_pct": 3.54,
+   "pnl_pct": 1.88
   }
  ],
  "trades": [
-  {
-   "id": "T0082",
-   "ticker": "ASTS",
-   "status": "queued",
-   "signal_at": "2026-12-21T19:35:52Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.85,
-   "trust": 0.4987,
-   "score": 0.8478,
-   "event_type": "contract",
-   "sector": "Telecommunications",
-   "rationale": "AST SpaceMobile was selected as the strategic direct-to-device satellite partner for a joint venture formed by AT&T, T-Mobile, and Verizon. Unanimous backing from all three major US wireless carriers serves as a major commercial validation of ASTS's technology and is poised to drive significant buying interest over the next 1-3 trading days.",
-   "key_risk": "Deployment delay risks or regulatory satellite spectrum approvals.",
-   "news": {
-    "id": "alp-149040542",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "AST SpaceMobile Selected as First Strategic Direct-to-Device Satellite Partner by AT&T, T-Mobile, and Verizon Joint Venture",
-    "summary": "A joint venture formed by AT&T, T-Mobile, and Verizon has selected AST SpaceMobile as its first strategic direct-to-device satellite partner to help eliminate mobile dead zones.",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
-    "published_at": "2026-12-21T19:02:18Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0081",
-   "ticker": "MTZ",
-   "status": "queued",
-   "signal_at": "2026-12-21T18:08:14Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.62,
-   "trust": 0.5665,
-   "score": 0.7025,
-   "event_type": "buyback",
-   "sector": "Industrials",
-   "rationale": "MasTec announced the completion of its prior share buyback program and the authorization of a new $250 million share repurchase plan. This fresh capital allocation authorization signals management confidence and provides structural buying demand over the near term.",
-   "key_risk": "Repurchase program is discretionary and timing depends on broader market conditions.",
-   "news": {
-    "id": "benzinga_rss-1829f45f4bca51b4",
-    "source_key": "benzinga_rss",
-    "source_name": "Benzinga (RSS)",
-    "headline": "Why Is MasTec Stock Gaining Monday?",
-    "summary": "MasTec, Inc. (NYSE:MTZ) stock rose on Monday after the company announced completion of its existing common stock repurchase program and authorization of a new $250 million share repurchase plan . The North American infrastructure engineering and construction company is focused primarily on engineering, building, installation and maintenance of communications, energy and utility infrastructure. \u2022 MasTec stock is gaining positive traction. What\u2019s driving MTZ shares up? Announces $250 Million Repurchase Authorization MasTec completed its previously authorized $250 million share repurchase program",
-    "url": "https://www.benzinga.com/markets/buybacks/26/12/64350971/why-is-mastec-stock-gaining-monday",
-    "published_at": "2026-12-21T17:41:13Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0080",
-   "ticker": "MLYS",
-   "status": "queued",
-   "signal_at": "2026-12-21T17:25:01Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.82,
-   "trust": 0.5665,
-   "score": 0.9291,
-   "event_type": "approval",
-   "sector": "Healthcare",
-   "rationale": "Mineralys Therapeutics secured U.S. FDA approval for its uncontrolled hypertension treatment Lohypto (lorundrostat). This regulatory milestone validates the company's core asset and paves the way for commercial launch in early January 2027. The approval serves as a major material catalyst expected to sustain positive price action over the next 1-3 trading days.",
-   "key_risk": "Potential near-term profit taking following the initial stock pop or commercial execution risks.",
-   "news": {
-    "id": "benzinga_rss-24f9fc57e870330d",
-    "source_key": "benzinga_rss",
-    "source_name": "Benzinga (RSS)",
-    "headline": "Why Is Mineralys Therapeutics Stock Gaining Monday?",
-    "summary": "Mineralys Therapeutics Inc. (NASDAQ:MLYS) stock rose more than 5% on Monday after the company won U.S. Food and Drug Administration approval for Lohypto (lorundrostat), expanding treatment options for adults whose high blood pressure remains uncontrolled despite existing therapies . Doctors will prescribe the tablets alongside other antihypertensive medications. The company expects to launch Lohypto commercially in the United States in early January 2027. How Lohypto Targets Uncontrolled Hypertension As a highly selective aldosterone synthase inhibitor, Lohypto curbs the production of aldoster",
-    "url": "https://www.benzinga.com/news/fda/26/12/64348320/why-is-mineralys-therapeutics-stock-gaining-monday",
-    "published_at": "2026-12-21T16:51:27Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0079",
-   "ticker": "PVLA",
-   "status": "queued",
-   "signal_at": "2026-12-21T15:18:08Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.55,
-   "trust": 0.5703,
-   "score": 0.6273,
-   "event_type": "other",
-   "sector": "Healthcare",
-   "rationale": "Palvella Therapeutics was added to the Nasdaq Biotechnology Index during its annual reconstitution. Index inclusions generate structural buying demand from passive funds and ETFs tracking the benchmark over the next 1-3 trading days.",
-   "key_risk": "Index rebalancing flows may be partially front-run by market participants prior to the effective inclusion date.",
-   "news": {
-    "id": "alp-148846309",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "Palvella Therapeutics Added to Nasdaq Biotechnology Index",
-    "summary": "Palvella Therapeutics, Inc. has been added to the Nasdaq Biotechnology Index (NBI) as part of the index's annual reconstitution, effective December 21, 2026.",
-    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425052/0/en/palvella-therapeutics-added-to-the-nasdaq-biotechnology-index-nbi.html",
-    "published_at": "2026-12-21T14:32:34Z",
-    "category": "announcement",
-    "check_note": "could not check the link (HTTP 403)"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
-  {
-   "id": "T0078",
-   "ticker": "GEHC",
-   "status": "queued",
-   "signal_at": "2026-12-21T15:18:08Z",
-   "entry_session": null,
-   "qty": null,
-   "entry_price": null,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
-   "deadline": null,
-   "pnl": null,
-   "return_pct": null,
-   "confidence": 0.6,
-   "trust": 0.5703,
-   "score": 0.6844,
-   "event_type": "approval",
-   "sector": "Healthcare",
-   "rationale": "GE HealthCare obtained U.S. FDA 510(k) clearance for its Carestation 850 anesthesia delivery system. Regulatory approval enables immediate commercial availability in the U.S. market, serving as a clear positive product catalyst over the next 1-3 days.",
-   "key_risk": "510(k) clearance for medical equipment in a large-cap healthcare company may be viewed as routine product line maintenance by institutional investors.",
-   "news": {
-    "id": "alp-148846295",
-    "source_key": "alpaca_fiscal.ai",
-    "source_name": "Alpaca News (Fiscal.Ai)",
-    "headline": "GE HealthCare Wins FDA Clearance for Carestation 850 Anesthesia System",
-    "summary": "GE HealthCare has received 510(k) clearance from the U.S. Food and Drug Administration for its new Carestation 850 anesthesia delivery system.",
-    "url": "https://www.marketscreener.com/news/ge-healthcare-wins-fda-clearance-for-carestation-850-anesthesia-system-ce7850d3d880f120",
-    "published_at": "2026-12-21T14:32:18Z",
-    "category": "announcement"
-   },
-   "risk_checks": [
-    "FAIL less than 60 min to close"
-   ],
-   "note": null,
-   "learning": null,
-   "trims": [],
-   "order_ids": []
-  },
   {
    "id": "T0077",
    "ticker": "ARQT",
@@ -299,8 +100,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 104.5,
-   "return_pct": 3.17,
+   "pnl": 104.0,
+   "return_pct": 3.15,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -349,8 +150,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 0.615,
-   "return_pct": 0.02,
+   "pnl": 0.0,
+   "return_pct": 0.0,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -398,8 +199,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 112.52,
-   "return_pct": 3.17,
+   "pnl": 99.91,
+   "return_pct": 2.82,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -447,8 +248,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 13.31,
-   "return_pct": 0.37,
+   "pnl": 11.22,
+   "return_pct": 0.32,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -497,8 +298,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -54.53,
-   "return_pct": -1.67,
+   "pnl": -49.07,
+   "return_pct": -1.5,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -689,8 +490,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 59.929992,
-   "return_pct": 1.71,
+   "pnl": 65.929992,
+   "return_pct": 1.88,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -739,8 +540,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 15.350016,
-   "return_pct": 0.39,
+   "pnl": 10.550016,
+   "return_pct": 0.27,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -10859,6 +10660,18 @@
    "data_usd": 0.0,
    "email_usd": 0.0,
    "total_usd": 0.3015
+  },
+  {
+   "date": "2026-12-22",
+   "llm_usd": 0.0,
+   "calls": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "infra_usd": 0.0,
+   "hosting_usd": 0.0,
+   "data_usd": 0.0,
+   "email_usd": 0.0,
+   "total_usd": 0.0
   }
  ],
  "cost_by_purpose": {
@@ -10890,8 +10703,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3871.18,
-   "pnl": 40.67
+   "value": 3870.86,
+   "pnl": 40.35
   },
   {
    "id": 2,
@@ -10900,8 +10713,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9110.79,
-   "pnl": 95.71
+   "value": 9110.04,
+   "pnl": 94.96
   },
   {
    "id": 3,
@@ -10910,8 +10723,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8666.27,
-   "pnl": 91.04
+   "value": 8665.56,
+   "pnl": 90.33
   },
   {
    "id": 4,
@@ -10920,8 +10733,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11201.92,
-   "pnl": 117.67
+   "value": 11201.01,
+   "pnl": 116.76
   },
   {
    "id": 5,
@@ -10930,8 +10743,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5316.05,
-   "pnl": 55.84
+   "value": 5315.62,
+   "pnl": 55.41
   },
   {
    "id": 6,
@@ -10940,8 +10753,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5181.15,
-   "pnl": 54.43
+   "value": 5180.72,
+   "pnl": 54.0
   },
   {
    "id": 7,
@@ -10950,8 +10763,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9387.59,
-   "pnl": 98.61
+   "value": 9386.82,
+   "pnl": 97.84
   },
   {
    "id": 8,
@@ -10960,8 +10773,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8722.62,
-   "pnl": 91.63
+   "value": 8721.9,
+   "pnl": 90.91
   },
   {
    "id": 9,
@@ -10970,8 +10783,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5596.38,
-   "pnl": 58.79
+   "value": 5595.92,
+   "pnl": 58.33
   },
   {
    "id": 10,
@@ -10980,8 +10793,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8949.38,
-   "pnl": 94.01
+   "value": 8948.65,
+   "pnl": 93.28
   },
   {
    "id": 11,
@@ -10990,8 +10803,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6420.32,
-   "pnl": 67.44
+   "value": 6419.8,
+   "pnl": 66.92
   },
   {
    "id": 12,
@@ -11000,8 +10813,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9769.8,
-   "pnl": 102.63
+   "value": 9769.0,
+   "pnl": 101.83
   },
   {
    "id": 13,
@@ -11010,8 +10823,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3972.95,
-   "pnl": 41.74
+   "value": 3972.62,
+   "pnl": 41.41
   },
   {
    "id": 14,
@@ -11020,8 +10833,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4895.23,
-   "pnl": 51.42
+   "value": 4894.83,
+   "pnl": 51.02
   }
  ],
  "equity_curve": [
@@ -14269,6 +14082,11 @@
    "t": "2026-12-21T20:58:01Z",
    "equity": 101061.63,
    "spy": 731.795
+  },
+  {
+   "t": "2026-12-21T21:12:21Z",
+   "equity": 101053.35,
+   "spy": 731.93
   }
  ],
  "errors": [
