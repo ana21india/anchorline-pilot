@@ -4056,7 +4056,7 @@
    "dollar_volume": 288283646.3264,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.60 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $288M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4096,7 +4096,7 @@
    "dollar_volume": 54534523.343333334,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.63 >= 0.55 (confidence 0.55 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $55M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4136,7 +4136,7 @@
    "dollar_volume": 38711027.056666665,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.0 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.93 >= 0.55 (confidence 0.82 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4176,7 +4176,7 @@
    "dollar_volume": 293021238.78000003,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.2 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.70 >= 0.55 (confidence 0.62 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $293M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4189,39 +4189,6 @@
   }
  ],
  "decisions": [
-  {
-   "at": "2026-12-17T16:40:08Z",
-   "ticker": "NTHI",
-   "reason": "screened out: price $2.96 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "FDA Strategy, New Patent Protection and Bladder-Cancer Data Put...",
-   "url": "https://www.quantisnow.com/insight/fda-strategy-new-patent-protection-and-bladder-cancer-data-put-these-6832907",
-   "source": "tavily",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-17T16:41:37Z",
-   "ticker": "ZTS",
-   "reason": "not selected by analyst: Zoetis faces imminent EU antitrust charges and potential fines over alleged anti-competitive practices. This is negative regulatory news and not a long catalyst",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Zoetis Faces New EU Antitrust Fine That Could Bite",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64257655/zoetis-faces-new-eu-antitrust-fine-that-could-bite",
-   "source": "benzinga_rss",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-17T16:41:37Z",
-   "ticker": "ABG",
-   "reason": "not selected by analyst: ABG Sundal Collier raised its price target on Himalaya Shipping while maintaining a 'Hold' recommendation. Minor price target adjustments with neutral recommend",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
   {
    "at": "2026-12-17T16:41:37Z",
    "ticker": "TCOM",
@@ -20688,6 +20655,39 @@
    "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer-/9936275",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: This article is an opinion and analysis piece discussing competition in custom AI chips rather than a concrete, new corporate event. It does not provide a short",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Nvidia\u2019s AI Customers Are Becoming Its Biggest Competitors: Here\u2019s Why Investors Should Care",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64354063/nvidia-ai-custom-chip-competition",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "ticker": "NTSK",
+   "reason": "not selected by analyst: The text cites a fund manager letter discussing a guidance raise and ARR beat that occurred days prior. Since the stock has already run up over 50% over the pas",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "Netskope (NTSK) Net New ARR Exceeds Expectations, Prompting Full-Year Revenue Guidance Raise",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-net-arr-exceeds-144631648.html",
+   "source": "tavily",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "ticker": "BB",
+   "reason": "not selected by analyst: This is a price-action recap explaining ongoing momentum from an earnings report released last week. It does not contain any new event or catalyst to drive a fr",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Why Is BlackBerry Stock Surging Monday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64353290/why-is-blackberry-stock-surging-monday",
+   "source": "benzinga_rss",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -23765,6 +23765,14 @@
    "tokens_in": 345,
    "tokens_out": 294,
    "usd": 0.000838
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "purpose": "signal_scan",
+   "model": "gemini-3.5-flash",
+   "tokens_in": 1298,
+   "tokens_out": 1289,
+   "usd": 0.003612
   }
  ],
  "snapshots": [
@@ -28858,6 +28866,14 @@
    "positions": 7,
    "open": true,
    "spy": 730.21
+  },
+  {
+   "at": "2026-12-21T18:50:48Z",
+   "equity": 101089.09,
+   "cash": 76327.9,
+   "positions": 7,
+   "open": true,
+   "spy": 730.765
   }
  ],
  "news_seen": {
@@ -32379,7 +32395,11 @@
   "alp-148968258": "2026-12-21T18:08:11Z",
   "benzinga_rss-6a455dc53bf95c39": "2026-12-21T18:08:11Z",
   "alp-148968254": "2026-12-21T18:08:11Z",
-  "alp-148968253": "2026-12-21T18:08:11Z"
+  "alp-148968253": "2026-12-21T18:08:11Z",
+  "sec-d90ca6778662ec91": "2026-12-21T18:50:38Z",
+  "benzinga_rss-29e2e4b83e3d2e4a": "2026-12-21T18:50:47Z",
+  "tav-a1d00ec742d2eb49": "2026-12-21T18:50:47Z",
+  "benzinga_rss-59c676bd9c5ad41f": "2026-12-21T18:50:47Z"
  },
  "reports": {
   "2026-12-15": {
@@ -32414,20 +32434,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-21T18:06:11Z",
-  "last_tick_at": "2026-12-21T18:34:52Z",
+  "last_scan_at": "2026-12-21T18:49:06Z",
+  "last_tick_at": "2026-12-21T18:50:48Z",
   "trade_seq": 81,
   "errors": [
-   {
-    "at": "2026-12-17T15:14:47Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-17T15:14:47Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-17T15:57:17Z",
     "where": "news:nasdaq_com",
@@ -32667,6 +32677,16 @@
     "at": "2026-12-21T18:07:02Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-21T18:50:08Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-21T18:50:08Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 1550,
@@ -32689,7 +32709,7 @@
    }
   },
   "digest_upto": "2026-12-18T21:08:35Z",
-  "last_held_news_at": "2026-12-21T18:08:11Z",
+  "last_held_news_at": "2026-12-21T18:50:47Z",
   "orphans": {}
  },
  "scans": [
@@ -33758,6 +33778,30 @@
     "benzinga_rss": 23,
     "sec_8k": 83
    }
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "fetched": 264,
+   "new_items": 3,
+   "routine_filings_skipped": 1,
+   "passed_screen": 3,
+   "evaluated": 3,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 3
+   },
+   "new_by_source": {
+    "tavily": 1,
+    "benzinga_rss": 2
+   },
+   "by_source": {
+    "alpaca_fiscal.ai": 150,
+    "benzinga_rss": 24,
+    "tavily_econ": 3,
+    "prnewswire": 2,
+    "tavily": 1,
+    "sec_8k": 84
+   }
   }
  ],
  "alerts": [
@@ -34544,17 +34588,13 @@
   {
    "at": "2026-12-21T18:08:11Z",
    "text": "NEWS SCAN: 40 new items read, 16 passed screening, 16 judged, 1 above the quality threshold.\n- Candidate: MTZ score 0.70 - Why Is MasTec Stock Gaining Monday? (Benzinga (RSS))"
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "text": "NEWS SCAN: 3 new items read, 3 passed screening, 3 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
-  {
-   "id": "tave-4ef9dd5641eb558a",
-   "at": "2026-12-17T11:00:00Z",
-   "headline": "US flash PMI signals abrupt economic slowdown as manufacturing output ...",
-   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/us-flash-pmi-signals-abrupt-economic-slowdown-as-manufacturing-output-contracts",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-411647a571512168",
    "at": "2026-12-17T11:31:29Z",
@@ -35026,6 +35066,14 @@
    "url": "https://www.fiercebiotech.com/sponsored/longbio-announces-initiation-phase-3-head-head-study-lp-003-versus-omalizumab-chronic",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-47d5de026f10c176",
+   "at": "2026-12-21T15:31:35Z",
+   "headline": "FBS Markets Inc. on Facebook: \"\ud83d\udcca Core PCE, the Fed\u2019s preferred inflation gauge, is out on Wednesday at 15:30 GMT+2, together with t\u2026\"",
+   "url": "https://www.facebook.com/financefreedomsuccess/posts/core-pce-the-feds-preferred-inflation-gauge-is-out-on-wednesday-at-1530-gmt-2-to/1658744009620356",
+   "source": "tavily_econ",
+   "high": true
   }
  ],
  "held_news_seen": {

@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T18:34:52Z",
+ "generated_at": "2026-12-21T18:50:48Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 101094.68,
+  "equity": 101089.09,
   "cash": 76327.9,
-  "cash_pct": 75.5,
-  "invested": 24766.78,
-  "return_pct": 1.095,
-  "pnl": 1094.68,
-  "day_change_pct": 0.136,
+  "cash_pct": 75.51,
+  "invested": 24761.19,
+  "return_pct": 1.089,
+  "pnl": 1089.09,
+  "day_change_pct": 0.131,
   "completed_trades": 33,
   "open_positions": 7,
   "win_rate": 60.6,
@@ -20,71 +20,71 @@
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-21",
-  "total_cost_usd": 1.4711
+  "total_cost_usd": 1.4747
  },
  "positions": [
   {
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.9667,
-   "value": 3396.67,
-   "weight_pct": 3.36,
-   "pnl_pct": 3.02
+   "price": 33.9,
+   "value": 3390.0,
+   "weight_pct": 3.35,
+   "pnl_pct": 2.82
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.175,
-   "value": 3342.525,
+   "price": 27.18,
+   "value": 3343.14,
    "weight_pct": 3.31,
-   "pnl_pct": 0.2
+   "pnl_pct": 0.22
   },
   {
    "symbol": "MDGL",
    "qty": 7.0,
    "avg_entry": 466.98,
-   "price": 464.27,
-   "value": 3249.89,
+   "price": 464.15,
+   "value": 3249.05,
    "weight_pct": 3.21,
-   "pnl_pct": -0.58
+   "pnl_pct": -0.61
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.725,
-   "value": 3979.2,
-   "weight_pct": 3.94,
-   "pnl_pct": 0.34
+   "price": 20.66,
+   "value": 3966.72,
+   "weight_pct": 3.92,
+   "pnl_pct": 0.02
   },
   {
    "symbol": "NTRA",
    "qty": 11.0,
    "avg_entry": 324.04,
-   "price": 326.69,
-   "value": 3593.59,
-   "weight_pct": 3.55,
-   "pnl_pct": 0.82
+   "price": 325.48,
+   "value": 3580.28,
+   "weight_pct": 3.54,
+   "pnl_pct": 0.44
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 37.42,
-   "value": 3629.74,
-   "weight_pct": 3.59,
-   "pnl_pct": 2.44
+   "price": 37.76,
+   "value": 3662.72,
+   "weight_pct": 3.62,
+   "pnl_pct": 3.37
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.965,
-   "value": 3575.16,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.92
+   "price": 148.72,
+   "value": 3569.28,
+   "weight_pct": 3.53,
+   "pnl_pct": 1.76
   }
  ],
  "trades": [
@@ -122,7 +122,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 0.9 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 1.2 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.70 >= 0.55 (confidence 0.62 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $293M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -166,7 +166,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Benzinga (RSS)",
+    "ok news is 2.0 h old (max 20 h): Benzinga (RSS)",
     "ok quality score 0.93 >= 0.55 (confidence 0.82 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $39M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -210,7 +210,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.63 >= 0.55 (confidence 0.55 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $55M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -253,7 +253,7 @@
    },
    "risk_checks": [
     "ok news event with link",
-    "ok news is 4.0 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 4.3 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.60 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $288M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -275,8 +275,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 99.67,
-   "return_pct": 3.02,
+   "pnl": 93.0,
+   "return_pct": 2.82,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -325,8 +325,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 6.765,
-   "return_pct": 0.2,
+   "pnl": 7.38,
+   "return_pct": 0.22,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -374,8 +374,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 86.33,
-   "return_pct": 2.44,
+   "pnl": 119.31,
+   "return_pct": 3.37,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -423,8 +423,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 29.15,
-   "return_pct": 0.82,
+   "pnl": 15.84,
+   "return_pct": 0.44,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -473,8 +473,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -18.97,
-   "return_pct": -0.58,
+   "pnl": -19.81,
+   "return_pct": -0.61,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -665,8 +665,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 67.489992,
-   "return_pct": 1.92,
+   "pnl": 61.609992,
+   "return_pct": 1.76,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -715,8 +715,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 13.430016,
-   "return_pct": 0.34,
+   "pnl": 0.950016,
+   "return_pct": 0.02,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2482,6 +2482,42 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "ticker": "BB",
+   "reason": "not selected by analyst: This is a price-action recap explaining ongoing momentum from an earnings report released last week. It does not contain any new event or catalyst to drive a fr",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Why Is BlackBerry Stock Surging Monday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64353290/why-is-blackberry-stock-surging-monday",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "ticker": "NTSK",
+   "reason": "not selected by analyst: The text cites a fund manager letter discussing a guidance raise and ARR beat that occurred days prior. Since the stock has already run up over 50% over the pas",
+   "score": null,
+   "confidence": 0.25,
+   "headline": "Netskope (NTSK) Net New ARR Exceeds Expectations, Prompting Full-Year Revenue Guidance Raise",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-net-arr-exceeds-144631648.html",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "ticker": "NVDA",
+   "reason": "not selected by analyst: This article is an opinion and analysis piece discussing competition in custom AI chips rather than a concrete, new corporate event. It does not provide a short",
+   "score": null,
+   "confidence": 0.2,
+   "headline": "Nvidia\u2019s AI Customers Are Becoming Its Biggest Competitors: Here\u2019s Why Investors Should Care",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64354063/nvidia-ai-custom-chip-competition",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Analyst: no clear catalyst"
+  },
   {
    "at": "2026-12-21T18:08:11Z",
    "ticker": "BCS",
@@ -9645,73 +9681,45 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-18T19:32:47Z",
-   "ticker": "MTN",
-   "reason": "not selected by analyst: This item merely reports certified voting results from an annual stockholder meeting. Routine corporate governance updates are non-actionable per trading guidel",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Vail Resorts Announces Certified Voting Results from 2026 Annual Meeting",
-   "url": "https://www.newswire.ca/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-847313116.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-18T19:32:47Z",
-   "ticker": "SBAC",
-   "reason": "not selected by analyst: An 'Equal Weight' rating assignment is a neutral analyst initiation/coverage note. Neutral coverage does not provide a bullish impulse for price appreciation.",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "SBA Communications Receives 'Equal Weight' Rating",
-   "url": "https://www.moomoo.com/news/post/1008046680/bernstein-every-bubble-has-its-vanity-metric-and-this-time",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-18T19:32:47Z",
-   "ticker": "BN",
-   "reason": "not selected by analyst: This announcement covers a normal course issuer bid for preferred units of a subsidiary. Preferred share repurchases generally do not serve as short-term price ",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Brookfield Property Preferred L.P. Announces Normal Course Issuer Bid",
-   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424314/0/en/brookfield-property-partners-announces-commencement-of-normal-course-issuer-bid-to-purchase-preferred-units.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
   }
  ],
  "decision_counts": {
   "Screened out (price / liquidity)": 691,
-  "Analyst: no clear catalyst": 805,
+  "Analyst: no clear catalyst": 808,
   "Below quality threshold": 2,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 40,
-  "items_read": 4331,
-  "judged": 1664,
+  "scans": 41,
+  "items_read": 4334,
+  "judged": 1667,
   "above_threshold": 80,
   "traded": 40,
   "by_category": {
-   "announcement": 3240,
+   "announcement": 3243,
    "regulatory": 605,
    "economic": 0
   },
   "by_source": {
    "alpaca_fiscal.ai": 2944,
-   "benzinga_rss": 225,
+   "benzinga_rss": 227,
    "globenewswire": 8,
    "nasdaq_com": 32,
    "prnewswire": 132,
    "sec_8k": 597,
    "sec_form4": 11,
-   "tavily": 91
+   "tavily": 92
   }
  },
  "macro": [
+  {
+   "id": "tave-47d5de026f10c176",
+   "at": "2026-12-21T15:31:35Z",
+   "headline": "FBS Markets Inc. on Facebook: \"\ud83d\udcca Core PCE, the Fed\u2019s preferred inflation gauge, is out on Wednesday at 15:30 GMT+2, together with t\u2026\"",
+   "url": "https://www.facebook.com/financefreedomsuccess/posts/core-pce-the-feds-preferred-inflation-gauge-is-out-on-wednesday-at-1530-gmt-2-to/1658744009620356",
+   "source": "tavily_econ",
+   "high": true
+  },
   {
    "id": "tave-3d16ff22b1972b4b",
    "at": "2026-12-21T13:00:00Z",
@@ -9943,14 +9951,6 @@
    "url": "https://www.wfaa.com/article/news/local/dallas-fort-worth-unemployment-sits-at-40-as-texas-hits-record-highs-for-jobs-and-workforce/287-5bb1900d-472a-4a43-a0c7-4aa161706be6",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-d48aa0fc0dc00dca",
-   "at": "2026-12-18T11:00:12Z",
-   "headline": "Federal Reserve's Dot Plot Muddles the Message on Inflation - Bloomberg",
-   "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/federal-reserve-s-dot-plot-muddles-the-message-on-inflation",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9972,6 +9972,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-21T18:50:47Z",
+   "text": "NEWS SCAN: 3 new items read, 3 passed screening, 3 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-21T18:08:11Z",
    "text": "NEWS SCAN: 40 new items read, 16 passed screening, 16 judged, 1 above the quality threshold.\n- Candidate: MTZ score 0.70 - Why Is MasTec Stock Gaining Monday? (Benzinga (RSS))"
@@ -10287,10 +10291,6 @@
   {
    "at": "2026-12-18T14:47:25Z",
    "text": "BOUGHT CCL [T0059]: 118 sh at $30.35. Must be sold by close of 2026-12-18."
-  },
-  {
-   "at": "2026-12-18T14:47:25Z",
-   "text": "BOUGHT UBER [T0058]: 52 sh at $59.40. Must be sold by close of 2026-12-18."
   }
  ],
  "sources": {
@@ -10826,23 +10826,23 @@
   },
   {
    "date": "2026-12-21",
-   "llm_usd": 0.2347,
-   "calls": 50,
-   "tokens_in": 62871,
-   "tokens_out": 86339,
+   "llm_usd": 0.2383,
+   "calls": 51,
+   "tokens_in": 64169,
+   "tokens_out": 87628,
    "infra_usd": 0.0,
    "hosting_usd": 0.0,
    "data_usd": 0.0,
    "email_usd": 0.0,
-   "total_usd": 0.2347
+   "total_usd": 0.2383
   }
  ],
  "cost_by_purpose": {
   "signal_scan": {
-   "calls": 311,
-   "tokens_in": 391881,
-   "tokens_out": 534516,
-   "usd": 1.453846
+   "calls": 312,
+   "tokens_in": 393179,
+   "tokens_out": 535805,
+   "usd": 1.457458
   },
   "held_news_review": {
    "calls": 15,
@@ -10866,8 +10866,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3872.44,
-   "pnl": 41.93
+   "value": 3872.23,
+   "pnl": 41.72
   },
   {
    "id": 2,
@@ -10876,8 +10876,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9113.77,
-   "pnl": 98.69
+   "value": 9113.26,
+   "pnl": 98.18
   },
   {
    "id": 3,
@@ -10886,8 +10886,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8669.1,
-   "pnl": 93.87
+   "value": 8668.62,
+   "pnl": 93.39
   },
   {
    "id": 4,
@@ -10896,8 +10896,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11205.59,
-   "pnl": 121.34
+   "value": 11204.97,
+   "pnl": 120.72
   },
   {
    "id": 5,
@@ -10906,8 +10906,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5317.79,
-   "pnl": 57.58
+   "value": 5317.5,
+   "pnl": 57.29
   },
   {
    "id": 6,
@@ -10916,8 +10916,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5182.84,
-   "pnl": 56.12
+   "value": 5182.56,
+   "pnl": 55.84
   },
   {
    "id": 7,
@@ -10926,8 +10926,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9390.67,
-   "pnl": 101.69
+   "value": 9390.15,
+   "pnl": 101.17
   },
   {
    "id": 8,
@@ -10936,8 +10936,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8725.47,
-   "pnl": 94.48
+   "value": 8724.99,
+   "pnl": 94.0
   },
   {
    "id": 9,
@@ -10946,8 +10946,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5598.21,
-   "pnl": 60.62
+   "value": 5597.9,
+   "pnl": 60.31
   },
   {
    "id": 10,
@@ -10956,8 +10956,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8952.31,
-   "pnl": 96.94
+   "value": 8951.81,
+   "pnl": 96.44
   },
   {
    "id": 11,
@@ -10966,8 +10966,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6422.42,
-   "pnl": 69.54
+   "value": 6422.07,
+   "pnl": 69.19
   },
   {
    "id": 12,
@@ -10976,8 +10976,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9773.0,
-   "pnl": 105.83
+   "value": 9772.45,
+   "pnl": 105.28
   },
   {
    "id": 13,
@@ -10986,8 +10986,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3974.24,
-   "pnl": 43.03
+   "value": 3974.02,
+   "pnl": 42.81
   },
   {
    "id": 14,
@@ -10996,8 +10996,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4896.83,
-   "pnl": 53.02
+   "value": 4896.56,
+   "pnl": 52.75
   }
  ],
  "equity_curve": [
@@ -14190,19 +14190,14 @@
    "t": "2026-12-21T18:34:52Z",
    "equity": 101094.68,
    "spy": 730.21
+  },
+  {
+   "t": "2026-12-21T18:50:48Z",
+   "equity": 101089.09,
+   "spy": 730.765
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-21T14:46:38Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-  },
-  {
-   "at": "2026-12-21T15:15:09Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-  },
   {
    "at": "2026-12-21T15:15:09Z",
    "where": "news:globenewswire",
@@ -14240,6 +14235,16 @@
   },
   {
    "at": "2026-12-21T18:07:02Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-21T18:50:08Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-21T18:50:08Z",
    "where": "news:globenewswire",
    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
   }
