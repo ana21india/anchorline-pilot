@@ -3600,7 +3600,7 @@
   {
    "id": "T0070",
    "ticker": "ALM",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3647,11 +3647,18 @@
     "price": 8.54,
     "filled_at": "2026-12-21T14:36:29.189994625Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "836283d6-44b5-4afe-ab82-f29d9cf480f4",
+    "client_order_id": "anc-s-ALM-T0070-1",
+    "reason": "stop-loss hit (-4.3%)",
+    "submitted_at": "2026-12-21T16:25:43Z",
+    "qty": 396
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1
   },
   {
    "id": "T0071",
@@ -4042,7 +4049,7 @@
    "dollar_volume": 288283646.3264,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.7 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.68 >= 0.55 (confidence 0.60 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $288M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -4082,7 +4089,7 @@
    "dollar_volume": 54534523.343333334,
    "risk_checks": [
     "ok news event with link",
-    "ok news is 1.6 h old (max 20 h): Alpaca News (Fiscal.Ai)",
+    "ok news is 1.9 h old (max 20 h): Alpaca News (Fiscal.Ai)",
     "ok quality score 0.63 >= 0.55 (confidence 0.55 x source trust 0.57/0.50)",
     "ok liquidity: avg daily traded value $55M >= $10M",
     "FAIL daily entry limit 8 reached"
@@ -28572,6 +28579,14 @@
    "positions": 8,
    "open": true,
    "spy": 732.24
+  },
+  {
+   "at": "2026-12-21T16:25:43Z",
+   "equity": 101041.47,
+   "cash": 73092.58,
+   "positions": 8,
+   "open": true,
+   "spy": 730.33
   }
  ],
  "news_seen": {
@@ -31974,7 +31989,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-21T15:57:18Z",
-  "last_tick_at": "2026-12-21T16:11:21Z",
+  "last_tick_at": "2026-12-21T16:25:43Z",
   "trade_seq": 79,
   "errors": [
    {
@@ -34004,6 +34019,10 @@
   {
    "at": "2026-12-21T15:59:03Z",
    "text": "NEWS SCAN: 28 new items read, 16 passed screening, 16 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-21T16:25:43Z",
+   "text": "SELL ORDER ALM [T0070]: 396 sh. Reason: stop-loss hit (-4.3%)"
   }
  ],
  "macro": [
