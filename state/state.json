@@ -29046,6 +29046,14 @@
    "positions": 7,
    "open": true,
    "spy": 730.48
+  },
+  {
+   "at": "2026-12-21T20:16:28Z",
+   "equity": 101167.95,
+   "cash": 76327.9,
+   "positions": 7,
+   "open": true,
+   "spy": 731.23
   }
  ],
  "news_seen": {
@@ -32690,19 +32698,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-21T19:32:07Z",
-  "last_tick_at": "2026-12-21T20:00:57Z",
+  "last_tick_at": "2026-12-21T20:16:28Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-17T16:39:51Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-17T16:39:51Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-17T17:22:50Z",
     "where": "news:nasdaq_com",
@@ -32942,6 +32940,16 @@
     "at": "2026-12-21T19:33:15Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-21T20:16:00Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-21T20:16:00Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 1556,
@@ -32964,7 +32972,7 @@
    }
   },
   "digest_upto": "2026-12-18T21:08:35Z",
-  "last_held_news_at": "2026-12-21T19:35:52Z",
+  "last_held_news_at": "2026-12-21T20:15:09Z",
   "orphans": {}
  },
  "scans": [
@@ -34880,14 +34888,6 @@
  ],
  "macro": [
   {
-   "id": "tave-411647a571512168",
-   "at": "2026-12-17T11:31:29Z",
-   "headline": "The Pre-Market Rundown: December 17, 2026 - CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/17/the-pre-market-rundown-december-17-2026.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
    "id": "tave-9353815573b98f0f",
    "at": "2026-12-17T12:00:00Z",
    "headline": "Cash-strapped Americans are enduring the most expensive December in history, expert fears - New York Post",
@@ -35358,6 +35358,14 @@
    "url": "https://www.facebook.com/financefreedomsuccess/posts/core-pce-the-feds-preferred-inflation-gauge-is-out-on-wednesday-at-1530-gmt-2-to/1658744009620356",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-f50f886016a2df9c",
+   "at": "2026-12-21T17:02:42Z",
+   "headline": "Reuters on Facebook: \"Fate of Fed's rate-projection chart uncertain as Warsh retools public communications Click the link \u2026\"",
+   "url": "https://www.facebook.com/Reuters/posts/fate-of-feds-rate-projection-chart-uncertain-as-warsh-retools-public-communicati/1779289647395093",
+   "source": "tavily_econ",
+   "high": false
   }
  ],
  "held_news_seen": {
