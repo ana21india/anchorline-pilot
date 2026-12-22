@@ -4216,50 +4216,6 @@
  "decisions": [
   {
    "at": "2026-12-18T13:32:47Z",
-   "ticker": "TKMS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "MPCM Issues 'Buy' Rating for TKMS AG & Co. KGaA",
-   "url": "https://www.finanzen.ch/analyse/tkms-thyssenkrupp-marine-systems-buy-1125593",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "BMPS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Low Shareholder Participation in Tender Offer for Banca Monte dei Paschi di Siena",
-   "url": "https://www.investor-sms.de/monte-dei-paschi-bisher-ist-kaum-etwas-eingereicht/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "TPE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Tauron Affected by Large-Scale Cyberattack",
-   "url": "https://www.euro2day.gr/news/world/article/2385491/polonia-o-toysk-proeidopoiei-gia-kyvernoepitheseis.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "VIE",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Veolia Awarded \u20ac120 Million Water Plant Modernization Contract in France",
-   "url": "https://www.abcbourse.com/marches/veolia-decroche-un-contrat-de-120-millions-d-euros-pour-gerer-et-moderniser-une_707889",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
    "ticker": "TEF",
    "reason": "screened out: price $3.81 is below the $5 minimum",
    "score": null,
@@ -20713,6 +20669,50 @@
    "url": "https://www.prnewswire.com/news-releases/black-mammoth-metals-stakes-claims-covering-white-horse-gold-and-fireball-targets-nv-302973311.html",
    "source": "prnewswire",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T15:18:18Z",
+   "ticker": "VLRS",
+   "reason": "screened out: average daily traded value $5.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Volaris Announces Resolution Issued by the Mexican National Antitrust Commission",
+   "url": "https://www.globenewswire.com/news/consumer-products-services",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T15:18:18Z",
+   "ticker": "CMT",
+   "reason": "screened out: average daily traded value $0.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "CORE MOLDING TECHNOLOGIES INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1026655/000102665526000083/0001026655-26-000083-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T15:18:18Z",
+   "ticker": "PLUG",
+   "reason": "screened out: price $1.14 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Plug Power Lands UK Hydrogen Deal With Massive Expansion Potential",
+   "url": "https://www.benzinga.com/markets/small-cap/26/12/64374482/plug-power-lands-uk-hydrogen-deal-with-massive-expansion-potential",
+   "source": "benzinga_rss",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T15:18:18Z",
+   "ticker": "MDXG",
+   "reason": "screened out: price $3.09 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "MIMEDX Announces FDA 510(k) Clearance for AXIOFILL\u00ae NXT",
+   "url": "https://finance.yahoo.com/healthcare/articles/mimedx-announces-fda-510-k-130000062.html",
+   "source": "tavily",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -29715,6 +29715,14 @@
    "positions": 7,
    "open": true,
    "spy": 726.705
+  },
+  {
+   "at": "2026-12-22T15:19:46Z",
+   "equity": 101003.62,
+   "cash": 76327.82,
+   "positions": 7,
+   "open": true,
+   "spy": 728.26
   }
  ],
  "news_seen": {
@@ -33554,7 +33562,11 @@
   "prnewswire-8b3196867c1a6a30": "2026-12-22T14:35:38Z",
   "prnewswire-ae2bedc421c5ca13": "2026-12-22T14:35:38Z",
   "prnewswire-e9898961c4ab8742": "2026-12-22T14:35:38Z",
-  "prnewswire-297f2ae31c0888fc": "2026-12-22T14:35:38Z"
+  "prnewswire-297f2ae31c0888fc": "2026-12-22T14:35:38Z",
+  "alp-149488956": "2026-12-22T15:18:18Z",
+  "sec-3fb983129eece43d": "2026-12-22T15:18:18Z",
+  "benzinga_rss-bb0942e588fdcb9d": "2026-12-22T15:18:18Z",
+  "tav-9eb93262a688cc76": "2026-12-22T15:18:18Z"
  },
  "reports": {
   "2026-12-15": {
@@ -33595,95 +33607,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-22T14:34:20Z",
-  "last_tick_at": "2026-12-22T15:02:35Z",
+  "last_scan_at": "2026-12-22T15:16:50Z",
+  "last_tick_at": "2026-12-22T15:19:46Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-21T14:46:38Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T14:46:38Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T15:15:09Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T15:15:09Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T15:58:09Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T16:40:44Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T16:40:44Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T17:24:02Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T17:24:02Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T18:07:02Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T18:07:02Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T18:50:08Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T18:50:08Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T19:33:15Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T19:33:15Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-21T20:16:00Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-21T20:16:00Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-21T20:54:10Z",
     "where": "news:nasdaq_com",
@@ -33848,9 +33775,94 @@
     "at": "2026-12-22T14:37:04Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:17:07Z",
+    "where": "news:fed",
+    "error": "404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
+   },
+   {
+    "at": "2026-12-22T15:17:48Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-22T15:17:48Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-22T15:18:25Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:18:31Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:18:37Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:18:43Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:18:50Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:18:56Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:02Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:08Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:15Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:21Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:27Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:33Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:40Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T15:19:46Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
-  "screened_out": 1743,
+  "screened_out": 1747,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -33874,7 +33886,7 @@
    }
   },
   "digest_upto": "2026-12-21T21:12:21Z",
-  "last_held_news_at": "2026-12-22T14:37:04Z",
+  "last_held_news_at": "2026-12-22T15:19:46Z",
   "orphans": {}
  },
  "scans": [
@@ -35054,6 +35066,34 @@
     "benzinga_rss": 21,
     "sec_8k": 160
    }
+  },
+  {
+   "at": "2026-12-22T15:19:46Z",
+   "fetched": 346,
+   "new_items": 162,
+   "routine_filings_skipped": 0,
+   "passed_screen": 80,
+   "evaluated": 0,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 123,
+    "regulatory": 39
+   },
+   "new_by_source": {
+    "alpaca_fiscal.ai": 94,
+    "tavily": 7,
+    "sec_8k": 39,
+    "benzinga_rss": 20,
+    "prnewswire": 2
+   },
+   "by_source": {
+    "alpaca_fiscal.ai": 150,
+    "tavily": 8,
+    "sec_8k": 160,
+    "benzinga_rss": 22,
+    "tavily_econ": 2,
+    "prnewswire": 4
+   }
   }
  ],
  "alerts": [
@@ -35860,6 +35900,10 @@
   {
    "at": "2026-12-22T14:37:04Z",
    "text": "NEWS SCAN: 226 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-22T15:19:46Z",
+   "text": "NEWS SCAN: 162 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
