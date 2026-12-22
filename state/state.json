@@ -29929,6 +29929,14 @@
    "positions": 6,
    "open": true,
    "spy": 727.955
+  },
+  {
+   "at": "2026-12-22T21:01:04Z",
+   "equity": 100906.78,
+   "cash": 79449.47,
+   "positions": 6,
+   "open": true,
+   "spy": 728.62
   }
  ],
  "news_seen": {
@@ -33955,24 +33963,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-22T19:34:16Z",
-  "last_tick_at": "2026-12-22T20:45:24Z",
+  "last_tick_at": "2026-12-22T21:01:04Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-22T17:27:55Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T17:28:01Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T18:08:07Z",
-    "where": "news:fed",
-    "error": "404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
-   },
    {
     "at": "2026-12-22T18:08:48Z",
     "where": "news:nasdaq_com",
@@ -34207,6 +34200,21 @@
     "at": "2026-12-22T20:17:53Z",
     "where": "news:globenewswire",
     "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-22T20:59:53Z",
+    "where": "news:fed",
+    "error": "404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
+   },
+   {
+    "at": "2026-12-22T21:00:34Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-22T21:00:34Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 1883,
@@ -34233,7 +34241,7 @@
    }
   },
   "digest_upto": "2026-12-21T21:12:21Z",
-  "last_held_news_at": "2026-12-22T20:16:54Z",
+  "last_held_news_at": "2026-12-22T20:59:39Z",
   "orphans": {}
  },
  "scans": [
