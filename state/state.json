@@ -4230,61 +4230,6 @@
  "decisions": [
   {
    "at": "2026-12-18T13:35:41Z",
-   "ticker": "AEM",
-   "reason": "not selected by analyst: Agnico Eagle Mines acquired subscription receipts in a minor equity spin-out transaction involving W2. This represents routine, non-material equity structuring ",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Agnico Eagle Mines Limited Participates in W2 Spin-Out Transaction",
-   "url": "https://www.newsfilecorp.com/release/329286/RETRANSMISSION-White-Gold-Corp.-and-W2-Critical-Minerals-Corp.-Announce-Completion-of-SpinOut-and-Commencement-of-Trading-of-W2-Shares",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:35:41Z",
-   "ticker": "MUX",
-   "reason": "not selected by analyst: The 8-K filing lists generic 'Other Events' (Item 8.01) with no specific financial metrics or major positive catalysts disclosed in the summary. Routine SEC ann",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "McEwen Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926138569/0001104659-26-138569-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:35:41Z",
-   "ticker": "UBER",
-   "reason": "not selected by analyst: The news focuses on product deployment by autonomous driving company WeRide, rather than a direct operational update from Uber. Furthermore, the targeted commer",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "WeRide Unveils World's First Mass-Produced Right-Hand-Drive Robotaxi",
-   "url": "https://www.benzinga.com/markets/small-cap/26/12/64284266/weride-unveils-worlds-first-mass-produced-right-hand-drive-robotaxi",
-   "source": "benzinga_rss",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:35:41Z",
-   "ticker": "BNS",
-   "reason": "not selected by analyst: This item reflects general macroeconomic market commentary from Scotiabank analysts regarding foreign exchange and Fed policy. Routine sell-side research commen",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Scotiabank Reports Economic Resilience and Potential Fed Easing to Support Canadian Dollar",
-   "url": "https://www.marketscreener.com/news/economic-resilience-prospective-federal-reserve-easing-seen-supporting-gains-in-canadian-dollar-sc-ce7850d2d98bf021",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T13:35:41Z",
-   "ticker": "BB",
-   "reason": "not selected by analyst: BlackBerry filed an 8-K under Item 2.02 to report financial results, but the filing summary lacks specific revenue, earnings, or guidance figures. Without concr",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "BLACKBERRY Ltd filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/0001070235-26-000164-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:35:41Z",
    "ticker": "E",
    "reason": "not selected by analyst: EU regulatory clearance for Eni's subsidiary to acquire Harvest Energie Retail is a minor routine approval. The deal size for the parent company is immaterial a",
    "score": null,
@@ -20727,6 +20672,61 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1841330/000110465926140009/0001104659-26-140009-index.htm",
    "source": "sec_form4",
    "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "SNES",
+   "reason": "screened out: price $0.59 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "SenesTech, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/0001628280-26-080816-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "KBSR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "KBS Real Estate Investment Trust III, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000053/0001482430-26-000053-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "HURC",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "HURCO COMPANIES INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "SVAQW",
+   "reason": "screened out: price $0.57 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Silicon Valley Acquisition Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131785/0001213900-26-131785-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "WNDW",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SolarWindow Technologies, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326008218/0001171843-26-008218-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
   }
  ],
  "sources": {
@@ -29857,6 +29857,14 @@
    "positions": 6,
    "open": true,
    "spy": 727.255
+  },
+  {
+   "at": "2026-12-22T18:53:30Z",
+   "equity": 100919.59,
+   "cash": 79449.47,
+   "positions": 6,
+   "open": true,
+   "spy": 728.32
   }
  ],
  "news_seen": {
@@ -33828,7 +33836,15 @@
   "alp-149612235": "2026-12-22T18:09:18Z",
   "sec-7c780335733228ff": "2026-12-22T18:09:18Z",
   "sec-171115f2b41d4ee2": "2026-12-22T18:09:18Z",
-  "sec4-7c40375c4ed76211": "2026-12-22T18:09:18Z"
+  "sec4-7c40375c4ed76211": "2026-12-22T18:09:18Z",
+  "sec-2391051813f7e66f": "2026-12-22T18:52:16Z",
+  "sec-a1c977e765c14544": "2026-12-22T18:52:16Z",
+  "sec-0f4adfca5785798a": "2026-12-22T18:52:16Z",
+  "sec-103d27517a2baf7e": "2026-12-22T18:52:16Z",
+  "sec-098246021206ddcf": "2026-12-22T18:52:16Z",
+  "sec-0a3be2646817d4b4": "2026-12-22T18:52:16Z",
+  "sec-ac44e6b0878b8400": "2026-12-22T18:52:16Z",
+  "sec-5f675ce49c82c2e4": "2026-12-22T18:52:16Z"
  },
  "reports": {
   "2026-12-15": {
@@ -33869,80 +33885,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-22T18:08:05Z",
-  "last_tick_at": "2026-12-22T18:36:50Z",
+  "last_scan_at": "2026-12-22T18:51:00Z",
+  "last_tick_at": "2026-12-22T18:53:30Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-22T16:02:20Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:02:26Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:43:12Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-22T16:43:12Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-22T16:43:46Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:43:52Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:43:58Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:05Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:11Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:17Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:23Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:29Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:36Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T16:44:42Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-22T16:44:48Z",
     "where": "llm:signal_scan",
@@ -34122,9 +34068,79 @@
     "at": "2026-12-22T18:10:38Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:51:49Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-22T18:51:49Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-22T18:52:22Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:52:28Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:52:35Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:52:41Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:52:47Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:52:53Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:52:59Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:53:05Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:53:11Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:53:18Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:53:24Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T18:53:30Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
-  "screened_out": 1874,
+  "screened_out": 1879,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -34148,7 +34164,7 @@
    }
   },
   "digest_upto": "2026-12-21T21:12:21Z",
-  "last_held_news_at": "2026-12-22T18:10:38Z",
+  "last_held_news_at": "2026-12-22T18:53:30Z",
   "orphans": {}
  },
  "scans": [
@@ -35472,6 +35488,34 @@
     "benzinga_rss": 21,
     "sec_form4": 1
    }
+  },
+  {
+   "at": "2026-12-22T18:53:30Z",
+   "fetched": 252,
+   "new_items": 75,
+   "routine_filings_skipped": 3,
+   "passed_screen": 70,
+   "evaluated": 0,
+   "above_threshold": 0,
+   "new_by_category": {
+    "regulatory": 21,
+    "announcement": 54
+   },
+   "new_by_source": {
+    "tavily": 1,
+    "sec_8k": 21,
+    "alpaca_fiscal.ai": 32,
+    "benzinga_rss": 20,
+    "prnewswire": 1
+   },
+   "by_source": {
+    "tavily": 2,
+    "sec_8k": 69,
+    "alpaca_fiscal.ai": 150,
+    "benzinga_rss": 21,
+    "prnewswire": 5,
+    "tavily_econ": 5
+   }
   }
  ],
  "alerts": [
@@ -36306,17 +36350,13 @@
   {
    "at": "2026-12-22T18:10:38Z",
    "text": "NEWS SCAN: 104 new items read, 75 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-22T18:53:30Z",
+   "text": "NEWS SCAN: 75 new items read, 70 passed screening, 0 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
-  {
-   "id": "tave-b2f49ccaf6bcc41d",
-   "at": "2026-12-17T16:54:00Z",
-   "headline": "How Much More Expensive Is Christmas Dinner In 2026 - Newsweek",
-   "url": "https://www.newsweek.com/how-much-more-expensive-is-christmas-dinner-in-2026-12836008",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-ea8acffc717e756b",
    "at": "2026-12-17T18:08:56Z",
@@ -36786,6 +36826,14 @@
    "at": "2026-12-22T15:09:00Z",
    "headline": "Is the US Economy Slowing? 4.3% in Q3, 1.5% Tracked in Q4",
    "url": "https://admiralmarkets.com/analytics/traders-blog/is-the-us-economy-slowing",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-a485f74c7e2f5836",
+   "at": "2026-12-22T16:00:00Z",
+   "headline": "The Akron Legal News",
+   "url": "https://www.akronlegalnews.com/editorial/39506",
    "source": "tavily_econ",
    "high": false
   }

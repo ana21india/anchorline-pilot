@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-22T18:36:50Z",
+ "generated_at": "2026-12-22T18:53:30Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100861.4,
+  "equity": 100919.59,
   "cash": 79449.47,
-  "cash_pct": 78.77,
-  "invested": 21411.93,
-  "return_pct": 0.861,
-  "pnl": 861.4,
-  "day_change_pct": -0.19,
+  "cash_pct": 78.73,
+  "invested": 21470.12,
+  "return_pct": 0.92,
+  "pnl": 919.59,
+  "day_change_pct": -0.132,
   "completed_trades": 34,
   "open_positions": 6,
   "win_rate": 58.8,
@@ -27,55 +27,55 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.88,
-   "value": 3388.0,
+   "price": 33.92,
+   "value": 3392.0,
    "weight_pct": 3.36,
-   "pnl_pct": 2.76
+   "pnl_pct": 2.88
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.325,
-   "value": 3360.975,
+   "price": 27.32,
+   "value": 3360.36,
    "weight_pct": 3.33,
-   "pnl_pct": 0.76
+   "pnl_pct": 0.74
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.695,
-   "value": 3973.44,
-   "weight_pct": 3.94,
-   "pnl_pct": 0.19
+   "price": 20.78,
+   "value": 3989.76,
+   "weight_pct": 3.95,
+   "pnl_pct": 0.6
   },
   {
    "symbol": "NTRA",
    "qty": 11.0,
    "avg_entry": 324.04,
-   "price": 317.8066,
-   "value": 3495.8726,
+   "price": 318.39,
+   "value": 3502.29,
    "weight_pct": 3.47,
-   "pnl_pct": -1.92
+   "pnl_pct": -1.74
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 37.8,
-   "value": 3666.6,
-   "weight_pct": 3.64,
-   "pnl_pct": 3.48
+   "price": 37.95,
+   "value": 3681.15,
+   "weight_pct": 3.65,
+   "pnl_pct": 3.89
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 146.96,
-   "value": 3527.04,
-   "weight_pct": 3.5,
-   "pnl_pct": 0.55
+   "price": 147.69,
+   "value": 3544.56,
+   "weight_pct": 3.51,
+   "pnl_pct": 1.05
   }
  ],
  "trades": [
@@ -91,8 +91,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 91.0,
-   "return_pct": 2.76,
+   "pnl": 95.0,
+   "return_pct": 2.88,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -141,8 +141,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 25.215,
-   "return_pct": 0.76,
+   "pnl": 24.6,
+   "return_pct": 0.74,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -190,8 +190,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 123.19,
-   "return_pct": 3.48,
+   "pnl": 137.74,
+   "return_pct": 3.89,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -239,8 +239,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -68.5674,
-   "return_pct": -1.92,
+   "pnl": -62.15,
+   "return_pct": -1.74,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -482,8 +482,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 19.369992,
-   "return_pct": 0.55,
+   "pnl": 36.889992,
+   "return_pct": 1.05,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -532,8 +532,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 7.670016,
-   "return_pct": 0.19,
+   "pnl": 23.990016,
+   "return_pct": 0.6,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2299,6 +2299,66 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "WNDW",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SolarWindow Technologies, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326008218/0001171843-26-008218-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "SVAQW",
+   "reason": "screened out: price $0.57 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Silicon Valley Acquisition Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131785/0001213900-26-131785-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "HURC",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "HURCO COMPANIES INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "KBSR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "KBS Real Estate Investment Trust III, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1482430/000148243026000053/0001482430-26-000053-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-22T18:52:16Z",
+   "ticker": "SNES",
+   "reason": "screened out: price $0.59 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "SenesTech, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/0001628280-26-080816-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-22T18:09:18Z",
    "ticker": "KTTA",
@@ -9438,97 +9498,45 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T15:18:08Z",
-   "ticker": "SSNC",
-   "reason": "not selected by analyst: The monthly release of the Forward Redemption Indicator is routine data reported by SS&C Technologies. It does not represent a material corporate news event or ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "SS&C GlobeOp Forward Redemption Indicator for December 2026",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T15:18:08Z",
-   "ticker": "DHR",
-   "reason": "not selected by analyst: Danaher scheduled its CEO to present at the J.P. Morgan Healthcare Conference. Routine conference attendance details do not alter earnings or guidance fundament",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "Danaher CEO to Present at J.P. Morgan Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/general-business-latest-news/trade-show-news-list/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T15:18:08Z",
-   "ticker": "SNOW",
-   "reason": "not selected by analyst: Data Tiles made its workbench product available on the Snowflake Marketplace. Third-party partner launches on the marketplace are routine ecosystem developments",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Data Tiles Launches Latttice Data Product Workbench on Snowflake Marketplace",
-   "url": "https://www.prlog.org/13191199-data-tiles-launches-latttice-to-help-businesses-get-more-from-snowflake.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T15:18:08Z",
-   "ticker": "ICE",
-   "reason": "not selected by analyst: Intercontinental Exchange reported record annual volume for Brent options contracts in 2026. While positive for exchange activity, volume milestones are typical",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "ICE Brent Options Post Highest Annual Volume on Record Through 2026",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T15:18:08Z",
-   "ticker": "ADP",
-   "reason": "not selected by analyst: ADP announced the calendar date for releasing its second fiscal quarter results. Setting an earnings date is a standard administrative announcement that provide",
-   "score": null,
-   "confidence": 0.0,
-   "headline": "ADP Announces Date for Second Quarter Fiscal 2027 Financial Results",
-   "url": "https://mediacenter.adp.com/2026-12-21-ADP-to-Announce-Second-Quarter-Fiscal-2027-Financial-Results-on-January-27,-2027",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
   }
  ],
  "decision_counts": {
   "Analyst: no clear catalyst": 693,
-  "Screened out (price / liquidity)": 804,
+  "Screened out (price / liquidity)": 809,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 49,
-  "items_read": 5691,
+  "scans": 50,
+  "items_read": 5766,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 4287,
-   "regulatory": 918,
+   "announcement": 4341,
+   "regulatory": 939,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 3779,
-   "benzinga_rss": 368,
+   "alpaca_fiscal.ai": 3811,
+   "benzinga_rss": 388,
    "globenewswire": 13,
    "nasdaq_com": 32,
-   "prnewswire": 173,
-   "sec_8k": 908,
+   "prnewswire": 174,
+   "sec_8k": 929,
    "sec_form4": 13,
-   "tavily": 114
+   "tavily": 115
   }
  },
  "macro": [
+  {
+   "id": "tave-a485f74c7e2f5836",
+   "at": "2026-12-22T16:00:00Z",
+   "headline": "The Akron Legal News",
+   "url": "https://www.akronlegalnews.com/editorial/39506",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-38a8e9bea6c639d2",
    "at": "2026-12-22T15:09:00Z",
@@ -9760,14 +9768,6 @@
    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12418",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-378f2c8e2d7eba6e",
-   "at": "2026-12-18T14:00:00Z",
-   "headline": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates",
-   "url": "https://www.wsbradio.com/news/local/federal-reserve-bank-atlanta-could-lose-vote-interest-rates/JT3ZLWROVVA63H77OFA6LZDM2Q",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9789,6 +9789,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-22T18:53:30Z",
+   "text": "NEWS SCAN: 75 new items read, 70 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-22T18:10:38Z",
    "text": "NEWS SCAN: 104 new items read, 75 passed screening, 0 judged, 0 above the quality threshold."
@@ -10104,10 +10108,6 @@
   {
    "at": "2026-12-18T18:05:03Z",
    "text": "NEWS SCAN: 25 new items read, 13 passed screening, 13 judged, 0 above the quality threshold."
-  },
-  {
-   "at": "2026-12-18T17:31:05Z",
-   "text": "NEWS SCAN: 72 new items read, 18 passed screening, 18 judged, 1 above the quality threshold.\n- Candidate: RKLB score 0.72 - Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force (GlobeNewswire)"
   }
  ],
  "sources": {
@@ -10709,8 +10709,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3863.51,
-   "pnl": 33.0
+   "value": 3865.74,
+   "pnl": 35.23
   },
   {
    "id": 2,
@@ -10719,8 +10719,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9092.74,
-   "pnl": 77.66
+   "value": 9097.98,
+   "pnl": 82.9
   },
   {
    "id": 3,
@@ -10729,8 +10729,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8649.1,
-   "pnl": 73.87
+   "value": 8654.09,
+   "pnl": 78.86
   },
   {
    "id": 4,
@@ -10739,8 +10739,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11179.73,
-   "pnl": 95.48
+   "value": 11186.18,
+   "pnl": 101.93
   },
   {
    "id": 5,
@@ -10749,8 +10749,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5305.52,
-   "pnl": 45.31
+   "value": 5308.58,
+   "pnl": 48.37
   },
   {
    "id": 6,
@@ -10759,8 +10759,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5170.88,
-   "pnl": 44.16
+   "value": 5173.87,
+   "pnl": 47.15
   },
   {
    "id": 7,
@@ -10769,8 +10769,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9369.0,
-   "pnl": 80.02
+   "value": 9374.4,
+   "pnl": 85.42
   },
   {
    "id": 8,
@@ -10779,8 +10779,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8705.34,
-   "pnl": 74.35
+   "value": 8710.36,
+   "pnl": 79.37
   },
   {
    "id": 9,
@@ -10789,8 +10789,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5585.29,
-   "pnl": 47.7
+   "value": 5588.51,
+   "pnl": 50.92
   },
   {
    "id": 10,
@@ -10799,8 +10799,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8931.65,
-   "pnl": 76.28
+   "value": 8936.8,
+   "pnl": 81.43
   },
   {
    "id": 11,
@@ -10809,8 +10809,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6407.6,
-   "pnl": 54.72
+   "value": 6411.3,
+   "pnl": 58.42
   },
   {
    "id": 12,
@@ -10819,8 +10819,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9750.44,
-   "pnl": 83.27
+   "value": 9756.07,
+   "pnl": 88.9
   },
   {
    "id": 13,
@@ -10829,8 +10829,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3965.07,
-   "pnl": 33.86
+   "value": 3967.36,
+   "pnl": 36.15
   },
   {
    "id": 14,
@@ -10839,8 +10839,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4885.53,
-   "pnl": 41.72
+   "value": 4888.35,
+   "pnl": 44.54
   }
  ],
  "equity_curve": [
@@ -14553,56 +14553,61 @@
    "t": "2026-12-22T18:36:50Z",
    "equity": 100861.4,
    "spy": 727.255
+  },
+  {
+   "t": "2026-12-22T18:53:30Z",
+   "equity": 100919.59,
+   "spy": 728.32
   }
  ],
  "errors": [
   {
-   "at": "2026-12-22T18:09:43Z",
+   "at": "2026-12-22T18:52:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:09:49Z",
+   "at": "2026-12-22T18:52:41Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:09:55Z",
+   "at": "2026-12-22T18:52:47Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:01Z",
+   "at": "2026-12-22T18:52:53Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:07Z",
+   "at": "2026-12-22T18:52:59Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:14Z",
+   "at": "2026-12-22T18:53:05Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:20Z",
+   "at": "2026-12-22T18:53:11Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:26Z",
+   "at": "2026-12-22T18:53:18Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:32Z",
+   "at": "2026-12-22T18:53:24Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-22T18:10:38Z",
+   "at": "2026-12-22T18:53:30Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
