@@ -4216,556 +4216,6 @@
  "decisions": [
   {
    "at": "2026-12-18T13:32:47Z",
-   "ticker": "CMTG",
-   "reason": "screened out: price $1.38 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Claros Mortgage Trust, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1666291/000166629126000003/0001666291-26-000003-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "FISN",
-   "reason": "screened out: price $3.87 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "DEEP FISSION, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138876/0001104659-26-138876-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "MGRB",
-   "reason": "screened out: average daily traded value $0.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "AFFILIATED MANAGERS GROUP, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1004434/000119312526502119/0001193125-26-502119-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SHAZW",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "SharonAI Holdings Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/0001493152-26-057289-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "RDACU",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Rising Dragon Acquisition Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026130656/0001213900-26-130656-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SMHI",
-   "reason": "screened out: average daily traded value $7.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "SEACOR Marine Holdings Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526501998/0001193125-26-501998-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "FJET",
-   "reason": "screened out: price $0.47 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Starfighters Space, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326006609/0001062993-26-006609-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "ELDN",
-   "reason": "screened out: price $1.66 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Eledon Pharmaceuticals, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/0001193125-26-501862-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "INDP",
-   "reason": "screened out: average daily traded value $6.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Indaptus Therapeutics, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226057279/0001493152-26-057279-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "NWSLL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "NEWS CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000285/0001564708-26-000285-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "VEL",
-   "reason": "screened out: average daily traded value $2.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Velocity Financial, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1692376/000119312526501761/0001193125-26-501761-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "REVBW",
-   "reason": "screened out: price $0.00 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "REVELATION BIOSCIENCES, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1810560/000119312526501678/0001193125-26-501678-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "GTE",
-   "reason": "screened out: average daily traded value $6.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "GRAN TIERRA ENERGY INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501669/0001193125-26-501669-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SER",
-   "reason": "screened out: price $1.86 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Serina Therapeutics, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/0001708599-26-000075-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "DBCAW",
-   "reason": "screened out: price $0.18 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "D. Boral Acquisition I Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/0001213900-26-130594-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "BRN",
-   "reason": "screened out: price $0.73 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "BARNWELL INDUSTRIES INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048643/0001140361-26-048643-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "WLFC",
-   "reason": "screened out: average daily traded value $6.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "WILLIS LEASE FINANCE CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/0001193125-26-501561-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "BFLR",
-   "reason": "screened out: price $0.01 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "BLUEFLARE, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/0001493152-26-057247-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SLNHP",
-   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Soluna Holdings, Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "BY",
-   "reason": "screened out: average daily traded value $8.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "BYLINE BANCORP, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526501547/0001193125-26-501547-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "MOVE",
-   "reason": "screened out: price $3.35 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Corvex, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026130574/0001213900-26-130574-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "IPSC",
-   "reason": "screened out: price $2.04 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Century Therapeutics, Inc. filed 8-K/A",
-   "url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138545/0001104659-26-138545-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "OPHC",
-   "reason": "screened out: average daily traded value $2.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "OptimumBank Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "FWDI",
-   "reason": "screened out: price $2.64 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Forward Industries, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/0001683168-26-009621-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "FMBH",
-   "reason": "screened out: average daily traded value $6.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "FIRST MID BANCSHARES, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008147/0001171843-26-008147-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "LVO",
-   "reason": "screened out: price $1.79 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "LiveOne, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/0001213900-26-130560-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "FRST",
-   "reason": "screened out: average daily traded value $2.8M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Primis Financial Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465926138529/0001104659-26-138529-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "PTN",
-   "reason": "screened out: price $3.94 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "PALATIN TECHNOLOGIES INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/911216/000149315226057235/0001493152-26-057235-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "NEXM",
-   "reason": "screened out: price $0.64 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "NexMetals Mining Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226057234/0001493152-26-057234-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "ELDN",
-   "reason": "screened out: price $1.66 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Eledon Pharmaceuticals, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/0001193125-26-501509-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "RRBI",
-   "reason": "screened out: average daily traded value $7.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "RED RIVER BANCSHARES INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1071236/000107123626000075/0001071236-26-000075-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "PTIV",
-   "reason": "screened out: price $0.33 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Pineapple Financial Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1938109/000149315226057227/0001493152-26-057227-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "APUS",
-   "reason": "screened out: price $2.95 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Apimeds Pharmaceuticals US, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026130558/0001213900-26-130558-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "CEROW",
-   "reason": "screened out: price $0.04 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "CERO THERAPEUTICS HOLDINGS, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1870404/000121390026130557/0001213900-26-130557-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "GTERU",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Globa Terra Acquisition Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126048609/0001140361-26-048609-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "STK",
-   "reason": "screened out: average daily traded value $2.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Columbia Seligman Premium Technology Growth Fund, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1471420/000119312526501469/0001193125-26-501469-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SRXH",
-   "reason": "screened out: price $0.59 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "SRX Global Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/0001493152-26-057225-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "TY",
-   "reason": "screened out: average daily traded value $2.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "TRI-CONTINENTAL Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/99614/000119312526501457/0001193125-26-501457-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "BXCAP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BOX INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526501439/0001193125-26-501439-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "VRRM",
-   "reason": "screened out: price $1.46 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "VERRA MOBILITY Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1682745/000119312526501436/0001193125-26-501436-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "VJET",
-   "reason": "screened out: price $0.33 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Flyte Aviation, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926040178/0001437749-26-040178-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SCCG",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Sachem Capital Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1682220/000168222026000089/0001682220-26-000089-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "MTVA",
-   "reason": "screened out: price $0.70 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "MetaVia Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1638287/000110465926138492/0001104659-26-138492-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "SDOT",
-   "reason": "screened out: price $1.17 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Sadot Group Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001534/0001731122-26-001534-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "CIMO",
-   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "CHIMERA INVESTMENT CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1409493/000120677426000641/0001206774-26-000641-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "ALZN",
-   "reason": "screened out: price $0.98 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Alzamend Neuro, Inc. filed 8-K/A",
-   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015582/0001214659-26-015582-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "HIPO",
-   "reason": "screened out: average daily traded value $6.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Hippo Holdings Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1828105/000182810526000054/0001828105-26-000054-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "CHMI",
-   "reason": "screened out: price $2.14 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Cherry Hill Mortgage Investment Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126048584/0001140361-26-048584-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "DIT",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "AMCON DISTRIBUTING CO filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/928465/000110465926138473/0001104659-26-138473-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
-   "ticker": "TCBX",
-   "reason": "screened out: average daily traded value $5.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Third Coast Bancshares, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1781730/000119312526501365/0001193125-26-501365-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-18T13:32:47Z",
    "ticker": "HOWL",
    "reason": "screened out: price $1.00 is below the $5 minimum",
    "score": null,
@@ -20713,6 +20163,556 @@
    "url": "https://www.prnewswire.com/news-releases/mntk-equity-action-reminder-faruqi--faruqi-llp-reminds-montauk-renewables-nasdaq-mntk-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302972187.html",
    "source": "prnewswire",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ANDF",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Andfjord Salmon Reports Strong Growth and Q4 Harvest Figures",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_b85236b5-af87-4502-b667-d3ff3b919d7f",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ALTRA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Altra Fastigheter Executes Property Transactions in Q4",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/altra-fastigheter-kauft-vier-immobilien-und-verkauft-im-vierten-quartal-zwoelf-objekte-ce7850d3df8bf72d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "RHIM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Man Group PLC Files Form 8.3 Disclosure Regarding RHI Magnesita N.V.",
+   "url": "https://www.marketscreener.com/news/man-group-plc-form-8-3-rhi-magnesita-n-v-ce7850d3d98bf42c",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "LPE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Laurent-Perrier Collaborates with Maison Mytheresa in Courchevel",
+   "url": "https://www.milanofinanza.it/fashion/mytheresa-apre-un-pop-up-store-a-courchevel-per-le-vacanze-invernali-202612211524442401",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "NCC.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "NCC Sells Land in Solna to Magnolia Bostad for SEK 400 Million",
+   "url": "https://www.marketscreener.com/news/ncc-sells-plot-to-magnolia-bostad-for-sek400-million-ce7850d3de8ef227",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "STEF.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Stend\u00f6rren Fastigheter Acquires Light Industrial Property in Helsinki for SEK 141 Million",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_b85236b5-af87-4502-b667-d3ff3b919d7f",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "PDX",
+   "reason": "screened out: average daily traded value $5.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "B\u00f6rjesson comments on million-share purchase in Paradox Interactive",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fnvidias-vd-i-julbrevet-ska-jobba-hart-for-att-atervinna-fortroendet-2026-12-22",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "HNSA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Hansa Biopharma Chairman Peter Nicklin Purchases Company Shares",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fdnb-carnegie-nu-ar-det-koplage-i-ssab-2026-12-22",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "HNSA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SEB Equities Lowers Price Target for Hansa Biopharma",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_7be4afa6-4a4a-414e-8a77-56c7c3f0347b",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "HNSA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Wedbush Lowers Price Target for Hansa Biopharma",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_963c2dba-b3e7-4004-8ef4-f1b4b71ff27e",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "GOTL.A",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Gotlandsbolaget CFO Ulrika Hellberg Resigns",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9b2133cc-a32c-4e7b-b4bd-002b6e0e1e1a",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "SLP.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "SLP leases 13,500 sqm of recently acquired vacant space in J\u00f6nk\u00f6ping",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fdnb-carnegie-nu-ar-det-koplage-i-ssab-2026-12-22",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "JM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "JM to Start Construction of 63 Apartments in Lund, Sweden",
+   "url": "https://www.marketscreener.com/news/jm-to-start-construction-of-63-apartments-in-sweden-ce7850d3de89f322",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "NYAB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "NYAB to design, build and operate cooling water infrastructure for SSAB",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_438e5449-d22f-4d0b-a84a-0e8a2a82352c",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ICOS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intercos Receives \u20ac1.48 Million Grant from Mimit for Beauty Research",
+   "url": "https://www.milanofinanza.it/fashion/intercos-ottiene-1-48-milioni-di-euro-dal-mimit-per-la-ricerca-nel-settore-beauty-202612221127326271",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "WAF",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Siltronic AG Announces Publication Date for Quarterly Financial Statement",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-siltronic-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-quartalsberichten-und-quartals-zwischenmitteilungen-1036850752",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "HUNT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Hunter Group ASA Announces Notification of Major Holdings",
+   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ZV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Berenberg Research Reaffirms Neutral Rating on Zignago Vetro S.p.A.",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/zignago-vetro-s-p-a-berenberg-research-bekraeftigt-seine-neutrale-bewertung-ce7850d3d08ff72d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "OTLY",
+   "reason": "screened out: average daily traded value $0.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Verlinvest Extends Tender Offer for Oatly Group AB",
+   "url": "https://www.prnewswire.com/news-releases/verlinvest-extends-expiration-of-technical-tender-offer-to-obtain-remaining-regulatory-approvals-302973620.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "OTLY",
+   "reason": "screened out: average daily traded value $0.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "LT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Larsen & Toubro to Acquire Mitsubishi's Stakes in Power Boiler and Turbine Joint Ventures",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/larsen-toubro-uebernimmt-fuer-6-61-mrd-inr-beteiligungen-von-mitsubishi-an-joint-ventures-fuer-dampf-ce7959dad98bfe22",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "SNG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lars Lieberwirth Appointed CEO of Singulus Technologies AG",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449103-pta-news-singulus-technologies-aktiengesellschaft-lars-lieberwirth-wird-vorstandsvorsitzender-der-singulus-technologies-ag-mandat-um-fuenf-jahre-ve-015.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "CMP",
+   "reason": "screened out: average daily traded value $7.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Comp S.A. Discloses Insider Share Transactions",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-452026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-pelniaca-obowiazki",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "CMP",
+   "reason": "screened out: average daily traded value $7.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Comp S.A. Increases 2027 EBITDA Target Following Major Subsidiary Contract Wins",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-422026-skorzystanie-przez-zamawiajacego-z-prawa-opcji-w-dwoch-umowach",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "LNZ",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lenzing AG Director Dealing Notification",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-lenzing-ag-oberbank-ag-kauf-1036848460",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "STORY.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "DNB Carnegie Raises Target Price for Storytel AB",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fdnb-carnegie-nu-ar-det-koplage-i-ssab-2026-12-22",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ADKO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "ECB Approves Raiffeisen Bank International's Acquisition of Majority Stake in Addiko Bank AG",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-rbi-ecb-approves-acquisition-of-a-majority-stake-in-addiko-bank-ag-1036849971",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "GPP",
+   "reason": "screened out: average daily traded value $0.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Grupa Pracuj S.A. Receives Notification of Share Transaction by Management Board Member",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/grupa-pracuj-sa-172026-otrzymanie-powiadomienia-o-transakcji-wykonanej-przez-osobe",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "DOU",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Douglas AG: Director's Dealing Notification",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-douglas-ag-lobelia-lux-s-a-r-l-kauf-1036849879",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "EVO",
+   "reason": "screened out: price $1.63 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Evotec SE Receives Notification of Major Holdings from The Goldman Sachs Group, Inc.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036849142",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "HEX",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Hexagon Composites ASA Reports Major Shareholding Disclosure",
+   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "CRAP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Caisse R\u00e9gionale de Cr\u00e9dit Agricole Mutuel Alpes Provence Weekly Share Buyback Disclosure",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425500/0/fr/crcam-alpes-provence-d%C3%A9clarations_hebdomadaires_caap_s51-2026.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ADSE",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Appl Group Orders BESS5000 Battery Storage System from ADS-TEC Energy",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-appl-group-orders-5-mwh-battery-from-ads-tec-energy-to-power-night-shifts-with-solar-energy-1036850178",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "ADSE",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "ADS-TEC Energy Receives Order for Large-Scale Battery Storage System from Solarenergie Bayern Plus",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ads-tec-energy-to-supply-large-scale-battery-storage-system-for-solar-farm-in-northern-bavaria-1036850359",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "SNBN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Swiss National Bank Reports Increase in Quarterly Current Account Surplus",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/schweiz-erzielt-erneut-hoeheren-leistungsbilanzueberschuss-1036850175",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "LSS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lectra S.A. Reports Aggregated Share Buyback Transactions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425459/0/en/lectra-share-buyback-program-aggregated-disclosure-of-transactions-in-own-shares-carried-out-from-december-14-to-december-18-2026.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "FXPO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Ferrexpo plc Announces Departure of Independent Non-Executive Director",
+   "url": "https://www.investegate.co.uk/announcement/rns/ferrexpo--fxpo/directorate-change/9937626",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "OPRA",
+   "reason": "screened out: average daily traded value $6.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Opera Renews Non-U.S. Search Distribution Agreement with Google",
+   "url": "https://www.prnewswire.com/news-releases/opera-and-google-renew-search-distribution-agreement-302973641.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "IFX",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Infineon Collaborates with Embedder for AI-Assisted AURIX\u2122 RC1 Development",
+   "url": "https://www.prnewswire.com/news-releases/embedder-is-supporting-infineon-to-bring-agentic-ai-software-migration-and-development-to-aurix-rc1-302973184.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "GXI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Markus Sieger Acquires 10,000 Shares of Gerresheimer AG",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-dd-gerresheimer-ag-markus-sieger-erwerb-von-10-000-aktien-zugang-durch-automatische-ausuebung-von-100-call-optionen-kontraktgroesse-100-aktien-vom-11-03-2026-basispreis-20-00-eur--1036850212",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "SMRX",
+   "reason": "screened out: price $1.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Emerald Horizon AG Appoints Dr. Eileen Langegger to Supervisory Board",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/emerald-horizon-kerntechnikerin-eileen-langegger-verstarkt-den-aufsichtsrat-von-emerald-horizon-1036850346",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "NA",
+   "reason": "screened out: price $1.16 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "National Bank of Canada Capital Markets Acts as Underwriter for Aquitaine Metals Corp. IPO",
+   "url": "https://www.newsfilecorp.com/release/329617/Aquitaine-Metals-Closes-C100-Million-IPO-and-C18-Million-Private-Placement-with-Kinross",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "NA",
+   "reason": "screened out: price $1.16 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "National Bank of Canada CEO to Present at RBC Capital Markets Conference",
+   "url": "https://www.newswire.ca/news-releases/laurent-ferreira-to-speak-at-the-rbc-capital-markets-canadian-bank-ceo-conference-863101763.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "NA",
+   "reason": "screened out: price $1.16 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "National Bank of Canada Serves as Financial Advisor to Apollo Funds",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425887/0/en/apollo-funds-to-acquire-strategic-minority-interest-in-silicon-ranch-a-leading-us-independent-power-producer.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "MTLN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Kilteo Ltd Acquires 3,000 Shares of Metlen Energy & Metals PLC",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2386026/metlen-nea-agora-3000-metohon-apo-ton-ey-mytilhnai.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "INBKZ",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "First Internet Bancorp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1562463/000156246326000116/0001562463-26-000116-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "YRD",
+   "reason": "screened out: price $0.30 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "YRD EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Yiren Digital (NYSE: YRD) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
+   "url": "https://www.prnewswire.com/news-releases/yrd-equity-action-reminder-faruqi--faruqi-llp-reminds-yiren-digital-nyse-yrd-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302972202.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "RMT",
+   "reason": "screened out: average daily traded value $1.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Royce Micro-Cap Trust (NYSE: RMT) as of Nov 30, 2026",
+   "url": "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-nyse-rmt-as-of-nov-30-2026-302973782.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "RVT",
+   "reason": "screened out: average daily traded value $5.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Royce Small-Cap Trust (NYSE: RVT) as of Nov 30, 2026",
+   "url": "https://www.prnewswire.com/news-releases/royce-small-cap-trust-nyse-rvt-as-of-nov-30-2026-302973779.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-22T16:43:39Z",
+   "ticker": "TENX",
+   "reason": "screened out: price $0.99 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "TENX EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Tenax Therapeutics (NASDAQ: TENX) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
+   "url": "https://www.prnewswire.com/news-releases/tenx-equity-action-reminder-faruqi--faruqi-llp-reminds-tenax-therapeutics-nasdaq-tenx-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302972199.html",
+   "source": "prnewswire",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -29763,6 +29763,14 @@
    "positions": 7,
    "open": true,
    "spy": 726.41
+  },
+  {
+   "at": "2026-12-22T16:45:09Z",
+   "equity": 100803.45,
+   "cash": 76327.82,
+   "positions": 7,
+   "open": true,
+   "spy": 726.775
   }
  ],
  "news_seen": {
@@ -33616,7 +33624,57 @@
   "alp-149511231": "2026-12-22T16:00:59Z",
   "sec-9650811f8e98f41c": "2026-12-22T16:00:59Z",
   "prnewswire-132f62210529d91a": "2026-12-22T16:00:59Z",
-  "prnewswire-5d1f9d42a208bf33": "2026-12-22T16:00:59Z"
+  "prnewswire-5d1f9d42a208bf33": "2026-12-22T16:00:59Z",
+  "alp-149559819": "2026-12-22T16:43:39Z",
+  "alp-149559818": "2026-12-22T16:43:39Z",
+  "alp-149559817": "2026-12-22T16:43:39Z",
+  "alp-149559816": "2026-12-22T16:43:39Z",
+  "alp-149559814": "2026-12-22T16:43:39Z",
+  "alp-149559813": "2026-12-22T16:43:39Z",
+  "alp-149559812": "2026-12-22T16:43:39Z",
+  "alp-149559810": "2026-12-22T16:43:39Z",
+  "alp-149559809": "2026-12-22T16:43:39Z",
+  "alp-149559808": "2026-12-22T16:43:39Z",
+  "alp-149559807": "2026-12-22T16:43:39Z",
+  "alp-149559806": "2026-12-22T16:43:39Z",
+  "alp-149559804": "2026-12-22T16:43:39Z",
+  "alp-149559803": "2026-12-22T16:43:39Z",
+  "alp-149559801": "2026-12-22T16:43:39Z",
+  "alp-149559800": "2026-12-22T16:43:39Z",
+  "alp-149558956": "2026-12-22T16:43:39Z",
+  "alp-149558953": "2026-12-22T16:43:39Z",
+  "alp-149558952": "2026-12-22T16:43:39Z",
+  "alp-149558951": "2026-12-22T16:43:39Z",
+  "alp-149558950": "2026-12-22T16:43:39Z",
+  "alp-149558949": "2026-12-22T16:43:39Z",
+  "alp-149558948": "2026-12-22T16:43:39Z",
+  "alp-149558947": "2026-12-22T16:43:39Z",
+  "alp-149558945": "2026-12-22T16:43:39Z",
+  "alp-149558944": "2026-12-22T16:43:39Z",
+  "alp-149558943": "2026-12-22T16:43:39Z",
+  "alp-149558942": "2026-12-22T16:43:39Z",
+  "alp-149558941": "2026-12-22T16:43:39Z",
+  "alp-149558940": "2026-12-22T16:43:39Z",
+  "alp-149558939": "2026-12-22T16:43:39Z",
+  "alp-149558938": "2026-12-22T16:43:39Z",
+  "alp-149558936": "2026-12-22T16:43:39Z",
+  "alp-149558935": "2026-12-22T16:43:39Z",
+  "alp-149558933": "2026-12-22T16:43:39Z",
+  "alp-149558932": "2026-12-22T16:43:39Z",
+  "alp-149558929": "2026-12-22T16:43:39Z",
+  "alp-149558928": "2026-12-22T16:43:39Z",
+  "alp-149558927": "2026-12-22T16:43:39Z",
+  "alp-149558926": "2026-12-22T16:43:39Z",
+  "alp-149558924": "2026-12-22T16:43:39Z",
+  "alp-149535489": "2026-12-22T16:43:39Z",
+  "alp-149535488": "2026-12-22T16:43:39Z",
+  "alp-149535487": "2026-12-22T16:43:39Z",
+  "alp-149535482": "2026-12-22T16:43:39Z",
+  "sec-87dcb9681d9554b5": "2026-12-22T16:43:39Z",
+  "prnewswire-47e8547252030e97": "2026-12-22T16:43:39Z",
+  "prnewswire-eed6b5c154303456": "2026-12-22T16:43:39Z",
+  "prnewswire-2bd7c082344c2d48": "2026-12-22T16:43:39Z",
+  "prnewswire-1f505a9455ca0333": "2026-12-22T16:43:39Z"
  },
  "reports": {
   "2026-12-15": {
@@ -33657,90 +33715,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-22T15:59:41Z",
-  "last_tick_at": "2026-12-22T16:28:07Z",
+  "last_scan_at": "2026-12-22T16:42:22Z",
+  "last_tick_at": "2026-12-22T16:45:09Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-22T13:40:09Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:35:06Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-22T14:35:06Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-22T14:35:45Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:35:51Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:35:57Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:03Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:09Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:15Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:21Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:27Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:33Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:40Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:46Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:52Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T14:36:58Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-22T14:37:04Z",
     "where": "llm:signal_scan",
@@ -33910,9 +33888,89 @@
     "at": "2026-12-22T16:02:26Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:43:12Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-22T16:43:12Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-22T16:43:46Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:43:52Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:43:58Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:05Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:11Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:17Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:23Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:29Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:36Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:42Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:48Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:44:54Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:45:01Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T16:45:07Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
-  "screened_out": 1756,
+  "screened_out": 1806,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -33936,7 +33994,7 @@
    }
   },
   "digest_upto": "2026-12-21T21:12:21Z",
-  "last_held_news_at": "2026-12-22T16:02:26Z",
+  "last_held_news_at": "2026-12-22T16:45:07Z",
   "orphans": {}
  },
  "scans": [
@@ -35173,6 +35231,35 @@
     "tavily_econ": 2,
     "benzinga_rss": 22
    }
+  },
+  {
+   "at": "2026-12-22T16:45:07Z",
+   "fetched": 349,
+   "new_items": 198,
+   "routine_filings_skipped": 0,
+   "passed_screen": 80,
+   "evaluated": 0,
+   "above_threshold": 0,
+   "new_by_category": {
+    "regulatory": 38,
+    "announcement": 160
+   },
+   "new_by_source": {
+    "sec_8k": 38,
+    "tavily": 4,
+    "benzinga_rss": 20,
+    "alpaca_fiscal.ai": 130,
+    "prnewswire": 6
+   },
+   "by_source": {
+    "tavily_econ": 1,
+    "sec_8k": 160,
+    "benzinga_rss": 23,
+    "tavily": 6,
+    "alpaca_fiscal.ai": 150,
+    "prnewswire": 8,
+    "fed": 1
+   }
   }
  ],
  "alerts": [
@@ -35987,6 +36074,10 @@
   {
    "at": "2026-12-22T16:02:26Z",
    "text": "NEWS SCAN: 171 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-22T16:45:07Z",
+   "text": "NEWS SCAN: 198 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
