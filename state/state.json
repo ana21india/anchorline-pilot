@@ -29905,6 +29905,14 @@
    "positions": 6,
    "open": true,
    "spy": 727.4
+  },
+  {
+   "at": "2026-12-22T20:18:24Z",
+   "equity": 100883.85,
+   "cash": 79449.47,
+   "positions": 6,
+   "open": true,
+   "spy": 726.96
   }
  ],
  "news_seen": {
@@ -33931,19 +33939,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-22T19:34:16Z",
-  "last_tick_at": "2026-12-22T20:02:41Z",
+  "last_tick_at": "2026-12-22T20:18:24Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-22T17:27:43Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T17:27:49Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-22T17:27:55Z",
     "where": "llm:signal_scan",
@@ -34183,6 +34181,16 @@
     "at": "2026-12-22T19:36:54Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-22T20:17:53Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-22T20:17:53Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
    }
   ],
   "screened_out": 1883,
@@ -34209,7 +34217,7 @@
    }
   },
   "digest_upto": "2026-12-21T21:12:21Z",
-  "last_held_news_at": "2026-12-22T19:36:54Z",
+  "last_held_news_at": "2026-12-22T20:16:54Z",
   "orphans": {}
  },
  "scans": [
@@ -36434,22 +36442,6 @@
  ],
  "macro": [
   {
-   "id": "tave-ea8acffc717e756b",
-   "at": "2026-12-17T18:08:56Z",
-   "headline": "Fed officials united on inflation fight, but keeping rate view cards close - Kitco",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/fed-officials-united-inflation-fight-keeping-rate-view-cards-close",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-75a3057cc9c1a3a3",
-   "at": "2026-12-17T19:00:00Z",
-   "headline": "December US Executive Briefing: Recession fears are overblown as growth moderates",
-   "url": "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/december-us-executive-briefing-recession-fears-are-overblown-as-growth-moderates",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
    "id": "fed-b4314e635f408fe8",
    "at": "2026-12-17T20:30:00Z",
    "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -36890,6 +36882,14 @@
    "high": false
   },
   {
+   "id": "tave-7875645a49dc2559",
+   "at": "2026-12-22T11:00:00Z",
+   "headline": "United States | Growth holds up, inflation persists \u2013 Economic Research \u2013 BNP Paribas",
+   "url": "https://economic-research.bnpparibas.com/en/Articles/united-states-growth-holds-up-inflation-persists",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-0ea6763032b88133",
    "at": "2026-12-22T14:00:00Z",
    "headline": "To Tackle the Affordability Crisis, Congress Should Raise the Minimum Wage",
@@ -36910,6 +36910,14 @@
    "at": "2026-12-22T16:00:00Z",
    "headline": "The Akron Legal News",
    "url": "https://www.akronlegalnews.com/editorial/39506",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-7020795a896093b0",
+   "at": "2026-12-22T16:00:00Z",
+   "headline": "Wage growth is decelerating: This hurts affordability and means we don\u2019t need to cool the labor market | Economic Policy Institute",
+   "url": "https://www.epi.org/blog/wage-growth-is-decelerating-this-hurts-affordability-and-means-we-dont-need-to-cool-the-labor-market",
    "source": "tavily_econ",
    "high": false
   }
