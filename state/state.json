@@ -30447,6 +30447,14 @@
    "positions": 5,
    "open": true,
    "spy": 729.77
+  },
+  {
+   "at": "2026-12-23T16:47:24Z",
+   "equity": 100746.14,
+   "cash": 82857.74,
+   "positions": 5,
+   "open": true,
+   "spy": 729.75
   }
  ],
  "news_seen": {
@@ -33525,24 +33533,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T16:17:51Z",
-  "last_tick_at": "2026-12-23T16:32:16Z",
+  "last_tick_at": "2026-12-23T16:47:24Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-23T14:53:20Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T14:53:26Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T14:53:32Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-23T14:53:39Z",
     "where": "llm:signal_scan",
@@ -33777,6 +33770,21 @@
     "at": "2026-12-23T16:20:27Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T16:47:04Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T16:47:04Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T16:47:24Z",
+    "where": "llm:held_news_review",
+    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
   "screened_out": 2123,
@@ -33807,7 +33815,7 @@
    }
   },
   "digest_upto": "2026-12-22T21:14:07Z",
-  "last_held_news_at": "2026-12-23T16:03:31Z",
+  "last_held_news_at": "2026-12-23T16:46:17Z",
   "orphans": {}
  },
  "scans": [
@@ -36186,41 +36194,17 @@
   {
    "at": "2026-12-23T16:20:27Z",
    "text": "NEWS SCAN: 126 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-23T16:47:18Z",
+   "text": "ECONOMIC NEWS (high impact): Gold price drops as US data bolsters case for Fed rate hikes - Mining.com - new buys pause 30 min after release"
+  },
+  {
+   "at": "2026-12-23T16:47:18Z",
+   "text": "ECONOMIC NEWS (high impact): Traders bet on further Fed rate hikes in 2027 - Kitco - new buys pause 30 min after release"
   }
  ],
  "macro": [
-  {
-   "id": "tave-a6ee22137a5956bc",
-   "at": "2026-12-18T10:24:07Z",
-   "headline": "Treasury yields are little changed as 10-year hovers under 5% - CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-60a50922e8c8fd73",
-   "at": "2026-12-18T11:00:00Z",
-   "headline": "Kevin Warsh Has a Chance to Make the Fed Follow the Law",
-   "url": "https://thedailyeconomy.org/article/kevin-warsh-has-a-chance-to-make-the-fed-follow-the-law",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d48aa0fc0dc00dca",
-   "at": "2026-12-18T11:00:12Z",
-   "headline": "Federal Reserve's Dot Plot Muddles the Message on Inflation - Bloomberg",
-   "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/federal-reserve-s-dot-plot-muddles-the-message-on-inflation",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-a8329c4fb45459b1",
-   "at": "2026-12-18T11:36:00Z",
-   "headline": "Dallas-Fort Worth unemployment sits at 4.0% as Texas hits record highs for jobs and workforce - WFAA",
-   "url": "https://www.wfaa.com/article/news/local/dallas-fort-worth-unemployment-sits-at-40-as-texas-hits-record-highs-for-jobs-and-workforce/287-5bb1900d-472a-4a43-a0c7-4aa161706be6",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-5603855dfae090a2",
    "at": "2026-12-18T12:00:00Z",
@@ -36542,12 +36526,28 @@
    "high": false
   },
   {
+   "id": "tave-9609bfac1c3b863a",
+   "at": "2026-12-22T21:01:41Z",
+   "headline": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-22/federal-reserve-may-hike-75-bps-or-hold-steady-h1-2027-conditions-evolve",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-4f623a2d9732a276",
    "at": "2026-12-22T21:57:57Z",
    "headline": "CPI and Jobs Report Dates 2027: Full Release Schedule | The Boston Report",
    "url": "https://thebostonreport.com/business-finance/cpi-jobs-report-dates-2027",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-1fea97a151a1edf6",
+   "at": "2026-12-23T04:46:11Z",
+   "headline": "Dollar steadies near 21-month high as U.S. inflation test looms - CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/dollar-price-today-federal-reserve-forex-euro.html",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-08972fc6eb251a97",
@@ -36646,6 +36646,14 @@
    "high": false
   },
   {
+   "id": "tave-151f0bad5dbc77d4",
+   "at": "2026-12-23T13:54:51Z",
+   "headline": "Traders bet on further Fed rate hikes in 2027 - Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-88dac5af3cc01181",
    "at": "2026-12-23T14:08:23Z",
    "headline": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% \u2013 Kitco AM Report - Kitco",
@@ -36658,6 +36666,14 @@
    "at": "2026-12-23T14:19:27Z",
    "headline": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-54ac28907dcb712f",
+   "at": "2026-12-23T15:00:00Z",
+   "headline": "Gold price drops as US data bolsters case for Fed rate hikes - Mining.com",
+   "url": "https://www.mining.com/web/gold-price-drops-as-us-data-bolsters-case-for-fed-rate-hikes/",
    "source": "tavily_econ",
    "high": true
   },
