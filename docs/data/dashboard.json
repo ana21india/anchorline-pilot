@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T19:37:53Z",
+ "generated_at": "2026-12-23T19:54:28Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100894.2,
+  "equity": 100884.61,
   "cash": 86610.67,
-  "cash_pct": 85.84,
-  "invested": 14283.53,
-  "return_pct": 0.894,
-  "pnl": 894.2,
-  "day_change_pct": -0.01,
+  "cash_pct": 85.85,
+  "invested": 14273.94,
+  "return_pct": 0.885,
+  "pnl": 884.61,
+  "day_change_pct": -0.02,
   "completed_trades": 36,
   "open_positions": 4,
   "win_rate": 58.3,
@@ -27,37 +27,37 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.72,
-   "value": 3372.0,
-   "weight_pct": 3.34,
-   "pnl_pct": 2.27
+   "price": 33.63,
+   "value": 3363.0,
+   "weight_pct": 3.33,
+   "pnl_pct": 2.0
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.655,
-   "value": 3401.565,
+   "price": 27.62,
+   "value": 3397.26,
    "weight_pct": 3.37,
-   "pnl_pct": 1.97
+   "pnl_pct": 1.84
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.5,
-   "value": 3936.0,
+   "price": 20.505,
+   "value": 3936.96,
    "weight_pct": 3.9,
-   "pnl_pct": -0.75
+   "pnl_pct": -0.73
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.915,
-   "value": 3573.96,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.89
+   "price": 149.03,
+   "value": 3576.72,
+   "weight_pct": 3.55,
+   "pnl_pct": 1.97
   }
  ],
  "trades": [
@@ -73,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 75.0,
-   "return_pct": 2.27,
+   "pnl": 66.0,
+   "return_pct": 2.0,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -123,8 +123,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 65.805,
-   "return_pct": 1.97,
+   "pnl": 61.5,
+   "return_pct": 1.84,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -466,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 66.289992,
-   "return_pct": 1.89,
+   "pnl": 69.049992,
+   "return_pct": 1.97,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -516,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -29.769984,
-   "return_pct": -0.75,
+   "pnl": -28.809984,
+   "return_pct": -0.73,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2283,6 +2283,78 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-23T19:52:56Z",
+   "ticker": "AOMC",
+   "reason": "screened out: average daily traded value $0.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Moana Minerals Completes 2026 Research Programs for Moana-1 Nodules - The Maritime Executive",
+   "url": "https://maritime-executive.com/corporate/moana-minerals-completes-2026-research-programs-for-moana-1-nodules",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:52:56Z",
+   "ticker": "GRML",
+   "reason": "screened out: price $4.14 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "What's Going On With Greenland Mines Stock Wednesday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64412605/whats-going-on-with-greenland-mines-stock-wednesday",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:52:56Z",
+   "ticker": "RCT",
+   "reason": "screened out: price $1.01 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Senn Nikolaus Beat (director) bought $398,234 of RCT stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:52:56Z",
+   "ticker": "BHLL",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Bunker Hill Silver Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1407583/000149315226058087/0001493152-26-058087-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:52:56Z",
+   "ticker": "BNAIW",
+   "reason": "screened out: price $0.09 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Brand Engagement Network Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/0001493152-26-058101-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:52:56Z",
+   "ticker": "AVR",
+   "reason": "screened out: average daily traded value $5.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Anteris Technologies Global Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126049431/0001140361-26-049431-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-23T19:10:30Z",
    "ticker": "CSU",
@@ -9410,109 +9482,45 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "BIOA",
-   "reason": "screened out: average daily traded value $8.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "BioAge Labs, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/0001193125-26-506168-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "HAIN",
-   "reason": "screened out: price $0.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "HAIN CELESTIAL GROUP INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/910406/000119312526506169/0001193125-26-506169-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "FMACU",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Future Money Acquisition Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "QNME",
-   "reason": "screened out: price $2.83 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Quanome Technologies, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026131651/0001213900-26-131651-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "RNTX",
-   "reason": "screened out: price $0.48 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Rein Therapeutics, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1420565/000119312526506203/0001193125-26-506203-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "BCDA",
-   "reason": "screened out: price $0.55 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "BioCardia, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926040531/0001437749-26-040531-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1052,
+  "Screened out (price / liquidity)": 1058,
   "Analyst: no clear catalyst": 445,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 59,
-  "items_read": 7073,
+  "scans": 60,
+  "items_read": 7193,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 5379,
-   "regulatory": 1208,
+   "announcement": 5487,
+   "regulatory": 1220,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4562,
-   "benzinga_rss": 579,
+   "alpaca_fiscal.ai": 4640,
+   "benzinga_rss": 600,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 221,
-   "sec_8k": 1193,
-   "sec_form4": 18,
-   "tavily": 161
+   "prnewswire": 224,
+   "sec_8k": 1204,
+   "sec_form4": 19,
+   "tavily": 167
   }
  },
  "macro": [
+  {
+   "id": "tave-c09b038ca0043523",
+   "at": "2026-12-23T17:45:01Z",
+   "headline": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market | The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/23/if-the-fed-goes-against-president-trump-in-january-history-says-this-could-happen-to-the-stock-market",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-39468fb28e5af5a3",
    "at": "2026-12-23T17:35:41Z",
@@ -9744,14 +9752,6 @@
    "url": "https://thebostonreport.com/business-finance/cpi-jobs-report-dates-2027",
    "source": "tavily_econ",
    "high": true
-  },
-  {
-   "id": "tave-9609bfac1c3b863a",
-   "at": "2026-12-22T21:01:41Z",
-   "headline": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-22/federal-reserve-may-hike-75-bps-or-hold-steady-h1-2027-conditions-evolve",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -9773,6 +9773,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T19:54:22Z",
+   "text": "NEWS SCAN: 120 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-23T19:11:56Z",
    "text": "NEWS SCAN: 113 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10088,10 +10092,6 @@
   {
    "at": "2026-12-18T20:26:07Z",
    "text": "TRADE CLOSED UBER [T0058]: +0.84% ($+26.00). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.47 -> 0.49"
-  },
-  {
-   "at": "2026-12-18T20:26:07Z",
-   "text": "TRADE CLOSED NVO [T0055]: -0.82% ($-30.08). holding limit: 3 trading days reached. source benzinga_rss trust 0.51 -> 0.49"
   }
  ],
  "sources": {
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3864.76,
-   "pnl": 34.25
+   "value": 3864.39,
+   "pnl": 33.88
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9095.69,
-   "pnl": 80.61
+   "value": 9094.83,
+   "pnl": 79.75
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8651.91,
-   "pnl": 76.68
+   "value": 8651.09,
+   "pnl": 75.86
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11183.37,
-   "pnl": 99.12
+   "value": 11182.3,
+   "pnl": 98.05
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5307.25,
-   "pnl": 47.04
+   "value": 5306.74,
+   "pnl": 46.53
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5172.56,
-   "pnl": 45.84
+   "value": 5172.07,
+   "pnl": 45.35
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9372.04,
-   "pnl": 83.06
+   "value": 9371.15,
+   "pnl": 82.17
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8708.17,
-   "pnl": 77.18
+   "value": 8707.34,
+   "pnl": 76.35
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5587.11,
-   "pnl": 49.52
+   "value": 5586.58,
+   "pnl": 48.99
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8934.56,
-   "pnl": 79.19
+   "value": 8933.7,
+   "pnl": 78.33
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6409.69,
-   "pnl": 56.81
+   "value": 6409.08,
+   "pnl": 56.2
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9753.61,
-   "pnl": 86.44
+   "value": 9752.69,
+   "pnl": 85.52
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3966.36,
-   "pnl": 35.15
+   "value": 3965.99,
+   "pnl": 34.78
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4887.12,
-   "pnl": 43.31
+   "value": 4886.66,
+   "pnl": 42.85
   }
  ],
  "equity_curve": [
@@ -14996,56 +14996,61 @@
    "t": "2026-12-23T19:37:53Z",
    "equity": 100894.2,
    "spy": 732.755
+  },
+  {
+   "t": "2026-12-23T19:54:28Z",
+   "equity": 100884.61,
+   "spy": 732.705
   }
  ],
  "errors": [
   {
-   "at": "2026-12-23T19:11:19Z",
+   "at": "2026-12-23T19:53:33Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:11:25Z",
+   "at": "2026-12-23T19:53:39Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:11:31Z",
+   "at": "2026-12-23T19:53:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:11:38Z",
+   "at": "2026-12-23T19:53:51Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:11:44Z",
+   "at": "2026-12-23T19:53:57Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:11:50Z",
+   "at": "2026-12-23T19:54:03Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:11:56Z",
+   "at": "2026-12-23T19:54:09Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:23:57Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   "at": "2026-12-23T19:54:16Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:23:57Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "at": "2026-12-23T19:54:22Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T19:24:27Z",
+   "at": "2026-12-23T19:54:28Z",
    "where": "llm:held_news_review",
    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
