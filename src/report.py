@@ -71,7 +71,8 @@ def build_report(ctx, account, positions):
         L.append(f"   {t['ticker']} — score {t['score']:.2f} (confidence {t['confidence']:.2f} × source trust {t['trust']:.2f})")
         L.append(f"     Why: {t['rationale']}")
         L.append(f"     News: {t['news']['headline']} — {t['news']['url']}")
-    L.append("   All planned buys still pass the risk gate at the open (10% cap, cash reserve, price check).")
+    L.append(f"   All planned buys still pass the risk gate at the open ({ctx.rules['max_position_pct']:g}% cap per stock, "
+             "cash reserve, price check).")
     L.append("")
     scans = [x for x in st.get("scans", []) if x["at"][:10] >= prev]
     if scans:
@@ -101,9 +102,19 @@ def build_report(ctx, account, positions):
         L.append("")
         L.append("5) EMAILS AND CONDITION CHANGES")
         for c in new_changes:
-            L.append(f"   Applied {c['at']}: " + ", ".join(f"{k} {v['old']} → {v['new']}" for k, v in c["changes"].items()))
+            what = ", ".join(f"{k} {v['old']} → {v['new']}" for k, v in c["changes"].items())
+            if c.get("effective_from"):
+                state = "now in force" if c.get("status") == "in force" else "not yet in force"
+                L.append(f"   Received {c['at']}: {what}; takes effect from the session of {c['effective_from']} "
+                         f"as the email stated ({state})")
+            else:
+                L.append(f"   Applied {c['at']}: {what}")
         for e in new_emails:
-            L.append(f"   Email from {e['from']} '{e['subject']}': {e.get('action', '')}")
+            ch = next((c for c in st["rules"]["changes"] if c.get("email_subject") == e["subject"]
+                       and c.get("effective_from")), None)
+            action = (f"Scheduled from the session of {ch['effective_from']}: " + ", ".join(ch["changes"])
+                      if ch else e.get("action", ""))
+            L.append(f"   Email from {e['from']} '{e['subject']}': {action}")
     L.append("")
     L.append(f"Running cost since {prev}: {_money(cost_prev)} (LLM); hosting, broker and email are free tiers.")
     L.append("Rules in force: " + ", ".join(f"{k}={ctx.rules[k]}" for k in (

@@ -155,3 +155,25 @@ def test_repair_moves_the_misapplied_change_back():
     ctx.session_date = "2026-12-21"
     inbox.apply_scheduled(ctx)
     assert ctx.rules["max_position_pct"] == 5
+
+
+def test_report_shows_scheduled_change_and_current_cap():
+    from src import inbox
+    from tests.test_fixes import _Mail
+    b = ScriptedBroker()
+    ctx = make_ctx(b, session="2026-12-18")
+    ctx.state["rules"]["changes"].append({"at": "2026-12-18T12:20:54Z", "email_subject": "Change to pilot conditions: 5% limit per stock",
+                                          "changes": {"max_position_pct": {"old": 10.0, "new": 5.0}}, "refused": []})
+    ctx.state["emails"].append({"received_at": "2026-12-18T12:20:54Z", "from": "squad_1@pg27.mesaschool.co",
+                                "subject": "Change to pilot conditions: 5% limit per stock", "action": "Applied: max_position_pct"})
+    ctx.state["rules"]["overrides"]["max_position_pct"] = 5.0
+    ctx.rules["max_position_pct"] = 5.0
+    ctx.mail = _Mail([])
+    inbox.repair_misapplied(ctx)
+    ctx.session_date, ctx.prev_session = "2026-12-21", "2026-12-18"
+    inbox.apply_scheduled(ctx)
+    queue_trade(ctx)
+    _, text, _ = report.build_report(ctx, b.account(), b.positions())
+    assert "takes effect from the session of 2026-12-21" in text and "now in force" in text, text
+    assert "Scheduled from the session of 2026-12-21" in text and "Applied: max_position_pct" not in text
+    assert "5% cap per stock" in text and "10% cap" not in text
