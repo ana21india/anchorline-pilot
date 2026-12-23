@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T18:40:34Z",
+ "generated_at": "2026-12-23T18:47:21Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100881.95,
+  "equity": 100870.13,
   "cash": 86610.67,
-  "cash_pct": 85.85,
-  "invested": 14271.28,
-  "return_pct": 0.882,
-  "pnl": 881.95,
-  "day_change_pct": -0.023,
+  "cash_pct": 85.86,
+  "invested": 14259.46,
+  "return_pct": 0.87,
+  "pnl": 870.13,
+  "day_change_pct": -0.034,
   "completed_trades": 36,
   "open_positions": 4,
   "win_rate": 58.3,
@@ -27,10 +27,10 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.575,
-   "value": 3357.5,
-   "weight_pct": 3.33,
-   "pnl_pct": 1.84
+   "price": 33.53,
+   "value": 3353.0,
+   "weight_pct": 3.32,
+   "pnl_pct": 1.7
   },
   {
    "symbol": "INVH",
@@ -45,19 +45,19 @@
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.525,
-   "value": 3940.8,
-   "weight_pct": 3.91,
-   "pnl_pct": -0.63
+   "price": 20.51,
+   "value": 3937.92,
+   "weight_pct": 3.9,
+   "pnl_pct": -0.7
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.655,
-   "value": 3567.72,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.71
+   "price": 148.47,
+   "value": 3563.28,
+   "weight_pct": 3.53,
+   "pnl_pct": 1.58
   }
  ],
  "trades": [
@@ -73,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 60.5,
-   "return_pct": 1.84,
+   "pnl": 56.0,
+   "return_pct": 1.7,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -466,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 60.049992,
-   "return_pct": 1.71,
+   "pnl": 55.609992,
+   "return_pct": 1.58,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -516,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -24.969984,
-   "return_pct": -0.63,
+   "pnl": -27.849984,
+   "return_pct": -0.7,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3864.29,
-   "pnl": 33.78
+   "value": 3863.84,
+   "pnl": 33.33
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9094.59,
-   "pnl": 79.51
+   "value": 9093.52,
+   "pnl": 78.44
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8650.86,
-   "pnl": 75.63
+   "value": 8649.84,
+   "pnl": 74.61
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11182.01,
-   "pnl": 97.76
+   "value": 11180.7,
+   "pnl": 96.45
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5306.6,
-   "pnl": 46.39
+   "value": 5305.98,
+   "pnl": 45.77
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5171.94,
-   "pnl": 45.22
+   "value": 5171.33,
+   "pnl": 44.61
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9370.9,
-   "pnl": 81.92
+   "value": 9369.81,
+   "pnl": 80.83
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8707.11,
-   "pnl": 76.12
+   "value": 8706.09,
+   "pnl": 75.1
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5586.43,
-   "pnl": 48.84
+   "value": 5585.77,
+   "pnl": 48.18
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8933.47,
-   "pnl": 78.1
+   "value": 8932.42,
+   "pnl": 77.05
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6408.91,
-   "pnl": 56.03
+   "value": 6408.16,
+   "pnl": 55.28
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9752.43,
-   "pnl": 85.26
+   "value": 9751.29,
+   "pnl": 84.12
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3965.88,
-   "pnl": 34.67
+   "value": 3965.42,
+   "pnl": 34.21
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4886.53,
-   "pnl": 42.72
+   "value": 4885.96,
+   "pnl": 42.15
   }
  ],
  "equity_curve": [
@@ -14971,24 +14971,14 @@
    "t": "2026-12-23T18:40:34Z",
    "equity": 100881.95,
    "spy": 732.62
+  },
+  {
+   "t": "2026-12-23T18:47:21Z",
+   "equity": 100870.13,
+   "spy": 732.865
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-23T18:27:59Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T18:28:06Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T18:28:12Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
   {
    "at": "2026-12-23T18:28:18Z",
    "where": "llm:signal_scan",
@@ -15023,6 +15013,21 @@
    "at": "2026-12-23T18:28:55Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+  },
+  {
+   "at": "2026-12-23T18:47:05Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-23T18:47:05Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-23T18:47:21Z",
+   "where": "llm:held_news_review",
+   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
