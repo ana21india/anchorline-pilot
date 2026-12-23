@@ -3489,7 +3489,7 @@
   {
    "id": "T0068",
    "ticker": "NESR",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3535,16 +3535,23 @@
     "price": 20.655052,
     "filled_at": "2026-12-21T14:37:41.839803323Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "125da597-d29f-4ead-a4b1-9f566ca3bacd",
+    "client_order_id": "anc-s-NESR-T0068-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-23T20:20:39Z",
+    "qty": 192
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1
   },
   {
    "id": "T0069",
    "ticker": "VST",
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3587,15 +3594,29 @@
     "submitted_at": "2026-12-21T14:33:51Z",
     "session_date": "2026-12-21",
     "qty_filled": 24.0,
-    "qty_held": 24.0,
+    "qty_held": 0.0,
     "price": 146.152917,
     "filled_at": "2026-12-21T14:37:17.191063712Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "f14c5751-a7f2-4276-82eb-e458d6837f67",
+    "client_order_id": "anc-s-VST-T0069-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-23T20:20:39Z",
+    "qty": 24,
+    "price": 149.41,
+    "filled_qty": 24.0,
+    "filled_at": "2026-12-23T20:20:39.66415099Z"
+   },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 78.17,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1,
+   "return_pct": 2.229,
+   "closed_at": "2026-12-23T20:20:39Z",
+   "closed_session": "2026-12-23",
+   "learning": "source benzinga_rss trust 0.57 -> 0.62"
   },
   {
    "id": "T0070",
@@ -3962,7 +3983,7 @@
   {
    "id": "T0076",
    "ticker": "INVH",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4008,16 +4029,23 @@
     "price": 27.12,
     "filled_at": "2026-12-21T15:18:10.635983946Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "1c535d6a-27ab-4bb6-9951-9c57df6c8d6a",
+    "client_order_id": "anc-s-INVH-T0076-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-23T20:20:39Z",
+    "qty": 123
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1
   },
   {
    "id": "T0077",
    "ticker": "ARQT",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4064,11 +4092,18 @@
     "price": 32.97,
     "filled_at": "2026-12-21T15:18:12.309389705Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "667f6be8-3162-4a2a-8927-de113e7ced6b",
+    "client_order_id": "anc-s-ARQT-T0077-1",
+    "reason": "holding limit: 3 trading days reached",
+    "submitted_at": "2026-12-23T20:20:39Z",
+    "qty": 100
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1
   },
   {
    "id": "T0078",
@@ -20865,11 +20900,11 @@
    ]
   },
   "benzinga_rss": {
-   "trust": 0.5665,
+   "trust": 0.617,
    "prior": 0.5,
-   "wins": 4,
+   "wins": 5,
    "losses": 3,
-   "trades": 7,
+   "trades": 8,
    "history": [
     {
      "at": "2026-12-15T19:44:08Z",
@@ -20926,6 +20961,14 @@
      "return_pct": 1.493,
      "old": 0.5297,
      "new": 0.5665
+    },
+    {
+     "at": "2026-12-23T20:20:39Z",
+     "trade_id": "T0069",
+     "ticker": "VST",
+     "return_pct": 2.229,
+     "old": 0.5665,
+     "new": 0.617
     }
    ]
   },
@@ -30597,6 +30640,14 @@
    "positions": 4,
    "open": true,
    "spy": 732.85
+  },
+  {
+   "at": "2026-12-23T20:20:40Z",
+   "equity": 100907.91,
+   "cash": 97326.07,
+   "positions": 2,
+   "open": true,
+   "spy": 733.08
   }
  ],
  "news_seen": {
@@ -33757,7 +33808,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T19:51:42Z",
-  "last_tick_at": "2026-12-23T20:06:09Z",
+  "last_tick_at": "2026-12-23T20:20:40Z",
   "trade_seq": 82,
   "errors": [
    {
@@ -36608,6 +36659,26 @@
   {
    "at": "2026-12-23T19:54:22Z",
    "text": "NEWS SCAN: 120 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-23T20:20:39Z",
+   "text": "SELL ORDER NESR [T0068]: 192 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-23T20:20:39Z",
+   "text": "SELL ORDER VST [T0069]: 24 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-23T20:20:39Z",
+   "text": "SELL ORDER INVH [T0076]: 123 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-23T20:20:39Z",
+   "text": "SELL ORDER ARQT [T0077]: 100 sh. Reason: holding limit: 3 trading days reached"
+  },
+  {
+   "at": "2026-12-23T20:20:39Z",
+   "text": "TRADE CLOSED VST [T0069]: +2.23% ($+78.17). holding limit: 3 trading days reached. source benzinga_rss trust 0.57 -> 0.62"
   }
  ],
  "macro": [
