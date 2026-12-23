@@ -3823,7 +3823,7 @@
   {
    "id": "T0074",
    "ticker": "NTRA",
-   "status": "open",
+   "status": "exit_pending",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3870,11 +3870,18 @@
     "price": 324.04,
     "filled_at": "2026-12-21T15:18:12.734183157Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "b8d0839e-c4ff-43cf-a6c6-fb30be0a14bd",
+    "client_order_id": "anc-s-NTRA-T0074-1",
+    "reason": "stop-loss hit (-4.3%)",
+    "submitted_at": "2026-12-23T15:06:13Z",
+    "qty": 11
+   },
    "trims": [],
    "realized_pnl": 0.0,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1
   },
   {
    "id": "T0075",
@@ -30369,6 +30376,14 @@
    "positions": 6,
    "open": true,
    "spy": 730.33
+  },
+  {
+   "at": "2026-12-23T15:06:14Z",
+   "equity": 100831.75,
+   "cash": 79449.39,
+   "positions": 6,
+   "open": true,
+   "spy": 730.105
   }
  ],
  "news_seen": {
@@ -33431,7 +33446,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T14:52:00Z",
-  "last_tick_at": "2026-12-23T14:54:34Z",
+  "last_tick_at": "2026-12-23T15:06:14Z",
   "trade_seq": 82,
   "errors": [
    {
@@ -36010,6 +36025,10 @@
   {
    "at": "2026-12-23T14:54:34Z",
    "text": "NEWS SCAN: 124 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-23T15:06:13Z",
+   "text": "SELL ORDER NTRA [T0074]: 11 sh. Reason: stop-loss hit (-4.3%)"
   }
  ],
  "macro": [
