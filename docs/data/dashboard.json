@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T18:13:19Z",
+ "generated_at": "2026-12-23T18:28:55Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100861.16,
+  "equity": 100883.46,
   "cash": 86610.67,
-  "cash_pct": 85.87,
-  "invested": 14250.49,
-  "return_pct": 0.861,
-  "pnl": 861.16,
-  "day_change_pct": -0.043,
+  "cash_pct": 85.85,
+  "invested": 14272.79,
+  "return_pct": 0.883,
+  "pnl": 883.46,
+  "day_change_pct": -0.021,
   "completed_trades": 36,
   "open_positions": 4,
   "win_rate": 58.3,
@@ -27,37 +27,37 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.41,
-   "value": 3341.0,
-   "weight_pct": 3.31,
-   "pnl_pct": 1.33
+   "price": 33.54,
+   "value": 3354.0,
+   "weight_pct": 3.32,
+   "pnl_pct": 1.73
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.6638,
-   "value": 3402.6474,
+   "price": 27.675,
+   "value": 3404.025,
    "weight_pct": 3.37,
-   "pnl_pct": 2.0
+   "pnl_pct": 2.05
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.555,
-   "value": 3946.56,
-   "weight_pct": 3.91,
-   "pnl_pct": -0.48
+   "price": 20.59,
+   "value": 3953.28,
+   "weight_pct": 3.92,
+   "pnl_pct": -0.32
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.345,
-   "value": 3560.28,
+   "price": 148.395,
+   "value": 3561.48,
    "weight_pct": 3.53,
-   "pnl_pct": 1.5
+   "pnl_pct": 1.53
   }
  ],
  "trades": [
@@ -73,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 44.0,
-   "return_pct": 1.33,
+   "pnl": 57.0,
+   "return_pct": 1.73,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -123,8 +123,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 66.8874,
-   "return_pct": 2.0,
+   "pnl": 68.265,
+   "return_pct": 2.05,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -466,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 52.609992,
-   "return_pct": 1.5,
+   "pnl": 53.809992,
+   "return_pct": 1.53,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -516,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -19.209984,
-   "return_pct": -0.48,
+   "pnl": -12.489984,
+   "return_pct": -0.32,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2283,6 +2283,114 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "KAMBI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Kambi Group plc and betPARX Agree to Sportsbook Partnership Extension",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "MNDI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Silchester International Investors LLP Increases Stake in Mondi plc",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460147-mondi-plc-holding-s-in-company-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "ITRK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "UBS Downgrades Intertek Group to Neutral Rating",
+   "url": "https://www.marketscreener.com/news/ubs-downgrades-intertek-group-to-neutral-rating-ce7959dadf8cf524",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "SBRY",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "UBS Trims Sainsbury's Price Target, Maintains Buy Rating",
+   "url": "https://www.marketscreener.com/news/ubs-trims-sainsbury-s-pt-keeps-buy-rating-ce7959dadf8cf720",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "CVC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Investors to Set Up Continuation Fund for RAC",
+   "url": "https://www.marketscreener.com/news/investors-to-set-up-continuation-fund-for-ipo-hopeful-breakdown-recovery-service-provider-rac-ce7959dadf81f627",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "DCC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Goldman Sachs Bank Europe SE Discloses Dealings in DCC Energy plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5b-dcc-energy-plc/9941660",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "DCC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "The Vanguard Group, Inc. Discloses 5.77% Interest in DCC plc",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-dcc-plc-1036851626",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "INF",
+   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "UBS Lifts Informa PLC Price Target, Maintains Buy Rating",
+   "url": "https://www.marketscreener.com/news/ubs-lifts-informa-pt-maintains-buy-rating-ce7959dadf8cf521",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T18:27:29Z",
+   "ticker": "BKG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Citigroup Adjusts Price Target for The Berkeley Group Holdings plc",
+   "url": "https://www.marketscreener.com/news/citigroup-cuts-berkeley-group-pt-keeps-at-neutral-ce7959dadf8cf425",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-23T17:44:51Z",
    "ticker": "MDXG",
@@ -9374,145 +9482,45 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "NXH",
-   "reason": "screened out: price $1.19 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "NEIGHBORHOOD INTELLIGENCE, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126049145/0001140361-26-049145-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "FEAV",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "5E Advanced Materials, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526506207/0001193125-26-506207-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "VALMT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Valmet to Supply Board Machine Technology and Services to Daeyang Paper",
-   "url": "https://www.prnewswire.com/news-releases/valmet-supports-daeyang-papers-capacity-increase-with-energy-efficient-board-making-innovations-and-lifecycle-services-302973491.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "ARCO",
-   "reason": "screened out: average daily traded value $8.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Arcos Dorados Announces Dividend of $0.07 Per Share",
-   "url": "https://www.moomoo.com/hant/news/post/1008228153/arcos-dorados-to-go-ex-dividend-on-december-23rd-2026",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "KCR",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Danske Bank Raises Price Target for Konecranes",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_76ac378e-7b6c-4bba-9339-a73fc0a97c24",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "BBD.A",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Bombardier Trims Challenger Delivery and Revenue Guidance Following Montreal Disruptions",
-   "url": "https://stockhouse.com/news/newswire/2026/12/22/bombardier-trims-challenger-delivery-outlook-after-montreal-disruptions",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "ELPC",
-   "reason": "screened out: average daily traded value $5.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Copel Prepares for Seasonal Energy Demand Increase",
-   "url": "https://diariodonoroeste.com.br/wp-content/uploads/edicoes/2026/12/yurju_ed20184.pdf",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "KGH",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "KGHM Polska Mied\u017a S.A. Releases Preliminary Production and Sales Data for November 2026",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/kghm-polska-miedz-sa-482026-wstepne-wyniki-produkcyjne-i-sprzedazowe-grupy-kghm",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "LHA",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Lufthansa Removes Boeing 777-9 from 2027 Fleet Planning",
-   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-lufthansa-ag.htm",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
   "Analyst: no clear catalyst": 454,
-  "Screened out (price / liquidity)": 1043,
+  "Screened out (price / liquidity)": 1052,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 57,
-  "items_read": 6842,
+  "scans": 58,
+  "items_read": 6960,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 5165,
-   "regulatory": 1191,
+   "announcement": 5274,
+   "regulatory": 1200,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4399,
-   "benzinga_rss": 536,
+   "alpaca_fiscal.ai": 4481,
+   "benzinga_rss": 558,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 217,
-   "sec_8k": 1176,
+   "prnewswire": 219,
+   "sec_8k": 1185,
    "sec_form4": 18,
-   "tavily": 157
+   "tavily": 160
   }
  },
  "macro": [
+  {
+   "id": "tave-39468fb28e5af5a3",
+   "at": "2026-12-23T17:35:41Z",
+   "headline": "US Fed's Preferred Inflation Gauge Remains Near 3-Year High - IndustryWeek",
+   "url": "https://www.industryweek.com/the-economy/news/55427034/us-feds-preferred-inflation-gauge-remains-near-3-year-high",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-d3d1df16295733fe",
    "at": "2026-12-23T17:19:59Z",
@@ -9558,6 +9566,14 @@
    "at": "2026-12-23T14:08:23Z",
    "headline": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% \u2013 Kitco AM Report - Kitco",
    "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-17c78ab2530064a7",
+   "at": "2026-12-23T14:00:00Z",
+   "headline": "Third-Quarter U.S. GDP Grew in Third Estimate - WSJ",
+   "url": "https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a",
    "source": "tavily_econ",
    "high": true
   },
@@ -9736,22 +9752,6 @@
    "url": "https://economic-research.bnpparibas.com/en/Articles/united-states-growth-holds-up-inflation-persists",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-e3bcced0b0ee0e3b",
-   "at": "2026-12-22T10:00:00Z",
-   "headline": "Quarterly economic commentary: July to September 2026",
-   "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/quarterlyeconomiccommentary/julytoseptember2026",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-38712f0fd4add770",
-   "at": "2026-12-22T03:00:00Z",
-   "headline": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Game Details - NBA.com",
-   "url": "https://nba.com/lakers/game/0022600399",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9773,6 +9773,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T18:28:55Z",
+   "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-23T17:46:19Z",
    "text": "NEWS SCAN: 135 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10088,10 +10092,6 @@
   {
    "at": "2026-12-18T20:26:07Z",
    "text": "SELL ORDER ARWR [T0062]: 71 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:07Z",
-   "text": "SELL ORDER KKR [T0061]: 36 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3863.5,
-   "pnl": 32.99
+   "value": 3864.35,
+   "pnl": 33.84
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9092.71,
-   "pnl": 77.63
+   "value": 9094.73,
+   "pnl": 79.65
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8649.08,
-   "pnl": 73.85
+   "value": 8650.99,
+   "pnl": 75.76
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11179.7,
-   "pnl": 95.45
+   "value": 11182.18,
+   "pnl": 97.93
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5305.51,
-   "pnl": 45.3
+   "value": 5306.68,
+   "pnl": 46.47
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5170.87,
-   "pnl": 44.15
+   "value": 5172.01,
+   "pnl": 45.29
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9368.97,
-   "pnl": 79.99
+   "value": 9371.04,
+   "pnl": 82.06
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8705.32,
-   "pnl": 74.33
+   "value": 8707.24,
+   "pnl": 76.25
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5585.28,
-   "pnl": 47.69
+   "value": 5586.51,
+   "pnl": 48.92
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8931.63,
-   "pnl": 76.26
+   "value": 8933.6,
+   "pnl": 78.23
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6407.59,
-   "pnl": 54.71
+   "value": 6409.01,
+   "pnl": 56.13
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9750.42,
-   "pnl": 83.25
+   "value": 9752.58,
+   "pnl": 85.41
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3965.06,
-   "pnl": 33.85
+   "value": 3965.94,
+   "pnl": 34.73
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4885.52,
-   "pnl": 41.71
+   "value": 4886.6,
+   "pnl": 42.79
   }
  ],
  "equity_curve": [
@@ -14961,58 +14961,63 @@
    "t": "2026-12-23T18:13:19Z",
    "equity": 100861.16,
    "spy": 731.805
+  },
+  {
+   "t": "2026-12-23T18:28:55Z",
+   "equity": 100883.46,
+   "spy": 732.28
   }
  ],
  "errors": [
   {
-   "at": "2026-12-23T17:45:41Z",
+   "at": "2026-12-23T18:27:59Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:45:47Z",
+   "at": "2026-12-23T18:28:06Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:45:54Z",
+   "at": "2026-12-23T18:28:12Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:46:00Z",
+   "at": "2026-12-23T18:28:18Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:46:06Z",
+   "at": "2026-12-23T18:28:24Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:46:12Z",
+   "at": "2026-12-23T18:28:30Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:46:19Z",
+   "at": "2026-12-23T18:28:36Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:12:50Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   "at": "2026-12-23T18:28:42Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:12:51Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "at": "2026-12-23T18:28:48Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:13:18Z",
-   "where": "llm:held_news_review",
-   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "at": "2026-12-23T18:28:55Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
