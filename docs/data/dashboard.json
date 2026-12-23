@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T14:38:50Z",
+ "generated_at": "2026-12-23T14:54:34Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100947.18,
+  "equity": 100936.13,
   "cash": 79449.39,
-  "cash_pct": 78.7,
-  "invested": 21497.79,
-  "return_pct": 0.947,
-  "pnl": 947.18,
-  "day_change_pct": 0.042,
+  "cash_pct": 78.71,
+  "invested": 21486.74,
+  "return_pct": 0.936,
+  "pnl": 936.13,
+  "day_change_pct": 0.031,
   "completed_trades": 34,
   "open_positions": 6,
   "win_rate": 58.8,
@@ -27,55 +27,55 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.885,
-   "value": 3388.5,
-   "weight_pct": 3.36,
-   "pnl_pct": 2.77
+   "price": 33.695,
+   "value": 3369.5,
+   "weight_pct": 3.34,
+   "pnl_pct": 2.2
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.575,
-   "value": 3391.725,
-   "weight_pct": 3.36,
-   "pnl_pct": 1.68
+   "price": 27.515,
+   "value": 3384.345,
+   "weight_pct": 3.35,
+   "pnl_pct": 1.46
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.834,
-   "value": 4000.128,
-   "weight_pct": 3.96,
-   "pnl_pct": 0.87
+   "price": 20.71,
+   "value": 3976.32,
+   "weight_pct": 3.94,
+   "pnl_pct": 0.27
   },
   {
    "symbol": "NTRA",
    "qty": 11.0,
    "avg_entry": 324.04,
-   "price": 315.87,
-   "value": 3474.57,
-   "weight_pct": 3.44,
-   "pnl_pct": -2.52
+   "price": 313.445,
+   "value": 3447.895,
+   "weight_pct": 3.42,
+   "pnl_pct": -3.27
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 37.83,
-   "value": 3669.51,
-   "weight_pct": 3.64,
-   "pnl_pct": 3.56
+   "price": 38.185,
+   "value": 3703.945,
+   "weight_pct": 3.67,
+   "pnl_pct": 4.53
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.89,
-   "value": 3573.36,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.87
+   "price": 150.1971,
+   "value": 3604.7304,
+   "weight_pct": 3.57,
+   "pnl_pct": 2.77
   }
  ],
  "trades": [
@@ -91,8 +91,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 91.5,
-   "return_pct": 2.77,
+   "pnl": 72.5,
+   "return_pct": 2.2,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -141,8 +141,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 55.965,
-   "return_pct": 1.68,
+   "pnl": 48.585,
+   "return_pct": 1.46,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -190,8 +190,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 126.1,
-   "return_pct": 3.56,
+   "pnl": 160.535,
+   "return_pct": 4.53,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -239,8 +239,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -89.87,
-   "return_pct": -2.52,
+   "pnl": -116.545,
+   "return_pct": -3.27,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -482,8 +482,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 65.689992,
-   "return_pct": 1.87,
+   "pnl": 97.060392,
+   "return_pct": 2.77,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -532,8 +532,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 34.358016,
-   "return_pct": 0.87,
+   "pnl": 10.550016,
+   "return_pct": 0.27,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2299,6 +2299,138 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "SRXH",
+   "reason": "screened out: price $0.46 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages SRX Global Inc. f/k/a SRx Health Solutions, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - SRXH - Macau Business",
+   "url": "https://macaubusiness.com/rosen-national-trial-lawyers-encourages-srx-global-inc-f-k-a-srx-health-solutions-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-srxh/",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "SIF",
+   "reason": "screened out: average daily traded value $8.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "DoJ's DoorDash questions, Micro1's buy, and Beyond Meat's CEO Steps down - Axios",
+   "url": "https://amp.axios.com/first-look-pro-rata-premium-96124281-4f0d-44aa-8071-24ee6d716c85.html",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "ABR",
+   "reason": "screened out: price $0.72 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Faruqi & Faruqi, LLP Urges Arbor Realty Trust, Inc. (NYSE: ABR) Investors to Seek Counsel Before the January 8, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-arbor-realty-trust-inc-nyse-abr-investors-to-seek-counsel-before-the-january-8-2027-lead-plaintiff-deadline-in-the-securities-class-action-302972476.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "FMC",
+   "reason": "screened out: price $3.29 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Faruqi & Faruqi, LLP Urges FMC Corporation (NYSE: FMC) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fmc-corporation-nyse-fmc-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302972495.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "MAGH",
+   "reason": "screened out: average daily traded value $2.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Faruqi & Faruqi, LLP Urges Magnitude International Limited (NASDAQ: MAGH) Investors to Seek Counsel Before the February 2, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-magnitude-international-limited-nasdaq-magh-investors-to-seek-counsel-before-the-february-2-2027-lead-plaintiff-deadline-in-the-securities-class-action-302972507.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "TWLVR",
+   "reason": "screened out: price $0.09 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Twelve Seas Investment Co III/Cayman filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026132150/0001213900-26-132150-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "UMBFO",
+   "reason": "screened out: average daily traded value $0.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "UMB FINANCIAL CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/101382/000119312526507506/0001193125-26-507506-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "TCRX",
+   "reason": "screened out: price $0.08 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "TScan Therapeutics, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783328/000119312526507515/0001193125-26-507515-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "SEA",
+   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Seabridge Gold's KSM Project Determined to be Substantially Started",
+   "url": "https://www.newsfilecorp.com/release/329917/Seabridge-Golds-KSM-Project-Determined-to-be-Substantially-Started",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "ONDS",
+   "reason": "screened out: price $4.89 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Ondas Inc. Awarded \u20ac55 Million Contract for Special Mission Aircraft Systems",
+   "url": "https://news.futunn.com/post/1008155389/ondas-secures-approximately-60-million-contract-from-european-nato-member",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T14:53:08Z",
+   "ticker": "NA",
+   "reason": "screened out: price $1.16 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "National Bank Investments Refiles Management Reports of Fund Performance",
+   "url": "https://www.newswire.ca/news-releases/national-bank-investments-refiles-management-reports-of-fund-performance-for-certain-nbi-funds-and-nbi-etfs-896620903.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-23T14:10:15Z",
    "ticker": "NTHI",
@@ -9366,166 +9498,34 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "TENB",
-   "reason": "not selected by analyst: Tenable was recognized in an analyst report by Frost & Sullivan. Industry award announcements and third-party recognitions are standard promotional marketing an",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Tenable Named a Visionary Leader in Inaugural Frost Radar\u2122: Exposure Assessment & Prioritization, 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425175/0/en/tenable-named-a-visionary-leader-in-frost-radar-for-exposure-assessment-prioritization-2026.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "FBIN",
-   "reason": "not selected by analyst: Fortune Brands Innovations' Moen brand announced a new faucet wand technology. Minor product launches are routine consumer product announcements and rarely impa",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Moen Launches New SwivelControl\u2122 Wand Technology",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425180/0/en/water-precisely-where-you-want-it-moen-introduces-swivelcontrol-wand-technology-for-enhanced-cleaning-and-effortless-100-sink-coverage.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "BLTE",
-   "reason": "not selected by analyst: Belite Bio's inclusion in the Nasdaq Biotechnology Index was already effective as of the market close on December 18, meaning index funds completed rebalancing ",
-   "score": null,
-   "confidence": 0.35,
-   "headline": "Belite Bio Added to Nasdaq Biotechnology Index",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425304/0/en/belite-bio-announces-addition-to-the-nasdaq-biotechnology-index.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "WULF",
-   "reason": "not selected by analyst: UBS lowered its price target on TeraWulf from $24 to $17 while keeping a Buy rating, which represents a negative analyst adjustment.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "UBS Analyst Adjusts TeraWulf Price Target",
-   "url": "https://www.moomoo.com/ja/news/post/1008194283/ubs-maintains-terawulf-wulfus-with-buy-rating-cuts-target-price",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "TXT",
-   "reason": "not selected by analyst: Textron receiving Argentine ANAC validation for its Cessna Citation Latitude is routine international regulatory certification for an existing model and is unli",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Textron Aviation's Cessna Citation Latitude Receives Validation in Argentina",
-   "url": "https://avi-go.com/news/articles/cbf6f35368309c221d7e476a047e9acc?lang=fr",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "LSCC",
-   "reason": "not selected by analyst: An insider selling $3.15 million worth of stock is a routine regulatory filing and carries neutral to negative implications, making it unsuitable for a long str",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "Lattice Semiconductor Insider Executes Share Sale",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-lattice-semiconductor-verkaufte-aktien-im-wert-von-3-153-491-usd-wie-aus-einer-aktuelle-ce7850d3da89f225",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "SPHR",
-   "reason": "not selected by analyst: Guggenheim raised its price target for Sphere Entertainment, but simple price target revisions without a formal rating upgrade generally lack sufficient momentu",
-   "score": null,
-   "confidence": 0.25,
-   "headline": "Guggenheim Raises Price Target for Sphere Entertainment",
-   "url": "https://stocknews.ai/analyst-ratings",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "WTFC",
-   "reason": "not selected by analyst: Truist Securities merely reaffirmed an existing Buy rating with a price target adjustment. Minor analyst adjustments without an explicit rating upgrade rarely d",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Truist Securities Maintains Buy Rating on Wintrust Financial",
-   "url": "https://www.moomoo.com/hans/news/post/1008206491/what-s-moving-markets-today-wsj",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "GNRC",
-   "reason": "not selected by analyst: This is a product announcement by a third-party software vendor for Generac dealers, not a material corporate catalyst for Generac itself.",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "CatchEm Launches Automated Lead Capture Service for Generac PowerPlay Dealers",
-   "url": "https://www.einpresswire.com/article/963813315/catchem-launches-automated-generac-powerplay-lead-capture-for-standby-generator-dealers",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "DRI",
-   "reason": "not selected by analyst: Analyst price target recalibrations following earnings that occurred in prior days represent backward-looking commentary rather than a fresh actionable event.",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Analysts Adjust Price Targets for Darden Restaurants Following Fiscal Q2 Results",
-   "url": "https://www.marketscreener.com/news/darden-indicates-strong-november-trends-continued-into-fiscal-q3-oppenheimer-says-ce7850d3da89f320",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "ALK",
-   "reason": "not selected by analyst: Operational disruptions and widespread flight cancellations due to winter storms present negative operational and financial headwinds for the airline.",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Alaska Airlines Faces Significant Operational Disruptions at Seattle-Tacoma International Airport",
-   "url": "https://wjno.iheart.com/content/2026-12-21-passengers-stuck-on-sea-tac-tarmac-for-up-to-9-hours-during-snowstorm/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
   }
  ],
  "decision_counts": {
   "Analyst: no clear catalyst": 497,
-  "Screened out (price / liquidity)": 1000,
+  "Screened out (price / liquidity)": 1011,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 52,
-  "items_read": 6178,
+  "scans": 53,
+  "items_read": 6302,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 4643,
-   "regulatory": 1049,
+   "announcement": 4734,
+   "regulatory": 1082,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4050,
-   "benzinga_rss": 430,
+   "alpaca_fiscal.ai": 4100,
+   "benzinga_rss": 451,
    "globenewswire": 13,
    "nasdaq_com": 32,
-   "prnewswire": 186,
-   "sec_8k": 1039,
+   "prnewswire": 199,
+   "sec_8k": 1072,
    "sec_form4": 13,
-   "tavily": 124
+   "tavily": 131
   }
  },
  "macro": [
@@ -9789,6 +9789,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T14:54:34Z",
+   "text": "NEWS SCAN: 124 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-23T14:38:44Z",
    "text": "ECONOMIC NEWS (high impact): Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco - new buys pause 30 min after release"
@@ -10104,10 +10108,6 @@
   {
    "at": "2026-12-18T20:26:06Z",
    "text": "SELL ORDER MRK [T0016]: 26 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:06Z",
-   "text": "SELL ORDER COGT [T0015]: 140 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3866.79,
-   "pnl": 36.28
+   "value": 3866.37,
+   "pnl": 35.86
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9100.47,
-   "pnl": 85.39
+   "value": 9099.47,
+   "pnl": 84.39
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8656.45,
-   "pnl": 81.22
+   "value": 8655.51,
+   "pnl": 80.28
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11189.24,
-   "pnl": 104.99
+   "value": 11188.01,
+   "pnl": 103.76
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5310.03,
-   "pnl": 49.82
+   "value": 5309.45,
+   "pnl": 49.24
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5175.28,
-   "pnl": 48.56
+   "value": 5174.71,
+   "pnl": 47.99
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9376.96,
-   "pnl": 87.98
+   "value": 9375.94,
+   "pnl": 86.96
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8712.74,
-   "pnl": 81.75
+   "value": 8711.79,
+   "pnl": 80.8
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5590.04,
-   "pnl": 52.45
+   "value": 5589.43,
+   "pnl": 51.84
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8939.25,
-   "pnl": 83.88
+   "value": 8938.27,
+   "pnl": 82.9
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6413.05,
-   "pnl": 60.17
+   "value": 6412.35,
+   "pnl": 59.47
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9758.74,
-   "pnl": 91.57
+   "value": 9757.67,
+   "pnl": 90.5
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3968.45,
-   "pnl": 37.24
+   "value": 3968.01,
+   "pnl": 36.8
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4889.69,
-   "pnl": 45.88
+   "value": 4889.15,
+   "pnl": 45.34
   }
  ],
  "equity_curve": [
@@ -14886,58 +14886,63 @@
    "t": "2026-12-23T14:38:50Z",
    "equity": 100947.18,
    "spy": 728.47
+  },
+  {
+   "t": "2026-12-23T14:54:34Z",
+   "equity": 100936.13,
+   "spy": 730.33
   }
  ],
  "errors": [
   {
-   "at": "2026-12-23T14:10:52Z",
+   "at": "2026-12-23T14:53:39Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:10:58Z",
+   "at": "2026-12-23T14:53:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:11:04Z",
+   "at": "2026-12-23T14:53:51Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:11:10Z",
+   "at": "2026-12-23T14:53:57Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:11:17Z",
+   "at": "2026-12-23T14:54:03Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:11:23Z",
+   "at": "2026-12-23T14:54:09Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:11:29Z",
+   "at": "2026-12-23T14:54:16Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:38:21Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   "at": "2026-12-23T14:54:22Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:38:21Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "at": "2026-12-23T14:54:28Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:38:50Z",
-   "where": "llm:held_news_review",
-   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "at": "2026-12-23T14:54:34Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
