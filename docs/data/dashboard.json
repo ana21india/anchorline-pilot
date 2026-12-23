@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T17:30:13Z",
+ "generated_at": "2026-12-23T17:46:19Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100855.81,
+  "equity": 100853.4,
   "cash": 86610.67,
   "cash_pct": 85.88,
-  "invested": 14245.14,
-  "return_pct": 0.856,
-  "pnl": 855.81,
-  "day_change_pct": -0.049,
+  "invested": 14242.73,
+  "return_pct": 0.853,
+  "pnl": 853.4,
+  "day_change_pct": -0.051,
   "completed_trades": 36,
   "open_positions": 4,
   "win_rate": 58.3,
@@ -27,37 +27,37 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.55,
-   "value": 3355.0,
-   "weight_pct": 3.33,
-   "pnl_pct": 1.76
+   "price": 33.53,
+   "value": 3353.0,
+   "weight_pct": 3.32,
+   "pnl_pct": 1.7
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.685,
-   "value": 3405.255,
-   "weight_pct": 3.38,
-   "pnl_pct": 2.08
+   "price": 27.67,
+   "value": 3403.41,
+   "weight_pct": 3.37,
+   "pnl_pct": 2.03
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.39,
-   "value": 3914.88,
-   "weight_pct": 3.88,
-   "pnl_pct": -1.28
+   "price": 20.41,
+   "value": 3918.72,
+   "weight_pct": 3.89,
+   "pnl_pct": -1.19
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.75,
-   "value": 3570.0,
+   "price": 148.65,
+   "value": 3567.6,
    "weight_pct": 3.54,
-   "pnl_pct": 1.78
+   "pnl_pct": 1.71
   }
  ],
  "trades": [
@@ -73,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 58.0,
-   "return_pct": 1.76,
+   "pnl": 56.0,
+   "return_pct": 1.7,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -123,8 +123,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 69.495,
-   "return_pct": 2.08,
+   "pnl": 67.65,
+   "return_pct": 2.03,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -466,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 62.329992,
-   "return_pct": 1.78,
+   "pnl": 59.929992,
+   "return_pct": 1.71,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -516,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -50.889984,
-   "return_pct": -1.28,
+   "pnl": -47.049984,
+   "return_pct": -1.19,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2283,6 +2283,342 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "MDXG",
+   "reason": "screened out: price $3.46 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "MiMedx Must Relinquish Surgical Wound Care Rights To Win FTC Clearance For Sanara Deal",
+   "url": "https://www.benzinga.com/m-a/26/12/64410761/mimedx-must-relinquish-surgical-wound-care-rights-to-win-ftc-clearance-for-sanara-deal",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "ESOA",
+   "reason": "screened out: average daily traded value $2.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Reynolds Marshall T (director) bought $865,000 of ESOA stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140490/0001104659-26-140490-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "ESOA",
+   "reason": "screened out: average daily traded value $2.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Reynolds Douglas V (President) bought $101,001 of ESOA stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/0001104659-26-140492-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "GF",
+   "reason": "screened out: average daily traded value $0.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Saba Capital Management, L.P. (insider) bought $101,653 of GF stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/858706/000151028126000571/0001510281-26-000571-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "GBF",
+   "reason": "screened out: average daily traded value $1.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Bilfinger SE Receives Major Voting Rights Notification from Morgan Stanley",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-bilfinger-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036851602",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "ADEN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Adecco Group AG Investigating Potential Cyberattack",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/adecco-untersucht-moeglichen-cyberangriff-1036851649",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "VGP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "VGP NV Reports Over \u20ac360 Million in Cash Proceeds from Joint Venture Model in 2026",
+   "url": "https://www.globenewswire.com/en/news/banks-financial-services/reit",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "CARL.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Carlsberg and Sapporo Complete Strategic Joint Venture",
+   "url": "https://themalaysianreserve.com/2026/12/23/carlsberg-sapporo-complete-us643m-joint-venture-involving-malaysian-operations/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "PUM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies Lowers Price Target for PUMA SE to 18.90 Euro",
+   "url": "https://www.finanzen.ch/analyse/puma-se-hold-1125671",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "LPP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "LPP SA Receives Notification of Insider Transaction",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/lpp-sa-232026-informacja-o-transakcjach-na-akcjach-emitenta",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "TPE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "TAURON Extends Deadline for Potential Transaction with ArcelorMittal",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-592026-wydluzenie-terminu-obowiazywania-porozumienia-w-sprawie",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "SSAB.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "DNB Carnegie Highlights SSAB as a Stock to Own in 2027",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "OTP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "OTP Bank Completes USD 250 Million Green Bond Issuance",
+   "url": "https://www.manilatimes.net/tmt-newswire/media-outreach-newswire",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "BOL",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "AlphaValue/Baader Europe Downgrades Bollor\u00e9 Rating to Reduce",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-bollore-rating-to-reduce-ce7959dadf8cf722",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "AZM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Azimut Participates in \u20ac10 Million Capital Increase for Mare E.G.",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-mare-e-g-kt-partners-alza-fair-value-a-10-50-euro-202612231452016621",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "STLA",
+   "reason": "screened out: price $3.13 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-stellantis-to-sell-amid-strategic-reset-ce7959dade8bf420",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "IWG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies Reaffirms Buy Rating and Raises Price Target for International Workplace Group plc",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/international-workplace-group-plc-jefferies-bekraeftigt-seine-kaufempfehlung-ce7959dadf8ef521",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "BKW",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "AlphaValue/Baader Europe Downgrades BKW AG to Reduce",
+   "url": "https://ch.marketscreener.com/boerse-nachrichten/bkw-ag-herabstufung-von-kaufen-auf-verkaufen-durch-alphavalue-baader-europe-ce7959dadf8ef625",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "KWS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Analyst Rating and Price Target Updates for KWS SAAT SE & Co. KGaA",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/kws-saat-se-co-kgaa-alphavalue-baader-europe-bekraeftigt-seine-kaufempfehlung-ce7959dadf8ef523",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "EDNR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Edison S.p.A. Secures Over 1,500 MW in Italian Energy Auctions",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/edison-sichert-sich-in-italien-fer-x-und-kapazitaetsmarktvertraege-ueber-mehr-als-1-500-mw-ce7959dadf8bf126",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "AVCT",
+   "reason": "screened out: price $0.60 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Avacta Group plc Provides Q4 2026 Business Update and 2027 Outlook",
+   "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-22-aptamer-avacta-cobra-gcm-resources-kistos-ondo-petro-matad-tern",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "PTSB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Form 8.3 Disclosure by The Vanguard Group, Inc. regarding Permanent TSB Group Holdings plc",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-permanent-tsb-group-holdings-plc-1036851628",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "EEE",
+   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Empire Metals Limited Receives Conditional Approval for ASX Listing",
+   "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-asx-listing-conditional-approval-and-timetable-up-1563922",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "GRI",
+   "reason": "screened out: price $0.90 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Grainger plc Publishes Notice of 2027 Annual General Meeting",
+   "url": "https://www.investegate.co.uk/announcement/rns/grainger--gri/publication-of-the-notice-of-agm-2027/9941377",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "KNOP",
+   "reason": "screened out: average daily traded value $2.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Director Trygve Seglem Reports Significant Open-Market Purchases of KNOT Offshore Partners LP Shares",
+   "url": "https://optimistfi.com/insider-buying",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "SUPR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Supermarket Income REIT Completes \u00a398 Million in Acquisitions and Agrees to \u00a332 Million Asset Disposal",
+   "url": "https://www.investegate.co.uk/announcement/rns/supermarket-income-reit--supr/transactions-update/9939979",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "ZTF",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Zotefoams plc: Notification of Major Holdings",
+   "url": "https://www.investegate.co.uk/announcement/rns/zotefoams--ztf/holding-s-in-company/9939086",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T17:44:51Z",
+   "ticker": "CREI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Custodian Property Income REIT plc Reports PDMR Transaction",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/custodian-property-income-reit-plc-notification-and-public-disclosure-of-transactions-by-persons-discharging-managerial-responsibilities-and-persons-closely-associated-with-them-1036851550",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-23T17:01:48Z",
    "ticker": "CABA",
@@ -9146,370 +9482,34 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "ISP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Intesa Sanpaolo raises target price for Seco",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-seco-1-4-isp-alza-target-price-202612220948029356",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "GLE",
-   "reason": "screened out: price $2.00 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Societe Generale S.A. Discloses Position in DCC Energy",
-   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-8-3-dcc-energy-plc/9938806",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "RHM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Rheinmetall Secures Swiss Armed Forces Contract for Skyranger 35 Air-Defense Systems",
-   "url": "https://www.marketscreener.com/news/rheinmetall-gets-swiss-air-defense-contract-valued-at-hundreds-of-millions-of-dollars-ce7850d3de89f422",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "DSV",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "DSV A/S Continues Share Buyback Program",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425772/0/en/dsv-1188-share-buyback-in-dsv-a-s.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "RBI",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Raiffeisen Bank International AG Receives ECB Approval for Addiko Bank Acquisition",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-rbi-ecb-approves-acquisition-of-a-majority-stake-in-addiko-bank-ag-1036849971",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "PKN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "ORLEN S.A. Signs Conditional Agreement to Sell ORLEN Paczka to Poczta Polska",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/orlen-sa-432026-warunkowa-umowa-sprzedazy-orlen-paczki",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "KER",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Jefferies Lowers Price Target for Kering SA",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-lusso-francese-jefferies-taglia-tp-202612221332028129",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "BMPS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Former Top Management of Banca Monte dei Paschi di Siena Acquitted in NPL Accounting Trial",
-   "url": "https://www.milanofinanza.it/news/mps-verso-la-fine-dell-odissea-giudiziaria-assolti-viola-profumo-e-tononi-nell-ultimo-processo-sui-crediti-202612221141025226",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "RAA",
-   "reason": "screened out: average daily traded value $1.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "RATIONAL's iCombi Pro Receives Inaugural Product of the Year Award",
-   "url": "https://www.prnewswire.com/news-releases/arrowfly-healthcare-recognizes-winners-of-inaugural-product-of-the-year-awards-302973230.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "BAMI",
-   "reason": "screened out: average daily traded value $0.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Chairman of Banco BPM Acquitted in MPS Legal Proceedings",
-   "url": "https://it.marketscreener.com/notizie/mps-assolti-profumo-viola-e-tononi-su-vicenda-npl-rco-ce7850d3de8ff222",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "NDA",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Aurubis AG: Release of a Voting Rights Announcement",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-aurubis-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036850196",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "RWE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "RWE AG Announces Share Buyback Program for UK Employee Share Schemes",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-rwe-aktiengesellschaft-veroeffentlichung-einer-kapitalmarktinformation-1036849965",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "EBS",
-   "reason": "screened out: average daily traded value $8.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Erste Group Bank AG Raises Price Target for Verbund AG",
-   "url": "https://www.finanzen.at/nachrichten/aktien/verbund-aktie-tiefer-erste-group-erhoeht-kursziel-nach-schwachem-wasserkraft-jahr-1036850258",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "VWS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Vestas Secures Three New Wind Energy Orders in Greece",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_72c3baaf-c0d9-4785-aa86-a472b65ae82c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "MAIRE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Maire Signs Three-Year Technology and Engineering Agreements with Egyptian Refining Company",
-   "url": "https://www.milanofinanza.it/news/maire-nuovi-accordi-con-egyptian-refining-company-per-idrogeno-zolfo-e-digitale-202612220950543955",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "PST",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Equita Projects \u20ac11 Billion Shareholder Distribution for Poste Italiane (2027-2030)",
-   "url": "https://www.milanofinanza.it/news/poste-11-miliardi-per-gli-azionisti-in-quattro-anni-equita-promuove-tim-e-vede-valore-in-un-eventuale-202612221030041793",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "AFX",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "DZ Bank downgrades Carl Zeiss Meditec AG to \"Sell\"",
-   "url": "https://www.finanzen.at/nachrichten/aktien/dz-bank-stuft-carl-zeiss-meditec-aktie-nach-schwachen-zahlen-ab-aktie-fallt-1036850236",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "HSHP",
-   "reason": "screened out: average daily traded value $5.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Himalaya Shipping Ltd. Issues Notification of Major Holdings",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "RBREW",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Royal Unibrew Acquires Paderborner Brauerei from Haus Cramer Group",
-   "url": "https://www.klamm.de/news/warsteiner-verkauft-die-paderborner-brauerei-an-royal-unibrew-die-marke-bleibt-68N6b23f21bccfd140001f1a25c.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "GJF",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Gjensidige Expands Operations in G\u00e4vle with New Sales Team",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fsaab-bidrar-till-ukrainas-patriotutmanare-2026-12-22",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "OEM.B",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "DNB Carnegie Forecasts Accelerating Q4 Earnings Growth for OEM International",
-   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fnyab-ska-bygga-och-ssab-uppdraget-vart-1-8-miljarder-2026-12-22",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "INTEA.B",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Intea Acquires Two Properties from Wihlborgs in Sweden",
-   "url": "https://www.marketscreener.com/news/wihlborgs-to-sell-two-adjacent-properties-in-sweden-to-intea-ce7850d3df81ff27",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "WIHL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Wihlborgs to Sell Two Adjacent Properties in Helsingborg to Intea",
-   "url": "https://www.marketscreener.com/news/wihlborgs-to-sell-two-adjacent-properties-in-sweden-to-intea-ce7850d3df81ff27",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "STLA",
-   "reason": "screened out: price $3.15 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Stellantis to Temporarily Halt Production at French Assembly Plant",
-   "url": "https://www.marketscreener.com/news/stellantis-to-temporarily-stop-production-at-french-assembly-plant-ce7850d3de8df021",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "BKW",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BKW AG Issues Profit Warning and Lowers EBIT Guidance",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/bkw-aktie-fallt-auf-jahrestief-konzern-kappt-ebit-ziel-wegen-schwacher-energieproduktion-1036849857",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "DTG",
-   "reason": "screened out: average daily traded value $0.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "European Commission Approves Toyota's Participation in Cellcentric Joint Venture",
-   "url": "https://ch.marketscreener.com/boerse-nachrichten/eu-genehmigt-beteiligung-von-toyota-an-cellcentric-venture-von-volvo-group-und-daimler-truck-ce7850d3de8ff225",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "TIT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Equita Sim Upgrades TIM to 'Buy'",
-   "url": "https://www.milanofinanza.it/news/poste-11-miliardi-per-gli-azionisti-in-quattro-anni-equita-promuove-tim-e-vede-valore-in-un-eventuale-202612221030041793",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "AMZN",
-   "reason": "not selected by analyst: The NLRB issued a complaint alleging Amazon is a joint employer of delivery drivers required to bargain with the Teamsters Union. This represents potential down",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261221ph24980/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1037,
+  "Screened out (price / liquidity)": 1065,
   "Analyst: no clear catalyst": 460,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 56,
-  "items_read": 6707,
+  "scans": 57,
+  "items_read": 6842,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 5046,
-   "regulatory": 1175,
+   "announcement": 5165,
+   "regulatory": 1191,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4306,
-   "benzinga_rss": 514,
+   "alpaca_fiscal.ai": 4399,
+   "benzinga_rss": 536,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 215,
-   "sec_8k": 1163,
-   "sec_form4": 15,
-   "tavily": 155
+   "prnewswire": 217,
+   "sec_8k": 1176,
+   "sec_form4": 18,
+   "tavily": 157
   }
  },
  "macro": [
@@ -9773,6 +9773,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T17:46:19Z",
+   "text": "NEWS SCAN: 135 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-23T17:30:12Z",
    "text": "TRADE CLOSED PS [T0075]: +5.91% ($+209.52). take-profit hit (+6.0%). source alpaca_fiscal.ai trust 0.35 -> 0.43"
@@ -10088,10 +10092,6 @@
   {
    "at": "2026-12-18T20:26:07Z",
    "text": "SELL ORDER KKR [T0061]: 36 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:07Z",
-   "text": "SELL ORDER PBF [T0060]: 50 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3863.29,
-   "pnl": 32.78
+   "value": 3863.2,
+   "pnl": 32.69
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9092.23,
-   "pnl": 77.15
+   "value": 9092.01,
+   "pnl": 76.93
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8648.62,
-   "pnl": 73.39
+   "value": 8648.41,
+   "pnl": 73.18
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11179.11,
-   "pnl": 94.86
+   "value": 11178.84,
+   "pnl": 94.59
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5305.23,
-   "pnl": 45.02
+   "value": 5305.1,
+   "pnl": 44.89
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5170.6,
-   "pnl": 43.88
+   "value": 5170.47,
+   "pnl": 43.75
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9368.48,
-   "pnl": 79.5
+   "value": 9368.25,
+   "pnl": 79.27
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8704.85,
-   "pnl": 73.86
+   "value": 8704.65,
+   "pnl": 73.66
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5584.98,
-   "pnl": 47.39
+   "value": 5584.85,
+   "pnl": 47.26
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8931.16,
-   "pnl": 75.79
+   "value": 8930.94,
+   "pnl": 75.57
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6407.25,
-   "pnl": 54.37
+   "value": 6407.1,
+   "pnl": 54.22
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9749.9,
-   "pnl": 82.73
+   "value": 9749.67,
+   "pnl": 82.5
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3964.85,
-   "pnl": 33.64
+   "value": 3964.76,
+   "pnl": 33.55
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4885.26,
-   "pnl": 41.45
+   "value": 4885.15,
+   "pnl": 41.34
   }
  ],
  "equity_curve": [
@@ -14946,58 +14946,63 @@
    "t": "2026-12-23T17:30:13Z",
    "equity": 100855.81,
    "spy": 730.605
+  },
+  {
+   "t": "2026-12-23T17:46:19Z",
+   "equity": 100853.4,
+   "spy": 731.54
   }
  ],
  "errors": [
   {
-   "at": "2026-12-23T17:02:38Z",
+   "at": "2026-12-23T17:45:22Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:02:44Z",
+   "at": "2026-12-23T17:45:29Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:02:50Z",
+   "at": "2026-12-23T17:45:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:02:56Z",
+   "at": "2026-12-23T17:45:41Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:03:03Z",
+   "at": "2026-12-23T17:45:47Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:03:09Z",
+   "at": "2026-12-23T17:45:54Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:03:15Z",
+   "at": "2026-12-23T17:46:00Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:29:48Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   "at": "2026-12-23T17:46:06Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:29:49Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "at": "2026-12-23T17:46:12Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T17:30:12Z",
-   "where": "llm:held_news_review",
-   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "at": "2026-12-23T17:46:19Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
