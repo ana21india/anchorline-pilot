@@ -30423,6 +30423,14 @@
    "positions": 5,
    "open": true,
    "spy": 729.42
+  },
+  {
+   "at": "2026-12-23T16:04:53Z",
+   "equity": 100715.73,
+   "cash": 82857.74,
+   "positions": 5,
+   "open": true,
+   "spy": 728.96
   }
  ],
  "news_seen": {
@@ -33497,24 +33505,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T15:35:01Z",
-  "last_tick_at": "2026-12-23T15:49:06Z",
+  "last_tick_at": "2026-12-23T16:04:53Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-23T14:09:45Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-23T14:10:21Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T14:10:27Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-23T14:10:34Z",
     "where": "llm:signal_scan",
@@ -33749,6 +33742,21 @@
     "at": "2026-12-23T15:37:32Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T16:04:24Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T16:04:25Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T16:04:53Z",
+    "where": "llm:held_news_review",
+    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
   "screened_out": 2119,
@@ -33779,7 +33787,7 @@
    }
   },
   "digest_upto": "2026-12-22T21:14:07Z",
-  "last_held_news_at": "2026-12-23T15:20:30Z",
+  "last_held_news_at": "2026-12-23T16:03:31Z",
   "orphans": {}
  },
  "scans": [
