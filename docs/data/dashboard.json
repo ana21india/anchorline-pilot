@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T15:22:03Z",
+ "generated_at": "2026-12-23T15:37:33Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100711.27,
+  "equity": 100746.61,
   "cash": 82857.74,
-  "cash_pct": 82.27,
-  "invested": 17853.53,
-  "return_pct": 0.711,
-  "pnl": 711.27,
-  "day_change_pct": -0.192,
+  "cash_pct": 82.24,
+  "invested": 17888.87,
+  "return_pct": 0.747,
+  "pnl": 746.61,
+  "day_change_pct": -0.157,
   "completed_trades": 35,
   "open_positions": 5,
   "win_rate": 57.1,
@@ -27,46 +27,46 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 32.61,
-   "value": 3261.0,
-   "weight_pct": 3.24,
-   "pnl_pct": -1.09
+   "price": 33.03,
+   "value": 3303.0,
+   "weight_pct": 3.28,
+   "pnl_pct": 0.18
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.595,
-   "value": 3394.185,
+   "price": 27.635,
+   "value": 3399.105,
    "weight_pct": 3.37,
-   "pnl_pct": 1.75
+   "pnl_pct": 1.9
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.39,
-   "value": 3914.88,
-   "weight_pct": 3.89,
-   "pnl_pct": -1.28
+   "price": 20.3,
+   "value": 3897.6,
+   "weight_pct": 3.87,
+   "pnl_pct": -1.72
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 37.62,
-   "value": 3649.14,
-   "weight_pct": 3.62,
-   "pnl_pct": 2.98
+   "price": 37.9225,
+   "value": 3678.4825,
+   "weight_pct": 3.65,
+   "pnl_pct": 3.81
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 151.43,
-   "value": 3634.32,
-   "weight_pct": 3.61,
-   "pnl_pct": 3.61
+   "price": 150.445,
+   "value": 3610.68,
+   "weight_pct": 3.58,
+   "pnl_pct": 2.94
   }
  ],
  "trades": [
@@ -82,8 +82,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -36.0,
-   "return_pct": -1.09,
+   "pnl": 6.0,
+   "return_pct": 0.18,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -132,8 +132,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 58.425,
-   "return_pct": 1.75,
+   "pnl": 63.345,
+   "return_pct": 1.9,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -181,8 +181,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 105.73,
-   "return_pct": 2.98,
+   "pnl": 135.0725,
+   "return_pct": 3.81,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -474,8 +474,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 126.649992,
-   "return_pct": 3.61,
+   "pnl": 103.009992,
+   "return_pct": 2.94,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -524,8 +524,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -50.889984,
-   "return_pct": -1.28,
+   "pnl": -68.169984,
+   "return_pct": -1.72,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2291,6 +2291,150 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "LUMI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lundin Mining Announces Executive Leadership Appointments - TradingView",
+   "url": "https://www.tradingview.com/news/prnewswire:635cbf4fb503f:0-lundin-mining-announces-executive-leadership-appointments/",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "EGY",
+   "reason": "screened out: price $4.50 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "VAALCO Energy P26 Well Reaches 6,000 Barrels Per Day - grafa.com",
+   "url": "https://grafa.com/en/news/united-states/vaalco-energy-baobab-p26-well-production-6000-bopd",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "DDC",
+   "reason": "screened out: price $0.86 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "DDC Enterprise Limited Founder Intends to Purchase Up to $1.0 Million of Shares in the Open Market Under a Rule 10b5-1 Trading Plan",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426802/0/en/ddc-enterprise-limited-founder-intends-to-purchase-up-to-1-0-million-of-shares-in-the-open-market-under-a-rule-10b5-1-trading-plan.html",
+   "source": "globenewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "DDC",
+   "reason": "screened out: price $0.86 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "DDC Enterprise Limited announces the approval of a tender offer at an approximately 84% premium to the last closing price, Founder intends to adopt an up to $1 million open-market purchase plan, and the Company will reopen its share repurchase program after the tender offer",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426818/0/en/ddc-enterprise-limited-announces-the-approval-of-a-tender-offer-at-an-approximately-84-premium-to-the-last-closing-price-founder-intends-to-adopt-an-up-to-1-million-open-market-pur.html",
+   "source": "globenewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "NTHI",
+   "reason": "screened out: price $3.96 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "NeOnc\u2019s FDA Momentum Builds as NEO100 is Next to Move Toward Potential Phase 3 Pathway",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426841/0/en/neonc-s-fda-momentum-builds-as-neo100-is-next-to-move-toward-potential-phase-3-pathway.html",
+   "source": "globenewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "OI",
+   "reason": "screened out: price $4.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Faruqi & Faruqi, LLP Urges O-I Glass, Inc. (NYSE: OI) Investors to Seek Counsel Before the December 28, 2026 Lead Plaintiff Deadline in the Securities Class Action",
+   "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-o-i-glass-inc-nyse-oi-investors-to-seek-counsel-before-the-december-28-2026-lead-plaintiff-deadline-in-the-securities-class-action-302972505.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "SRXH",
+   "reason": "screened out: price $0.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Faruqi & Faruqi, LLP Urges SRX Global Inc. (NYSE American: SRXH) Investors to Seek Counsel Before the February 8, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-srx-global-inc-nyse-american-srxh-investors-to-seek-counsel-before-the-february-8-2027-lead-plaintiff-deadline-in-the-securities-class-action-302972511.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "TIGR",
+   "reason": "screened out: price $4.22 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Faruqi & Faruqi, LLP Urges UP Fintech Holding Limited (NASDAQ: TIGR) Investors to Seek Counsel Before the December 28, 2026 Lead Plaintiff Deadline in the Securities Class Action",
+   "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-up-fintech-holding-limited-nasdaq-tigr-investors-to-seek-counsel-before-the-december-28-2026-lead-plaintiff-deadline-in-the-securities-class-action-302972515.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "ADBT",
+   "reason": "screened out: price $0.07 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Advasa Holdings, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058025/0001493152-26-058025-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "BNP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BNP Paribas SA Files Amended Disclosure Regarding DCC Energy Plc Dealings",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5a-dcc-energy-plc-bnp-sa-amendment/9941520",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "ISP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intesa Sanpaolo Participates in Sale of Training Firm Digit'Ed",
+   "url": "https://it.marketscreener.com/notizie/digit-ed-nextalia-vende-il-polo-della-formazione-a-cordata-f2i-ce7959dadf88f22d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T15:36:06Z",
+   "ticker": "FVRR",
+   "reason": "screened out: average daily traded value $8.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Citigroup Adjusts Fiverr International Price Target",
+   "url": "https://www.moomoo.com/ja/news/post/1008407115/citi-maintains-fiverr-international-fvrrus-with-hold-rating-cuts-target",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-23T14:53:08Z",
    "ticker": "SRXH",
@@ -9346,178 +9490,34 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "HUT",
-   "reason": "not selected by analyst: Cantor Fitzgerald maintained its Buy rating but lowered its price target on Hut 8 from $127 to $112. A price target reduction is typically not a positive cataly",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Cantor Fitzgerald Maintains Buy Rating on Hut 8, Adjusts Price Target",
-   "url": "https://www.moomoo.com/news/post/1008190295/cantor-fitzgerald-maintains-hut-8-hutus-with-buy-rating-cuts",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "EQT",
-   "reason": "not selected by analyst: Barclays lowered its price target for EQT Corporation from $68 to $66. Price target cuts are generally negative or neutral price drivers and do not support a lo",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Barclays Adjusts Price Target on EQT Corporation",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-eqt-to-66-from-68-ce7850d3d888f624",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "ETR",
-   "reason": "not selected by analyst: Barclays raised its price target on Entergy from $115 to $124 without changing the underlying rating. Routine price target adjustments by analysts generally do ",
-   "score": null,
-   "confidence": 0.25,
-   "headline": "Barclays Adjusts Price Target on Entergy to $124",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-entergy-to-124-from-115-ce7850d3d98ef025",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "ETR",
-   "reason": "not selected by analyst: Entergy's local grant for LED conversions at Girl Scout camps is a minor community PR item. It has zero impact on financial performance or equity value.",
-   "score": null,
-   "confidence": 0.05,
-   "headline": "Entergy Texas Supports Environmental Initiatives at Girl Scout Camps",
-   "url": "https://www.morningstar.com/news/accesswire/1563050msn/eif-at-25-entergy-texas-supports-environmentally-friendly-lighting-at-girl-scout-camps",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "RIOT",
-   "reason": "not selected by analyst: Cantor Fitzgerald lowered its price target on Riot Platforms from $37 to $33 while keeping a Buy rating. A lowered price target is not a positive catalyst for s",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Cantor Fitzgerald Adjusts Riot Platforms Price Target to $33",
-   "url": "https://www.moomoo.com/news/post/1008190278/cantor-fitzgerald-maintains-riot-platforms-riotus-with-buy-rating-cuts",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "TOL",
-   "reason": "not selected by analyst: The opening of a 432-unit rental community in Boston is a standard operational completion for Toll Brothers' Apartment Living division. This routine project lau",
-   "score": null,
-   "confidence": 0.15,
-   "headline": "Toll Brothers and PGIM Open 'Lyra' Multifamily Rental Community in Boston",
-   "url": "https://www.morningstar.com/news/globe-newswire/9900127/toll-brothers-announces-opening-of-lyra-a-432-unit-luxury-multifamily-rental-community-in-boston",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "WLK",
-   "reason": "not selected by analyst: Westlake reaching a settlement in antitrust litigation removes legal uncertainty, but without financial terms specified, it does not represent a clear positive ",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Westlake Corporation Reaches Settlement in PVC Pipe Antitrust Litigation",
-   "url": "https://www.prnewswire.com/news-releases/if-you-purchased-any-pvc-pipe-or-pvc-fittings-an-antitrust-settlement-may-affect-you-302972991.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "CZR",
-   "reason": "not selected by analyst: The announcement of a title sponsor for a harness racing event at one of Caesars' horse racing tracks is a minor marketing update. It lacks material financial i",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Winning Key Named Title Sponsor for 2027 Hambletonian at Harrah's Hoosier Park",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261221dc25001/winning-key-all-in-as-sponsor-of-2027-hambletonian-at-harrahs-hoosier-park",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "Z",
-   "reason": "not selected by analyst: Zillow published a market research analysis regarding home price negotiations and mortgage rates. Promotional economic research reports generated for public PR ",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Zillow Analysis: Buyers Can Offset Mortgage Rate Hikes Through Price Negotiations",
-   "url": "https://www.prnewswire.com/news-releases/home-buyers-can-erase-a-year-of-mortgage-rate-increases-by-negotiating-a-10-discount-in-todays-strong-buyers-market-302972221.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "PRU",
-   "reason": "not selected by analyst: Prudential's PGIM Real Estate unit opened a 432-unit apartment community in Boston. Opening individual property developments is part of routine real estate asse",
-   "score": null,
-   "confidence": 0.1,
-   "headline": "Toll Brothers and PGIM Real Estate Open 'Lyra' Multifamily Community in Boston",
-   "url": "https://www.marketscreener.com/news/toll-brothers-prudential-s-pgim-open-rental-community-in-boston-ce7850d3da8cff26",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "OLLI",
-   "reason": "not selected by analyst: Ollie's announced its loyalty program reached 18.7 million members. Milestone press releases without accompanying updated financial guidance or earnings surpris",
-   "score": null,
-   "confidence": 0.2,
-   "headline": "Ollie's Army Loyalty Program Reaches 18.7 Million Members",
-   "url": "https://thewisemarketer.com/the-loyalty-newswire-december-21-2026/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "ticker": "FIGR",
-   "reason": "not selected by analyst: Figure Technology announced an incoming CFO while reaffirming existing Q4 guidance. Reaffirming guidance confirms baseline expectations rather than exceeding th",
-   "score": null,
-   "confidence": 0.3,
-   "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Analyst: no clear catalyst"
   }
  ],
  "decision_counts": {
   "Analyst: no clear catalyst": 486,
-  "Screened out (price / liquidity)": 1011,
+  "Screened out (price / liquidity)": 1023,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 53,
-  "items_read": 6302,
+  "scans": 54,
+  "items_read": 6426,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 4734,
-   "regulatory": 1082,
+   "announcement": 4827,
+   "regulatory": 1113,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4100,
-   "benzinga_rss": 451,
-   "globenewswire": 13,
+   "alpaca_fiscal.ai": 4151,
+   "benzinga_rss": 472,
+   "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 199,
-   "sec_8k": 1072,
+   "prnewswire": 206,
+   "sec_8k": 1103,
    "sec_form4": 13,
-   "tavily": 131
+   "tavily": 142
   }
  },
  "macro": [
@@ -9781,6 +9781,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T15:37:32Z",
+   "text": "NEWS SCAN: 124 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-23T15:21:55Z",
    "text": "ECONOMIC NEWS (high impact): PCE vs CPI: Why the Fed Uses PCE Inflation (2026 Guide) - new buys pause 30 min after release"
@@ -10096,10 +10100,6 @@
   {
    "at": "2026-12-18T20:26:06Z",
    "text": "SELL ORDER CTAS [T0039]: 18 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:06Z",
-   "text": "SELL ORDER ALL [T0037]: 14 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3857.76,
-   "pnl": 27.25
+   "value": 3859.11,
+   "pnl": 28.6
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9079.2,
-   "pnl": 64.12
+   "value": 9082.39,
+   "pnl": 67.31
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8636.22,
-   "pnl": 60.99
+   "value": 8639.25,
+   "pnl": 64.02
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11163.09,
-   "pnl": 78.84
+   "value": 11167.01,
+   "pnl": 82.76
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5297.62,
-   "pnl": 37.41
+   "value": 5299.48,
+   "pnl": 39.27
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5163.18,
-   "pnl": 36.46
+   "value": 5165.0,
+   "pnl": 38.28
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9355.05,
-   "pnl": 66.07
+   "value": 9358.33,
+   "pnl": 69.35
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8692.38,
-   "pnl": 61.39
+   "value": 8695.43,
+   "pnl": 64.44
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5576.98,
-   "pnl": 39.39
+   "value": 5578.93,
+   "pnl": 41.34
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8918.36,
-   "pnl": 62.99
+   "value": 8921.49,
+   "pnl": 66.12
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6398.07,
-   "pnl": 45.19
+   "value": 6400.31,
+   "pnl": 47.43
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9735.93,
-   "pnl": 68.76
+   "value": 9739.35,
+   "pnl": 72.18
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3959.17,
-   "pnl": 27.96
+   "value": 3960.56,
+   "pnl": 29.35
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4878.26,
-   "pnl": 34.45
+   "value": 4879.97,
+   "pnl": 36.16
   }
  ],
  "equity_curve": [
@@ -14901,58 +14901,63 @@
    "t": "2026-12-23T15:22:03Z",
    "equity": 100711.27,
    "spy": 728.86
+  },
+  {
+   "t": "2026-12-23T15:37:33Z",
+   "equity": 100746.61,
+   "spy": 728.995
   }
  ],
  "errors": [
   {
-   "at": "2026-12-23T14:53:57Z",
+   "at": "2026-12-23T15:36:37Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:54:03Z",
+   "at": "2026-12-23T15:36:43Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:54:09Z",
+   "at": "2026-12-23T15:36:49Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:54:16Z",
+   "at": "2026-12-23T15:36:55Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:54:22Z",
+   "at": "2026-12-23T15:37:01Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:54:28Z",
+   "at": "2026-12-23T15:37:08Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T14:54:34Z",
+   "at": "2026-12-23T15:37:14Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T15:21:27Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   "at": "2026-12-23T15:37:20Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T15:21:27Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "at": "2026-12-23T15:37:26Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T15:22:01Z",
-   "where": "llm:held_news_review",
-   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "at": "2026-12-23T15:37:32Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
