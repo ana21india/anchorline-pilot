@@ -3893,7 +3893,7 @@
   {
    "id": "T0075",
    "ticker": "PS",
-   "status": "open",
+   "status": "closed",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3935,15 +3935,29 @@
     "submitted_at": "2026-12-21T15:18:09Z",
     "session_date": "2026-12-21",
     "qty_filled": 97.0,
-    "qty_held": 97.0,
+    "qty_held": 0.0,
     "price": 36.53,
     "filled_at": "2026-12-21T15:18:13.607533671Z"
    },
-   "exit": {},
+   "exit": {
+    "order_id": "cf67869f-5ca7-442f-84df-b1eceb76debc",
+    "client_order_id": "anc-s-PS-T0075-1",
+    "reason": "take-profit hit (+6.0%)",
+    "submitted_at": "2026-12-23T17:29:05Z",
+    "qty": 97,
+    "price": 38.69,
+    "filled_qty": 97.0,
+    "filled_at": "2026-12-23T17:29:08.238723016Z"
+   },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 209.52,
    "deadline_date": "2026-12-23",
-   "deadline_at_entry": "2026-12-23"
+   "deadline_at_entry": "2026-12-23",
+   "sell_n": 1,
+   "return_pct": 5.913,
+   "closed_at": "2026-12-23T17:30:12Z",
+   "closed_session": "2026-12-23",
+   "learning": "source alpaca_fiscal.ai trust 0.35 -> 0.43"
   },
   {
    "id": "T0076",
@@ -20932,11 +20946,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.3545,
+   "trust": 0.4315,
    "prior": 0.5,
-   "wins": 10,
+   "wins": 11,
    "losses": 10,
-   "trades": 20,
+   "trades": 21,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -21097,6 +21111,14 @@
      "return_pct": -4.379,
      "old": 0.4263,
      "new": 0.3545
+    },
+    {
+     "at": "2026-12-23T17:30:12Z",
+     "trade_id": "T0075",
+     "ticker": "PS",
+     "return_pct": 5.913,
+     "old": 0.3545,
+     "new": 0.4315
     }
    ]
   }
@@ -30471,6 +30493,14 @@
    "positions": 5,
    "open": true,
    "spy": 730.29
+  },
+  {
+   "at": "2026-12-23T17:30:13Z",
+   "equity": 100855.81,
+   "cash": 86610.67,
+   "positions": 4,
+   "open": true,
+   "spy": 730.605
   }
  ],
  "news_seen": {
@@ -33581,24 +33611,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T17:00:38Z",
-  "last_tick_at": "2026-12-23T17:14:51Z",
+  "last_tick_at": "2026-12-23T17:30:13Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-23T15:36:24Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T15:36:31Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T15:36:37Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-23T15:36:43Z",
     "where": "llm:signal_scan",
@@ -33833,6 +33848,21 @@
     "at": "2026-12-23T17:03:15Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T17:29:48Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T17:29:49Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T17:30:12Z",
+    "where": "llm:held_news_review",
+    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
   "screened_out": 2155,
@@ -33863,7 +33893,7 @@
    }
   },
   "digest_upto": "2026-12-22T21:14:07Z",
-  "last_held_news_at": "2026-12-23T16:46:17Z",
+  "last_held_news_at": "2026-12-23T17:29:05Z",
   "orphans": {}
  },
  "scans": [
@@ -36288,6 +36318,14 @@
   {
    "at": "2026-12-23T17:03:15Z",
    "text": "NEWS SCAN: 155 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-23T17:29:05Z",
+   "text": "SELL ORDER PS [T0075]: 97 sh. Reason: take-profit hit (+6.0%)"
+  },
+  {
+   "at": "2026-12-23T17:30:12Z",
+   "text": "TRADE CLOSED PS [T0075]: +5.91% ($+209.52). take-profit hit (+6.0%). source alpaca_fiscal.ai trust 0.35 -> 0.43"
   }
  ],
  "macro": [

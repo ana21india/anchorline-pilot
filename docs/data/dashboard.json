@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-23T17:14:51Z",
+ "generated_at": "2026-12-23T17:30:13Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100784.3,
-  "cash": 82857.74,
-  "cash_pct": 82.21,
-  "invested": 17926.56,
-  "return_pct": 0.784,
-  "pnl": 784.3,
-  "day_change_pct": -0.119,
-  "completed_trades": 35,
-  "open_positions": 5,
-  "win_rate": 57.1,
-  "realized_pnl": 510.04,
+  "equity": 100855.81,
+  "cash": 86610.67,
+  "cash_pct": 85.88,
+  "invested": 14245.14,
+  "return_pct": 0.856,
+  "pnl": 855.81,
+  "day_change_pct": -0.049,
+  "completed_trades": 36,
+  "open_positions": 4,
+  "win_rate": 58.3,
+  "realized_pnl": 719.56,
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-23",
@@ -27,46 +27,37 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.44,
-   "value": 3344.0,
-   "weight_pct": 3.32,
-   "pnl_pct": 1.43
+   "price": 33.55,
+   "value": 3355.0,
+   "weight_pct": 3.33,
+   "pnl_pct": 1.76
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.655,
-   "value": 3401.565,
+   "price": 27.685,
+   "value": 3405.255,
    "weight_pct": 3.38,
-   "pnl_pct": 1.97
+   "pnl_pct": 2.08
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.37,
-   "value": 3911.04,
+   "price": 20.39,
+   "value": 3914.88,
    "weight_pct": 3.88,
-   "pnl_pct": -1.38
-  },
-  {
-   "symbol": "PS",
-   "qty": 97.0,
-   "avg_entry": 36.53,
-   "price": 38.155,
-   "value": 3701.035,
-   "weight_pct": 3.67,
-   "pnl_pct": 4.45
+   "pnl_pct": -1.28
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.705,
-   "value": 3568.92,
+   "price": 148.75,
+   "value": 3570.0,
    "weight_pct": 3.54,
-   "pnl_pct": 1.75
+   "pnl_pct": 1.78
   }
  ],
  "trades": [
@@ -82,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 47.0,
-   "return_pct": 1.43,
+   "pnl": 58.0,
+   "return_pct": 1.76,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -132,8 +123,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 65.805,
-   "return_pct": 1.97,
+   "pnl": 69.495,
+   "return_pct": 2.08,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -172,17 +163,17 @@
   {
    "id": "T0075",
    "ticker": "PS",
-   "status": "open",
+   "status": "closed",
    "signal_at": "2026-12-21T15:18:08Z",
    "entry_session": "2026-12-21",
    "qty": 97.0,
    "entry_price": 36.53,
-   "exit_price": null,
-   "exit_reason": null,
-   "closed_at": null,
+   "exit_price": 38.69,
+   "exit_reason": "take-profit hit (+6.0%)",
+   "closed_at": "2026-12-23T17:30:12Z",
    "deadline": "2026-12-23",
-   "pnl": 157.625,
-   "return_pct": 4.45,
+   "pnl": 209.52,
+   "return_pct": 5.913,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -212,10 +203,11 @@
     "ok cash after order ~$79,766 (reserve $10,090, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source alpaca_fiscal.ai trust 0.35 -> 0.43",
    "trims": [],
    "order_ids": [
-    "75a26678-a189-4b11-b0cc-c612b77ddf8d"
+    "75a26678-a189-4b11-b0cc-c612b77ddf8d",
+    "cf67869f-5ca7-442f-84df-b1eceb76debc"
    ]
   },
   {
@@ -474,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 61.249992,
-   "return_pct": 1.75,
+   "pnl": 62.329992,
+   "return_pct": 1.78,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -524,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -54.729984,
-   "return_pct": -1.38,
+   "pnl": -50.889984,
+   "return_pct": -1.28,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -9782,6 +9774,14 @@
  ],
  "alerts": [
   {
+   "at": "2026-12-23T17:30:12Z",
+   "text": "TRADE CLOSED PS [T0075]: +5.91% ($+209.52). take-profit hit (+6.0%). source alpaca_fiscal.ai trust 0.35 -> 0.43"
+  },
+  {
+   "at": "2026-12-23T17:29:05Z",
+   "text": "SELL ORDER PS [T0075]: 97 sh. Reason: take-profit hit (+6.0%)"
+  },
+  {
    "at": "2026-12-23T17:03:15Z",
    "text": "NEWS SCAN: 155 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
   },
@@ -10092,14 +10092,6 @@
   {
    "at": "2026-12-18T20:26:07Z",
    "text": "SELL ORDER PBF [T0060]: 50 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:06Z",
-   "text": "SELL ORDER CCL [T0059]: 118 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:06Z",
-   "text": "SELL ORDER UBER [T0058]: 52 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10291,11 +10283,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.3545,
+   "trust": 0.4315,
    "prior": 0.5,
-   "wins": 10,
+   "wins": 11,
    "losses": 10,
-   "trades": 20,
+   "trades": 21,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -10456,6 +10448,14 @@
      "return_pct": -4.379,
      "old": 0.4263,
      "new": 0.3545
+    },
+    {
+     "at": "2026-12-23T17:30:12Z",
+     "trade_id": "T0075",
+     "ticker": "PS",
+     "return_pct": 5.913,
+     "old": 0.3545,
+     "new": 0.4315
     }
    ]
   }
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3860.55,
-   "pnl": 30.04
+   "value": 3863.29,
+   "pnl": 32.78
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9085.79,
-   "pnl": 70.71
+   "value": 9092.23,
+   "pnl": 77.15
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8642.49,
-   "pnl": 67.26
+   "value": 8648.62,
+   "pnl": 73.39
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11171.18,
-   "pnl": 86.93
+   "value": 11179.11,
+   "pnl": 94.86
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5301.47,
-   "pnl": 41.26
+   "value": 5305.23,
+   "pnl": 45.02
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5166.93,
-   "pnl": 40.21
+   "value": 5170.6,
+   "pnl": 43.88
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9361.83,
-   "pnl": 72.85
+   "value": 9368.48,
+   "pnl": 79.5
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8698.68,
-   "pnl": 67.69
+   "value": 8704.85,
+   "pnl": 73.86
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5581.02,
-   "pnl": 43.43
+   "value": 5584.98,
+   "pnl": 47.39
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8924.82,
-   "pnl": 69.45
+   "value": 8931.16,
+   "pnl": 75.79
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6402.71,
-   "pnl": 49.83
+   "value": 6407.25,
+   "pnl": 54.37
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9742.99,
-   "pnl": 75.82
+   "value": 9749.9,
+   "pnl": 82.73
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3962.04,
-   "pnl": 30.83
+   "value": 3964.85,
+   "pnl": 33.64
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4881.8,
-   "pnl": 37.99
+   "value": 4885.26,
+   "pnl": 41.45
   }
  ],
  "equity_curve": [
@@ -14941,24 +14941,14 @@
    "t": "2026-12-23T17:14:51Z",
    "equity": 100784.3,
    "spy": 730.29
+  },
+  {
+   "t": "2026-12-23T17:30:13Z",
+   "equity": 100855.81,
+   "spy": 730.605
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-23T17:02:19Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T17:02:26Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T17:02:32Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
   {
    "at": "2026-12-23T17:02:38Z",
    "where": "llm:signal_scan",
@@ -14993,6 +14983,21 @@
    "at": "2026-12-23T17:03:15Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+  },
+  {
+   "at": "2026-12-23T17:29:48Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-23T17:29:49Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-23T17:30:12Z",
+   "where": "llm:held_news_review",
+   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
