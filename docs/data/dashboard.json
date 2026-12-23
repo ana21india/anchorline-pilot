@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T17:57:48Z",
+ "generated_at": "2026-12-23T18:13:19Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100868.21,
+  "equity": 100861.16,
   "cash": 86610.67,
   "cash_pct": 85.87,
-  "invested": 14257.54,
-  "return_pct": 0.868,
-  "pnl": 868.21,
-  "day_change_pct": -0.036,
+  "invested": 14250.49,
+  "return_pct": 0.861,
+  "pnl": 861.16,
+  "day_change_pct": -0.043,
   "completed_trades": 36,
   "open_positions": 4,
   "win_rate": 58.3,
@@ -27,37 +27,37 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.47,
-   "value": 3347.0,
-   "weight_pct": 3.32,
-   "pnl_pct": 1.52
+   "price": 33.41,
+   "value": 3341.0,
+   "weight_pct": 3.31,
+   "pnl_pct": 1.33
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.685,
-   "value": 3405.255,
-   "weight_pct": 3.38,
-   "pnl_pct": 2.08
+   "price": 27.6638,
+   "value": 3402.6474,
+   "weight_pct": 3.37,
+   "pnl_pct": 2.0
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.49,
-   "value": 3934.08,
-   "weight_pct": 3.9,
-   "pnl_pct": -0.8
+   "price": 20.555,
+   "value": 3946.56,
+   "weight_pct": 3.91,
+   "pnl_pct": -0.48
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.8,
-   "value": 3571.2,
-   "weight_pct": 3.54,
-   "pnl_pct": 1.81
+   "price": 148.345,
+   "value": 3560.28,
+   "weight_pct": 3.53,
+   "pnl_pct": 1.5
   }
  ],
  "trades": [
@@ -73,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 50.0,
-   "return_pct": 1.52,
+   "pnl": 44.0,
+   "return_pct": 1.33,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -123,8 +123,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 69.495,
-   "return_pct": 2.08,
+   "pnl": 66.8874,
+   "return_pct": 2.0,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -466,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 63.529992,
-   "return_pct": 1.81,
+   "pnl": 52.609992,
+   "return_pct": 1.5,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -516,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -31.689984,
-   "return_pct": -0.8,
+   "pnl": -19.209984,
+   "return_pct": -0.48,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -9514,6 +9514,14 @@
  },
  "macro": [
   {
+   "id": "tave-d3d1df16295733fe",
+   "at": "2026-12-23T17:19:59Z",
+   "headline": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
+   "url": "https://www.mining.com/web/gold-price-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data/",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-cb8546c359f4ceaa",
    "at": "2026-12-23T15:42:47Z",
    "headline": "Fed\u2019s preferred inflation gauge hits 3-year high: \u2018Doesn\u2019t appear to be improving\u2019 - New York Post",
@@ -9558,6 +9566,14 @@
    "at": "2026-12-23T13:54:51Z",
    "headline": "Traders bet on further Fed rate hikes in 2027 - Kitco",
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-2fe0ce681691a5fa",
+   "at": "2026-12-23T13:50:02Z",
+   "headline": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
    "source": "tavily_econ",
    "high": true
   },
@@ -9736,22 +9752,6 @@
    "url": "https://nba.com/lakers/game/0022600399",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "fed-d531088ef6edefd4",
-   "at": "2026-12-21T21:00:00Z",
-   "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "source": "fed",
-   "high": false
-  },
-  {
-   "id": "tave-dae3db17dbfedadf",
-   "at": "2026-12-21T19:19:01Z",
-   "headline": "U.S. News and World Report on Facebook: \"Short Week Brings Updates on Inflation, GDP https://bit.ly/4ADx45d\"",
-   "url": "https://www.facebook.com/usnewsandworldreport/posts/short-week-brings-updates-on-inflation-gdp/1575167144478999",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3863.77,
-   "pnl": 33.26
+   "value": 3863.5,
+   "pnl": 32.99
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9093.35,
-   "pnl": 78.27
+   "value": 9092.71,
+   "pnl": 77.63
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8649.68,
-   "pnl": 74.45
+   "value": 8649.08,
+   "pnl": 73.85
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11180.48,
-   "pnl": 96.23
+   "value": 11179.7,
+   "pnl": 95.45
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5305.88,
-   "pnl": 45.67
+   "value": 5305.51,
+   "pnl": 45.3
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5171.23,
-   "pnl": 44.51
+   "value": 5170.87,
+   "pnl": 44.15
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9369.63,
-   "pnl": 80.65
+   "value": 9368.97,
+   "pnl": 79.99
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8705.93,
-   "pnl": 74.94
+   "value": 8705.32,
+   "pnl": 74.33
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5585.67,
-   "pnl": 48.08
+   "value": 5585.28,
+   "pnl": 47.69
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8932.25,
-   "pnl": 76.88
+   "value": 8931.63,
+   "pnl": 76.26
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6408.04,
-   "pnl": 55.16
+   "value": 6407.59,
+   "pnl": 54.71
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9751.1,
-   "pnl": 83.93
+   "value": 9750.42,
+   "pnl": 83.25
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3965.34,
-   "pnl": 34.13
+   "value": 3965.06,
+   "pnl": 33.85
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4885.86,
-   "pnl": 42.05
+   "value": 4885.52,
+   "pnl": 41.71
   }
  ],
  "equity_curve": [
@@ -14956,24 +14956,14 @@
    "t": "2026-12-23T17:57:48Z",
    "equity": 100868.21,
    "spy": 731.33
+  },
+  {
+   "t": "2026-12-23T18:13:19Z",
+   "equity": 100861.16,
+   "spy": 731.805
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-23T17:45:22Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T17:45:29Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T17:45:35Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
   {
    "at": "2026-12-23T17:45:41Z",
    "where": "llm:signal_scan",
@@ -15008,6 +14998,21 @@
    "at": "2026-12-23T17:46:19Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+  },
+  {
+   "at": "2026-12-23T18:12:50Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-23T18:12:51Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-23T18:13:18Z",
+   "where": "llm:held_news_review",
+   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
