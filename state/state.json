@@ -4258,39 +4258,6 @@
  "decisions": [
   {
    "at": "2026-12-18T17:30:34Z",
-   "ticker": "CAST",
-   "reason": "screened out: price $0.75 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Castellum Divests Six Properties in Sweden",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/emilshus-uebernimmt-sechs-schwedische-gewerbeimmobilien-fuer-276-mio-sek-ce7850ddd08bff2c",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T17:30:34Z",
-   "ticker": "CAST",
-   "reason": "screened out: price $0.75 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Susquehanna International Group Increases Ownership in Castellum",
-   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_ae23926a-959f-473c-9c25-d6f42fd5b4e9",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T17:30:34Z",
-   "ticker": "RHM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Rheinmetall Plans New US Shipbuilding Facility in Florida",
-   "url": "https://www.marketscreener.com/news/rheinmetall-plans-new-us-shipbuilding-facility-for-gmf140-warships-under-mou-ce7850d2db8df727",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-18T17:30:34Z",
    "ticker": "NDA",
    "reason": "screened out: no price data",
    "score": null,
@@ -20755,6 +20722,39 @@
    "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
    "source": "alpaca_fiscal.ai",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "ticker": "BTE",
+   "reason": "screened out: price $3.92 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Baytex Energy Corp. Price Target Reduced",
+   "url": "https://www.moomoo.com/news/post/1008421622?futusource=news_stock_stockpagenews_news&ns_stock_id=79882096957606&report_id=1008421622&report_type=stock&src=2&stock_news_tab=news&au_cid=152281315&main_broker=WzEwMDld&client_hour_clock=24&sg_cid=152281315&user_id=152281315&channel=415&skintype=3&level=0&global_content=%7B%22promote_content%22%3A%22mm%3A1008421622%22%2C%22promote_id%22%3A21302%2C%22sub_promote_id%22%3A1%2C%22invite%22%3A152281315%7D&utm_medium=futu_niuniu_share&utm_content=web_share&utm_campaign=news&utm_term=1008421622",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "ticker": "ISP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intesa Sanpaolo Tender Offer for Monte dei Paschi di Siena Reaches 21.7% Acceptance",
+   "url": "https://it.marketscreener.com/notizie/mps-adesioni-all-opas-di-intesa-sanpaolo-balzano-al-21-7-ce7959dade80fe24",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "ticker": "CSU",
+   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Constellation Software Group Acquires Hypoport B.V.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-hypoport-se-hypoport-se-sells-hypoport-b-v-ebit-contribution-of-around-7-million-expected-in-2026-1036851990",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -30557,6 +30557,14 @@
    "positions": 4,
    "open": true,
    "spy": 732.835
+  },
+  {
+   "at": "2026-12-23T19:11:56Z",
+   "equity": 100908.32,
+   "cash": 86610.67,
+   "positions": 4,
+   "open": true,
+   "spy": 732.98
   }
  ],
  "news_seen": {
@@ -33657,7 +33665,12 @@
   "alp-150418311": "2026-12-23T18:27:29Z",
   "alp-150417297": "2026-12-23T18:27:29Z",
   "alp-150417292": "2026-12-23T18:27:29Z",
-  "alp-150402105": "2026-12-23T18:27:29Z"
+  "alp-150402105": "2026-12-23T18:27:29Z",
+  "sec-4d1b196c0ceb43c7": "2026-12-23T19:10:30Z",
+  "sec-7564de97212bea14": "2026-12-23T19:10:30Z",
+  "alp-150479531": "2026-12-23T19:10:30Z",
+  "alp-150478459": "2026-12-23T19:10:30Z",
+  "alp-150478453": "2026-12-23T19:10:30Z"
  },
  "reports": {
   "2026-12-15": {
@@ -33704,90 +33717,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-23T18:26:16Z",
-  "last_tick_at": "2026-12-23T18:54:43Z",
+  "last_scan_at": "2026-12-23T19:09:00Z",
+  "last_tick_at": "2026-12-23T19:11:56Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-23T17:02:26Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:02:32Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:02:38Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:02:44Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:02:50Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:02:56Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:03:03Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:03:09Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:03:15Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:29:48Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-23T17:29:49Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-23T17:30:12Z",
-    "where": "llm:held_news_review",
-    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:44:23Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-23T17:44:23Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-23T17:44:57Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:45:04Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-23T17:45:10Z",
     "where": "llm:signal_scan",
@@ -33957,9 +33890,89 @@
     "at": "2026-12-23T18:47:21Z",
     "where": "llm:held_news_review",
     "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:10:02Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T19:10:02Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T19:10:36Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:10:42Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:10:49Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:10:55Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:01Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:07Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:13Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:19Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:25Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:31Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:38Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:44Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:50Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:11:56Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
-  "screened_out": 2192,
+  "screened_out": 2195,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -35568,6 +35581,34 @@
     "tavily": 6,
     "prnewswire": 5
    }
+  },
+  {
+   "at": "2026-12-23T19:11:56Z",
+   "fetched": 235,
+   "new_items": 113,
+   "routine_filings_skipped": 2,
+   "passed_screen": 80,
+   "evaluated": 0,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 105,
+    "regulatory": 8
+   },
+   "new_by_source": {
+    "sec_8k": 8,
+    "prnewswire": 2,
+    "tavily": 1,
+    "alpaca_fiscal.ai": 81,
+    "benzinga_rss": 21
+   },
+   "by_source": {
+    "sec_8k": 45,
+    "prnewswire": 4,
+    "tavily_econ": 12,
+    "tavily": 1,
+    "alpaca_fiscal.ai": 150,
+    "benzinga_rss": 23
+   }
   }
  ],
  "alerts": [
@@ -36486,41 +36527,17 @@
   {
    "at": "2026-12-23T18:28:55Z",
    "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "text": "ECONOMIC NEWS (high impact): Schwab Network on Facebook: \"It's data dump day, just two days before Christmas. Kevin Hincks breaks down November PCE, durable g\u2026\" - new buys pause 30 min after release"
+  },
+  {
+   "at": "2026-12-23T19:11:56Z",
+   "text": "NEWS SCAN: 113 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
-  {
-   "id": "tave-becc0e9266bebd71",
-   "at": "2026-12-18T13:38:51Z",
-   "headline": "Fed's Williams says current outlook suggests higher interest rates",
-   "url": "https://cryptobriefing.com/feds-williams-says-current-outlook-suggests-higher-interest-rates",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-19434c543ebbaf61",
-   "at": "2026-12-18T13:40:10Z",
-   "headline": "Watch CNBC's full interview with NEC Director Kevin Hassett - CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/18/watch-cnbcs-full-interview-with-nec-director-kevin-hassett.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-378f2c8e2d7eba6e",
-   "at": "2026-12-18T14:00:00Z",
-   "headline": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates",
-   "url": "https://www.wsbradio.com/news/local/federal-reserve-bank-atlanta-could-lose-vote-interest-rates/JT3ZLWROVVA63H77OFA6LZDM2Q",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-63d780eb2edda351",
-   "at": "2026-12-18T14:00:00Z",
-   "headline": "Economic update: Some good news for households to end the year, but ...",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12418",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-04b07362e56e078b",
    "at": "2026-12-18T14:32:22Z",
@@ -36802,6 +36819,14 @@
    "high": false
   },
   {
+   "id": "tave-8d0a28e7938110c5",
+   "at": "2026-12-23T09:00:00Z",
+   "headline": "FX Daily Snapshot - MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-23-december-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-d493cc5a5ae430b6",
    "at": "2026-12-23T09:22:47Z",
    "headline": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
@@ -36882,6 +36907,14 @@
    "high": false
   },
   {
+   "id": "tave-8c894c4ed2e8852b",
+   "at": "2026-12-23T13:36:52Z",
+   "headline": "PCE Inflation Report Shows Core Inflation Rose to 3.4% in November",
+   "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-0d04a82f872327b8",
    "at": "2026-12-23T13:42:44Z",
    "headline": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
@@ -36930,6 +36963,14 @@
    "high": true
   },
   {
+   "id": "tave-94e8b55d36f16263",
+   "at": "2026-12-23T14:21:34Z",
+   "headline": "Gold Investors Face an Unexpected Inflation Twist - Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-investors-face-unexpected-inflation-142134600.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-64d2d95e8a8f0e0a",
    "at": "2026-12-23T14:24:56Z",
    "headline": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
@@ -36952,6 +36993,14 @@
    "url": "https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-da1d01bf83de2f66",
+   "at": "2026-12-23T16:32:51Z",
+   "headline": "Schwab Network on Facebook: \"It's data dump day, just two days before Christmas. Kevin Hincks breaks down November PCE, durable g\u2026\"",
+   "url": "https://www.facebook.com/schwabnetwork/posts/its-data-dump-day-just-two-days-before-christmas-kevin-hincks-breaks-down-novemb/1795972429196778",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-d3d1df16295733fe",

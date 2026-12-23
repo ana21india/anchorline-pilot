@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-23T18:54:43Z",
+ "generated_at": "2026-12-23T19:11:56Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100882.77,
+  "equity": 100908.32,
   "cash": 86610.67,
-  "cash_pct": 85.85,
-  "invested": 14272.1,
-  "return_pct": 0.883,
-  "pnl": 882.77,
-  "day_change_pct": -0.022,
+  "cash_pct": 85.83,
+  "invested": 14297.65,
+  "return_pct": 0.908,
+  "pnl": 908.32,
+  "day_change_pct": 0.004,
   "completed_trades": 36,
   "open_positions": 4,
   "win_rate": 58.3,
@@ -27,37 +27,37 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.6,
-   "value": 3360.0,
-   "weight_pct": 3.33,
-   "pnl_pct": 1.91
+   "price": 33.74,
+   "value": 3374.0,
+   "weight_pct": 3.34,
+   "pnl_pct": 2.33
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.685,
-   "value": 3405.255,
-   "weight_pct": 3.38,
-   "pnl_pct": 2.08
+   "price": 27.655,
+   "value": 3401.565,
+   "weight_pct": 3.37,
+   "pnl_pct": 1.97
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.535,
-   "value": 3942.72,
+   "price": 20.57,
+   "value": 3949.44,
    "weight_pct": 3.91,
-   "pnl_pct": -0.58
+   "pnl_pct": -0.41
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 148.505,
-   "value": 3564.12,
-   "weight_pct": 3.53,
-   "pnl_pct": 1.61
+   "price": 148.86,
+   "value": 3572.64,
+   "weight_pct": 3.54,
+   "pnl_pct": 1.85
   }
  ],
  "trades": [
@@ -73,8 +73,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 63.0,
-   "return_pct": 1.91,
+   "pnl": 77.0,
+   "return_pct": 2.33,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -123,8 +123,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 69.495,
-   "return_pct": 2.08,
+   "pnl": 65.805,
+   "return_pct": 1.97,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -466,8 +466,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 56.449992,
-   "return_pct": 1.61,
+   "pnl": 64.969992,
+   "return_pct": 1.85,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -516,8 +516,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": -23.049984,
-   "return_pct": -0.58,
+   "pnl": -16.329984,
+   "return_pct": -0.41,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -2283,6 +2283,42 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "ticker": "CSU",
+   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Constellation Software Group Acquires Hypoport B.V.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-hypoport-se-hypoport-se-sells-hypoport-b-v-ebit-contribution-of-around-7-million-expected-in-2026-1036851990",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "ticker": "ISP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intesa Sanpaolo Tender Offer for Monte dei Paschi di Siena Reaches 21.7% Acceptance",
+   "url": "https://it.marketscreener.com/notizie/mps-adesioni-all-opas-di-intesa-sanpaolo-balzano-al-21-7-ce7959dade80fe24",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "ticker": "BTE",
+   "reason": "screened out: price $3.92 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Baytex Energy Corp. Price Target Reduced",
+   "url": "https://www.moomoo.com/news/post/1008421622?futusource=news_stock_stockpagenews_news&ns_stock_id=79882096957606&report_id=1008421622&report_type=stock&src=2&stock_news_tab=news&au_cid=152281315&main_broker=WzEwMDld&client_hour_clock=24&sg_cid=152281315&user_id=152281315&channel=415&skintype=3&level=0&global_content=%7B%22promote_content%22%3A%22mm%3A1008421622%22%2C%22promote_id%22%3A21302%2C%22sub_promote_id%22%3A1%2C%22invite%22%3A152281315%7D&utm_medium=futu_niuniu_share&utm_content=web_share&utm_campaign=news&utm_term=1008421622",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-23T18:27:29Z",
    "ticker": "KAMBI",
@@ -9446,70 +9482,34 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "TONX",
-   "reason": "screened out: price $2.03 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "TON Strategy Co filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226057787/0001493152-26-057787-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "KAPA",
-   "reason": "screened out: price $1.64 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Kairos Pharma, LTD. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226057788/0001493152-26-057788-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T13:38:42Z",
-   "ticker": "CLNN",
-   "reason": "screened out: average daily traded value $0.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Clene Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040534/0001437749-26-040534-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1052,
+  "Screened out (price / liquidity)": 1055,
   "Analyst: no clear catalyst": 445,
   "Below quality threshold": 1,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 58,
-  "items_read": 6960,
+  "scans": 59,
+  "items_read": 7073,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 5274,
-   "regulatory": 1200,
+   "announcement": 5379,
+   "regulatory": 1208,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4481,
-   "benzinga_rss": 558,
+   "alpaca_fiscal.ai": 4562,
+   "benzinga_rss": 579,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 219,
-   "sec_8k": 1185,
+   "prnewswire": 221,
+   "sec_8k": 1193,
    "sec_form4": 18,
-   "tavily": 160
+   "tavily": 161
   }
  },
  "macro": [
@@ -9528,6 +9528,14 @@
    "url": "https://www.mining.com/web/gold-price-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data/",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-da1d01bf83de2f66",
+   "at": "2026-12-23T16:32:51Z",
+   "headline": "Schwab Network on Facebook: \"It's data dump day, just two days before Christmas. Kevin Hincks breaks down November PCE, durable g\u2026\"",
+   "url": "https://www.facebook.com/schwabnetwork/posts/its-data-dump-day-just-two-days-before-christmas-kevin-hincks-breaks-down-novemb/1795972429196778",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-cb8546c359f4ceaa",
@@ -9552,6 +9560,14 @@
    "url": "https://finance.yahoo.com/economy/policy/articles/traders-bet-further-fed-rate-134340104.html",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-94e8b55d36f16263",
+   "at": "2026-12-23T14:21:34Z",
+   "headline": "Gold Investors Face an Unexpected Inflation Twist - Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-investors-face-unexpected-inflation-142134600.html",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-982310cc7dec5c86",
@@ -9600,6 +9616,14 @@
    "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-8c894c4ed2e8852b",
+   "at": "2026-12-23T13:36:52Z",
+   "headline": "PCE Inflation Report Shows Core Inflation Rose to 3.4% in November",
+   "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-3271ebba9712b976",
@@ -9682,6 +9706,14 @@
    "high": false
   },
   {
+   "id": "tave-8d0a28e7938110c5",
+   "at": "2026-12-23T09:00:00Z",
+   "headline": "FX Daily Snapshot - MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-23-december-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
    "id": "tave-08972fc6eb251a97",
    "at": "2026-12-23T07:00:00Z",
    "headline": "Naughty or nice? Final US inflation print before the holidays",
@@ -9720,38 +9752,6 @@
    "url": "https://www.epi.org/blog/wage-growth-is-decelerating-this-hurts-affordability-and-means-we-dont-need-to-cool-the-labor-market",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-a485f74c7e2f5836",
-   "at": "2026-12-22T16:00:00Z",
-   "headline": "The Akron Legal News",
-   "url": "https://www.akronlegalnews.com/editorial/39506",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-38a8e9bea6c639d2",
-   "at": "2026-12-22T15:09:00Z",
-   "headline": "Is the US Economy Slowing? 4.3% in Q3, 1.5% Tracked in Q4",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/is-the-us-economy-slowing",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-0ea6763032b88133",
-   "at": "2026-12-22T14:00:00Z",
-   "headline": "To Tackle the Affordability Crisis, Congress Should Raise the Minimum Wage",
-   "url": "https://www.americanprogress.org/article/to-tackle-the-affordability-crisis-congress-should-raise-the-minimum-wage",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-7875645a49dc2559",
-   "at": "2026-12-22T11:00:00Z",
-   "headline": "United States | Growth holds up, inflation persists \u2013 Economic Research \u2013 BNP Paribas",
-   "url": "https://economic-research.bnpparibas.com/en/Articles/united-states-growth-holds-up-inflation-persists",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9773,6 +9773,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T19:11:56Z",
+   "text": "NEWS SCAN: 113 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-23T19:10:30Z",
+   "text": "ECONOMIC NEWS (high impact): Schwab Network on Facebook: \"It's data dump day, just two days before Christmas. Kevin Hincks breaks down November PCE, durable g\u2026\" - new buys pause 30 min after release"
+  },
   {
    "at": "2026-12-23T18:28:55Z",
    "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10084,14 +10092,6 @@
   {
    "at": "2026-12-18T20:26:07Z",
    "text": "TRADE CLOSED NVO [T0055]: -0.82% ($-30.08). holding limit: 3 trading days reached. source benzinga_rss trust 0.51 -> 0.49"
-  },
-  {
-   "at": "2026-12-18T20:26:07Z",
-   "text": "TRADE CLOSED ALL [T0037]: +3.65% ($+126.14). holding limit: 3 trading days reached. source prnewswire trust 0.58 -> 0.64"
-  },
-  {
-   "at": "2026-12-18T20:26:07Z",
-   "text": "SELL ORDER ARWR [T0062]: 71 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10727,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3864.33,
-   "pnl": 33.82
+   "value": 3865.3,
+   "pnl": 34.79
   },
   {
    "id": 2,
@@ -10737,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9094.66,
-   "pnl": 79.58
+   "value": 9096.97,
+   "pnl": 81.89
   },
   {
    "id": 3,
@@ -10747,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8650.93,
-   "pnl": 75.7
+   "value": 8653.12,
+   "pnl": 77.89
   },
   {
    "id": 4,
@@ -10757,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11182.1,
-   "pnl": 97.85
+   "value": 11184.93,
+   "pnl": 100.68
   },
   {
    "id": 5,
@@ -10767,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5306.65,
-   "pnl": 46.44
+   "value": 5307.99,
+   "pnl": 47.78
   },
   {
    "id": 6,
@@ -10777,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5171.98,
-   "pnl": 45.26
+   "value": 5173.29,
+   "pnl": 46.57
   },
   {
    "id": 7,
@@ -10787,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9370.98,
-   "pnl": 82.0
+   "value": 9373.35,
+   "pnl": 84.37
   },
   {
    "id": 8,
@@ -10797,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8707.18,
-   "pnl": 76.19
+   "value": 8709.39,
+   "pnl": 78.4
   },
   {
    "id": 9,
@@ -10807,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5586.47,
-   "pnl": 48.88
+   "value": 5587.89,
+   "pnl": 50.3
   },
   {
    "id": 10,
@@ -10817,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8933.54,
-   "pnl": 78.17
+   "value": 8935.8,
+   "pnl": 80.43
   },
   {
    "id": 11,
@@ -10827,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6408.96,
-   "pnl": 56.08
+   "value": 6410.58,
+   "pnl": 57.7
   },
   {
    "id": 12,
@@ -10837,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9752.51,
-   "pnl": 85.34
+   "value": 9754.98,
+   "pnl": 87.81
   },
   {
    "id": 13,
@@ -10847,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3965.91,
-   "pnl": 34.7
+   "value": 3966.92,
+   "pnl": 35.71
   },
   {
    "id": 14,
@@ -10857,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4886.57,
-   "pnl": 42.76
+   "value": 4887.81,
+   "pnl": 44.0
   }
  ],
  "equity_curve": [
@@ -14981,58 +14981,63 @@
    "t": "2026-12-23T18:54:43Z",
    "equity": 100882.77,
    "spy": 732.835
+  },
+  {
+   "t": "2026-12-23T19:11:56Z",
+   "equity": 100908.32,
+   "spy": 732.98
   }
  ],
  "errors": [
   {
-   "at": "2026-12-23T18:28:18Z",
+   "at": "2026-12-23T19:11:01Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:28:24Z",
+   "at": "2026-12-23T19:11:07Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:28:30Z",
+   "at": "2026-12-23T19:11:13Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:28:36Z",
+   "at": "2026-12-23T19:11:19Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:28:42Z",
+   "at": "2026-12-23T19:11:25Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:28:48Z",
+   "at": "2026-12-23T19:11:31Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:28:55Z",
+   "at": "2026-12-23T19:11:38Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:47:05Z",
-   "where": "news:nasdaq_com",
-   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   "at": "2026-12-23T19:11:44Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:47:05Z",
-   "where": "news:globenewswire",
-   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "at": "2026-12-23T19:11:50Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-23T18:47:21Z",
-   "where": "llm:held_news_review",
-   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "at": "2026-12-23T19:11:56Z",
+   "where": "llm:signal_scan",
+   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
