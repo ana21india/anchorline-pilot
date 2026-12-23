@@ -1,62 +1,43 @@
 {
- "generated_at": "2026-12-23T20:20:40Z",
+ "generated_at": "2026-12-23T20:34:52Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100907.91,
-  "cash": 97326.07,
-  "cash_pct": 96.45,
-  "invested": 3581.84,
-  "return_pct": 0.908,
-  "pnl": 907.91,
-  "day_change_pct": 0.003,
-  "completed_trades": 37,
-  "open_positions": 3,
-  "win_rate": 59.5,
-  "realized_pnl": 797.73,
+  "equity": 100904.83,
+  "cash": 100904.83,
+  "cash_pct": 100.0,
+  "invested": 0.0,
+  "return_pct": 0.905,
+  "pnl": 904.83,
+  "day_change_pct": 0.0,
+  "completed_trades": 40,
+  "open_positions": 0,
+  "win_rate": 60.0,
+  "realized_pnl": 907.52,
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-23",
   "total_cost_usd": 1.5379
  },
- "positions": [
-  {
-   "symbol": "ARQT",
-   "qty": 100.0,
-   "avg_entry": 32.97,
-   "price": 33.6,
-   "value": 3360.0,
-   "weight_pct": 3.33,
-   "pnl_pct": 1.91
-  },
-  {
-   "symbol": "INVH",
-   "qty": 8.0,
-   "avg_entry": 27.12,
-   "price": 27.73,
-   "value": 221.84,
-   "weight_pct": 0.22,
-   "pnl_pct": 2.25
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "id": "T0077",
    "ticker": "ARQT",
-   "status": "exit_pending",
+   "status": "closed",
    "signal_at": "2026-12-21T15:18:08Z",
    "entry_session": "2026-12-21",
    "qty": 100.0,
    "entry_price": 32.97,
-   "exit_price": null,
+   "exit_price": 33.57,
    "exit_reason": "holding limit: 3 trading days reached",
-   "closed_at": null,
+   "closed_at": "2026-12-23T20:34:52Z",
    "deadline": "2026-12-23",
-   "pnl": 63.0,
-   "return_pct": 1.91,
+   "pnl": 60.0,
+   "return_pct": 1.82,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -87,7 +68,7 @@
     "ok cash after order ~$73,143 (reserve $10,090, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source alpaca_fiscal.ai trust 0.48 -> 0.53",
    "trims": [],
    "order_ids": [
     "22981868-57b0-47d1-913c-b15f19114bce",
@@ -97,17 +78,17 @@
   {
    "id": "T0076",
    "ticker": "INVH",
-   "status": "exit_pending",
+   "status": "closed",
    "signal_at": "2026-12-21T15:18:08Z",
    "entry_session": "2026-12-21",
    "qty": 123.0,
    "entry_price": 27.12,
-   "exit_price": null,
+   "exit_price": 27.72,
    "exit_reason": "holding limit: 3 trading days reached",
-   "closed_at": null,
+   "closed_at": "2026-12-23T20:34:52Z",
    "deadline": "2026-12-23",
-   "pnl": 4.88,
-   "return_pct": 2.25,
+   "pnl": 73.8,
+   "return_pct": 2.212,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -137,7 +118,7 @@
     "ok cash after order ~$76,431 (reserve $10,090, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source alpaca_fiscal.ai trust 0.43 -> 0.48",
    "trims": [],
    "order_ids": [
     "6bb47f99-f916-4261-aaf8-af9990fea9ec",
@@ -492,17 +473,17 @@
   {
    "id": "T0068",
    "ticker": "NESR",
-   "status": "exit_pending",
+   "status": "closed",
    "signal_at": "2026-12-21T13:38:08Z",
    "entry_session": "2026-12-21",
    "qty": 192.0,
    "entry_price": 20.655052,
-   "exit_price": null,
+   "exit_price": 20.53,
    "exit_reason": "holding limit: 3 trading days reached",
-   "closed_at": null,
+   "closed_at": "2026-12-23T20:34:52Z",
    "deadline": "2026-12-23",
-   "pnl": null,
-   "return_pct": null,
+   "pnl": -24.01,
+   "return_pct": -0.605,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -532,7 +513,7 @@
     "ok cash after order ~$97,023 (reserve $10,096, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source prnewswire trust 0.65 -> 0.64",
    "trims": [],
    "order_ids": [
     "d0c02d5e-8921-49d1-bba8-775d19459bbf",
@@ -9760,6 +9741,18 @@
  ],
  "alerts": [
   {
+   "at": "2026-12-23T20:34:52Z",
+   "text": "TRADE CLOSED ARQT [T0077]: +1.82% ($+60.00). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.48 -> 0.53"
+  },
+  {
+   "at": "2026-12-23T20:34:52Z",
+   "text": "TRADE CLOSED INVH [T0076]: +2.21% ($+73.80). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.43 -> 0.48"
+  },
+  {
+   "at": "2026-12-23T20:34:52Z",
+   "text": "TRADE CLOSED NESR [T0068]: -0.60% ($-24.01). holding limit: 3 trading days reached. source prnewswire trust 0.65 -> 0.64"
+  },
+  {
    "at": "2026-12-23T20:20:39Z",
    "text": "TRADE CLOSED VST [T0069]: +2.23% ($+78.17). holding limit: 3 trading days reached. source benzinga_rss trust 0.57 -> 0.62"
   },
@@ -10066,18 +10059,6 @@
   {
    "at": "2026-12-18T20:40:15Z",
    "text": "TRADE CLOSED EXK [T0040]: +4.12% ($+163.88). holding limit: 3 trading days reached. source tavily trust 0.52 -> 0.59"
-  },
-  {
-   "at": "2026-12-18T20:40:15Z",
-   "text": "TRADE CLOSED CTAS [T0039]: +0.68% ($+27.18). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.54 -> 0.56"
-  },
-  {
-   "at": "2026-12-18T20:40:14Z",
-   "text": "TRADE CLOSED ACN [T0035]: +1.86% ($+65.36). holding limit: 3 trading days reached. source benzinga_rss trust 0.49 -> 0.53"
-  },
-  {
-   "at": "2026-12-18T20:40:14Z",
-   "text": "TRADE CLOSED EWBC [T0019]: +4.93% ($+150.08). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.47 -> 0.54"
   }
  ],
  "sources": {
@@ -10098,11 +10079,11 @@
    "history": []
   },
   "prnewswire": {
-   "trust": 0.6527,
+   "trust": 0.6368,
    "prior": 0.5,
    "wins": 3,
-   "losses": 1,
-   "trades": 4,
+   "losses": 2,
+   "trades": 5,
    "history": [
     {
      "at": "2026-12-18T17:20:38Z",
@@ -10135,6 +10116,14 @@
      "return_pct": 3.591,
      "old": 0.5861,
      "new": 0.6527
+    },
+    {
+     "at": "2026-12-23T20:34:52Z",
+     "trade_id": "T0068",
+     "ticker": "NESR",
+     "return_pct": -0.605,
+     "old": 0.6527,
+     "new": 0.6368
     }
    ]
   },
@@ -10277,11 +10266,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4315,
+   "trust": 0.525,
    "prior": 0.5,
-   "wins": 11,
+   "wins": 13,
    "losses": 10,
-   "trades": 21,
+   "trades": 23,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -10450,6 +10439,22 @@
      "return_pct": 5.913,
      "old": 0.3545,
      "new": 0.4315
+    },
+    {
+     "at": "2026-12-23T20:34:52Z",
+     "trade_id": "T0076",
+     "ticker": "INVH",
+     "return_pct": 2.212,
+     "old": 0.4315,
+     "new": 0.4817
+    },
+    {
+     "at": "2026-12-23T20:34:52Z",
+     "trade_id": "T0077",
+     "ticker": "ARQT",
+     "return_pct": 1.82,
+     "old": 0.4817,
+     "new": 0.525
     }
    ]
   }
@@ -10721,8 +10726,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3865.29,
-   "pnl": 34.78
+   "value": 3865.17,
+   "pnl": 34.66
   },
   {
    "id": 2,
@@ -10731,8 +10736,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9096.93,
-   "pnl": 81.85
+   "value": 9096.65,
+   "pnl": 81.57
   },
   {
    "id": 3,
@@ -10741,8 +10746,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8653.08,
-   "pnl": 77.85
+   "value": 8652.82,
+   "pnl": 77.59
   },
   {
    "id": 4,
@@ -10751,8 +10756,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11184.88,
-   "pnl": 100.63
+   "value": 11184.54,
+   "pnl": 100.29
   },
   {
    "id": 5,
@@ -10761,8 +10766,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5307.97,
-   "pnl": 47.76
+   "value": 5307.81,
+   "pnl": 47.6
   },
   {
    "id": 6,
@@ -10771,8 +10776,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5173.27,
-   "pnl": 46.55
+   "value": 5173.11,
+   "pnl": 46.39
   },
   {
    "id": 7,
@@ -10781,8 +10786,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9373.31,
-   "pnl": 84.33
+   "value": 9373.03,
+   "pnl": 84.05
   },
   {
    "id": 8,
@@ -10791,8 +10796,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8709.35,
-   "pnl": 78.36
+   "value": 8709.09,
+   "pnl": 78.1
   },
   {
    "id": 9,
@@ -10801,8 +10806,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5587.87,
-   "pnl": 50.28
+   "value": 5587.69,
+   "pnl": 50.1
   },
   {
    "id": 10,
@@ -10811,8 +10816,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8935.77,
-   "pnl": 80.4
+   "value": 8935.5,
+   "pnl": 80.13
   },
   {
    "id": 11,
@@ -10821,8 +10826,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6410.56,
-   "pnl": 57.68
+   "value": 6410.36,
+   "pnl": 57.48
   },
   {
    "id": 12,
@@ -10831,8 +10836,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9754.94,
-   "pnl": 87.77
+   "value": 9754.64,
+   "pnl": 87.47
   },
   {
    "id": 13,
@@ -10841,8 +10846,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3966.9,
-   "pnl": 35.69
+   "value": 3966.78,
+   "pnl": 35.57
   },
   {
    "id": 14,
@@ -10851,8 +10856,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4887.79,
-   "pnl": 43.98
+   "value": 4887.64,
+   "pnl": 43.83
   }
  ],
  "equity_curve": [
@@ -15005,6 +15010,11 @@
    "t": "2026-12-23T20:20:40Z",
    "equity": 100907.91,
    "spy": 733.08
+  },
+  {
+   "t": "2026-12-23T20:34:52Z",
+   "equity": 100904.83,
+   "spy": 733.15
   }
  ],
  "errors": [

@@ -3489,7 +3489,7 @@
   {
    "id": "T0068",
    "ticker": "NESR",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-21T13:38:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3531,7 +3531,7 @@
     "submitted_at": "2026-12-21T14:33:51Z",
     "session_date": "2026-12-21",
     "qty_filled": 192.0,
-    "qty_held": 192.0,
+    "qty_held": 0.0,
     "price": 20.655052,
     "filled_at": "2026-12-21T14:37:41.839803323Z"
    },
@@ -3540,13 +3540,20 @@
     "client_order_id": "anc-s-NESR-T0068-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-23T20:20:39Z",
-    "qty": 192
+    "qty": 192,
+    "price": 20.53,
+    "filled_qty": 192.0,
+    "filled_at": "2026-12-23T20:20:39.922583225Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -24.01,
    "deadline_date": "2026-12-23",
    "deadline_at_entry": "2026-12-23",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -0.605,
+   "closed_at": "2026-12-23T20:34:52Z",
+   "closed_session": "2026-12-23",
+   "learning": "source prnewswire trust 0.65 -> 0.64"
   },
   {
    "id": "T0069",
@@ -3983,7 +3990,7 @@
   {
    "id": "T0076",
    "ticker": "INVH",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4025,7 +4032,7 @@
     "submitted_at": "2026-12-21T15:18:10Z",
     "session_date": "2026-12-21",
     "qty_filled": 123.0,
-    "qty_held": 123.0,
+    "qty_held": 0.0,
     "price": 27.12,
     "filled_at": "2026-12-21T15:18:10.635983946Z"
    },
@@ -4034,18 +4041,25 @@
     "client_order_id": "anc-s-INVH-T0076-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-23T20:20:39Z",
-    "qty": 123
+    "qty": 123,
+    "price": 27.72,
+    "filled_qty": 123.0,
+    "filled_at": "2026-12-23T20:20:40.522547154Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 73.8,
    "deadline_date": "2026-12-23",
    "deadline_at_entry": "2026-12-23",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 2.212,
+   "closed_at": "2026-12-23T20:34:52Z",
+   "closed_session": "2026-12-23",
+   "learning": "source alpaca_fiscal.ai trust 0.43 -> 0.48"
   },
   {
    "id": "T0077",
    "ticker": "ARQT",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -4088,7 +4102,7 @@
     "submitted_at": "2026-12-21T15:18:10Z",
     "session_date": "2026-12-21",
     "qty_filled": 100.0,
-    "qty_held": 100.0,
+    "qty_held": 0.0,
     "price": 32.97,
     "filled_at": "2026-12-21T15:18:12.309389705Z"
    },
@@ -4097,13 +4111,20 @@
     "client_order_id": "anc-s-ARQT-T0077-1",
     "reason": "holding limit: 3 trading days reached",
     "submitted_at": "2026-12-23T20:20:39Z",
-    "qty": 100
+    "qty": 100,
+    "price": 33.57,
+    "filled_qty": 100.0,
+    "filled_at": "2026-12-23T20:20:40.767099609Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": 60.0,
    "deadline_date": "2026-12-23",
    "deadline_at_entry": "2026-12-23",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": 1.82,
+   "closed_at": "2026-12-23T20:34:52Z",
+   "closed_session": "2026-12-23",
+   "learning": "source alpaca_fiscal.ai trust 0.48 -> 0.53"
   },
   {
    "id": "T0078",
@@ -20810,11 +20831,11 @@
    "history": []
   },
   "prnewswire": {
-   "trust": 0.6527,
+   "trust": 0.6368,
    "prior": 0.5,
    "wins": 3,
-   "losses": 1,
-   "trades": 4,
+   "losses": 2,
+   "trades": 5,
    "history": [
     {
      "at": "2026-12-18T17:20:38Z",
@@ -20847,6 +20868,14 @@
      "return_pct": 3.591,
      "old": 0.5861,
      "new": 0.6527
+    },
+    {
+     "at": "2026-12-23T20:34:52Z",
+     "trade_id": "T0068",
+     "ticker": "NESR",
+     "return_pct": -0.605,
+     "old": 0.6527,
+     "new": 0.6368
     }
    ]
   },
@@ -20989,11 +21018,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4315,
+   "trust": 0.525,
    "prior": 0.5,
-   "wins": 11,
+   "wins": 13,
    "losses": 10,
-   "trades": 21,
+   "trades": 23,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -21162,6 +21191,22 @@
      "return_pct": 5.913,
      "old": 0.3545,
      "new": 0.4315
+    },
+    {
+     "at": "2026-12-23T20:34:52Z",
+     "trade_id": "T0076",
+     "ticker": "INVH",
+     "return_pct": 2.212,
+     "old": 0.4315,
+     "new": 0.4817
+    },
+    {
+     "at": "2026-12-23T20:34:52Z",
+     "trade_id": "T0077",
+     "ticker": "ARQT",
+     "return_pct": 1.82,
+     "old": 0.4817,
+     "new": 0.525
     }
    ]
   }
@@ -30648,6 +30693,14 @@
    "positions": 2,
    "open": true,
    "spy": 733.08
+  },
+  {
+   "at": "2026-12-23T20:34:52Z",
+   "equity": 100904.83,
+   "cash": 100904.83,
+   "positions": 0,
+   "open": true,
+   "spy": 733.15
   }
  ],
  "news_seen": {
@@ -33808,7 +33861,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T19:51:42Z",
-  "last_tick_at": "2026-12-23T20:20:40Z",
+  "last_tick_at": "2026-12-23T20:34:52Z",
   "trade_seq": 82,
   "errors": [
    {
@@ -36679,6 +36732,18 @@
   {
    "at": "2026-12-23T20:20:39Z",
    "text": "TRADE CLOSED VST [T0069]: +2.23% ($+78.17). holding limit: 3 trading days reached. source benzinga_rss trust 0.57 -> 0.62"
+  },
+  {
+   "at": "2026-12-23T20:34:52Z",
+   "text": "TRADE CLOSED NESR [T0068]: -0.60% ($-24.01). holding limit: 3 trading days reached. source prnewswire trust 0.65 -> 0.64"
+  },
+  {
+   "at": "2026-12-23T20:34:52Z",
+   "text": "TRADE CLOSED INVH [T0076]: +2.21% ($+73.80). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.43 -> 0.48"
+  },
+  {
+   "at": "2026-12-23T20:34:52Z",
+   "text": "TRADE CLOSED ARQT [T0077]: +1.82% ($+60.00). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.48 -> 0.53"
   }
  ],
  "macro": [
