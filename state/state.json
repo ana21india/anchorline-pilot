@@ -3823,7 +3823,7 @@
   {
    "id": "T0074",
    "ticker": "NTRA",
-   "status": "exit_pending",
+   "status": "closed",
    "created_at": "2026-12-21T15:18:08Z",
    "session_date": "2026-12-21",
    "news": {
@@ -3866,7 +3866,7 @@
     "submitted_at": "2026-12-21T15:18:09Z",
     "session_date": "2026-12-21",
     "qty_filled": 11.0,
-    "qty_held": 11.0,
+    "qty_held": 0.0,
     "price": 324.04,
     "filled_at": "2026-12-21T15:18:12.734183157Z"
    },
@@ -3875,13 +3875,20 @@
     "client_order_id": "anc-s-NTRA-T0074-1",
     "reason": "stop-loss hit (-4.3%)",
     "submitted_at": "2026-12-23T15:06:13Z",
-    "qty": 11
+    "qty": 11,
+    "price": 309.85,
+    "filled_qty": 11.0,
+    "filled_at": "2026-12-23T15:06:14.698021809Z"
    },
    "trims": [],
-   "realized_pnl": 0.0,
+   "realized_pnl": -156.09,
    "deadline_date": "2026-12-23",
    "deadline_at_entry": "2026-12-23",
-   "sell_n": 1
+   "sell_n": 1,
+   "return_pct": -4.379,
+   "closed_at": "2026-12-23T15:20:30Z",
+   "closed_session": "2026-12-23",
+   "learning": "source alpaca_fiscal.ai trust 0.43 -> 0.35"
   },
   {
    "id": "T0075",
@@ -20925,11 +20932,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4263,
+   "trust": 0.3545,
    "prior": 0.5,
    "wins": 10,
-   "losses": 9,
-   "trades": 19,
+   "losses": 10,
+   "trades": 20,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -21082,6 +21089,14 @@
      "return_pct": -4.503,
      "old": 0.4987,
      "new": 0.4263
+    },
+    {
+     "at": "2026-12-23T15:20:30Z",
+     "trade_id": "T0074",
+     "ticker": "NTRA",
+     "return_pct": -4.379,
+     "old": 0.4263,
+     "new": 0.3545
     }
    ]
   }
@@ -30384,6 +30399,14 @@
    "positions": 6,
    "open": true,
    "spy": 730.105
+  },
+  {
+   "at": "2026-12-23T15:22:03Z",
+   "equity": 100711.27,
+   "cash": 82857.74,
+   "positions": 5,
+   "open": true,
+   "spy": 728.86
   }
  ],
  "news_seen": {
@@ -33446,24 +33469,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T14:52:00Z",
-  "last_tick_at": "2026-12-23T15:06:14Z",
+  "last_tick_at": "2026-12-23T15:22:03Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-22T19:35:47Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T19:35:53Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T19:35:59Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-22T19:36:05Z",
     "where": "llm:signal_scan",
@@ -33698,6 +33706,21 @@
     "at": "2026-12-23T14:54:34Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T15:21:27Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T15:21:27Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T15:22:01Z",
+    "where": "llm:held_news_review",
+    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
   "screened_out": 2107,
@@ -33728,7 +33751,7 @@
    }
   },
   "digest_upto": "2026-12-22T21:14:07Z",
-  "last_held_news_at": "2026-12-23T14:37:37Z",
+  "last_held_news_at": "2026-12-23T15:20:30Z",
   "orphans": {}
  },
  "scans": [
@@ -36029,25 +36052,17 @@
   {
    "at": "2026-12-23T15:06:13Z",
    "text": "SELL ORDER NTRA [T0074]: 11 sh. Reason: stop-loss hit (-4.3%)"
+  },
+  {
+   "at": "2026-12-23T15:20:30Z",
+   "text": "TRADE CLOSED NTRA [T0074]: -4.38% ($-156.09). stop-loss hit (-4.3%). source alpaca_fiscal.ai trust 0.43 -> 0.35"
+  },
+  {
+   "at": "2026-12-23T15:21:55Z",
+   "text": "ECONOMIC NEWS (high impact): PCE vs CPI: Why the Fed Uses PCE Inflation (2026 Guide) - new buys pause 30 min after release"
   }
  ],
  "macro": [
-  {
-   "id": "tave-b5169329b47e1293",
-   "at": "2026-12-18T09:00:00Z",
-   "headline": "Polymarket Puts 82.5% Odds on a January Fed Rate Hike",
-   "url": "https://financefeeds.com/fed-hike-in-january-polymarket-bettors-put-the-probability-at-82-5",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-9c86ace46f5d57c0",
-   "at": "2026-12-18T09:00:00Z",
-   "headline": "Asia FX Weekly",
-   "url": "https://www.mufgresearch.com/fx/asia-fx-weekly-18-december-2026",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-7800bb86738941b4",
    "at": "2026-12-18T10:00:00Z",
@@ -36417,6 +36432,14 @@
    "high": false
   },
   {
+   "id": "tave-4f623a2d9732a276",
+   "at": "2026-12-22T21:57:57Z",
+   "headline": "CPI and Jobs Report Dates 2027: Full Release Schedule | The Boston Report",
+   "url": "https://thebostonreport.com/business-finance/cpi-jobs-report-dates-2027",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-08972fc6eb251a97",
    "at": "2026-12-23T07:00:00Z",
    "headline": "Naughty or nice? Final US inflation print before the holidays",
@@ -36479,6 +36502,14 @@
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-6fcc545bf9e1876a",
+   "at": "2026-12-23T13:04:36Z",
+   "headline": "PCE vs CPI: Why the Fed Uses PCE Inflation (2026 Guide)",
+   "url": "https://stablecoininsider.org/pce-vs-cpi",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-73258f2f987cf2b1",

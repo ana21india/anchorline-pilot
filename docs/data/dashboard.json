@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-23T15:06:14Z",
+ "generated_at": "2026-12-23T15:22:03Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
   "initial_capital": 100000
  },
  "summary": {
-  "equity": 100831.75,
-  "cash": 79449.39,
-  "cash_pct": 78.79,
-  "invested": 21382.36,
-  "return_pct": 0.832,
-  "pnl": 831.75,
-  "day_change_pct": -0.072,
-  "completed_trades": 34,
-  "open_positions": 6,
-  "win_rate": 58.8,
-  "realized_pnl": 666.13,
+  "equity": 100711.27,
+  "cash": 82857.74,
+  "cash_pct": 82.27,
+  "invested": 17853.53,
+  "return_pct": 0.711,
+  "pnl": 711.27,
+  "day_change_pct": -0.192,
+  "completed_trades": 35,
+  "open_positions": 5,
+  "win_rate": 57.1,
+  "realized_pnl": 510.04,
   "target_trades": 20,
   "market_open": true,
   "session_date": "2026-12-23",
@@ -27,55 +27,46 @@
    "symbol": "ARQT",
    "qty": 100.0,
    "avg_entry": 32.97,
-   "price": 33.1,
-   "value": 3310.0,
-   "weight_pct": 3.28,
-   "pnl_pct": 0.39
+   "price": 32.61,
+   "value": 3261.0,
+   "weight_pct": 3.24,
+   "pnl_pct": -1.09
   },
   {
    "symbol": "INVH",
    "qty": 123.0,
    "avg_entry": 27.12,
-   "price": 27.52,
-   "value": 3384.96,
-   "weight_pct": 3.36,
-   "pnl_pct": 1.47
+   "price": 27.595,
+   "value": 3394.185,
+   "weight_pct": 3.37,
+   "pnl_pct": 1.75
   },
   {
    "symbol": "NESR",
    "qty": 192.0,
    "avg_entry": 20.655052,
-   "price": 20.735,
-   "value": 3981.12,
-   "weight_pct": 3.95,
-   "pnl_pct": 0.39
-  },
-  {
-   "symbol": "NTRA",
-   "qty": 11.0,
-   "avg_entry": 324.04,
-   "price": 310.105,
-   "value": 3411.155,
-   "weight_pct": 3.38,
-   "pnl_pct": -4.3
+   "price": 20.39,
+   "value": 3914.88,
+   "weight_pct": 3.89,
+   "pnl_pct": -1.28
   },
   {
    "symbol": "PS",
    "qty": 97.0,
    "avg_entry": 36.53,
-   "price": 38.0,
-   "value": 3686.0,
-   "weight_pct": 3.66,
-   "pnl_pct": 4.02
+   "price": 37.62,
+   "value": 3649.14,
+   "weight_pct": 3.62,
+   "pnl_pct": 2.98
   },
   {
    "symbol": "VST",
    "qty": 24.0,
    "avg_entry": 146.152917,
-   "price": 150.38,
-   "value": 3609.12,
-   "weight_pct": 3.58,
-   "pnl_pct": 2.89
+   "price": 151.43,
+   "value": 3634.32,
+   "weight_pct": 3.61,
+   "pnl_pct": 3.61
   }
  ],
  "trades": [
@@ -91,8 +82,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 13.0,
-   "return_pct": 0.39,
+   "pnl": -36.0,
+   "return_pct": -1.09,
    "confidence": 0.6,
    "trust": 0.5703,
    "score": 0.6844,
@@ -141,8 +132,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 49.2,
-   "return_pct": 1.47,
+   "pnl": 58.425,
+   "return_pct": 1.75,
    "confidence": 0.62,
    "trust": 0.5703,
    "score": 0.7072,
@@ -190,8 +181,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 142.59,
-   "return_pct": 4.02,
+   "pnl": 105.73,
+   "return_pct": 2.98,
    "confidence": 0.7,
    "trust": 0.5703,
    "score": 0.7984,
@@ -230,17 +221,17 @@
   {
    "id": "T0074",
    "ticker": "NTRA",
-   "status": "exit_pending",
+   "status": "closed",
    "signal_at": "2026-12-21T15:18:08Z",
    "entry_session": "2026-12-21",
    "qty": 11.0,
    "entry_price": 324.04,
-   "exit_price": null,
+   "exit_price": 309.85,
    "exit_reason": "stop-loss hit (-4.3%)",
-   "closed_at": null,
+   "closed_at": "2026-12-23T15:20:30Z",
    "deadline": "2026-12-23",
-   "pnl": -153.285,
-   "return_pct": -4.3,
+   "pnl": -156.09,
+   "return_pct": -4.379,
    "confidence": 0.72,
    "trust": 0.5703,
    "score": 0.8212,
@@ -271,7 +262,7 @@
     "ok cash after order ~$83,301 (reserve $10,090, no margin)"
    ],
    "note": null,
-   "learning": null,
+   "learning": "source alpaca_fiscal.ai trust 0.43 -> 0.35",
    "trims": [],
    "order_ids": [
     "bf32200f-93a4-4867-b47a-951be4e838e3",
@@ -483,8 +474,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 101.449992,
-   "return_pct": 2.89,
+   "pnl": 126.649992,
+   "return_pct": 3.61,
    "confidence": 0.72,
    "trust": 0.5665,
    "score": 0.8158,
@@ -533,8 +524,8 @@
    "exit_reason": null,
    "closed_at": null,
    "deadline": "2026-12-23",
-   "pnl": 15.350016,
-   "return_pct": 0.39,
+   "pnl": -50.889984,
+   "return_pct": -1.28,
    "confidence": 0.75,
    "trust": 0.6527,
    "score": 0.979,
@@ -9563,6 +9554,14 @@
    "high": true
   },
   {
+   "id": "tave-6fcc545bf9e1876a",
+   "at": "2026-12-23T13:04:36Z",
+   "headline": "PCE vs CPI: Why the Fed Uses PCE Inflation (2026 Guide)",
+   "url": "https://stablecoininsider.org/pce-vs-cpi",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-e9d6fe63fc5bbe6b",
    "at": "2026-12-23T12:56:51Z",
    "headline": "Gold holds steady ahead of key US inflation data - Kitco",
@@ -9625,6 +9624,14 @@
    "url": "https://www.fxstreet.com/analysis/naughty-or-nice-final-us-inflation-print-before-the-holidays-202612230646",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-4f623a2d9732a276",
+   "at": "2026-12-22T21:57:57Z",
+   "headline": "CPI and Jobs Report Dates 2027: Full Release Schedule | The Boston Report",
+   "url": "https://thebostonreport.com/business-finance/cpi-jobs-report-dates-2027",
+   "source": "tavily_econ",
+   "high": true
   },
   {
    "id": "tave-7020795a896093b0",
@@ -9753,22 +9760,6 @@
    "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-a591165a9eba272c",
-   "at": "2026-12-21T07:30:39Z",
-   "headline": "Baazex_ Official on Instagram: \"Your economic calendar for Christmas week \ud83c\udf84\ud83d\udcc5 US Core PCE, GDP & durable goods Wed 5:30 PM Dubai, plu\u2026\"",
-   "url": "https://www.instagram.com/p/DhM8hVMlmCu",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-2e1cf76599573292",
-   "at": "2026-12-21T07:00:29Z",
-   "headline": "Reuters on Facebook: \"Gold holds steady as markets await inflation data for Fed rate clues Click the link in the comments \u2026\"",
-   "url": "https://www.facebook.com/Reuters/posts/gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues-click-the-l/1778720204118704",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9790,6 +9781,14 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T15:21:55Z",
+   "text": "ECONOMIC NEWS (high impact): PCE vs CPI: Why the Fed Uses PCE Inflation (2026 Guide) - new buys pause 30 min after release"
+  },
+  {
+   "at": "2026-12-23T15:20:30Z",
+   "text": "TRADE CLOSED NTRA [T0074]: -4.38% ($-156.09). stop-loss hit (-4.3%). source alpaca_fiscal.ai trust 0.43 -> 0.35"
+  },
   {
    "at": "2026-12-23T15:06:13Z",
    "text": "SELL ORDER NTRA [T0074]: 11 sh. Reason: stop-loss hit (-4.3%)"
@@ -10101,14 +10100,6 @@
   {
    "at": "2026-12-18T20:26:06Z",
    "text": "SELL ORDER ALL [T0037]: 14 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:06Z",
-   "text": "SELL ORDER ACN [T0035]: 16 sh. Reason: holding limit: 3 trading days reached"
-  },
-  {
-   "at": "2026-12-18T20:26:06Z",
-   "text": "SELL ORDER EWBC [T0019]: 28 sh. Reason: holding limit: 3 trading days reached"
   }
  ],
  "sources": {
@@ -10300,11 +10291,11 @@
    "history": []
   },
   "alpaca_fiscal.ai": {
-   "trust": 0.4263,
+   "trust": 0.3545,
    "prior": 0.5,
    "wins": 10,
-   "losses": 9,
-   "trades": 19,
+   "losses": 10,
+   "trades": 20,
    "history": [
     {
      "at": "2026-12-16T14:39:55Z",
@@ -10457,6 +10448,14 @@
      "return_pct": -4.503,
      "old": 0.4987,
      "new": 0.4263
+    },
+    {
+     "at": "2026-12-23T15:20:30Z",
+     "trade_id": "T0074",
+     "ticker": "NTRA",
+     "return_pct": -4.379,
+     "old": 0.4263,
+     "new": 0.3545
     }
    ]
   }
@@ -10728,8 +10727,8 @@
    "contact_name": "Meenakshi Subramaniam",
    "contact_email": "family01@anchorline-demo.example",
    "share_pct": 3.831,
-   "value": 3862.37,
-   "pnl": 31.86
+   "value": 3857.76,
+   "pnl": 27.25
   },
   {
    "id": 2,
@@ -10738,8 +10737,8 @@
    "contact_name": "Rajan Pillai",
    "contact_email": "family02@anchorline-demo.example",
    "share_pct": 9.015,
-   "value": 9090.06,
-   "pnl": 74.98
+   "value": 9079.2,
+   "pnl": 64.12
   },
   {
    "id": 3,
@@ -10748,8 +10747,8 @@
    "contact_name": "Kavitha Raghunathan",
    "contact_email": "family03@anchorline-demo.example",
    "share_pct": 8.575,
-   "value": 8646.55,
-   "pnl": 71.32
+   "value": 8636.22,
+   "pnl": 60.99
   },
   {
    "id": 4,
@@ -10758,8 +10757,8 @@
    "contact_name": "Suresh Balakrishnan",
    "contact_email": "family04@anchorline-demo.example",
    "share_pct": 11.084,
-   "value": 11176.44,
-   "pnl": 92.19
+   "value": 11163.09,
+   "pnl": 78.84
   },
   {
    "id": 5,
@@ -10768,8 +10767,8 @@
    "contact_name": "Lakshmi Narayanan",
    "contact_email": "family05@anchorline-demo.example",
    "share_pct": 5.26,
-   "value": 5303.96,
-   "pnl": 43.75
+   "value": 5297.62,
+   "pnl": 37.41
   },
   {
    "id": 6,
@@ -10778,8 +10777,8 @@
    "contact_name": "Venkatesh Iyer",
    "contact_email": "family06@anchorline-demo.example",
    "share_pct": 5.127,
-   "value": 5169.36,
-   "pnl": 42.64
+   "value": 5163.18,
+   "pnl": 36.46
   },
   {
    "id": 7,
@@ -10788,8 +10787,8 @@
    "contact_name": "Anitha Chandran",
    "contact_email": "family07@anchorline-demo.example",
    "share_pct": 9.289,
-   "value": 9366.24,
-   "pnl": 77.26
+   "value": 9355.05,
+   "pnl": 66.07
   },
   {
    "id": 8,
@@ -10798,8 +10797,8 @@
    "contact_name": "Ramesh Gounder",
    "contact_email": "family08@anchorline-demo.example",
    "share_pct": 8.631,
-   "value": 8702.78,
-   "pnl": 71.79
+   "value": 8692.38,
+   "pnl": 61.39
   },
   {
    "id": 9,
@@ -10808,8 +10807,8 @@
    "contact_name": "Priya Sundaram",
    "contact_email": "family09@anchorline-demo.example",
    "share_pct": 5.538,
-   "value": 5583.65,
-   "pnl": 46.06
+   "value": 5576.98,
+   "pnl": 39.39
   },
   {
    "id": 10,
@@ -10818,8 +10817,8 @@
    "contact_name": "Mohan Krishnan",
    "contact_email": "family10@anchorline-demo.example",
    "share_pct": 8.855,
-   "value": 8929.03,
-   "pnl": 73.66
+   "value": 8918.36,
+   "pnl": 62.99
   },
   {
    "id": 11,
@@ -10828,8 +10827,8 @@
    "contact_name": "Deepa Natarajan",
    "contact_email": "family11@anchorline-demo.example",
    "share_pct": 6.353,
-   "value": 6405.72,
-   "pnl": 52.84
+   "value": 6398.07,
+   "pnl": 45.19
   },
   {
    "id": 12,
@@ -10838,8 +10837,8 @@
    "contact_name": "Senthil Murugan",
    "contact_email": "family12@anchorline-demo.example",
    "share_pct": 9.667,
-   "value": 9747.58,
-   "pnl": 80.41
+   "value": 9735.93,
+   "pnl": 68.76
   },
   {
    "id": 13,
@@ -10848,8 +10847,8 @@
    "contact_name": "Gayathri Rangan",
    "contact_email": "family13@anchorline-demo.example",
    "share_pct": 3.931,
-   "value": 3963.91,
-   "pnl": 32.7
+   "value": 3959.17,
+   "pnl": 27.96
   },
   {
    "id": 14,
@@ -10858,8 +10857,8 @@
    "contact_name": "Arun Kumaraswamy",
    "contact_email": "family14@anchorline-demo.example",
    "share_pct": 4.844,
-   "value": 4884.1,
-   "pnl": 40.29
+   "value": 4878.26,
+   "pnl": 34.45
   }
  ],
  "equity_curve": [
@@ -14897,24 +14896,14 @@
    "t": "2026-12-23T15:06:14Z",
    "equity": 100831.75,
    "spy": 730.105
+  },
+  {
+   "t": "2026-12-23T15:22:03Z",
+   "equity": 100711.27,
+   "spy": 728.86
   }
  ],
  "errors": [
-  {
-   "at": "2026-12-23T14:53:39Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T14:53:45Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
-  {
-   "at": "2026-12-23T14:53:51Z",
-   "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-  },
   {
    "at": "2026-12-23T14:53:57Z",
    "where": "llm:signal_scan",
@@ -14949,6 +14938,21 @@
    "at": "2026-12-23T14:54:34Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+  },
+  {
+   "at": "2026-12-23T15:21:27Z",
+   "where": "news:nasdaq_com",
+   "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "at": "2026-12-23T15:21:27Z",
+   "where": "news:globenewswire",
+   "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+  },
+  {
+   "at": "2026-12-23T15:22:01Z",
+   "where": "llm:held_news_review",
+   "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
  ]
 }
