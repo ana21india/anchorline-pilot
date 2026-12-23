@@ -30353,6 +30353,14 @@
    "positions": 6,
    "open": false,
    "spy": 728.88
+  },
+  {
+   "at": "2026-12-23T14:38:50Z",
+   "equity": 100947.18,
+   "cash": 79449.39,
+   "positions": 6,
+   "open": true,
+   "spy": 728.47
   }
  ],
  "news_seen": {
@@ -33403,24 +33411,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T14:08:58Z",
-  "last_tick_at": "2026-12-23T14:23:24Z",
+  "last_tick_at": "2026-12-23T14:38:50Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-22T18:10:38Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-22T18:51:49Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-22T18:51:49Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
    {
     "at": "2026-12-22T18:52:22Z",
     "where": "llm:signal_scan",
@@ -33655,6 +33648,21 @@
     "at": "2026-12-23T14:11:29Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T14:38:21Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T14:38:21Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T14:38:50Z",
+    "where": "llm:held_news_review",
+    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
   "screened_out": 2096,
@@ -33685,7 +33693,7 @@
    }
   },
   "digest_upto": "2026-12-22T21:14:07Z",
-  "last_held_news_at": "2026-12-22T20:59:39Z",
+  "last_held_news_at": "2026-12-23T14:37:37Z",
   "orphans": {}
  },
  "scans": [
@@ -35942,89 +35950,17 @@
   {
    "at": "2026-12-23T14:11:30Z",
    "text": "Daily report emailed: Anchorline pilot 2026-12-23: 0 bought, 1 sold, 0 planned \u2014 value $100,914.69"
+  },
+  {
+   "at": "2026-12-23T14:38:44Z",
+   "text": "ECONOMIC NEWS (high impact): Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% \u2013 Kitco AM Report - Kitco - new buys pause 30 min after release"
+  },
+  {
+   "at": "2026-12-23T14:38:44Z",
+   "text": "ECONOMIC NEWS (high impact): Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco - new buys pause 30 min after release"
   }
  ],
  "macro": [
-  {
-   "id": "tave-99c9a73ad5c84e90",
-   "at": "2026-12-17T22:41:03Z",
-   "headline": "Interest Rates in 2027: Fed and ECB Turn Hawkish & Bank of England Outlook",
-   "url": "https://coinpaper.com/40668/interest-rates-in-2027-fed-and-ecb-turn-hawkish-as-bank-of-england-surprises-markets",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-c4a3e53a2f75f7a5",
-   "at": "2026-12-17T23:00:00Z",
-   "headline": "What stock market pessimists may be missing - Individual Investor | Invesco",
-   "url": "https://www.invesco.com/hk/en/insights/markets-economy/what-stock-market-pessimists-may-be-missing.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-fab57619a5fa9cc3",
-   "at": "2026-12-18T00:00:00Z",
-   "headline": "GUSD in touch December 2026 newsletter",
-   "url": "https://www.facebook.com/Gilroyunifiedschooldistrict/posts/the-december-2026-gusd-in-touch-is-available-now-read-it-here-gusdproud/1849452827182422",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-0a0970478bb61209",
-   "at": "2026-12-18T00:00:00Z",
-   "headline": "Economic Release Calendar | FRED | St. Louis Fed",
-   "url": "https://fred.stlouisfed.org/releases/calendar",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-5c093c1cfca95794",
-   "at": "2026-12-18T02:30:38Z",
-   "headline": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains - Mining.com",
-   "url": "https://www.mining.com/web/gold-price-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains/",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-5d0a74c7f15eb5d8",
-   "at": "2026-12-18T03:26:04Z",
-   "headline": "Gold set for second weekly fall as Fed rate concerns loom - CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-70a9cd54d7b057f7",
-   "at": "2026-12-18T06:00:00Z",
-   "headline": "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro?",
-   "url": "https://www.stonex.com/en-gb/news-and-analysis/eur-usd-forecast-is-fed-ecb-policy-divergence-weighing-on-the-euro",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-5c96d097c6504684",
-   "at": "2026-12-18T07:00:00Z",
-   "headline": "MCX Gold Price Gains 5% in December to Cross \u20b91.30 Lakh Ahead of US Fed Interest Rate Decision",
-   "url": "https://www.kotakneo.com/news/commodities/mcx-gold-price-gains-5-percent-in-december-to-cross-130-lakh-ahead-of-us-fed-interest-rate-decision",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-04879b1b26493f4f",
-   "at": "2026-12-18T07:00:00Z",
-   "headline": "Trump Expresses Disappointment With Fed Chair Kevin Warsh as Interest Rate Outlook Shifts - Hokanews",
-   "url": "https://t.co/D3hEbqyEvs",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d38a835c23bf677d",
-   "at": "2026-12-18T08:00:00Z",
-   "headline": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - StoneX",
-   "url": "https://www.stonex.com/en-gb/news-and-analysis/aud-usd-2027-outlook-rba-cuts-first-fed-doubts-later-2026-12-18",
-   "source": "tavily_econ",
-   "high": false
-  },
   {
    "id": "tave-b5169329b47e1293",
    "at": "2026-12-18T09:00:00Z",
@@ -36418,12 +36354,92 @@
    "high": false
   },
   {
+   "id": "tave-d493cc5a5ae430b6",
+   "at": "2026-12-23T09:22:47Z",
+   "headline": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-f0fac3f9c677fbad",
+   "at": "2026-12-23T09:52:38Z",
+   "headline": "U.S. stock futures stabilize with key inflation report ahead - Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-c5c0871b2795cf63",
+   "at": "2026-12-23T10:00:47Z",
+   "headline": "Stock market today: Dow, S&P 500, Nasdaq slip ahead of PCE inflation data - Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
    "id": "tave-103a84fc68c12b16",
    "at": "2026-12-23T10:47:35Z",
    "headline": "Newsquawk Calendar of Key Events - January 2027 | Newsquawk",
    "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---january-2027",
    "source": "tavily_econ",
    "high": false
+  },
+  {
+   "id": "tave-807eefba0c4d56eb",
+   "at": "2026-12-23T11:00:00Z",
+   "headline": "The S&P 500 would be trading at 3,290 \u2014 if you take out all Fed decision days - MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e43630b76dbc6b96",
+   "at": "2026-12-23T11:08:08Z",
+   "headline": "Federal Reserve gets set for a bumpy 2027 | Mortgage Professional",
+   "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/federal-reserve-gets-set-for-a-bumpy-2027/601875",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e9d6fe63fc5bbe6b",
+   "at": "2026-12-23T12:56:51Z",
+   "headline": "Gold holds steady ahead of key US inflation data - Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-73258f2f987cf2b1",
+   "at": "2026-12-23T13:31:59Z",
+   "headline": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-3271ebba9712b976",
+   "at": "2026-12-23T13:33:39Z",
+   "headline": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows - CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-0d04a82f872327b8",
+   "at": "2026-12-23T13:42:44Z",
+   "headline": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
+   "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-88dac5af3cc01181",
+   "at": "2026-12-23T14:08:23Z",
+   "headline": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% \u2013 Kitco AM Report - Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
+   "source": "tavily_econ",
+   "high": true
   }
  ],
  "held_news_seen": {
