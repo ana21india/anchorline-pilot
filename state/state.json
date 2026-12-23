@@ -30565,6 +30565,14 @@
    "positions": 4,
    "open": true,
    "spy": 732.98
+  },
+  {
+   "at": "2026-12-23T19:24:27Z",
+   "equity": 100906.6,
+   "cash": 86610.67,
+   "positions": 4,
+   "open": true,
+   "spy": 732.42
   }
  ],
  "news_seen": {
@@ -33718,24 +33726,9 @@
  },
  "meta": {
   "last_scan_at": "2026-12-23T19:09:00Z",
-  "last_tick_at": "2026-12-23T19:11:56Z",
+  "last_tick_at": "2026-12-23T19:24:27Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-23T17:45:10Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:45:16Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T17:45:22Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-23T17:45:29Z",
     "where": "llm:signal_scan",
@@ -33970,6 +33963,21 @@
     "at": "2026-12-23T19:11:56Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-23T19:23:57Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-23T19:23:57Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-23T19:24:27Z",
+    "where": "llm:held_news_review",
+    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
   "screened_out": 2195,
@@ -34000,7 +34008,7 @@
    }
   },
   "digest_upto": "2026-12-22T21:14:07Z",
-  "last_held_news_at": "2026-12-23T18:46:17Z",
+  "last_held_news_at": "2026-12-23T19:23:11Z",
   "orphans": {}
  },
  "scans": [
@@ -36539,14 +36547,6 @@
  ],
  "macro": [
   {
-   "id": "tave-04b07362e56e078b",
-   "at": "2026-12-18T14:32:22Z",
-   "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
    "id": "tave-a12a60f62aa5ca5f",
    "at": "2026-12-18T14:48:38Z",
    "headline": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength - Kitco",
@@ -36799,6 +36799,14 @@
    "at": "2026-12-22T21:57:57Z",
    "headline": "CPI and Jobs Report Dates 2027: Full Release Schedule | The Boston Report",
    "url": "https://thebostonreport.com/business-finance/cpi-jobs-report-dates-2027",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-f17beec01c153860",
+   "at": "2026-12-23T03:16:50Z",
+   "headline": "Alexander Xu on Facebook: \"\ud83d\udea8 Data Dump Wednesday | Dec 23, 8:30 AM ET \ud83d\udea8 \ud83d\udd25 Core PCE (Nov): est. 0.2%, prior 0.3% \ud83c\udfed Durable Goods\u2026\"",
+   "url": "https://www.facebook.com/groups/1643616426872881/posts/1836937704207418",
    "source": "tavily_econ",
    "high": true
   },
