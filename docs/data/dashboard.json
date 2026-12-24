@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:33:03Z",
+ "generated_at": "2026-12-24T16:49:24Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,138 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "AUR",
+   "reason": "screened out: price $3.50 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974849.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "NBTX",
+   "reason": "screened out: average daily traded value $3.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Nanobiotix S.A. - NBTX",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-nanobiotix-sa---nbtx-302974860.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "OM",
+   "reason": "screened out: price $2.85 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Outset Medical, Inc. - OM",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-outset-medical-inc---om-302974861.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "HEPS",
+   "reason": "screened out: price $1.64 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-d-market-elektronik-hizmetler-ve-ticaret-as---heps-302974866.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "QDT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Quadient S.A. Monthly Disclosure of Shares and Voting Rights",
+   "url": "https://www.wallstreet-online.de/aktien/919272-quadient-aktie/nachrichten",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "SANN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Vamorolone Receives Orphan Drug Designation in Japan",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427218/0/en/nxera-pharma-announces-orphan-drug-designation-in-japan-for-duchenne-muscular-dystrophy-treatment-vamorolone.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "AKSO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Aker Solutions ASA: Reporting of transactions made by persons discharging managerial responsibilities",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_2c55ddf6-7e5c-41f3-95a2-0589ac1b3cba",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "ACOMO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Acomo Amends Financing Facilities to Raise Capacity and Extend Maturity",
+   "url": "https://www.marketscreener.com/news/acomo-amends-financing-facilities-to-raise-capacity-extend-maturity-ce7959dbd98af626",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "LONN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "AlphaValue/Baader Europe Downgrades Lonza Group to Reduce",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-lonza-group-to-reduce-ce7959dbd88ff221",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "MFEA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "MFE-MEDIAFOREUROPE Reports Nine-Month 2026 Financial Results and Synergy Progress",
+   "url": "https://www.milanofinanza.it/news/parla-pier-silvio-berlusconi-presidente-mfe-il-mercato-della-tv-ha-bisogno-di-regole-eque-per-competere-202612231803215541",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:47:58Z",
+   "ticker": "HBH",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Analyst Updates for HORNBACH Holding Following Fiscal Q3 Results",
+   "url": "https://www.marketscreener.com/news/berenberg-maintains-hornbach-at-hold-after-fiscal-q3-earnings-ce7959dade8ef726",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-24T16:05:05Z",
    "ticker": "RCAT",
@@ -9317,165 +9449,33 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "KIST",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Kistos Holdings plc Receives Ministerial and Partner Approval for Block 9 Acquisition in Oman",
-   "url": "https://www.investegate.co.uk/announcement/rns/kistos-holdings--kist/approvals-for-acquisition-of-block-9-oman/9937562",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "RNWH",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Moneta Asset Management SAS Increases Stake in Renew Holdings plc",
-   "url": "https://www.investegate.co.uk/announcement/rns/renew-holdings--rnwh/holding-s-in-company/9937360",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "RFX",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Ramsdens Holdings PLC Responds to CMA Phase 1 Decision Regarding FirstCash Acquisition",
-   "url": "https://www.investegate.co.uk/announcement/rns/ramsdens-holdings--rfx/response-to-cma-phase-1-decision/9939002",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "ECX",
-   "reason": "screened out: price $0.72 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "ECARX Reaches 13 Million Vehicle Installations Globally and Surpasses 4 Million Flyme Auto Deployments",
-   "url": "https://www.prnewswire.com/news-releases/ecarx-reaches-13-million-vehicles-installations-globally-with-flyme-auto-deployments-surpassing-4-million-302973425.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "ELM",
-   "reason": "screened out: average daily traded value $0.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Elementis plc Announces Share Buyback Transactions",
-   "url": "https://www.investegate.co.uk/announcement/rns/elementis--elm/transaction-in-own-shares/9936991",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "MPE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "M.P. Evans Group PLC Announces Share Buyback Transaction",
-   "url": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/transaction-in-own-shares/9938412",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "MTRO",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Metro Bank Holdings plc Issues Rule 2.9 Regulatory Announcement",
-   "url": "https://www.investegate.co.uk/announcement/eqs/metro-bank-holdings-plc--mtro/rule-2-9-announcement/9937164",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "WKP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Workspace Group PLC Reports Major Shareholding Change by Bank of America",
-   "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9939485",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "BYIT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Coronation Fund Managers Reduces Stake in Bytes Technology Group plc",
-   "url": "https://www.investegate.co.uk/announcement/rns/bytes-technology-group--byit/holding-s-in-company/9938678",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "JHD",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "James Halstead plc Announces Resignation of Auditor BDO LLP",
-   "url": "https://www.investegate.co.uk/announcement/rns/james-halstead--jhd/notice-of-auditor-resignation/9936915",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "ATG",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Auction Technology Group plc Appoints Richard Campbell-Breeden as Non-Executive Director",
-   "url": "https://www.investegate.co.uk/announcement/rns/auction-technology-group--atg/appointment-of-non-executive-director-update/9937624",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1164,
+  "Screened out (price / liquidity)": 1175,
   "Analyst: no clear catalyst": 334,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 64,
-  "items_read": 7876,
+  "scans": 65,
+  "items_read": 7994,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 6035,
-   "regulatory": 1355,
+   "announcement": 6136,
+   "regulatory": 1372,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5030,
-   "benzinga_rss": 685,
+   "alpaca_fiscal.ai": 5089,
+   "benzinga_rss": 708,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 292,
-   "sec_8k": 1339,
+   "prnewswire": 310,
+   "sec_8k": 1356,
    "sec_form4": 19,
-   "tavily": 172
+   "tavily": 173
   }
  },
  "macro": [
@@ -9484,6 +9484,14 @@
    "at": "2026-12-24T05:12:20Z",
    "headline": "Why Is Bitcoin Down Today? $56K After an NSA Encryption Warning",
    "url": "https://www.weex.com/learn/articles/why-is-bitcoin-down-today-56k-after-an-nsa-encryption-warning-t30teru5dgv86ftkz15qp79z",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-415e8daaad9cc236",
+   "at": "2026-12-24T00:00:00Z",
+   "headline": "US Economic Calendar for Wednesday, December 23, 2026 | Hyper Stocks",
+   "url": "https://terminal.hyperstocks.io/economic-calendar/2026-12-23",
    "source": "tavily_econ",
    "high": false
   },
@@ -9710,14 +9718,6 @@
    "url": "https://www.cnbc.com/2026/12/23/dollar-price-today-federal-reserve-forex-euro.html",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-f17beec01c153860",
-   "at": "2026-12-23T03:16:50Z",
-   "headline": "Alexander Xu on Facebook: \"\ud83d\udea8 Data Dump Wednesday | Dec 23, 8:30 AM ET \ud83d\udea8 \ud83d\udd25 Core PCE (Nov): est. 0.2%, prior 0.3% \ud83c\udfed Durable Goods\u2026\"",
-   "url": "https://www.facebook.com/groups/1643616426872881/posts/1836937704207418",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-24T16:49:24Z",
+   "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-24T16:06:32Z",
    "text": "NEWS SCAN: 119 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-18T20:40:16Z",
    "text": "TRADE CLOSED ARWR [T0062]: -1.04% ($-34.08). holding limit: 3 trading days reached. source tavily trust 0.59 -> 0.57"
-  },
-  {
-   "at": "2026-12-18T20:40:16Z",
-   "text": "TRADE CLOSED KKR [T0061]: -0.17% ($-5.76). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.57 -> 0.57"
   }
  ],
  "sources": {
@@ -15462,56 +15462,61 @@
    "t": "2026-12-24T16:33:03Z",
    "equity": 100904.37,
    "spy": 740.37
+  },
+  {
+   "t": "2026-12-24T16:49:24Z",
+   "equity": 100904.37,
+   "spy": 739.41
   }
  ],
  "errors": [
   {
-   "at": "2026-12-24T16:05:36Z",
+   "at": "2026-12-24T16:48:29Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:05:42Z",
+   "at": "2026-12-24T16:48:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:05:49Z",
+   "at": "2026-12-24T16:48:41Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:05:55Z",
+   "at": "2026-12-24T16:48:47Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:06:01Z",
+   "at": "2026-12-24T16:48:53Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:06:07Z",
+   "at": "2026-12-24T16:48:59Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:06:13Z",
+   "at": "2026-12-24T16:49:05Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:06:20Z",
+   "at": "2026-12-24T16:49:12Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:06:26Z",
+   "at": "2026-12-24T16:49:18Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T16:06:32Z",
+   "at": "2026-12-24T16:49:24Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
