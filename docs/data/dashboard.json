@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:50:05Z",
+ "generated_at": "2026-12-24T16:06:32Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,90 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "RCAT",
+   "reason": "screened out: price $2.31 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Red Cat Holdings, Inc. of Class Action Lawsuit and Upcoming Deadlines - RCAT",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-red-cat-holdings-inc-of-class-action-lawsuit-and-upcoming-deadlines--rcat-302974830.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "IEP",
+   "reason": "screened out: price $2.44 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Icahn Enterprises L.P. - IEP",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-icahn-enterprises-lp---iep-302974832.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "ANNX",
+   "reason": "screened out: price $1.70 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Annexon, Inc. - ANNX",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-annexon-inc---annx-302974836.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "XRX",
+   "reason": "screened out: price $1.45 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Rosen Law Firm Encourages Xerox Holdings Corporation Investors to Inquire About Securities Class Action Investigation - XRX",
+   "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-xerox-holdings-corporation-investors-to-inquire-about-securities-class-action-investigation--xrx-302974664.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "JOUT",
+   "reason": "screened out: average daily traded value $4.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-johnson-outdoors-inc---jout-302974838.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "AUR",
+   "reason": "screened out: price $3.51 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974848.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-24T16:05:05Z",
+   "ticker": "KCR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Konecranes Plc: Acquisition of own shares during week 52/2026",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e2b4f642-f7fa-41c9-a6b0-cd5d4961fa1a",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-24T15:22:39Z",
    "ticker": "SRXH",
@@ -9365,120 +9449,44 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "ELIX",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Elixirr International plc Issues Amended Regulatory Disclosure",
-   "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/form-83-elixirr-international-plc-disregard/2496324",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "SSPG",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Goldman Sachs Downgrades SSP Group plc",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-goldman-sachs-gibt-eine-verkaufsbewertung-ab-ce7850d3d08cfe20",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "CABP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "CAB Payments Names New Group CEO",
-   "url": "https://www.marketscreener.com/news/cab-payments-names-new-group-ceo-ce7850d2d088f12d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "CURY",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "RBC Capital Markets Adjusts Currys Price Target",
-   "url": "https://www.marketscreener.com/news/rbc-reduces-currys-pt-keeps-outperform-rating-ce7850d3d88ffe25",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "GPE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Great Portland Estates Forms Joint Venture with Universities Superannuation Scheme",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/great-portland-estates-gruendet-joint-venture-mit-universities-superannuation-scheme-zur-entwicklung-ce7850d3d088fe26",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "BORR",
-   "reason": "screened out: price $4.97 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Morgan Stanley Adjusts Investment Rating for Borr Drilling",
-   "url": "https://www.moomoo.com/ja/news/post/1008200259",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-22T18:09:18Z",
-   "ticker": "CS",
-   "reason": "screened out: price $0.89 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "UBS Maintains 'Buy' Rating on AXA SA",
-   "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-ubs-belasst-axa-auf-buy-ziel-55-euro-1036850368",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1164,
+  "Screened out (price / liquidity)": 1171,
   "Analyst: no clear catalyst": 334,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 63,
-  "items_read": 7757,
+  "scans": 64,
+  "items_read": 7876,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 5933,
-   "regulatory": 1338,
+   "announcement": 6035,
+   "regulatory": 1355,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 4974,
-   "benzinga_rss": 664,
+   "alpaca_fiscal.ai": 5030,
+   "benzinga_rss": 685,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 272,
-   "sec_8k": 1322,
+   "prnewswire": 292,
+   "sec_8k": 1339,
    "sec_form4": 19,
-   "tavily": 167
+   "tavily": 172
   }
  },
  "macro": [
+  {
+   "id": "tave-61924025c363ff9a",
+   "at": "2026-12-24T05:12:20Z",
+   "headline": "Why Is Bitcoin Down Today? $56K After an NSA Encryption Warning",
+   "url": "https://www.weex.com/learn/articles/why-is-bitcoin-down-today-56k-after-an-nsa-encryption-warning-t30teru5dgv86ftkz15qp79z",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-c09b038ca0043523",
    "at": "2026-12-23T17:45:01Z",
@@ -9710,14 +9718,6 @@
    "url": "https://www.facebook.com/groups/1643616426872881/posts/1836937704207418",
    "source": "tavily_econ",
    "high": true
-  },
-  {
-   "id": "tave-4f623a2d9732a276",
-   "at": "2026-12-22T21:57:57Z",
-   "headline": "CPI and Jobs Report Dates 2027: Full Release Schedule | The Boston Report",
-   "url": "https://thebostonreport.com/business-finance/cpi-jobs-report-dates-2027",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-24T16:06:32Z",
+   "text": "NEWS SCAN: 119 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-24T15:24:06Z",
    "text": "NEWS SCAN: 117 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-18T20:40:16Z",
    "text": "TRADE CLOSED KKR [T0061]: -0.17% ($-5.76). holding limit: 3 trading days reached. source alpaca_fiscal.ai trust 0.57 -> 0.57"
-  },
-  {
-   "at": "2026-12-18T20:40:15Z",
-   "text": "TRADE CLOSED CCL [T0059]: +3.59% ($+128.62). holding limit: 3 trading days reached. source prnewswire trust 0.59 -> 0.65"
   }
  ],
  "sources": {
@@ -15447,56 +15447,61 @@
    "t": "2026-12-24T15:50:05Z",
    "equity": 100904.37,
    "spy": 739.865
+  },
+  {
+   "t": "2026-12-24T16:06:32Z",
+   "equity": 100904.37,
+   "spy": 739.64
   }
  ],
  "errors": [
   {
-   "at": "2026-12-24T15:23:11Z",
+   "at": "2026-12-24T16:05:36Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:17Z",
+   "at": "2026-12-24T16:05:42Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:23Z",
+   "at": "2026-12-24T16:05:49Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:29Z",
+   "at": "2026-12-24T16:05:55Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:35Z",
+   "at": "2026-12-24T16:06:01Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:41Z",
+   "at": "2026-12-24T16:06:07Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:48Z",
+   "at": "2026-12-24T16:06:13Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:23:54Z",
+   "at": "2026-12-24T16:06:20Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:24:00Z",
+   "at": "2026-12-24T16:06:26Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-24T15:24:06Z",
+   "at": "2026-12-24T16:06:32Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
