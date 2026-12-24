@@ -4314,138 +4314,6 @@
  "decisions": [
   {
    "at": "2026-12-21T13:35:46Z",
-   "ticker": "NWSLL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "NEWS CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000286/0001564708-26-000286-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "JBGS",
-   "reason": "screened out: average daily traded value $9.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "JBG SMITH Properties filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1689796/000110465926139352/0001104659-26-139352-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "ANNAW",
-   "reason": "screened out: price $0.20 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "AleAnna, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1845123/000184512326000009/0001845123-26-000009-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "ELDN",
-   "reason": "screened out: price $1.40 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Eledon Pharmaceuticals, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526503799/0001193125-26-503799-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "CKX",
-   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "CKX LANDS, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/352955/000110465926139331/0001104659-26-139331-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "STRW",
-   "reason": "screened out: average daily traded value $1.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Strawberry Fields REIT, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1782430/000149315226057545/0001493152-26-057545-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "ADGM",
-   "reason": "screened out: price $1.75 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Adagio Medical Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2006986/000110465926139326/0001104659-26-139326-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "CSTWF",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Constellation Acquisition Corp I filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131099/0001213900-26-131099-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "XTIA",
-   "reason": "screened out: price $0.96 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "XTI Aerospace, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026131096/0001213900-26-131096-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "SPKWF",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Spark I Acquisition Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/0001104659-26-139308-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "IACQW",
-   "reason": "screened out: price $1.36 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Irenic Acquisition Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/0001104659-26-139299-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
-   "ticker": "FBLG",
-   "reason": "screened out: price $0.05 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "FibroBiologics 2026 Letter to Shareholders",
-   "url": "https://www.prnewswire.com/news-releases/fibrobiologics-2026-letter-to-shareholders-302972436.html",
-   "source": "prnewswire",
-   "category": "announcement"
-  },
-  {
-   "at": "2026-12-21T13:35:46Z",
    "ticker": "EJH",
    "reason": "screened out: price $0.25 is below the $5 minimum",
    "score": null,
@@ -20811,6 +20679,138 @@
    "url": "https://www.prnewswire.com/news-releases/axg-with-taobao-shangou-completes-more-than-200-customer-redemptions-of-carbon-credit-benefits-302974795.html",
    "source": "prnewswire",
    "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "MNTK",
+   "reason": "screened out: price $0.77 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Montauk Renewables, Inc. of Class Action Lawsuit and Upcoming Deadlines - MNTK",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-montauk-renewables-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntk-302974822.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "MNTN",
+   "reason": "screened out: average daily traded value $4.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in MNTN, Inc. of Class Action Lawsuit and Upcoming Deadlines - MNTN",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-mntn-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntn-302974818.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "FMC",
+   "reason": "screened out: price $3.31 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in FMC Corporation of Class Action Lawsuit and Upcoming Deadlines - FMC",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-fmc-corporation-of-class-action-lawsuit-and-upcoming-deadlines--fmc-302974820.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "TENX",
+   "reason": "screened out: price $1.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against Tenax Therapeutics, Inc. and Certain Officers - TENX",
+   "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-tenax-therapeutics-inc-and-certain-officers--tenx-302974787.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "OI",
+   "reason": "screened out: price $4.27 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in O-I Glass, Inc. of Class Action Lawsuit and Upcoming Deadlines - OI",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-o-i-glass-inc-of-class-action-lawsuit-and-upcoming-deadlines--oi-302974792.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "CVRX",
+   "reason": "screened out: price $0.45 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in CVRx, Inc. of Class Action Lawsuit and Upcoming Deadlines - CVRX",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-cvrx-inc-of-class-action-lawsuit-and-upcoming-deadlines--cvrx-302974799.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "YRD",
+   "reason": "screened out: price $0.28 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Yiren Digital Ltd. of Class Action Lawsuit and Upcoming Deadlines - YRD",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-yiren-digital-ltd-of-class-action-lawsuit-and-upcoming-deadlines--yrd-302974794.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "MAGH",
+   "reason": "screened out: average daily traded value $2.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Magnitude International Ltd. of Class Action Lawsuit and Upcoming Deadlines - MAGH",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-magnitude-international-ltd-of-class-action-lawsuit-and-upcoming-deadlines---magh-302974828.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "PTLO",
+   "reason": "screened out: average daily traded value $8.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Portillo's Inc. of Class Action Lawsuit and Upcoming Deadlines - PTLO",
+   "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-portillos-inc-of-class-action-lawsuit-and-upcoming-deadlines--ptlo-302974804.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "ABR",
+   "reason": "screened out: price $0.78 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against Arbor Realty Trust, Inc. and Certain Officers - ABR",
+   "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-arbor-realty-trust-inc-and-certain-officers--abr-302974805.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "SMR",
+   "reason": "screened out: price $2.90 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
+   "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302974813.html",
+   "source": "prnewswire",
+   "category": "announcement"
+  },
+  {
+   "at": "2026-12-24T15:22:39Z",
+   "ticker": "SRXH",
+   "reason": "screened out: price $0.43 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers - SRXH",
+   "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302974814.html",
+   "source": "prnewswire",
+   "category": "announcement"
   }
  ],
  "sources": {
@@ -31341,6 +31341,14 @@
    "positions": 0,
    "open": true,
    "spy": 739.575
+  },
+  {
+   "at": "2026-12-24T15:24:07Z",
+   "equity": 100904.37,
+   "cash": 100904.37,
+   "positions": 0,
+   "open": true,
+   "spy": 739.475
   }
  ],
  "news_seen": {
@@ -34741,7 +34749,19 @@
   "alp-150892257": "2026-12-24T14:39:45Z",
   "alp-150892256": "2026-12-24T14:39:45Z",
   "prnewswire-30448b93a437540b": "2026-12-24T14:39:45Z",
-  "prnewswire-82ba3eaf08cce1f6": "2026-12-24T14:39:45Z"
+  "prnewswire-82ba3eaf08cce1f6": "2026-12-24T14:39:45Z",
+  "prnewswire-de1c02a48f7b9878": "2026-12-24T15:22:39Z",
+  "prnewswire-43c23a0a407c5262": "2026-12-24T15:22:39Z",
+  "prnewswire-368c88953f820496": "2026-12-24T15:22:39Z",
+  "prnewswire-afded60a29425521": "2026-12-24T15:22:39Z",
+  "prnewswire-dd4eb2861816d67b": "2026-12-24T15:22:39Z",
+  "prnewswire-be9b55ba3eeb3a11": "2026-12-24T15:22:39Z",
+  "prnewswire-e3c7aa2ecf1fd081": "2026-12-24T15:22:39Z",
+  "prnewswire-47531b4189509440": "2026-12-24T15:22:39Z",
+  "prnewswire-1ac3189e77649cdd": "2026-12-24T15:22:39Z",
+  "prnewswire-72f0dc7ce9eb1f5e": "2026-12-24T15:22:39Z",
+  "prnewswire-152fea77cb1f958c": "2026-12-24T15:22:39Z",
+  "prnewswire-7d061025da92dc92": "2026-12-24T15:22:39Z"
  },
  "reports": {
   "2026-12-15": {
@@ -34794,90 +34814,10 @@
   }
  },
  "meta": {
-  "last_scan_at": "2026-12-24T14:38:54Z",
-  "last_tick_at": "2026-12-24T15:07:23Z",
+  "last_scan_at": "2026-12-24T15:21:37Z",
+  "last_tick_at": "2026-12-24T15:24:07Z",
   "trade_seq": 82,
   "errors": [
-   {
-    "at": "2026-12-23T19:24:27Z",
-    "where": "llm:held_news_review",
-    "error": "held_news_review: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:52:31Z",
-    "where": "news:nasdaq_com",
-    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
-   },
-   {
-    "at": "2026-12-23T19:52:31Z",
-    "where": "news:globenewswire",
-    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
-   },
-   {
-    "at": "2026-12-23T19:53:02Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:08Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:14Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:20Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:26Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:33Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:39Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:45Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:51Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:53:57Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:54:03Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:54:09Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
-   {
-    "at": "2026-12-23T19:54:16Z",
-    "where": "llm:signal_scan",
-    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
-   },
    {
     "at": "2026-12-23T19:54:22Z",
     "where": "llm:signal_scan",
@@ -35047,9 +34987,89 @@
     "at": "2026-12-24T14:41:11Z",
     "where": "llm:signal_scan",
     "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:22:35Z",
+    "where": "news:nasdaq_com",
+    "error": "HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=20)"
+   },
+   {
+    "at": "2026-12-24T15:22:35Z",
+    "where": "news:globenewswire",
+    "error": "403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   },
+   {
+    "at": "2026-12-24T15:22:46Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:22:52Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:22:58Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:04Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:11Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:17Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:23Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:29Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:35Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:41Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:48Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:23:54Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:24:00Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   },
+   {
+    "at": "2026-12-24T15:24:06Z",
+    "where": "llm:signal_scan",
+    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
    }
   ],
-  "screened_out": 2438,
+  "screened_out": 2450,
   "digests": {
    "2026-12-15": {
     "sent_at": "2026-12-15T21:09:28Z",
@@ -36770,6 +36790,31 @@
     "prnewswire": 14,
     "alpaca_fiscal.ai": 150
    }
+  },
+  {
+   "at": "2026-12-24T15:24:06Z",
+   "fetched": 340,
+   "new_items": 117,
+   "routine_filings_skipped": 0,
+   "passed_screen": 80,
+   "evaluated": 0,
+   "above_threshold": 0,
+   "new_by_category": {
+    "announcement": 100,
+    "regulatory": 17
+   },
+   "new_by_source": {
+    "sec_8k": 17,
+    "benzinga_rss": 21,
+    "alpaca_fiscal.ai": 53,
+    "prnewswire": 26
+   },
+   "by_source": {
+    "sec_8k": 137,
+    "benzinga_rss": 23,
+    "alpaca_fiscal.ai": 150,
+    "prnewswire": 30
+   }
   }
  ],
  "alerts": [
@@ -37744,6 +37789,10 @@
   {
    "at": "2026-12-24T14:41:11Z",
    "text": "NEWS SCAN: 188 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-24T15:24:06Z",
+   "text": "NEWS SCAN: 117 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
   }
  ],
  "macro": [
