@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:18:30Z",
+ "generated_at": "2026-12-28T19:35:11Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,54 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-28T19:33:43Z",
+   "ticker": "HAVAU",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Harvard Ave Acquisition Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042460/000121390026132997/0001213900-26-132997-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T19:33:43Z",
+   "ticker": "CHPGR",
+   "reason": "screened out: price $0.10 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ChampionsGate Acquisition Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026132998/0001213900-26-132998-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T19:33:43Z",
+   "ticker": "UCFIW",
+   "reason": "screened out: price $0.09 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "CN Healthy Food Tech Group Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026133017/0001213900-26-133017-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T19:33:43Z",
+   "ticker": "UCG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "UniCredit Initiates Board Renewal Process for 2027",
+   "url": "https://it.marketscreener.com/notizie/unicredit-riflessioni-su-lista-del-cda-per-rinnovo-vertici-soci-alla-finestra-ce7959dbd180fe2d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-28T18:50:37Z",
    "ticker": "MDXG",
@@ -9401,81 +9449,33 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "SPT",
-   "reason": "screened out: average daily traded value $9.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Sprout Social, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1517375/000162828026080928/0001628280-26-080928-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "GOVB",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Gouverneur Bancorp, Inc./MD/ filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1978811/000110465926140132/0001104659-26-140132-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "AASP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Agassi Sports Entertainment Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/930245/000149315226057908/0001493152-26-057908-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "GLTK",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "GlobalTech Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226007691/0001477932-26-007691-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1241,
+  "Screened out (price / liquidity)": 1245,
   "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 73,
-  "items_read": 8973,
+  "scans": 74,
+  "items_read": 9096,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 7018,
-   "regulatory": 1469,
+   "announcement": 7131,
+   "regulatory": 1479,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5741,
-   "benzinga_rss": 876,
+   "alpaca_fiscal.ai": 5829,
+   "benzinga_rss": 896,
    "globenewswire": 22,
    "nasdaq_com": 32,
-   "prnewswire": 355,
-   "sec_8k": 1451,
+   "prnewswire": 358,
+   "sec_8k": 1461,
    "sec_form4": 21,
-   "tavily": 184
+   "tavily": 186
   }
  },
  "macro": [
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T19:35:10Z",
+   "text": "NEWS SCAN: 123 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-28T18:52:03Z",
    "text": "NEWS SCAN: 88 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-21T14:45:52Z",
    "text": "BOUGHT VST [T0069]: 24 sh at $146.15. Must be sold by close of 2026-12-23."
-  },
-  {
-   "at": "2026-12-21T14:45:52Z",
-   "text": "BOUGHT NESR [T0068]: 192 sh at $20.66. Must be sold by close of 2026-12-23."
   }
  ],
  "sources": {
@@ -17590,56 +17590,61 @@
    "t": "2026-12-28T19:18:30Z",
    "equity": 100904.37,
    "spy": 738.39
+  },
+  {
+   "t": "2026-12-28T19:35:11Z",
+   "equity": 100904.37,
+   "spy": 738.84
   }
  ],
  "errors": [
   {
-   "at": "2026-12-28T18:51:08Z",
+   "at": "2026-12-28T19:34:15Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:14Z",
+   "at": "2026-12-28T19:34:21Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:20Z",
+   "at": "2026-12-28T19:34:27Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:26Z",
+   "at": "2026-12-28T19:34:33Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:32Z",
+   "at": "2026-12-28T19:34:39Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:38Z",
+   "at": "2026-12-28T19:34:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:45Z",
+   "at": "2026-12-28T19:34:51Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:51Z",
+   "at": "2026-12-28T19:34:58Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:51:57Z",
+   "at": "2026-12-28T19:35:04Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:52:03Z",
+   "at": "2026-12-28T19:35:10Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
