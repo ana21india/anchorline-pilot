@@ -34821,6 +34821,14 @@
    "positions": 0,
    "open": true,
    "spy": 738.73
+  },
+  {
+   "at": "2026-12-28T21:12:44Z",
+   "equity": 100904.37,
+   "cash": 100904.37,
+   "positions": 0,
+   "open": false,
+   "spy": 738.73
   }
  ],
  "news_seen": {
@@ -38514,7 +38522,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-28T19:32:43Z",
-  "last_tick_at": "2026-12-28T20:58:23Z",
+  "last_tick_at": "2026-12-28T21:12:44Z",
   "trade_seq": 82,
   "errors": [
    {
@@ -38801,9 +38809,13 @@
    "2026-12-24": {
     "sent_at": "2026-12-24T21:03:36Z",
     "alerts": 1
+   },
+   "2026-12-28": {
+    "sent_at": "2026-12-28T21:12:43Z",
+    "alerts": 1
    }
   },
-  "digest_upto": "2026-12-24T21:03:36Z",
+  "digest_upto": "2026-12-28T21:12:43Z",
   "last_held_news_at": "2026-12-23T19:54:22Z",
   "orphans": {}
  },
