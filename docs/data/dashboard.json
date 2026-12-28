@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:01:51Z",
+ "generated_at": "2026-12-28T15:18:31Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,66 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-28T15:17:04Z",
+   "ticker": "PLBY",
+   "reason": "screened out: price $0.67 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:17:04Z",
+   "ticker": "IOND",
+   "reason": "screened out: average daily traded value $10.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc. (NASDAQ: IOND)",
+   "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-ionic-digital-inc-nasdaq-iond-302975103.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:17:04Z",
+   "ticker": "TONT",
+   "reason": "screened out: average daily traded value $9.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Graf Global Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926140723/0001104659-26-140723-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:17:04Z",
+   "ticker": "NFEGP",
+   "reason": "screened out: average daily traded value $1.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "New Fortress Energy Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000192/0001749723-26-000192-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:17:04Z",
+   "ticker": "DELTA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Delta Electronics (Thailand) Purchases $33 Million in Equipment from Chroma ATE",
+   "url": "https://www.marketscreener.com/news/delta-electronics-thailand-buys-33-million-equipment-from-chroma-ate-ce7959dbde8ef02d",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-28T14:34:11Z",
    "ticker": "VRAX",
@@ -9389,93 +9449,33 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "FUSE",
-   "reason": "screened out: price $0.15 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Fusemachines Launches Testimonials Page for HireFoundry.ai Platform",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425868/0/en/fusemachines-highlights-real-world-experiences-with-hirefoundry-ai-through-its-new-wall-of-praise-testimonials-page.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "PULM",
-   "reason": "screened out: price $1.30 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "ATHO",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Athos Metals Corp. Announces Annual Meeting Date",
-   "url": "https://www.newsfilecorp.com/release/329203",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "ATHO",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Athos Metals Outlines 17 Geophysical Targets at Empire Property",
-   "url": "https://www.newsfilecorp.com/release/329746/Athos-Metals-Outlines-17-Geophysical-Targets-at-the-Empire-Property-Empire-District-Project",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "DYG",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Dynasty Gold Corp. Closes Non-Brokered Private Placement",
-   "url": "https://www.newsfilecorp.com/release/329834/Dynasty-Gold-Closes-NonBrokered-Financing",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1241,
+  "Screened out (price / liquidity)": 1246,
   "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 67,
-  "items_read": 8337,
+  "scans": 68,
+  "items_read": 8455,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 6432,
-   "regulatory": 1419,
+   "announcement": 6541,
+   "regulatory": 1428,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5321,
-   "benzinga_rss": 744,
+   "alpaca_fiscal.ai": 5404,
+   "benzinga_rss": 765,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 336,
-   "sec_8k": 1403,
+   "prnewswire": 340,
+   "sec_8k": 1412,
    "sec_form4": 19,
-   "tavily": 175
+   "tavily": 176
   }
  },
  "macro": [
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T15:18:30Z",
+   "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-28T14:35:37Z",
    "text": "NEWS SCAN: 161 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-21T14:33:50Z",
    "text": "NEWS SCAN: 175 new items read, 31 passed screening, 31 judged, 1 above the quality threshold.\n- BIG NEWS: CSBR score 0.89 - Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen (Alpaca News (Fiscal.Ai))"
-  },
-  {
-   "at": "2026-12-21T13:38:10Z",
-   "text": "Daily report emailed: Anchorline pilot 2026-12-21: 8 bought, 18 sold, 3 planned \u2014 value $100,957.33"
   }
  ],
  "sources": {
@@ -17500,56 +17500,61 @@
    "t": "2026-12-28T15:01:51Z",
    "equity": 100904.37,
    "spy": 735.64
+  },
+  {
+   "t": "2026-12-28T15:18:31Z",
+   "equity": 100904.37,
+   "spy": 737.41
   }
  ],
  "errors": [
   {
-   "at": "2026-12-28T14:34:42Z",
+   "at": "2026-12-28T15:17:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:34:48Z",
+   "at": "2026-12-28T15:17:41Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:34:54Z",
+   "at": "2026-12-28T15:17:47Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:00Z",
+   "at": "2026-12-28T15:17:53Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:06Z",
+   "at": "2026-12-28T15:18:00Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:13Z",
+   "at": "2026-12-28T15:18:06Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:19Z",
+   "at": "2026-12-28T15:18:12Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:25Z",
+   "at": "2026-12-28T15:18:18Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:31Z",
+   "at": "2026-12-28T15:18:24Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T14:35:37Z",
+   "at": "2026-12-28T15:18:30Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
