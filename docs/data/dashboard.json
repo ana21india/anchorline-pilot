@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:10:12Z",
+ "generated_at": "2026-12-28T17:27:01Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,234 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "TE",
+   "reason": "screened out: price $0.54 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "What's Going On With T1 Energy Stock Monday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64458023/whats-going-on-with-t1-energy-stock-monday-2",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "SPEGR",
+   "reason": "screened out: price $0.07 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Silver Pegasus Acquisition Corp. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132914/0001213900-26-132914-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "ERG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Banca Akros Maintains Neutral Rating and Price Target for ERG S.p.A.",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-erg-akros-conferma-tp-e-neutral-202612281628016056",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "CBK",
+   "reason": "screened out: average daily traded value $0.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Commerzbank AG: Notification of Major Holdings by Morgan Stanley",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-commerzbank-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854115",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "VWS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Vestas Secures 860 MW of New Wind Turbine Orders in the United States",
+   "url": "https://www.wallstreet-online.de/aktien/branche",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "OMV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "OMV Plans Second Geothermal Plant by 2030",
+   "url": "https://www.wallstreet-online.de/aktien/branche",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "REP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Dolphin Drilling's Semi-Submersible Rig Commences Operations for Repsol",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/oel-gas.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "HOT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Merger Control Proceeding Regarding HOCHTIEF Ladepartner GmbH and EWE Go GmbH",
+   "url": "https://www.finanznachrichten.de/nachrichten/news.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "SKA.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Skanska Secures $70 Million Contract for University of Cincinnati STEM Facility",
+   "url": "https://www.nasdaq.com/articles/skanska-secures-70-mln-contract-build-stem-facility-university-cincinnati",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "LHA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Lufthansa Cabin Crew Rejects Proposed Labor Agreement",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476767-lufthansa-kabine-tarifabschluss-verfehlt-noetige-zustimmung-in-urabstimmung-015.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "FTK",
+   "reason": "screened out: average daily traded value $3.5M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "flatexDEGIRO SE Reports Weekly Share Buyback Activity",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-1036854613",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "TPE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Micha\u0142 Or\u0142owski Resigns from TAURON Polska Energia S.A.",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-602026-rezygnacja-czlonka-zarzadu-tauron-polska-energia-sa",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "SAX",
+   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "UBS Group AG Increases Voting Rights in Str\u00f6er SE & Co. KGaA",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-stroeer-se-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854591",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "AMUN",
+   "reason": "screened out: average daily traded value $1.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Amundi SA Discloses Change in Voting Rights in Deutsche Bank AG",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-deutsche-bank-ag-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854624",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "KER",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Codacons files complaint against Kering's Gucci over pricing and quality concerns",
+   "url": "https://www.milanofinanza.it/fashion/gucci-il-codacons-presenta-un-esposto-all-antitrust-dopo-le-dichiarazioni-di-francesca-bellettini-sul-202612281429284912",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "VEI",
+   "reason": "screened out: average daily traded value $5.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Veidekke Secures NOK 287 Million School Renovation Contract in Norway",
+   "url": "https://www.marketscreener.com/news/veidekke-secures-nok287-million-school-renovation-construction-deal-in-norway-ce7959dbde89f625",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "SRG",
+   "reason": "screened out: price $1.15 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Snam S.p.A. Agrees to Sell Bioenerys Agri to F2i and Femo Gas Consortium",
+   "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "ELUX.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Electrolux Reports Cyberattack on Australian Online Stores via Supplier Access",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/electrolux-bei-cyberangriff-auf-australische-onlineshops-wurde-lieferantenzugang-genutzt-ce7959dbd18af024",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T17:25:33Z",
+   "ticker": "AVIO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Avio Successfully Launches Six Nimbus SAR Satellites with Vega C",
+   "url": "https://www.milanofinanza.it/news/avio-porta-in-orbita-sei-satelliti-della-costellazione-nimbus-sar-nuovo-successo-per-vega-c-202612281339556692",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-28T16:42:38Z",
    "ticker": "CHGG",
@@ -9221,264 +9449,44 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "ESLAW",
-   "reason": "screened out: price $0.06 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Estrella Immunopharma, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1844417/000121390026131998/0001213900-26-131998-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "BOXL",
-   "reason": "screened out: price $0.14 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Boxlight Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040619/0001437749-26-040619-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "SNAL",
-   "reason": "screened out: price $2.02 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Snail, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1886894/000149315226057958/0001493152-26-057958-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "BPACU",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Blueport Acquisition Ltd filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526006205/0001185185-26-006205-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "NWSLL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "NEWS CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000288/0001564708-26-000288-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "SOC",
-   "reason": "screened out: price $0.67 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Sable Offshore Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000132/0001831481-26-000132-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "CLNN",
-   "reason": "screened out: average daily traded value $1.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Clene Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040629/0001437749-26-040629-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "CNDAW",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Concord Acquisition Corp II filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1851959/000110465926140241/0001104659-26-140241-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "CZFS",
-   "reason": "screened out: average daily traded value $2.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "CITIZENS FINANCIAL SERVICES INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/739421/000073942126000109/0000739421-26-000109-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "TRAW",
-   "reason": "screened out: price $0.23 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Traws Pharma, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1130598/000110465926140285/0001104659-26-140285-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "TNXP",
-   "reason": "screened out: price $2.45 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Tonix Pharmaceuticals Holding Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226057990/0001493152-26-057990-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "TONT",
-   "reason": "screened out: average daily traded value $0.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Graf Global Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926140295/0001104659-26-140295-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "HUMA",
-   "reason": "screened out: price $0.41 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Humacyte, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1818382/000119312526507401/0001193125-26-507401-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "MTNB",
-   "reason": "screened out: price $1.21 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Matinas BioPharma Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226058007/0001493152-26-058007-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "CABA",
-   "reason": "screened out: price $0.38 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Cabaletta Bio, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/0001193125-26-507402-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "NUAIW",
-   "reason": "screened out: price $2.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "New ERA Energy & Digital, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/0001193125-26-507404-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "OXSQG",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Oxford Square Capital Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026132127/0001213900-26-132127-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "LONA",
-   "reason": "screened out: price $2.57 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "LeonaBio, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526507407/0001193125-26-507407-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "LWACW",
-   "reason": "screened out: price $0.16 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "LightWave Acquisition Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026132130/0001213900-26-132130-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1241,
+  "Screened out (price / liquidity)": 1260,
   "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 70,
-  "items_read": 8689,
+  "scans": 71,
+  "items_read": 8790,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 6758,
-   "regulatory": 1445,
+   "announcement": 6851,
+   "regulatory": 1453,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5561,
-   "benzinga_rss": 810,
+   "alpaca_fiscal.ai": 5629,
+   "benzinga_rss": 833,
    "globenewswire": 22,
    "nasdaq_com": 32,
-   "prnewswire": 347,
-   "sec_8k": 1427,
+   "prnewswire": 349,
+   "sec_8k": 1435,
    "sec_form4": 21,
    "tavily": 178
   }
  },
  "macro": [
+  {
+   "id": "tave-7294d1fec889b5a9",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Earnings Calendar, Stock Market \u2013 RTTNews",
+   "url": "https://www.rttnews.com/calendar/earnings.aspx",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-5181831d02c24744",
    "at": "2026-12-27T17:46:09Z",
@@ -9710,14 +9718,6 @@
    "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-23-december-2026",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-08972fc6eb251a97",
-   "at": "2026-12-23T07:00:00Z",
-   "headline": "Naughty or nice? Final US inflation print before the holidays",
-   "url": "https://www.fxstreet.com/analysis/naughty-or-nice-final-us-inflation-print-before-the-holidays-202612230646",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T17:27:00Z",
+   "text": "NEWS SCAN: 101 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-28T16:44:04Z",
    "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-21T14:33:51Z",
    "text": "BUY ORDER VST [T0069]: 24 sh at about $144.96. Checks: ok news event with link; ok news is 1.6 h old (max 20 h): Benzinga (RSS); ok quality score 0.82 >= 0.55 (confidence 0.72 x source trust 0.57/0.50); ok liquidity: avg daily traded value $684M >= $10M; ok tradable on NYSE; ok price $144.96 >= $5; ok move since prev close +3.7%; ok size 3.4% of portfolio (cap 5.0%); ok cash after order ~$93,544 (reserve $10,096, no margin)"
-  },
-  {
-   "at": "2026-12-21T14:33:51Z",
-   "text": "NOT BOUGHT CSBR [T0071]: risk gate - already up 137.0% vs previous close (> 8.0%), news likely priced in"
   }
  ],
  "sources": {
@@ -17545,56 +17545,61 @@
    "t": "2026-12-28T17:10:12Z",
    "equity": 100904.37,
    "spy": 737.08
+  },
+  {
+   "t": "2026-12-28T17:27:01Z",
+   "equity": 100904.37,
+   "spy": 737.61
   }
  ],
  "errors": [
   {
-   "at": "2026-12-28T16:43:09Z",
+   "at": "2026-12-28T17:26:04Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:15Z",
+   "at": "2026-12-28T17:26:10Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:21Z",
+   "at": "2026-12-28T17:26:17Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:27Z",
+   "at": "2026-12-28T17:26:23Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:34Z",
+   "at": "2026-12-28T17:26:29Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:40Z",
+   "at": "2026-12-28T17:26:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:46Z",
+   "at": "2026-12-28T17:26:42Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:52Z",
+   "at": "2026-12-28T17:26:48Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:43:58Z",
+   "at": "2026-12-28T17:26:54Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T16:44:04Z",
+   "at": "2026-12-28T17:27:00Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
