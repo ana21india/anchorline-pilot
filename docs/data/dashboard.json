@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:35:38Z",
+ "generated_at": "2026-12-28T18:52:03Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,18 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-28T18:50:37Z",
+   "ticker": "MDXG",
+   "reason": "screened out: price $3.31 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "MIMEDX GROUP, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-28T18:08:01Z",
    "ticker": "OI",
@@ -9437,45 +9449,33 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "MFICL",
-   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "MidCap Financial Investment Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526506950/0001193125-26-506950-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1241,
+  "Screened out (price / liquidity)": 1242,
   "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 72,
-  "items_read": 8885,
+  "scans": 73,
+  "items_read": 8973,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 6938,
-   "regulatory": 1461,
+   "announcement": 7018,
+   "regulatory": 1469,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5687,
-   "benzinga_rss": 855,
+   "alpaca_fiscal.ai": 5741,
+   "benzinga_rss": 876,
    "globenewswire": 22,
    "nasdaq_com": 32,
-   "prnewswire": 352,
-   "sec_8k": 1443,
+   "prnewswire": 355,
+   "sec_8k": 1451,
    "sec_form4": 21,
-   "tavily": 182
+   "tavily": 184
   }
  },
  "macro": [
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T18:52:03Z",
+   "text": "NEWS SCAN: 88 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-28T18:09:28Z",
    "text": "NEWS SCAN: 95 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-21T14:45:52Z",
    "text": "BOUGHT NESR [T0068]: 192 sh at $20.66. Must be sold by close of 2026-12-23."
-  },
-  {
-   "at": "2026-12-21T14:33:51Z",
-   "text": "BUY ORDER ALM [T0070]: 396 sh at about $8.45. Checks: ok news event with link; ok news is 2.0 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.71 >= 0.55 (confidence 0.62 x source trust 0.57/0.50); ok liquidity: avg daily traded value $40M >= $10M; ok tradable on NASDAQ; ok price $8.45 >= $5; ok move since prev close +7.0%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$90,200 (reserve $10,096, no margin)"
   }
  ],
  "sources": {
@@ -17575,56 +17575,61 @@
    "t": "2026-12-28T18:35:38Z",
    "equity": 100904.37,
    "spy": 738.29
+  },
+  {
+   "t": "2026-12-28T18:52:03Z",
+   "equity": 100904.37,
+   "spy": 738.3
   }
  ],
  "errors": [
   {
-   "at": "2026-12-28T18:08:32Z",
+   "at": "2026-12-28T18:51:08Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:08:38Z",
+   "at": "2026-12-28T18:51:14Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:08:45Z",
+   "at": "2026-12-28T18:51:20Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:08:51Z",
+   "at": "2026-12-28T18:51:26Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:08:57Z",
+   "at": "2026-12-28T18:51:32Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:09:03Z",
+   "at": "2026-12-28T18:51:38Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:09:09Z",
+   "at": "2026-12-28T18:51:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:09:15Z",
+   "at": "2026-12-28T18:51:51Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:09:21Z",
+   "at": "2026-12-28T18:51:57Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T18:09:28Z",
+   "at": "2026-12-28T18:52:03Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
