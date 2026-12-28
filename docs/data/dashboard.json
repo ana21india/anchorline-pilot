@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:52:54Z",
+ "generated_at": "2026-12-28T18:09:28Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,102 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "OI",
+   "reason": "screened out: price $4.34 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "OI Shareholder Alert: December 28, 2026 Lead Plaintiff Deadline i",
+   "url": "https://natlawreview.com/press-releases/oi-shareholder-alert-december-28-2026-lead-plaintiff-deadline-o-i-glass-inc",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "TIGR",
+   "reason": "screened out: price $4.03 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Deadline Alert: UP Fintech Holding Limited Stockholders Face Dece",
+   "url": "https://natlawreview.com/press-releases/deadline-alert-fintech-holding-limited-stockholders-face-december-28-2026",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "ONDS",
+   "reason": "screened out: price $4.95 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "What's Going On With Ondas Stock Monday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64459118/whats-going-on-with-ondas-stock-monday-3",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "XCUR",
+   "reason": "screened out: price $2.17 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "EXICURE, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526510027/0001193125-26-510027-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "ECX",
+   "reason": "screened out: price $0.73 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ECARX Receives Nasdaq Minimum Bid Price Notification",
+   "url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "STAN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Standard Chartered Experiences Digital Banking Service Disruptions in Asia",
+   "url": "https://www.marketscreener.com/news/stanchart-s-faces-service-disruptions-in-singapore-and-malaysia-ce7959dbde8df122",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "ITRK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for Intertek Group plc",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-intertek-group-plc-1036854275",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T18:08:01Z",
+   "ticker": "DCC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "The Vanguard Group, Inc. Discloses Interest in DCC plc",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-dcc-plc-1036854276",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-28T17:25:33Z",
    "ticker": "TE",
@@ -9353,132 +9449,148 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "MCS",
-   "reason": "screened out: average daily traded value $5.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "MARCUS CORP filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/62234/000006223426000051/0000062234-26-000051-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "BWBBP",
-   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Bridgewater Bancshares Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341317/000110465926140155/0001104659-26-140155-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "KLXE",
-   "reason": "screened out: price $1.16 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "KLX Energy Services Holdings, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1738827/000119312526506963/0001193125-26-506963-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "CTRVP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Hepion Pharmaceuticals, Inc. filed 8-K/A",
-   "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226057914/0001493152-26-057914-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "HIVE",
-   "reason": "screened out: price $1.52 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "HIVE Digital Technologies Ltd. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326006660/0001062993-26-006660-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "BOLD",
-   "reason": "screened out: price $0.44 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Serapha Bio, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "MSS",
-   "reason": "screened out: price $0.88 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Maison Solutions Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026131988/0001213900-26-131988-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "LEE",
-   "reason": "screened out: average daily traded value $0.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "LEE ENTERPRISES, Inc filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000089/0000058361-26-000089-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1241,
+  "Screened out (price / liquidity)": 1249,
   "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 71,
-  "items_read": 8790,
+  "scans": 72,
+  "items_read": 8885,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 6851,
-   "regulatory": 1453,
+   "announcement": 6938,
+   "regulatory": 1461,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5629,
-   "benzinga_rss": 833,
+   "alpaca_fiscal.ai": 5687,
+   "benzinga_rss": 855,
    "globenewswire": 22,
    "nasdaq_com": 32,
-   "prnewswire": 349,
-   "sec_8k": 1435,
+   "prnewswire": 352,
+   "sec_8k": 1443,
    "sec_form4": 21,
-   "tavily": 178
+   "tavily": 182
   }
  },
  "macro": [
+  {
+   "id": "tave-d0560c4f6dea0ffe",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Trade Settlement Date Calculator (T+1) with Market Holidays | Is Stock Market Open Today",
+   "url": "https://isstockmarketopentoday.com/settlement",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e95f9cea27974e74",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "685 front end engineer jobs in Belle Harbor, NY, December 2026 | Glassdoor",
+   "url": "https://www.glassdoor.com.hk/Job/belle-harbor-front-end-engineer-jobs-SRCH_IL.0,12_IC1159016_KO13,31.htm",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-7ebbf56dd3a38e5d",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Good Judgment\u00ae Open | What will be the sales price of a gallon of on-highway diesel in the US for 28 December 2026?",
+   "url": "https://www.gjopen.com/questions/5704-what-will-be-the-sales-price-of-a-gallon-of-on-highway-diesel-in-the-us-for-28-december-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-51cf40894e003327",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "U.S. 3Month Treasury Auction on December Yields Remain Elevated | Gate News",
+   "url": "https://www.gate.com/news/calendar/153693",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-ab557cf94d640993",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "\"DETOX\" without MIRACLES: how to PREPARE YOUR BODY for the new year without falling for CRAZY DIE...",
+   "url": "https://www.youtube.com/watch?v=RV6_10sJ-Jo",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-ba7762daf00b7e0a",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Calendar | Forex Factory",
+   "url": "https://www.forexfactory.com/calendar?range=dec26.2026-dec28.2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-86a3df427b09c415",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Earnings Calendar: Upcoming Earnings Report Dates - Dec 28, 2026 | Seeking Alpha",
+   "url": "https://seekingalpha.com/earnings/earnings-calendar/2026-12-28",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-0c4334ba43aa7d31",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Office Management Jobs in New York City - Dec 2026 | Cake",
+   "url": "https://www.cake.me/jobs/Office%20Management/in-New%20York%20City-New%20York-United%20States?locale=en",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-d8cd3b69d700a3a4",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "ISP Jobs in Chicago - Dec 2026 | Cake",
+   "url": "https://www.cake.me/jobs/ISP/in-Chicago-Cook%20County-Illinois-United%20States?locale=en",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-7d342b340f715986",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "US 10Y Treasury yield at 10:45am ET \u00b7 Dallas Fed manufacturing survey Odds & Predictions - Public.com",
+   "url": "https://public.com/prediction-markets/us-10y-treasury-yield-at-10-45am-et-dallas-fed-manufacturing-survey-a2999nh",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-d851b2beadbe8483",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "I Checked Every Wall Street Forecast for 2026. They All Missed",
+   "url": "https://www.youtube.com/watch?v=NNuaimoMF3s",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e8131b745d09a569",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "https://www.ticketmaster.com/detroit-lions-vs-new-york-giants-detroit-michigan-12-28-2026/event/080064718D7F3A01",
+   "url": "https://www.ticketmaster.com/detroit-lions-vs-new-york-giants-detroit-michigan-12-28-2026/event/080064718D7F3A01",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-507fc39f1b9a7b35",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Hockey Live Scores & Fixtures | 28 december 2026 | LiveScore",
+   "url": "https://www.livescore.com/nl/hockey/2026-12-28",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-db7ec3c964d397b0",
+   "at": "2026-12-28T00:00:00Z",
+   "headline": "Hockey Live Scores & Fixtures | 28 December 2026 | LiveScore",
+   "url": "https://www.livescore.com/en/hockey/2026-12-28",
+   "source": "tavily_econ",
+   "high": false
+  },
   {
    "id": "tave-7294d1fec889b5a9",
    "at": "2026-12-28T00:00:00Z",
@@ -9606,118 +9718,6 @@
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/traders-bet-further-fed-rate-hikes-2027",
    "source": "tavily_econ",
    "high": true
-  },
-  {
-   "id": "tave-2fe0ce681691a5fa",
-   "at": "2026-12-23T13:50:02Z",
-   "headline": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-0d04a82f872327b8",
-   "at": "2026-12-23T13:42:44Z",
-   "headline": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
-   "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-8c894c4ed2e8852b",
-   "at": "2026-12-23T13:36:52Z",
-   "headline": "PCE Inflation Report Shows Core Inflation Rose to 3.4% in November",
-   "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-3271ebba9712b976",
-   "at": "2026-12-23T13:33:39Z",
-   "headline": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows - CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-73258f2f987cf2b1",
-   "at": "2026-12-23T13:31:59Z",
-   "headline": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3 - Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-6fcc545bf9e1876a",
-   "at": "2026-12-23T13:04:36Z",
-   "headline": "PCE vs CPI: Why the Fed Uses PCE Inflation (2026 Guide)",
-   "url": "https://stablecoininsider.org/pce-vs-cpi",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-e9d6fe63fc5bbe6b",
-   "at": "2026-12-23T12:56:51Z",
-   "headline": "Gold holds steady ahead of key US inflation data - Kitco",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-e43630b76dbc6b96",
-   "at": "2026-12-23T11:08:08Z",
-   "headline": "Federal Reserve gets set for a bumpy 2027 | Mortgage Professional",
-   "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/federal-reserve-gets-set-for-a-bumpy-2027/601875",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-807eefba0c4d56eb",
-   "at": "2026-12-23T11:00:00Z",
-   "headline": "The S&P 500 would be trading at 3,290 \u2014 if you take out all Fed decision days - MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-103a84fc68c12b16",
-   "at": "2026-12-23T10:47:35Z",
-   "headline": "Newsquawk Calendar of Key Events - January 2027 | Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---january-2027",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-c5c0871b2795cf63",
-   "at": "2026-12-23T10:00:47Z",
-   "headline": "Stock market today: Dow, S&P 500, Nasdaq slip ahead of PCE inflation data - Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-f0fac3f9c677fbad",
-   "at": "2026-12-23T09:52:38Z",
-   "headline": "U.S. stock futures stabilize with key inflation report ahead - Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-d493cc5a5ae430b6",
-   "at": "2026-12-23T09:22:47Z",
-   "headline": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-8d0a28e7938110c5",
-   "at": "2026-12-23T09:00:00Z",
-   "headline": "FX Daily Snapshot - MUFG Research",
-   "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-23-december-2026",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T18:09:28Z",
+   "text": "NEWS SCAN: 95 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-28T17:27:00Z",
    "text": "NEWS SCAN: 101 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-21T14:33:51Z",
    "text": "BUY ORDER ALM [T0070]: 396 sh at about $8.45. Checks: ok news event with link; ok news is 2.0 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.71 >= 0.55 (confidence 0.62 x source trust 0.57/0.50); ok liquidity: avg daily traded value $40M >= $10M; ok tradable on NASDAQ; ok price $8.45 >= $5; ok move since prev close +7.0%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$90,200 (reserve $10,096, no margin)"
-  },
-  {
-   "at": "2026-12-21T14:33:51Z",
-   "text": "BUY ORDER VST [T0069]: 24 sh at about $144.96. Checks: ok news event with link; ok news is 1.6 h old (max 20 h): Benzinga (RSS); ok quality score 0.82 >= 0.55 (confidence 0.72 x source trust 0.57/0.50); ok liquidity: avg daily traded value $684M >= $10M; ok tradable on NYSE; ok price $144.96 >= $5; ok move since prev close +3.7%; ok size 3.4% of portfolio (cap 5.0%); ok cash after order ~$93,544 (reserve $10,096, no margin)"
   }
  ],
  "sources": {
@@ -17560,56 +17560,61 @@
    "t": "2026-12-28T17:52:54Z",
    "equity": 100904.37,
    "spy": 737.04
+  },
+  {
+   "t": "2026-12-28T18:09:28Z",
+   "equity": 100904.37,
+   "spy": 737.02
   }
  ],
  "errors": [
   {
-   "at": "2026-12-28T17:26:04Z",
+   "at": "2026-12-28T18:08:32Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:10Z",
+   "at": "2026-12-28T18:08:38Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:17Z",
+   "at": "2026-12-28T18:08:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:23Z",
+   "at": "2026-12-28T18:08:51Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:29Z",
+   "at": "2026-12-28T18:08:57Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:35Z",
+   "at": "2026-12-28T18:09:03Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:42Z",
+   "at": "2026-12-28T18:09:09Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:48Z",
+   "at": "2026-12-28T18:09:15Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:26:54Z",
+   "at": "2026-12-28T18:09:21Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T17:27:00Z",
+   "at": "2026-12-28T18:09:28Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
