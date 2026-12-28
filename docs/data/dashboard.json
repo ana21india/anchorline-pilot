@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:44:31Z",
+ "generated_at": "2026-12-28T16:01:05Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,78 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-28T15:59:36Z",
+   "ticker": "ITG",
+   "reason": "screened out: average daily traded value $2.6M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "ITG (ITG) Lock-Up Expiry: 101.7M Shares, 28 Dec 2026",
+   "url": "https://www.iposight.com/lockup/itg-2026-12-28",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:59:36Z",
+   "ticker": "BNC",
+   "reason": "screened out: price $2.91 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Yzilabs Management Ltd. (insider) bought $1,405,484 of BNC stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/1482541/000092189526003399/0000921895-26-003399-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:59:36Z",
+   "ticker": "BAYN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Plaintiffs File Appeals Against Bayer's Glyphosate Settlement Approval",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/bayer-aktie-unverandert-klager-legen-berufung-gegen-glyphosat-vergleich-ein-1036853820",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:59:36Z",
+   "ticker": "DRTS",
+   "reason": "screened out: average daily traded value $5.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Alpha Tau Medical Receives Marketing Approval for Alpha DaRT in Israel for Pancreatic Cancer",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:59:36Z",
+   "ticker": "ITRN",
+   "reason": "screened out: average daily traded value $3.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Ituran Location and Control Ltd. to Present at the 29th Annual Needham Growth Conference",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261228ln26972/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-28T15:59:36Z",
+   "ticker": "BNP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BNP Paribas Acts as Advisor for Snam Divestment",
+   "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-28T15:17:04Z",
    "ticker": "PLBY",
@@ -9377,105 +9449,33 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "MAXM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Maxus Mining Inc. Reports Quarterly Financial Results",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/maxus-mining-zahlen-zum-abgelaufenen-jahresviertel-1036851063",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "VNRX",
-   "reason": "screened out: price $0.15 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "VolitionRx Issues 2026 Letter to Stakeholders from Group CEO Cameron Reynolds",
-   "url": "https://www.prnewswire.com/news-releases/volitionrx-issues-2026-letter-to-stakeholders-from-group-ceo-cameron-reynolds-302973599.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "AIMD",
-   "reason": "screened out: price $0.79 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Ainos, Inc. Provides Update on VELDONA Platform Advancement",
-   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/ainos-licensing-partner-to-deploy-ai-to-explore-new-therapeutic-o-1563399",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "TRBE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Tribe Property Technologies Announces Stock Option Grants and Strategic Consulting Agreement",
-   "url": "https://www.newswire.ca/news-releases/tribe-property-technologies-announces-stock-option-grants-and-strategic-consulting-agreement-873394766.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "NAM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Rockport Capital Corp. Receives Conditional TSXV Approval for Qualifying Transaction with New Age Metals Inc.",
-   "url": "https://www.thenewswire.com/press-releases/1AlpFZ5MK-rockport-capital-corp-receives-conditional-acceptance-of-qualifying-transaction-files-management-information-circular-and-technical-report-and-provides-comprehensive-update.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-23T14:10:15Z",
-   "ticker": "PAVM",
-   "reason": "screened out: price $1.06 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Independent Analysis Validates Cost-Effectiveness of Lucid Diagnostics' EsoGuard Test",
-   "url": "https://www.moomoo.com/stock/LUCD-US?chain_id=Name1K9-3FXPhg.1lij8b0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FADBT-US%22%7D",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1241,
+  "Screened out (price / liquidity)": 1247,
   "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
-  "scans": 68,
-  "items_read": 8455,
+  "scans": 69,
+  "items_read": 8571,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 6541,
-   "regulatory": 1428,
+   "announcement": 6649,
+   "regulatory": 1436,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 5404,
-   "benzinga_rss": 765,
+   "alpaca_fiscal.ai": 5485,
+   "benzinga_rss": 787,
    "globenewswire": 16,
    "nasdaq_com": 32,
-   "prnewswire": 340,
-   "sec_8k": 1412,
-   "sec_form4": 19,
-   "tavily": 176
+   "prnewswire": 344,
+   "sec_8k": 1419,
+   "sec_form4": 20,
+   "tavily": 177
   }
  },
  "macro": [
@@ -9739,6 +9739,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T16:01:04Z",
+   "text": "NEWS SCAN: 116 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-28T15:18:30Z",
    "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10054,10 +10058,6 @@
   {
    "at": "2026-12-21T14:33:51Z",
    "text": "BUY ORDER NESR [T0068]: 192 sh at about $20.49. Checks: ok news event with link; ok news is 3.6 h old (max 20 h): PR Newswire; ok quality score 0.98 >= 0.55 (confidence 0.75 x source trust 0.65/0.50); ok liquidity: avg daily traded value $28M >= $10M; ok tradable on NASDAQ; ok price $20.49 >= $5; ok move since prev close +0.4%; ok size 3.9% of portfolio (cap 5.0%); ok cash after order ~$97,023 (reserve $10,096, no margin)"
-  },
-  {
-   "at": "2026-12-21T14:33:50Z",
-   "text": "NEWS SCAN: 175 new items read, 31 passed screening, 31 judged, 1 above the quality threshold.\n- BIG NEWS: CSBR score 0.89 - Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen (Alpaca News (Fiscal.Ai))"
   }
  ],
  "sources": {
@@ -17515,56 +17515,61 @@
    "t": "2026-12-28T15:44:31Z",
    "equity": 100904.37,
    "spy": 736.38
+  },
+  {
+   "t": "2026-12-28T16:01:05Z",
+   "equity": 100904.37,
+   "spy": 736.045
   }
  ],
  "errors": [
   {
-   "at": "2026-12-28T15:17:35Z",
+   "at": "2026-12-28T16:00:08Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:17:41Z",
+   "at": "2026-12-28T16:00:14Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:17:47Z",
+   "at": "2026-12-28T16:00:20Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:17:53Z",
+   "at": "2026-12-28T16:00:26Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:18:00Z",
+   "at": "2026-12-28T16:00:33Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:18:06Z",
+   "at": "2026-12-28T16:00:39Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:18:12Z",
+   "at": "2026-12-28T16:00:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:18:18Z",
+   "at": "2026-12-28T16:00:51Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:18:24Z",
+   "at": "2026-12-28T16:00:57Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-28T15:18:30Z",
+   "at": "2026-12-28T16:01:04Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
