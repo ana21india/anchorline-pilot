@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:38:41Z",
+ "generated_at": "2026-12-28T13:50:45Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -9452,8 +9452,8 @@
   }
  ],
  "decision_counts": {
-  "Analyst: no clear catalyst": 324,
-  "Screened out (price / liquidity)": 1255,
+  "Screened out (price / liquidity)": 1241,
+  "Analyst: no clear catalyst": 257,
   "Blocked by risk gate": 2
  },
  "scan_totals": {
@@ -17468,6 +17468,11 @@
   },
   {
    "t": "2026-12-28T13:38:41Z",
+   "equity": 100904.37,
+   "spy": 740.08
+  },
+  {
+   "t": "2026-12-28T13:50:45Z",
    "equity": 100904.37,
    "spy": 740.08
   }
