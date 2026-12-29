@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:47:10Z",
+ "generated_at": "2026-12-29T16:03:42Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,54 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-29T16:02:22Z",
+   "ticker": "ONFOP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Onfolio Holdings, Inc filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026133397/0001213900-26-133397-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T16:02:22Z",
+   "ticker": "BNP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BNP Paribas SA Reduces Stake in Rotork p.l.c.",
+   "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9946459",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T16:02:22Z",
+   "ticker": "BWAY",
+   "reason": "screened out: average daily traded value $0.7M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "BrainsWay Announces Strategic Collaboration and Multisystem Orders with Anchor Minds Health Solutions and Freedom Behavioral Health Solutions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428008/17676/en/brainsway-announces-strategic-collaboration-and-multisystem-orders-with-anchor-minds-health-solutions-and-freedom-behavioral-health-solutions.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T16:02:22Z",
+   "ticker": "LSAK",
+   "reason": "screened out: price $4.01 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Lesaka Technologies, Inc. Commences Share Repurchase Program",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427975/0/en/lesaka-commences-share-repurchase-program.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-29T15:19:31Z",
    "ticker": "GRNI",
@@ -9401,78 +9449,30 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "CNSP",
-   "reason": "screened out: price $4.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "CNS Pharmaceuticals, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1729427/000168316826009769/0001683168-26-009769-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "SATLW",
-   "reason": "screened out: price $0.63 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Satellogic Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1874315/000187431526000062/0001874315-26-000062-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "RGP",
-   "reason": "screened out: price $2.66 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "RESOURCES CONNECTION, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/0001084765-26-000087-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "BYSI",
-   "reason": "screened out: price $0.41 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "BeyondSpring Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326008261/0001171843-26-008261-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1392,
+  "Screened out (price / liquidity)": 1396,
   "Analyst: no clear catalyst": 108
  },
  "scan_totals": {
-  "scans": 77,
-  "items_read": 9596,
+  "scans": 78,
+  "items_read": 9675,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 7537,
-   "regulatory": 1573,
+   "announcement": 7604,
+   "regulatory": 1585,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6152,
-   "benzinga_rss": 948,
+   "alpaca_fiscal.ai": 6197,
+   "benzinga_rss": 966,
    "globenewswire": 22,
    "nasdaq_com": 32,
-   "prnewswire": 386,
-   "sec_8k": 1553,
+   "prnewswire": 390,
+   "sec_8k": 1565,
    "sec_form4": 23,
    "tavily": 189
   }
@@ -9738,6 +9738,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-29T16:03:42Z",
+   "text": "NEWS SCAN: 79 new items read, 75 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-29T15:20:52Z",
    "text": "NEWS SCAN: 76 new items read, 73 passed screening, 0 judged, 0 above the quality threshold."
@@ -10053,10 +10057,6 @@
   {
    "at": "2026-12-21T15:18:09Z",
    "text": "BUY ORDER NTRA [T0074]: 11 sh at about $323.16. Checks: ok news event with link; ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.82 >= 0.55 (confidence 0.72 x source trust 0.57/0.50); ok liquidity: avg daily traded value $485M >= $10M; ok tradable on NASDAQ; ok price $323.16 >= $5; ok move since prev close +3.2%; ok size 3.5% of portfolio (cap 5.0%); ok cash after order ~$83,301 (reserve $10,090, no margin)"
-  },
-  {
-   "at": "2026-12-21T15:18:09Z",
-   "text": "BUY ORDER MDGL [T0073]: 7 sh at about $463.73. Checks: ok news event with link; ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.82 >= 0.55 (confidence 0.72 x source trust 0.57/0.50); ok liquidity: avg daily traded value $139M >= $10M; ok tradable on NASDAQ; ok price $463.73 >= $5; ok move since prev close +2.0%; ok size 3.2% of portfolio (cap 5.0%); ok cash after order ~$86,856 (reserve $10,090, no margin)"
   }
  ],
  "sources": {
@@ -18032,56 +18032,61 @@
    "t": "2026-12-29T15:47:10Z",
    "equity": 100904.37,
    "spy": 736.98
+  },
+  {
+   "t": "2026-12-29T16:03:42Z",
+   "equity": 100904.37,
+   "spy": 736.48
   }
  ],
  "errors": [
   {
-   "at": "2026-12-29T15:19:56Z",
+   "at": "2026-12-29T16:02:47Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:02Z",
+   "at": "2026-12-29T16:02:53Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:09Z",
+   "at": "2026-12-29T16:02:59Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:15Z",
+   "at": "2026-12-29T16:03:05Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:21Z",
+   "at": "2026-12-29T16:03:11Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:27Z",
+   "at": "2026-12-29T16:03:17Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:34Z",
+   "at": "2026-12-29T16:03:23Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:40Z",
+   "at": "2026-12-29T16:03:30Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:46Z",
+   "at": "2026-12-29T16:03:36Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T15:20:52Z",
+   "at": "2026-12-29T16:03:42Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
