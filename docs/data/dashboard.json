@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:12:53Z",
+ "generated_at": "2026-12-29T17:30:05Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,318 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "TOPS",
+   "reason": "screened out: price $2.59 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "TOP Ships Inc. Announces Increase of Net Asset Value to $479.8 Million, a 33.6% Increase from the Previously Reported NAV",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428117/14465/en/top-ships-inc-announces-increase-of-net-asset-value-to-479-8-million-a-33-6-increase-from-the-previously-reported-nav.html",
+   "source": "globenewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "GPRO",
+   "reason": "screened out: price $0.79 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "GoPro Stock Is Falling Tuesday: What's Going On?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64482528/gopro-stock-is-falling-tuesday-whats-going-on",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "YDDL",
+   "reason": "screened out: price $1.41 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Why Is One and One Green Technologies Stock Gaining Tuesday?",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64484290/why-is-one-and-one-green-technologies-stock-gaining-tuesday",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "USL",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "United States 12 Month Oil Fund, LP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1405528/000110465926141255/0001104659-26-141255-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "UGA",
+   "reason": "screened out: average daily traded value $1.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "United States Gasoline Fund, LP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396878/000110465926141256/0001104659-26-141256-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "UNL",
+   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "United States 12 Month Natural Gas Fund, LP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1405513/000110465926141257/0001104659-26-141257-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "CPER",
+   "reason": "screened out: average daily traded value $5.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "United States Commodity Index Funds Trust filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1479247/000110465926141259/0001104659-26-141259-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "TIT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "TIM Reportedly Withdraws from AI Gigafactory Project",
+   "url": "https://www.milanofinanza.it/news/tim-la-gigafactory-ai-in-italia-e-a-rischio-ma-per-gli-analisti-non-e-una-cattiva-notizia-202612291400265092",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "DHER",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Delivery Hero SE Receives Notification of Major Holdings from Morgan Stanley",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-delivery-hero-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036855324",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "DHER",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Delivery Hero SE Receives Notification of Major Holdings from The Goldman Sachs Group, Inc.",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-delivery-hero-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036855668",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "ELPC",
+   "reason": "screened out: average daily traded value $2.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Copel Reports Replacement of Over 4,000 Utility Poles Following Storm Damage",
+   "url": "https://salvadorpress.com.br/noticia/43932/temporais-afetam-mais-de-4-mil-postes-no-pr",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "ALMB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Alm. Brand A/S Weekly Share Buyback Report",
+   "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/globenewswire/alm-brand-as-weekly-report-on-share-buybacks/2498643",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "OMV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "OMV Aktiengesellschaft: ADNOC Transfers 24.90% Stake to XRG",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70484642-pta-pvr-omv-aktiengesellschaft-veroeffentlichung-gemaess-135-abs-2-boerseg-015.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "TEF",
+   "reason": "screened out: price $3.81 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Kingdom Holding Company Divests Stake in Telef\u00f3nica",
+   "url": "https://beritajejaring.co.id/en/kingdom-holding-global-stock-sales",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "TKA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "thyssenkrupp AG: Notification of Major Holdings",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-thyssenkrupp-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036855664",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "INTEA.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intea Fastigheter AB (publ) Dividend Declaration",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70480371-dividendenbekanntmachungen-29-12-2026-035.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "DSV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "DSV A/S Receives Major Shareholder Notification from BlackRock",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=US12021E1091",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "JEN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Jefferies Initiates Coverage on Jenoptik AG with 'Buy' Rating",
+   "url": "https://www.finanznachrichten.de/nachrichten/top-news.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "NOBA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Repurchases of shares in NOBA during week 52, 2026",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fanalys%2Fmresell-dags-att-lyfta-luren-2026-12-29",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "SPM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Saipem Involved in Discussions Regarding Potential AI Gigafactory Project",
+   "url": "https://www.milanofinanza.it/news/tim-la-gigafactory-ai-in-italia-e-a-rischio-ma-per-gli-analisti-non-e-una-cattiva-notizia-202612291400265092",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "MTRS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Munters Group AB Secures Record Data Center Equipment Orders",
+   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "MCOV.B",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Medicover Board Member Fredrik R\u00e5gmark Sells Shares",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fbasketprofilen-om-christer-gardells-drag-en-chock-2026-12-29",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "TELIA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Telia Extends Lease Agreement for Property in Lithuania",
+   "url": "https://www.marketscreener.com/news/telia-eastnine-extend-lease-agreement-for-property-in-lithuania-ce7959d8da8cf120",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "EXENS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Berenberg Names Exosens a Top Pick with Buy Rating",
+   "url": "https://www.milanofinanza.it/news/azioni-berenberg-svela-le-15-migliori-mid-cap-europee-per-il-2027-c-e-un-italiana-con-un-potenziale-del-202612291022105503",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "PUM",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "PUMA SE: Release of a Voting Rights Notification",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fgardell-dunkar-in-80-miljoner-i-svensk-basket-2026-12-29",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T17:28:38Z",
+   "ticker": "CAST",
+   "reason": "screened out: price $0.72 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Castellum AB Reports Share Repurchases for December 18-23, 2026",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fregeringen-ska-fordjupa-sin-analys-om-stegra-investering-2026-12-29",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-29T16:44:57Z",
    "ticker": "MOBX",
@@ -9137,342 +9449,30 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "EDM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "EDM Resources Receives Final Federal Approval for Scotia Mine Restart",
-   "url": "https://www.newsfilecorp.com/release/330142/EDM-Receives-Final-Federal-Approval-for-Scotia-Mine-Restart",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "EDM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Trading Halt and Resumption for EDM Resources Inc.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427095/0/en/canadian-investment-regulatory-organization-trading-halt-edm.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "STGX",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "StrategX Elements Corp. Announces Closing of Non-Brokered Private Placement",
-   "url": "https://www.newsfilecorp.com/release/330181/StrategX-Elements-Corp.-Announces-Closing-of-NonBrokered-Private-Placement",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "CMCT",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Creative Media & Community Trust Corporation Insider Purchases Shares",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-creative-media-community-trust-kaufte-aktien-im-wert-von-2-553-932-usd-wie-aus-einer-ce7959dadd8df224",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "ATZ",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Aritzia Inc. Announces Date for Third Quarter Fiscal 2027 Financial Results",
-   "url": "https://www.prnewswire.com/news-releases/consumer-products-retail-latest-news/household-consumer-cosmetics-list/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "AC",
-   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Air Canada Aircraft Involved in Ground Collision at Vancouver International Airport",
-   "url": "https://unpublished.ca/news-feed-item/2026-12-24/air-canada-plane-hits-parked-air-new-zealand-aircraft-at-vancouver-airport",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "CMRC",
-   "reason": "screened out: price $4.11 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Commerce.com Heads for Wall Street Exit in $380 Million Cash Deal",
-   "url": "https://www.benzinga.com/m-a/26/12/64427074/commerce-com-heads-for-wall-street-exit-in-380-million-cash-deal",
-   "source": "benzinga_rss",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "FFAI",
-   "reason": "screened out: price $0.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Heavily Short Faraday Future Wants Another Reverse Stock Split - Here\u2019s Why",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427933/heavily-short-faraday-future-wants-another-reverse-stock-split-heres-why",
-   "source": "benzinga_rss",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "GFR",
-   "reason": "screened out: average daily traded value $2.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Strathcona Resources and Greenfire Resources File an Amendment to Schedule 13E-3 and Announce Date of Final Order Application Hearing",
-   "url": "https://www.prnewswire.com/news-releases/strathcona-resources-and-greenfire-resources-file-an-amendment-to-schedule-13e-3-and-announce-date-of-final-order-application-hearing-302974652.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "CCM",
-   "reason": "screened out: price $3.58 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Concord Medical Files Amendment No. 1 to Annual Report on Form 20-F for the Fiscal Year 2025",
-   "url": "https://www.prnewswire.com/news-releases/concord-medical-files-amendment-no-1-to-annual-report-on-form-20-f-for-the-fiscal-year-2025-302974464.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "CTXR",
-   "reason": "screened out: price $0.54 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Citius Pharmaceuticals, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update",
-   "url": "https://www.prnewswire.com/news-releases/citius-pharmaceuticals-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update-302974549.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "SVAQ",
-   "reason": "screened out: average daily traded value $6.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-   "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "BTBT",
-   "reason": "screened out: price $0.54 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
-   "url": "https://www.prnewswire.com/news-releases/bit-digital-clarifies-registration-of-its-whitefiber-shares-302974453.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "RILYT",
-   "reason": "screened out: average daily traded value $0.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "BRC Group Holdings, Inc. Announces Launch of Exchange Offers for its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
-   "url": "https://www.prnewswire.com/news-releases/brc-group-holdings-inc-announces-launch-of-exchange-offers-for-its-6-00-senior-notes-due-january-2028-nasdaq-rilyt-and-5-25-senior-notes-due-august-2028-nasdaq-rilyz-302974574.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "BQ",
-   "reason": "screened out: price $0.51 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
-   "url": "https://www.prnewswire.com/news-releases/boqii-announces-fiscal-2027-first-half-unaudited-financial-results-302974537.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "LGI",
-   "reason": "screened out: average daily traded value $1.8M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
-   "url": "https://www.prnewswire.com/news-releases/lazard-global-total-return-and-income-fund-declares-monthly-distribution-and-issues-estimated-sources-of-the-distribution-announced-in-november-302974610.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "GPUS",
-   "reason": "screened out: price $0.11 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
-   "url": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "CPHI",
-   "reason": "screened out: price $0.72 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "China Pharma Holdings, Inc. Comments on Unusual Market Activity",
-   "url": "https://www.prnewswire.com/news-releases/china-pharma-holdings-inc-comments-on-unusual-market-activity-302974722.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "INRE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Inland Real Estate Income Trust, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526508360/0001193125-26-508360-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "SPEGR",
-   "reason": "screened out: price $0.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Silver Pegasus Acquisition Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132408/0001213900-26-132408-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "DPLS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "DarkPulse, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826009760/0001683168-26-009760-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "RSMDF",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "RESMED INC filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/943819/000119312526508519/0001193125-26-508519-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "TBNRL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Tamboran Resources Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1997652/000119312526508522/0001193125-26-508522-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "SSRGF",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "SSR MINING INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/921638/000092163826000092/0000921638-26-000092-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "IGC",
-   "reason": "screened out: price $2.16 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "IGC Pharma, Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/0001185185-26-006222-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T13:42:55Z",
-   "ticker": "BHR",
-   "reason": "screened out: price $1.85 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Braemar Hotels & Resorts Inc. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000199/0001574085-26-000199-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
   "Analyst: no clear catalyst": 100,
-  "Screened out (price / liquidity)": 1400
+  "Screened out (price / liquidity)": 1426
  },
  "scan_totals": {
-  "scans": 79,
-  "items_read": 9783,
+  "scans": 80,
+  "items_read": 9897,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 7700,
-   "regulatory": 1597,
+   "announcement": 7799,
+   "regulatory": 1612,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6268,
-   "benzinga_rss": 985,
-   "globenewswire": 22,
+   "alpaca_fiscal.ai": 6341,
+   "benzinga_rss": 1006,
+   "globenewswire": 23,
    "nasdaq_com": 32,
-   "prnewswire": 396,
-   "sec_8k": 1576,
+   "prnewswire": 400,
+   "sec_8k": 1591,
    "sec_form4": 24,
    "tavily": 189
   }
@@ -9738,6 +9738,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-29T17:30:04Z",
+   "text": "NEWS SCAN: 114 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-29T16:46:23Z",
    "text": "NEWS SCAN: 108 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10053,10 +10057,6 @@
   {
    "at": "2026-12-21T15:18:10Z",
    "text": "BUY ORDER INVH [T0076]: 123 sh at about $27.11. Checks: ok news event with link; ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.71 >= 0.55 (confidence 0.62 x source trust 0.57/0.50); ok liquidity: avg daily traded value $191M >= $10M; ok tradable on NYSE; ok price $27.11 >= $5; ok move since prev close +0.1%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$76,431 (reserve $10,090, no margin)"
-  },
-  {
-   "at": "2026-12-21T15:18:09Z",
-   "text": "BUY ORDER PS [T0075]: 97 sh at about $36.45. Checks: ok news event with link; ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.80 >= 0.55 (confidence 0.70 x source trust 0.57/0.50); ok liquidity: avg daily traded value $35M >= $10M; ok tradable on NYSE; ok price $36.45 >= $5; ok move since prev close +5.1%; ok size 3.5% of portfolio (cap 5.0%); ok cash after order ~$79,766 (reserve $10,090, no margin)"
   }
  ],
  "sources": {
@@ -18062,56 +18062,61 @@
    "t": "2026-12-29T17:12:53Z",
    "equity": 100904.37,
    "spy": 736.04
+  },
+  {
+   "t": "2026-12-29T17:30:05Z",
+   "equity": 100904.37,
+   "spy": 735.72
   }
  ],
  "errors": [
   {
-   "at": "2026-12-29T16:45:28Z",
+   "at": "2026-12-29T17:29:09Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:45:34Z",
+   "at": "2026-12-29T17:29:15Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:45:40Z",
+   "at": "2026-12-29T17:29:21Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:45:46Z",
+   "at": "2026-12-29T17:29:27Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:45:52Z",
+   "at": "2026-12-29T17:29:33Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:45:58Z",
+   "at": "2026-12-29T17:29:39Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:46:05Z",
+   "at": "2026-12-29T17:29:46Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:46:11Z",
+   "at": "2026-12-29T17:29:52Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:46:17Z",
+   "at": "2026-12-29T17:29:58Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T16:46:23Z",
+   "at": "2026-12-29T17:30:04Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
