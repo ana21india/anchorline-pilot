@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:21:34Z",
+ "generated_at": "2026-12-29T19:38:21Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,30 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-29T19:36:54Z",
+   "ticker": "FFH",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Fairfax Financial Increases Stake in Under Armour",
+   "url": "https://www.marketscreener.com/news/under-armour-shares-rise-after-fairfax-financial-increases-stake-ce7959d8dd88f726",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T19:36:54Z",
+   "ticker": "CTC",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Desjardins Downgrades Canadian Tire to 'Hold' Amid Valuation Concerns",
+   "url": "https://www.cantechletter.com/2026/12/canadian-tire-this-analyst-just-downgraded-the-stock/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-29T18:53:53Z",
    "ticker": "NGL",
@@ -9425,59 +9449,43 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "MGX",
-   "reason": "screened out: price $0.49 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Metagenomi Therapeutics Announces Virtual R&D Day for MGX-001",
-   "url": "https://www.quantisnow.com/insight/metagenomi-to-host-virtual-rd-day-event-highlighting-mgx-001-an-6838609",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "ITX",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Maven Capital Partners UK LLP Reduces Stake in Itaconix plc",
-   "url": "https://www.investegate.co.uk/announcement/rns/itaconix--itx/tr-1/9941745",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
   "Analyst: no clear catalyst": 76,
-  "Screened out (price / liquidity)": 1424
+  "Screened out (price / liquidity)": 1426
  },
  "scan_totals": {
-  "scans": 82,
-  "items_read": 10087,
+  "scans": 83,
+  "items_read": 10204,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 7970,
-   "regulatory": 1631,
+   "announcement": 8079,
+   "regulatory": 1639,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6466,
-   "benzinga_rss": 1041,
+   "alpaca_fiscal.ai": 6551,
+   "benzinga_rss": 1057,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 410,
-   "sec_8k": 1610,
+   "prnewswire": 418,
+   "sec_8k": 1618,
    "sec_form4": 24,
    "tavily": 189
   }
  },
  "macro": [
+  {
+   "id": "fed-e94e2af9cdba73f0",
+   "at": "2026-12-29T19:00:00Z",
+   "headline": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "fed",
+   "high": false
+  },
   {
    "id": "tave-1e24786d78416436",
    "at": "2026-12-29T05:46:54Z",
@@ -9709,14 +9717,6 @@
    "url": "https://www.livescore.com/nl/hockey/2026-12-28",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-db7ec3c964d397b0",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Hockey Live Scores & Fixtures | 28 December 2026 | LiveScore",
-   "url": "https://www.livescore.com/en/hockey/2026-12-28",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9738,6 +9738,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-29T19:38:21Z",
+   "text": "NEWS SCAN: 117 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-29T18:55:19Z",
    "text": "NEWS SCAN: 86 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10053,10 +10057,6 @@
   {
    "at": "2026-12-21T15:18:16Z",
    "text": "BOUGHT NTRA [T0074]: 11 sh at $324.04. Must be sold by close of 2026-12-23."
-  },
-  {
-   "at": "2026-12-21T15:18:16Z",
-   "text": "BOUGHT MDGL [T0073]: 7 sh at $466.98. Must be sold by close of 2026-12-23."
   }
  ],
  "sources": {
@@ -18107,56 +18107,61 @@
    "t": "2026-12-29T19:21:34Z",
    "equity": 100904.37,
    "spy": 735.405
+  },
+  {
+   "t": "2026-12-29T19:38:21Z",
+   "equity": 100904.37,
+   "spy": 735.345
   }
  ],
  "errors": [
   {
-   "at": "2026-12-29T18:54:23Z",
+   "at": "2026-12-29T19:37:25Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:54:30Z",
+   "at": "2026-12-29T19:37:32Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:54:36Z",
+   "at": "2026-12-29T19:37:38Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:54:42Z",
+   "at": "2026-12-29T19:37:44Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:54:48Z",
+   "at": "2026-12-29T19:37:50Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:54:54Z",
+   "at": "2026-12-29T19:37:56Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:55:00Z",
+   "at": "2026-12-29T19:38:02Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:55:07Z",
+   "at": "2026-12-29T19:38:09Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:55:13Z",
+   "at": "2026-12-29T19:38:15Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T18:55:19Z",
+   "at": "2026-12-29T19:38:21Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
