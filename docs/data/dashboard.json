@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:55:50Z",
+ "generated_at": "2026-12-29T18:12:42Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,246 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "CTEV",
+   "reason": "screened out: average daily traded value $2.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Claritev Corporation Announces Participation in 29th Annual Needham Growth Conference",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428171/0/en/claritev-corporation-announces-participation-in-29th-annual-needham-growth-conference.html",
+   "source": "globenewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "SES",
+   "reason": "screened out: average daily traded value $7.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "SES AI Wins Drone Battery Order, Plans to Triple Production Capacity",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64486308/ses-ai-wins-drone-battery-order-plans-to-triple-production-capacity",
+   "source": "benzinga_rss",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "QNME",
+   "reason": "screened out: price $3.06 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Quanome Technologies, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/0001213900-26-133423-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "ONDS",
+   "reason": "screened out: price $5.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Systems",
+   "url": "https://www.morningstar.com/news/accesswire/1566078msn/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "FSTA",
+   "reason": "screened out: average daily traded value $8.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Fuller, Smith & Turner P.L.C. Announces Share Buyback Update",
+   "url": "https://www.investegate.co.uk/announcement/eqs/fuller-smith-turner--fsta/fuller-smith-turner-plc-transaction-in-ow-/9947039",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "GAMA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Glazer Capital, LLC Reports Major Holdings in Gamma Communications plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/gamma-communications--gama/holding-s-in-company/9946428",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "LZM",
+   "reason": "screened out: price $3.59 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290711BIZWIRE_USPR_____20261228_BW587844",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "RWS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "RWS Holdings plc Announces Director Share Purchase",
+   "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/director-pdmr-shareholding/9946634",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "KMR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Kenmare Resources plc: Form 38.5(a) Dealing Disclosure",
+   "url": "https://www.investegate.co.uk/announcement/rns/kenmare-resources-cdi---kmr/form-38-5a-kenmare-resources-plc/9946557",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "STAN",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Standard Chartered Bank (Singapore) Reports Digital Banking Service Disruption",
+   "url": "https://www.manilatimes.net/2026/12/30/business/foreign-business/standard-chartered-restores-online-mobile-banking-after-months-second-outage/2498762",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "HFD",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Morgan Stanley Reduces Stake in Halfords Group PLC",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482553-halfords-group-plc-holding-in-company-015.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "CLIG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "City of London Investment Group PLC Employee Benefit Trust Share Purchase",
+   "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/holding-s-in-company/9944936",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "PTSB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Goldman Sachs International Discloses Dealing in Permanent TSB Group Holdings plc Shares",
+   "url": "https://www.investegate.co.uk/announcement/rns/permanent-tsb-group-holdings-cdi---ptsb/form-38-5b-permanent-tsb-group-holdings-plc/9946769",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "GRP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Plug Power Signs 15 MW Electrolyzer Supply Agreement for Trafford Green Hydrogen Project",
+   "url": "https://www.poweronline.com/doc/plug-power-secures-mw-electrolyzer-agreement-for-first-phase-of-carlton-power-s-mw-trafford-green-hydrogen-project-0001",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "FGP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "FirstGroup plc Announces Share Buyback Transaction",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70480619-firstgroup-plc-transaction-in-own-shares-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "FGP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "FirstGroup plc CEO Graham Sutherland Sells Shares",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482068-firstgroup-plc-director-pdmr-shareholding-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "YNGA",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Young & Co.'s Brewery, P.L.C. Share Buyback Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/young-co-s-brewery-a-shares--ynga/transaction-in-own-shares/9946436",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "IRES",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Capula Investment Management Discloses 1.68% Interest in Irish Residential Properties REIT plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/form-8-3-irish-residential-properties-reit-plc/9947031",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "POLR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Polar Capital Holdings plc Discloses Stake in Hansa Biopharma",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fanalys%2Fmresell-dags-att-lyfta-luren-2026-12-29",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-29T18:11:15Z",
+   "ticker": "ROR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BNP Paribas SA Reduces Stake in Rotork plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9946459",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-29T17:28:38Z",
    "ticker": "TOPS",
@@ -9209,270 +9449,30 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "PRME",
-   "reason": "screened out: price $4.11 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
-   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "FFR",
-   "reason": "screened out: price $0.64 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "FF EAI Robotics Ecosystem Inc. Begins Operations at New San Bernardino Manufacturing Facility",
-   "url": "https://aithority.com/robots/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program/",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "BETR",
-   "reason": "screened out: average daily traded value $4.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "BetterLife Pharma Announces Stock Option Grant",
-   "url": "https://www.newsfilecorp.com/release/330180/BetterLife-Pharma-Announces-Stock-Option-Grant",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "LEGY",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Legacy Gold Mines Ltd. Announces Second Closing of Private Placement",
-   "url": "https://www.newsfilecorp.com/release/330245/Legacy-Gold-Announces-Second-Closing-of-NonBrokered-Private-Placement-Bringing-Total-Gross-Proceeds-to-C4.91-Million",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "BPAG",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BP Silver Announces Results of 2026 Annual General Meeting",
-   "url": "https://www.newsfilecorp.com/release/330207/BP-Silver-Announces-Results-of-2026-Annual-General-Meeting",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "LHAI",
-   "reason": "screened out: price $0.66 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Linkhome Holdings Inc. Announces $2.59 Million Private Placement Agreement",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3427121/0/en/linkhome-holdings-inc-announces-2-59-million-private-placement-of-common-stock.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "PINK",
-   "reason": "screened out: average daily traded value $2.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Perimeter Medical Imaging AI Announces Annual Meeting Results, Amendment to Incentive Plan and Issuance of Stock Options",
-   "url": "https://www.newswire.ca/news-releases/perimeter-medical-imaging-ai-announces-annual-meeting-results-amendment-to-incentive-plan-and-issuance-of-stock-options-887272835.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "CABO",
-   "reason": "screened out: price $2.53 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "NYSE Commences Delisting Proceedings Against Cable One, Inc.",
-   "url": "https://www.newsnow.co.uk/h/Business+&+Finance/Markets",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "PMI",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Perseverance Metals Inc. Announces AGM Results and Annual Equity Incentive Grant",
-   "url": "https://www.newsfilecorp.com/release/330091/Perseverance-Metals-Provides-Corporate-Update",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "PMN",
-   "reason": "screened out: price $3.90 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "ProMIS Neurosciences Files $700 Million Mixed Shelf Registration",
-   "url": "https://www.marketscreener.com/news/promis-neurosciences-files-700-million-mixed-shelf-ce7959dad18ef023",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "VHUB",
-   "reason": "screened out: price $0.12 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "VenHub Global, Inc. Terminates $100 Million Capital Financing Agreement",
-   "url": "https://stocktwits.com/symbol/VHUB",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "AUME",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Auriginal Mining Corp. Announces Grant of Stock Options",
-   "url": "https://www.newsfilecorp.com/release/330212/Auriginal-Announces-Grant-of-Stock-Options",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "SOAR",
-   "reason": "screened out: price $0.21 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "SOAR AI, Inc. Files Registration Statement for Resale of 250 Million Class A Common Shares",
-   "url": "https://news.futunn.com/hk/post/1008185857/soar-ai-files-for-resale-of-250-million-class-a",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "SPA",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Spanish Mountain Gold Completes 60 km of Drilling and Receives US$12.5 Million Payment",
-   "url": "https://www.businesswire.com/newsroom/subject/funding",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "ATMY",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Antimony Resources Corp. Advances Metallurgical Testing Initiative",
-   "url": "https://www.newsfilecorp.com/release/330225/Antimony-Resources-Corp.-ATMY-ATMYF-K8J0-Advances-Metallurgical-Testing-Initiative-and-Grants-Stock-Options",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "TELO",
-   "reason": "screened out: price $0.22 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Maxim Group Maintains Buy Rating and Adjusts Price Target for Telomir Pharmaceuticals",
-   "url": "https://www.moomoo.com/hans/news/post/1008380565",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "PALI",
-   "reason": "screened out: price $1.05 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Maxim Group Cuts Palisade Bio Price Target to $4.00 From $8.00",
-   "url": "https://www.moomoo.com/hans/news/post/1008433908/what-s-moving-markets-today-wsj",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "ZYUS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "ZYUS Life Sciences Closes Second Tranche of Private Placement",
-   "url": "https://www.marketscreener.com/news/zyus-life-sciences-closes-second-tranche-of-private-placement-ce7959dadc8bf224",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "DWTX",
-   "reason": "screened out: price $0.42 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Dogwood Therapeutics Price Target Cut to $2.00/Share From $15.00",
-   "url": "https://www.moomoo.com/hant/news/post/1008419378",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-24T14:39:45Z",
-   "ticker": "DWTX",
-   "reason": "screened out: price $0.42 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Dogwood Therapeutics Maintained at Buy by Maxim Group",
-   "url": "https://www.moomoo.com/ja/news/post/1008395383",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1407,
+  "Screened out (price / liquidity)": 1427,
   "Analyst: no clear catalyst": 93
  },
  "scan_totals": {
-  "scans": 80,
-  "items_read": 9897,
+  "scans": 81,
+  "items_read": 10001,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 7799,
-   "regulatory": 1612,
+   "announcement": 7893,
+   "regulatory": 1622,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6341,
-   "benzinga_rss": 1006,
-   "globenewswire": 23,
+   "alpaca_fiscal.ai": 6412,
+   "benzinga_rss": 1024,
+   "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 400,
-   "sec_8k": 1591,
+   "prnewswire": 404,
+   "sec_8k": 1601,
    "sec_form4": 24,
    "tavily": 189
   }
@@ -9485,6 +9485,126 @@
    "url": "https://www.weex.com/learn/articles/cpi-release-dates-2027-full-inflation-report-calendar-gmtz7aanbs22tt6d19uidufp",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-d6ffb57799a54d92",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Houston Rockets vs Los Angeles Lakers Dec 29, 2026 Game Details",
+   "url": "https://www.nba.com/lakers/game/0022600470-rockets-vs-lakers-los-angeles-ca-12-29-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-dcf35caf8adc1b58",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "The Earth Audit \u2014 Global Debt",
+   "url": "https://theearthaudit.com/divisions/global-debt.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-85ca72d69737705c",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "UCLA vs. San Diego State - December 29, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report",
+   "url": "https://bleacherreport.com/game/san-diego-state-basketball-vs-ucla-basketball-2026-12-29-19-00",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-cdeb736191f67031",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Norway Retail Sales \u2013 Dec 29, 2026 Preview | FXMacroData",
+   "url": "https://fxmacrodata.com/norway/retail-sales/announcements/nok_retail_sales_2026-12-29",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-23891ef57d153b61",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Wrexham FC vs Blackburn Rovers Odds | RotoWire",
+   "url": "https://www.rotowire.com/betting/soccer/game/wrexham-fc-vs-blackburn-rovers-odds-2026-12-29-2647537",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-33628f488e7efaac",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Brazil Unemployment Rate \u2013 Dec 29, 2026 Preview | FXMacroData",
+   "url": "https://fxmacrodata.com/brazil/unemployment/announcements/brl_unemployment_2026-12-29",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-ee6e1ac68b34186c",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Forex Economic Calendar for December 29, 2026",
+   "url": "https://forex.tradingcharts.com/economic_calendar/2026-12-29.html",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-22adc2248f01b9d7",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Adobe Premiere Pro Jobs - Dec 2026 | Cake",
+   "url": "https://www.cake.me/jobs/Adobe%20Premiere%20Pro?page=3",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e162fcf214aefc9f",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Philadelphia 76ers vs Sacramento Kings Dec 29, 2026 Game Details",
+   "url": "https://www.nba.com/kings/game/0022600469-sixers-vs-kings-sacramento-ca-12-29-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-cfb3588bb2127e5c",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "https://www.ticketmaster.com/colorado-avalanche-v-st-louis-blues-denver-colorado-12-29-2026/event/1E0064EEB2F09F7E",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-st-louis-blues-denver-colorado-12-29-2026/event/1E0064EEB2F09F7E",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-1c63200462692af8",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Sunrise and sunset times in Spain (historical), December 2026",
+   "url": "https://www.timeanddate.com/sun/@4659131?month=12",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-ef36e2f70322e94f",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Milwaukee Bucks vs Oklahoma City Thunder Dec 29, 2026 Game Details",
+   "url": "https://www.nba.com/thunder/game/0022600467-bucks-vs-thunder-oklahoma-city-ok-12-29-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-d74d5ff6d3023600",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Axis Bank Ltd PE Option | \u20b91360 Strike Price | 29-12-2026 Expiry",
+   "url": "https://www.indiainfoline.com/company/axis-bank-ltd/options/29-12-2026-pe-1360",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-d0e7e80f4b52ec1c",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Tottenham vs Brighton Live Score & Result | 29 Dec 2026 | FOOTLIVE",
+   "url": "https://www.footlive.com/score/tottenham-hotspur-vs-brighton-hove-albion-2026-12-29",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-c4f09c913a63ab2c",
+   "at": "2026-12-29T00:00:00Z",
+   "headline": "Juniper Landscaping Holdings LLC: debt due 2026 | DFX",
+   "url": "https://dfxintel.com/private-credit/borrowers/1000e542-8572-630f-93f1-681cba403e11",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "tave-d0560c4f6dea0ffe",
@@ -9597,126 +9717,6 @@
    "url": "https://www.livescore.com/en/hockey/2026-12-28",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-7294d1fec889b5a9",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Earnings Calendar, Stock Market \u2013 RTTNews",
-   "url": "https://www.rttnews.com/calendar/earnings.aspx",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-5181831d02c24744",
-   "at": "2026-12-27T17:46:09Z",
-   "headline": "Gold Perpetual Futures Analysis - Investing.com",
-   "url": "https://www.investing.com/commodities/xau-usd-perpetual-futures-opinion/18",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-61924025c363ff9a",
-   "at": "2026-12-24T05:12:20Z",
-   "headline": "Why Is Bitcoin Down Today? $56K After an NSA Encryption Warning",
-   "url": "https://www.weex.com/learn/articles/why-is-bitcoin-down-today-56k-after-an-nsa-encryption-warning-t30teru5dgv86ftkz15qp79z",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-415e8daaad9cc236",
-   "at": "2026-12-24T00:00:00Z",
-   "headline": "US Economic Calendar for Wednesday, December 23, 2026 | Hyper Stocks",
-   "url": "https://terminal.hyperstocks.io/economic-calendar/2026-12-23",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-c09b038ca0043523",
-   "at": "2026-12-23T17:45:01Z",
-   "headline": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market | The Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/23/if-the-fed-goes-against-president-trump-in-january-history-says-this-could-happen-to-the-stock-market",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-39468fb28e5af5a3",
-   "at": "2026-12-23T17:35:41Z",
-   "headline": "US Fed's Preferred Inflation Gauge Remains Near 3-Year High - IndustryWeek",
-   "url": "https://www.industryweek.com/the-economy/news/55427034/us-feds-preferred-inflation-gauge-remains-near-3-year-high",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d3d1df16295733fe",
-   "at": "2026-12-23T17:19:59Z",
-   "headline": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
-   "url": "https://www.mining.com/web/gold-price-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data/",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-da1d01bf83de2f66",
-   "at": "2026-12-23T16:32:51Z",
-   "headline": "Schwab Network on Facebook: \"It's data dump day, just two days before Christmas. Kevin Hincks breaks down November PCE, durable g\u2026\"",
-   "url": "https://www.facebook.com/schwabnetwork/posts/its-data-dump-day-just-two-days-before-christmas-kevin-hincks-breaks-down-novemb/1795972429196778",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-cb8546c359f4ceaa",
-   "at": "2026-12-23T15:42:47Z",
-   "headline": "Fed\u2019s preferred inflation gauge hits 3-year high: \u2018Doesn\u2019t appear to be improving\u2019 - New York Post",
-   "url": "https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-54ac28907dcb712f",
-   "at": "2026-12-23T15:00:00Z",
-   "headline": "Gold price drops as US data bolsters case for Fed rate hikes - Mining.com",
-   "url": "https://www.mining.com/web/gold-price-drops-as-us-data-bolsters-case-for-fed-rate-hikes/",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-64d2d95e8a8f0e0a",
-   "at": "2026-12-23T14:24:56Z",
-   "headline": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/policy/articles/traders-bet-further-fed-rate-134340104.html",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-94e8b55d36f16263",
-   "at": "2026-12-23T14:21:34Z",
-   "headline": "Gold Investors Face an Unexpected Inflation Twist - Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-investors-face-unexpected-inflation-142134600.html",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-982310cc7dec5c86",
-   "at": "2026-12-23T14:19:27Z",
-   "headline": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-88dac5af3cc01181",
-   "at": "2026-12-23T14:08:23Z",
-   "headline": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% \u2013 Kitco AM Report - Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
-   "source": "tavily_econ",
-   "high": true
-  },
-  {
-   "id": "tave-17c78ab2530064a7",
-   "at": "2026-12-23T14:00:00Z",
-   "headline": "Third-Quarter U.S. GDP Grew in Third Estimate - WSJ",
-   "url": "https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a",
-   "source": "tavily_econ",
-   "high": true
   }
  ],
  "economic_pause_minutes": 30,
@@ -9738,6 +9738,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-29T18:12:42Z",
+   "text": "NEWS SCAN: 104 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-29T17:30:04Z",
    "text": "NEWS SCAN: 114 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10053,10 +10057,6 @@
   {
    "at": "2026-12-21T15:18:10Z",
    "text": "BUY ORDER ARQT [T0077]: 100 sh at about $32.88. Checks: ok news event with link; ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.68 >= 0.55 (confidence 0.60 x source trust 0.57/0.50); ok liquidity: avg daily traded value $42M >= $10M; ok tradable on NASDAQ; ok price $32.88 >= $5; ok move since prev close -0.5%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$73,143 (reserve $10,090, no margin)"
-  },
-  {
-   "at": "2026-12-21T15:18:10Z",
-   "text": "BUY ORDER INVH [T0076]: 123 sh at about $27.11. Checks: ok news event with link; ok news is 0.8 h old (max 20 h): Alpaca News (Fiscal.Ai); ok quality score 0.71 >= 0.55 (confidence 0.62 x source trust 0.57/0.50); ok liquidity: avg daily traded value $191M >= $10M; ok tradable on NYSE; ok price $27.11 >= $5; ok move since prev close +0.1%; ok size 3.3% of portfolio (cap 5.0%); ok cash after order ~$76,431 (reserve $10,090, no margin)"
   }
  ],
  "sources": {
@@ -18077,56 +18077,61 @@
    "t": "2026-12-29T17:55:50Z",
    "equity": 100904.37,
    "spy": 736.16
+  },
+  {
+   "t": "2026-12-29T18:12:42Z",
+   "equity": 100904.37,
+   "spy": 735.9
   }
  ],
  "errors": [
   {
-   "at": "2026-12-29T17:29:09Z",
+   "at": "2026-12-29T18:11:46Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:15Z",
+   "at": "2026-12-29T18:11:52Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:21Z",
+   "at": "2026-12-29T18:11:58Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:27Z",
+   "at": "2026-12-29T18:12:04Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:33Z",
+   "at": "2026-12-29T18:12:11Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:39Z",
+   "at": "2026-12-29T18:12:17Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:46Z",
+   "at": "2026-12-29T18:12:23Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:52Z",
+   "at": "2026-12-29T18:12:29Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:29:58Z",
+   "at": "2026-12-29T18:12:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-29T17:30:04Z",
+   "at": "2026-12-29T18:12:42Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
