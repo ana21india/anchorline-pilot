@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:33:00Z",
+ "generated_at": "2026-12-30T15:55:42Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,90 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "MNTK",
+   "reason": "screened out: price $0.69 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "MNTK DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Montauk Renewables (NASDAQ: MNTK) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
+   "url": "https://www.prnewswire.com/news-releases/mntk-deadline-alert-faruqi--faruqi-llp-reminds-montauk-renewables-nasdaq-mntk-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302975916.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "SMR",
+   "reason": "screened out: price $2.88 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (NYSE: SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+   "url": "https://www.prnewswire.com/news-releases/smr-deadline-alert-faruqi--faruqi-llp-reminds-nuscale-power-nyse-smr-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302975919.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "PTLO",
+   "reason": "screened out: average daily traded value $6.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (NASDAQ: PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+   "url": "https://www.prnewswire.com/news-releases/ptlo-deadline-alert-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302975925.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "GEOS",
+   "reason": "screened out: price $2.23 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "GEOSPACE TECHNOLOGIES CORP filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001115/000143774926040871/0001437749-26-040871-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "MAGN",
+   "reason": "screened out: average daily traded value $2.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Magnera Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "GLE",
+   "reason": "screened out: price $2.00 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Societe Generale Appointed as Primary Dealer for Greek Government Bonds in 2027",
+   "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:54:22Z",
+   "ticker": "ISP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Intesa Sanpaolo Participates in $566 Million Financing for Arevon Energy",
+   "url": "https://www.finanznachrichten.de/aktienkurse-boersen/intesa-sanpaolo-spa.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-30T15:19:35Z",
    "ticker": "PESI",
@@ -9365,115 +9449,31 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T16:42:38Z",
-   "ticker": "DOM",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Dom Development S.A. Receives Notification of Insider Share Transactions",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/dom-development-sa-242026-informacja-o-transakcjach-na-akcjach-emitenta-uzyskana-w",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T16:42:38Z",
-   "ticker": "NORCO",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Norconsult ASA: Status of Share Buyback Program",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T16:42:38Z",
-   "ticker": "DJUR",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Djurslands Bank A/S Reports Share Buyback Transactions for Week 52",
-   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427669/0/da/aktietilbagek%C3%B8b-i-djurslands-bank-transaktioner-i-uge-52.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T16:42:38Z",
-   "ticker": "MTHH",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "MT H\u00f8jgaard Holding's Enem\u00e6rke & Petersen Completes Land Sale",
-   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427758/0/en/mt-h%C3%B8jgaard-holding-a-s-enem%C3%A6rke-petersen-completes-land-sale.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T16:42:38Z",
-   "ticker": "WIE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "UBS Group AG Reports Change in Voting Rights in Wienerberger AG",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-wienerberger-ag-veroeffentlichung-gemass-%C2%A7-135-abs-2-boerseg-mit-dem-ziel-der-europaweiten-verbreitung-1036854607",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T16:42:38Z",
-   "ticker": "AFRI",
-   "reason": "screened out: average daily traded value $1.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Forafric Global Completes Acquisition of AL NASR Industries & Systems",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612280701BIZWIRE_USPR_____20261228_BW894881",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:59:36Z",
-   "ticker": "ITG",
-   "reason": "screened out: average daily traded value $2.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "ITG (ITG) Lock-Up Expiry: 101.7M Shares, 28 Dec 2026",
-   "url": "https://www.iposight.com/lockup/itg-2026-12-28",
-   "source": "tavily",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1500
+  "Screened out (price / liquidity)": 1507
  },
  "scan_totals": {
-  "scans": 86,
-  "items_read": 10678,
+  "scans": 87,
+  "items_read": 10759,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 8459,
-   "regulatory": 1733,
+   "announcement": 8527,
+   "regulatory": 1746,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6869,
-   "benzinga_rss": 1089,
+   "alpaca_fiscal.ai": 6916,
+   "benzinga_rss": 1099,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 432,
-   "sec_8k": 1710,
+   "prnewswire": 442,
+   "sec_8k": 1723,
    "sec_form4": 26,
-   "tavily": 205
+   "tavily": 206
   }
  },
  "macro": [
@@ -9484,6 +9484,14 @@
    "url": "https://custommapposter.com/article/us-canada-jobs-report-week-ahead-nfp-fomc-gdp-jolts-nov-29-dec-5/17172",
    "source": "tavily_econ",
    "high": true
+  },
+  {
+   "id": "tave-fde14dcc4e4c67bc",
+   "at": "2026-12-30T08:00:00Z",
+   "headline": "December 30, 2026 economic calendar | Macro Bullseye",
+   "url": "https://macrobullseye.com/calendar/2026/12/30",
+   "source": "tavily_econ",
+   "high": false
   },
   {
    "id": "fed-e94e2af9cdba73f0",
@@ -9708,14 +9716,6 @@
    "url": "https://www.youtube.com/watch?v=NNuaimoMF3s",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-e8131b745d09a569",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "https://www.ticketmaster.com/detroit-lions-vs-new-york-giants-detroit-michigan-12-28-2026/event/080064718D7F3A01",
-   "url": "https://www.ticketmaster.com/detroit-lions-vs-new-york-giants-detroit-michigan-12-28-2026/event/080064718D7F3A01",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9737,6 +9737,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T15:55:41Z",
+   "text": "NEWS SCAN: 81 new items read, 74 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-30T15:20:56Z",
    "text": "NEWS SCAN: 82 new items read, 75 passed screening, 0 judged, 0 above the quality threshold."
@@ -10052,10 +10056,6 @@
   {
    "at": "2026-12-21T16:40:00Z",
    "text": "TRADE CLOSED ALM [T0070]: -4.33% ($-146.52). stop-loss hit (-4.3%). source alpaca_fiscal.ai trust 0.57 -> 0.50"
-  },
-  {
-   "at": "2026-12-21T16:25:43Z",
-   "text": "SELL ORDER ALM [T0070]: 396 sh. Reason: stop-loss hit (-4.3%)"
   }
  ],
  "sources": {
@@ -18559,56 +18559,61 @@
    "t": "2026-12-30T15:33:00Z",
    "equity": 100904.37,
    "spy": 734.6
+  },
+  {
+   "t": "2026-12-30T15:55:42Z",
+   "equity": 100904.37,
+   "spy": 733.495
   }
  ],
  "errors": [
   {
-   "at": "2026-12-30T15:20:00Z",
+   "at": "2026-12-30T15:54:46Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:06Z",
+   "at": "2026-12-30T15:54:52Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:12Z",
+   "at": "2026-12-30T15:54:58Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:18Z",
+   "at": "2026-12-30T15:55:05Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:25Z",
+   "at": "2026-12-30T15:55:11Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:31Z",
+   "at": "2026-12-30T15:55:17Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:37Z",
+   "at": "2026-12-30T15:55:23Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:43Z",
+   "at": "2026-12-30T15:55:29Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:50Z",
+   "at": "2026-12-30T15:55:35Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T15:20:56Z",
+   "at": "2026-12-30T15:55:41Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
