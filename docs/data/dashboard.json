@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:13:16Z",
+ "generated_at": "2026-12-30T19:29:54Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,102 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "GRVE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "GROOVE BOTANICALS INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/918573/000147793226007829/0001477932-26-007829-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "EAIQ",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Eyeonix AIQ, Inc. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807689/000117152026000366/0001171520-26-000366-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "GWO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Great-West Lifeco Inc. Announces Interest Rate Reset for Limited Recourse Capital Notes",
+   "url": "https://www.newswire.ca/news-releases/great-west-announces-interest-rate-reset-on-limited-recourse-capital-notes-series-1-814162210.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "TECK.A",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Pasinex Resources Enters Into Long-Term Offtake Agreement with Teck Metals",
+   "url": "https://www.newsfilecorp.com/release/330573/Pasinex-Enters-into-LongTerm-GermaniumBearing-Zinc-Offtake-Agreement-with-Teck",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "RCI.A",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Rogers Communications Divests Marketing Magazine and Database Assets to Brunico Communications",
+   "url": "https://ca.billboard.com/fyi/around-dial-broadcast-media-news-today-2665885379",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "ABX",
+   "reason": "screened out: average daily traded value $8.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Revival Gold Acquires Mercur Mines LLC from Barrick Subsidiary",
+   "url": "https://irw-press.com/de/revival-gold-jahresrueckblick-2026/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "BBUC",
+   "reason": "screened out: average daily traded value $4.9M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Brookfield Acquires National Grid's US Onshore Renewables Business",
+   "url": "https://esgnews.com/supply-chain-brief-december-29-2026/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T19:28:28Z",
+   "ticker": "ACO.X",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "CIBC Raises Price Targets on ATCO, Canadian Utilities, and Emera",
+   "url": "https://www.marketscreener.com/news/cibc-raises-price-targets-on-atco-canadian-utilities-emera-ce7959d8d188f426",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-30T18:45:23Z",
    "ticker": "OCDO",
@@ -9353,130 +9449,42 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "WKL",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Wolters Kluwer Reports Share Buyback Transactions for December 24\u201328, 2026",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427925/0/en/share-buyback-transaction-details-december-24-december-28-2026.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "DSV",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "DSV A/S Continues Share Buyback Programme",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427926/0/en/dsv-1189-share-buyback-in-dsv-a-s.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "CARL.B",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Brokerage Initiates Coverage on Carlsberg Entity",
-   "url": "https://www.moomoo.com/hans/news/post/1008721892/global-equities-roundup-market-talk",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "CBK",
-   "reason": "screened out: average daily traded value $0.9M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Commerzbank Supervisory Board Opposes UniCredit's Board Overhaul Plans",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/commerzbank-aktie-im-plus-aufsichtsrat-stemmt-sich-gegen-unicredit-plane-1036855192",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "GBF",
-   "reason": "screened out: average daily traded value $1.7M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Bilfinger SE Announces Major Holdings Notification Regarding Morgan Stanley",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-bilfinger-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036855275",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "BNR",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Brenntag SE Receives Major Voting Rights Notification from BlackRock, Inc.",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-brenntag-se-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036855180",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "TXGN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "TX Group Chairman Pietro Supino Outlines Strategic Direction and CEO Search",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/tx-group-aktie-leichter-verwaltungsratsprasident-supino-verteidigt-sparkurs-bei-tamedia-1036854967",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "ELIS",
-   "reason": "screened out: average daily traded value $0.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Berenberg Adds Elis to 2027 European Mid-Cap Top Picks List",
-   "url": "https://www.milanofinanza.it/news/azioni-berenberg-svela-le-15-migliori-mid-cap-europee-per-il-2027-c-e-un-italiana-con-un-potenziale-del-202612291022105503",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1500
+  "Screened out (price / liquidity)": 1508
  },
  "scan_totals": {
-  "scans": 91,
-  "items_read": 11113,
+  "scans": 92,
+  "items_read": 11231,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 8853,
-   "regulatory": 1774,
+   "announcement": 8965,
+   "regulatory": 1780,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 7176,
-   "benzinga_rss": 1144,
+   "alpaca_fiscal.ai": 7269,
+   "benzinga_rss": 1160,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 459,
-   "sec_8k": 1750,
-   "sec_form4": 27,
+   "prnewswire": 462,
+   "sec_8k": 1755,
+   "sec_form4": 28,
    "tavily": 210
   }
  },
  "macro": [
+  {
+   "id": "fed-8655541140e0dc0e",
+   "at": "2026-12-30T19:00:00Z",
+   "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "fed",
+   "high": false
+  },
   {
    "id": "tave-64d8549fcab49e32",
    "at": "2026-12-30T17:03:56Z",
@@ -9708,14 +9716,6 @@
    "url": "https://www.nba.com/thunder/game/0022600467-bucks-vs-thunder-oklahoma-city-ok-12-29-2026",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-d74d5ff6d3023600",
-   "at": "2026-12-29T00:00:00Z",
-   "headline": "Axis Bank Ltd PE Option | \u20b91360 Strike Price | 29-12-2026 Expiry",
-   "url": "https://www.indiainfoline.com/company/axis-bank-ltd/options/29-12-2026-pe-1360",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9737,6 +9737,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T19:29:54Z",
+   "text": "NEWS SCAN: 118 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-30T18:46:45Z",
    "text": "NEWS SCAN: 85 new items read, 78 passed screening, 0 judged, 0 above the quality threshold."
@@ -10052,10 +10056,6 @@
   {
    "at": "2026-12-22T14:37:04Z",
    "text": "NEWS SCAN: 226 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
-  },
-  {
-   "at": "2026-12-22T13:40:10Z",
-   "text": "Daily report emailed: Anchorline pilot 2026-12-22: 8 bought, 1 sold, 0 planned \u2014 value $100,839.57"
   }
  ],
  "sources": {
@@ -18639,58 +18639,63 @@
    "t": "2026-12-30T19:13:16Z",
    "equity": 100904.37,
    "spy": 728.69
+  },
+  {
+   "t": "2026-12-30T19:29:54Z",
+   "equity": 100904.37,
+   "spy": 727.28
   }
  ],
  "errors": [
   {
-   "at": "2026-12-30T18:45:48Z",
+   "at": "2026-12-30T19:28:59Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:45:55Z",
+   "at": "2026-12-30T19:29:05Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:01Z",
+   "at": "2026-12-30T19:29:11Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:07Z",
+   "at": "2026-12-30T19:29:17Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:13Z",
+   "at": "2026-12-30T19:29:23Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:20Z",
+   "at": "2026-12-30T19:29:29Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:26Z",
+   "at": "2026-12-30T19:29:35Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:32Z",
+   "at": "2026-12-30T19:29:41Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:38Z",
+   "at": "2026-12-30T19:29:48Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   },
   {
-   "at": "2026-12-30T18:46:45Z",
+   "at": "2026-12-30T19:29:54Z",
    "where": "llm:signal_scan",
-   "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
+   "error": "signal_scan: gemini 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"There are issues with your billing account, please resolve / pay your outstanding balance for project: projects/605470050375\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
   }
  ]
 }
