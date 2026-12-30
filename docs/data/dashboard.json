@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:52:48Z",
+ "generated_at": "2026-12-30T21:07:05Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -18,8 +18,8 @@
   "win_rate": 60.0,
   "realized_pnl": 907.52,
   "target_trades": 20,
-  "market_open": true,
-  "session_date": "2026-12-30",
+  "market_open": false,
+  "session_date": "2026-12-31",
   "total_cost_usd": 1.5379
  },
  "positions": [],
@@ -18674,6 +18674,11 @@
    "t": "2026-12-30T20:52:48Z",
    "equity": 100904.37,
    "spy": 730.4
+  },
+  {
+   "t": "2026-12-30T21:07:05Z",
+   "equity": 100904.37,
+   "spy": 729.58
   }
  ],
  "errors": [

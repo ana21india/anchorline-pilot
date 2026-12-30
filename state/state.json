@@ -36445,6 +36445,14 @@
    "positions": 0,
    "open": true,
    "spy": 730.4
+  },
+  {
+   "at": "2026-12-30T21:07:05Z",
+   "equity": 100904.37,
+   "cash": 100904.37,
+   "positions": 0,
+   "open": false,
+   "spy": 729.58
   }
  ],
  "news_seen": {
@@ -39710,7 +39718,7 @@
  },
  "meta": {
   "last_scan_at": "2026-12-30T19:27:30Z",
-  "last_tick_at": "2026-12-30T20:52:48Z",
+  "last_tick_at": "2026-12-30T21:07:05Z",
   "trade_seq": 82,
   "errors": [
    {
@@ -40005,9 +40013,13 @@
    "2026-12-29": {
     "sent_at": "2026-12-29T21:01:10Z",
     "alerts": 1
+   },
+   "2026-12-30": {
+    "sent_at": "2026-12-30T21:07:05Z",
+    "alerts": 5
    }
   },
-  "digest_upto": "2026-12-29T21:01:10Z",
+  "digest_upto": "2026-12-30T21:07:05Z",
   "last_held_news_at": "2026-12-23T19:54:22Z",
   "orphans": {},
   "econ_hold_tave-64d8549fcab49e32": "2026-12-30T17:21:12Z"
