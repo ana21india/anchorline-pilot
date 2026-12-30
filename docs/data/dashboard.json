@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:04:33Z",
+ "generated_at": "2026-12-30T15:20:56Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,90 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "PESI",
+   "reason": "screened out: average daily traded value $2.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/filing-meta-platforms-inc-meta-shares-sold-by-yousif-capital-management-llc-2026-04-16",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "IGD",
+   "reason": "screened out: average daily traded value $1.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/filing-fractal-investments-llc-sells-45064-shares-of-oneok-inc-oke-2026-01-13",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "IGD",
+   "reason": "screened out: average daily traded value $1.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/amgen-amgn-to-release-quarterly-earnings-on-tuesday-2026-01-27",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "IGD",
+   "reason": "screened out: average daily traded value $1.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/filing-alley-investment-management-company-llc-buys-new-shares-in-hershey-company-the-hsy-2026-01-12",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "RCAT",
+   "reason": "screened out: price $2.35 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Levi & Korsinsky Reminds Red Cat Holdings Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of February 5, 2027 - RCAT",
+   "url": "https://www.prnewswire.com/news-releases/levi--korsinsky-reminds-red-cat-holdings-investors-of-the-pending-class-action-lawsuit-with-a-lead-plaintiff-deadline-of-february-5-2027---rcat-302976020.html",
+   "source": "prnewswire",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "LEE",
+   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Quint Digital Ltd (insider) bought $347,627 of LEE stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/58361/000201162026000008/0002011620-26-000008-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T15:19:35Z",
+   "ticker": "AREBW",
+   "reason": "screened out: price $0.01 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "AMERICAN REBEL HOLDINGS INC filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226058734/0001493152-26-058734-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-30T14:36:53Z",
    "ticker": "PSQL",
@@ -9365,115 +9449,31 @@
    "source": "tavily",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:59:36Z",
-   "ticker": "BNC",
-   "reason": "screened out: price $2.91 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Insider buying: Yzilabs Management Ltd. (insider) bought $1,405,484 of BNC stock in the open market",
-   "url": "https://www.sec.gov/Archives/edgar/data/1482541/000092189526003399/0000921895-26-003399-index.htm",
-   "source": "sec_form4",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:59:36Z",
-   "ticker": "BAYN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Plaintiffs File Appeals Against Bayer's Glyphosate Settlement Approval",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/bayer-aktie-unverandert-klager-legen-berufung-gegen-glyphosat-vergleich-ein-1036853820",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:59:36Z",
-   "ticker": "DRTS",
-   "reason": "screened out: average daily traded value $5.8M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Alpha Tau Medical Receives Marketing Approval for Alpha DaRT in Israel for Pancreatic Cancer",
-   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:59:36Z",
-   "ticker": "ITRN",
-   "reason": "screened out: average daily traded value $3.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Ituran Location and Control Ltd. to Present at the 29th Annual Needham Growth Conference",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261228ln26972/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:59:36Z",
-   "ticker": "BNP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "BNP Paribas Acts as Advisor for Snam Divestment",
-   "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:17:04Z",
-   "ticker": "PLBY",
-   "reason": "screened out: price $0.67 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Stock Market Alerts | MarketBeat",
-   "url": "https://www.marketbeat.com/instant-alerts",
-   "source": "tavily",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T15:17:04Z",
-   "ticker": "IOND",
-   "reason": "screened out: average daily traded value $10.0M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc. (NASDAQ: IOND)",
-   "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-ionic-digital-inc-nasdaq-iond-302975103.html",
-   "source": "prnewswire",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1500
+  "Screened out (price / liquidity)": 1507
  },
  "scan_totals": {
-  "scans": 85,
-  "items_read": 10596,
+  "scans": 86,
+  "items_read": 10678,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 8390,
-   "regulatory": 1720,
+   "announcement": 8459,
+   "regulatory": 1733,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6825,
-   "benzinga_rss": 1080,
+   "alpaca_fiscal.ai": 6869,
+   "benzinga_rss": 1089,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 427,
-   "sec_8k": 1698,
-   "sec_form4": 25,
-   "tavily": 194
+   "prnewswire": 432,
+   "sec_8k": 1710,
+   "sec_form4": 26,
+   "tavily": 205
   }
  },
  "macro": [
@@ -9737,6 +9737,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T15:20:56Z",
+   "text": "NEWS SCAN: 82 new items read, 75 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-30T14:38:06Z",
    "text": "NEWS SCAN: 185 new items read, 72 passed screening, 0 judged, 0 above the quality threshold."
@@ -10052,10 +10056,6 @@
   {
    "at": "2026-12-21T16:25:43Z",
    "text": "SELL ORDER ALM [T0070]: 396 sh. Reason: stop-loss hit (-4.3%)"
-  },
-  {
-   "at": "2026-12-21T15:59:03Z",
-   "text": "NEWS SCAN: 28 new items read, 16 passed screening, 16 judged, 0 above the quality threshold."
   }
  ],
  "sources": {
@@ -18549,56 +18549,61 @@
    "t": "2026-12-30T15:04:33Z",
    "equity": 100904.37,
    "spy": 735.885
+  },
+  {
+   "t": "2026-12-30T15:20:56Z",
+   "equity": 100904.37,
+   "spy": 736.39
   }
  ],
  "errors": [
   {
-   "at": "2026-12-30T14:37:11Z",
+   "at": "2026-12-30T15:20:00Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:17Z",
+   "at": "2026-12-30T15:20:06Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:23Z",
+   "at": "2026-12-30T15:20:12Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:30Z",
+   "at": "2026-12-30T15:20:18Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:36Z",
+   "at": "2026-12-30T15:20:25Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:42Z",
+   "at": "2026-12-30T15:20:31Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:48Z",
+   "at": "2026-12-30T15:20:37Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:37:54Z",
+   "at": "2026-12-30T15:20:43Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:38:00Z",
+   "at": "2026-12-30T15:20:50Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T14:38:06Z",
+   "at": "2026-12-30T15:20:56Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
