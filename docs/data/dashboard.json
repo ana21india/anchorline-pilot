@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:47:33Z",
+ "generated_at": "2026-12-30T18:04:02Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,126 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "BOWL",
+   "reason": "screened out: average daily traded value $9.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "BlackRock Increases Stake in Hollywood Bowl Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/hollywood-bowl-group--bowl/holding-s-in-company/9948969",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "PTSB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for Permanent TSB Group Holdings plc",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-permanent-tsb-group-holdings-plc-1036856434",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "CREI",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Custodian Property Income REIT plc Announces Share Buyback",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70489095-custodian-property-income-reit-plc-share-buyback-015.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "VSVS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Aberforth Partners LLP Form 8.3 Disclosure regarding Vesuvius plc",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/vesuvius-plc.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "VSVS",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Public Opening Position Disclosure by Man Group PLC regarding Vesuvius plc",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427921/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "BYIT",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Camissa Asset Management Reduces Stake in Bytes Technology Group plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/bytes-technology-group--byit/holding-s-in-company/9948956",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "KMR",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Kenmare Resources plc: Exempt Principal Trader Disclosure",
+   "url": "https://www.investegate.co.uk/announcement/rns/kenmare-resources-cdi---kmr/form-38-5a-kenmare-resources-plc-/9948570",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "CAML",
+   "reason": "screened out: average daily traded value $0.8M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "EVOK",
+   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Trading in evoke plc Shares Temporarily Suspended",
+   "url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/suspension-evoke-plc/9948168",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:02:47Z",
+   "ticker": "LZM",
+   "reason": "screened out: price $3.77 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Lifezone Metals Enters Binding Agreement to Sell 84% Stake in Tembo Nickel Project for $831 Million",
+   "url": "https://www.marketscreener.com/news/lifezone-metals-to-sell-tanzania-nickel-project-stake-for-831-million-shares-up-pre-bell-ce7959d8db81fe22",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-30T17:19:53Z",
    "ticker": "PSQL",
@@ -9329,149 +9449,29 @@
    "source": "sec_8k",
    "category": "regulatory",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T19:33:43Z",
-   "ticker": "CHPGR",
-   "reason": "screened out: price $0.10 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "ChampionsGate Acquisition Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026132998/0001213900-26-132998-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T19:33:43Z",
-   "ticker": "UCFIW",
-   "reason": "screened out: price $0.09 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "CN Healthy Food Tech Group Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026133017/0001213900-26-133017-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T19:33:43Z",
-   "ticker": "UCG",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "UniCredit Initiates Board Renewal Process for 2027",
-   "url": "https://it.marketscreener.com/notizie/unicredit-riflessioni-su-lista-del-cda-per-rinnovo-vertici-soci-alla-finestra-ce7959dbd180fe2d",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:50:37Z",
-   "ticker": "MDXG",
-   "reason": "screened out: price $3.31 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "MIMEDX GROUP, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "OI",
-   "reason": "screened out: price $4.34 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "OI Shareholder Alert: December 28, 2026 Lead Plaintiff Deadline i",
-   "url": "https://natlawreview.com/press-releases/oi-shareholder-alert-december-28-2026-lead-plaintiff-deadline-o-i-glass-inc",
-   "source": "tavily",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "TIGR",
-   "reason": "screened out: price $4.03 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Deadline Alert: UP Fintech Holding Limited Stockholders Face Dece",
-   "url": "https://natlawreview.com/press-releases/deadline-alert-fintech-holding-limited-stockholders-face-december-28-2026",
-   "source": "tavily",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "ONDS",
-   "reason": "screened out: price $4.95 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "What's Going On With Ondas Stock Monday?",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64459118/whats-going-on-with-ondas-stock-monday-3",
-   "source": "benzinga_rss",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "XCUR",
-   "reason": "screened out: price $2.17 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "EXICURE, INC. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526510027/0001193125-26-510027-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "ECX",
-   "reason": "screened out: price $0.73 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "ECARX Receives Nasdaq Minimum Bid Price Notification",
-   "url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "STAN",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Standard Chartered Experiences Digital Banking Service Disruptions in Asia",
-   "url": "https://www.marketscreener.com/news/stanchart-s-faces-service-disruptions-in-singapore-and-malaysia-ce7959dbde8df122",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1500
+  "Screened out (price / liquidity)": 1510
  },
  "scan_totals": {
-  "scans": 89,
-  "items_read": 10947,
+  "scans": 90,
+  "items_read": 11028,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 8693,
-   "regulatory": 1768,
+   "announcement": 8771,
+   "regulatory": 1771,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 7048,
-   "benzinga_rss": 1118,
+   "alpaca_fiscal.ai": 7113,
+   "benzinga_rss": 1128,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 453,
-   "sec_8k": 1744,
+   "prnewswire": 456,
+   "sec_8k": 1747,
    "sec_form4": 27,
    "tavily": 210
   }
@@ -9506,6 +9506,94 @@
    "at": "2026-12-30T08:00:00Z",
    "headline": "December 30, 2026 economic calendar | Macro Bullseye",
    "url": "https://macrobullseye.com/calendar/2026/12/30",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-9295877767e3e9bb",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "AFC Bournemouth vs. Crystal Palace - December 30, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report",
+   "url": "https://bleacherreport.com/game/crystal-palace-vs-bournemouth-2026-12-30-20-00",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-c9bef984ee3c7c34",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Sunrise and sunset times in Milan, December 2026",
+   "url": "https://www.timeanddate.com/sun/@5126870?month=12",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-04558f5a91143009",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Thailand Trade Balance \u2013 Dec 30, 2026 Preview | FXMacroData",
+   "url": "https://fxmacrodata.com/thailand/trade-balance/announcements/thb_trade_balance_2026-12-30",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-fbdf40ee75916c33",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "ASM International NV - Mini Weekly Option (10) 1st Friday | | Euronext exchange Live quotes",
+   "url": "https://live.euronext.com/en/product/stock-options/1AIM-DAMS/instrument?Class_exchange=DAMS&Class_symbol=1AIM&cOrP=P&fOrO=O&md=30-12-2026&pmd=maturitydates&ps=pagesize&sp=6200000000",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-8dfce21cf77b1db9",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Asphalt Paving and Drainage Repairs | Hawaii Bid B27000713",
+   "url": "https://www.xleagle.com/sled/hawaii/asphalt-paving-and-drainage-repairs--sh-68491cbf87ac00c5",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-e096e4646618fdca",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Design-Build Flagpole Installation | RFQ FY27-ENG-04",
+   "url": "https://www.xleagle.com/sled/texas/design-build-flagpole-installation--sh-1bf416c8c1b2eda6",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-faafa168a1954e98",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "China Current Account Balance \u2013 Dec 30, 2026 Preview | FXMacroData",
+   "url": "https://fxmacrodata.com/china/current-account-balance/announcements/cny_current_account_balance_2026-12-30",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-1940aa0f8d49f92c",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Chiangrai United vs Port FC Live Score & Result | 30 Dec 2026 | FOOTLIVE",
+   "url": "https://www.footlive.com/score/chiangrai-united-vs-thai-port-fc-2026-12-30",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-dd6539e9b410668e",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Good Judgment\u00ae Open | What will be the value of Total Assets of the Federal Reserve as of 30 December 2026?",
+   "url": "https://www.gjopen.com/questions/4918-what-will-be-the-value-of-total-assets-of-the-federal-reserve-as-of-30-december-2026",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-95f6663a87f61ffd",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Chicago Fed National Financial Conditions Index in December Odds & Predictions 2026",
+   "url": "https://kalshi.com/markets/kxnfci/chicago-fed-national-financial-conditions-index/kxnfci-26dec30",
+   "source": "tavily_econ",
+   "high": false
+  },
+  {
+   "id": "tave-0ceebde58aaa52dc",
+   "at": "2026-12-30T00:00:00Z",
+   "headline": "Italy Consumer Confidence",
+   "url": "https://tradingeconomics.com/italy/consumer-confidence",
    "source": "tavily_econ",
    "high": false
   },
@@ -9628,94 +9716,6 @@
    "url": "https://www.indiainfoline.com/company/axis-bank-ltd/options/29-12-2026-pe-1360",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-d0e7e80f4b52ec1c",
-   "at": "2026-12-29T00:00:00Z",
-   "headline": "Tottenham vs Brighton Live Score & Result | 29 Dec 2026 | FOOTLIVE",
-   "url": "https://www.footlive.com/score/tottenham-hotspur-vs-brighton-hove-albion-2026-12-29",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-c4f09c913a63ab2c",
-   "at": "2026-12-29T00:00:00Z",
-   "headline": "Juniper Landscaping Holdings LLC: debt due 2026 | DFX",
-   "url": "https://dfxintel.com/private-credit/borrowers/1000e542-8572-630f-93f1-681cba403e11",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d0560c4f6dea0ffe",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Trade Settlement Date Calculator (T+1) with Market Holidays | Is Stock Market Open Today",
-   "url": "https://isstockmarketopentoday.com/settlement",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-e95f9cea27974e74",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "685 front end engineer jobs in Belle Harbor, NY, December 2026 | Glassdoor",
-   "url": "https://www.glassdoor.com.hk/Job/belle-harbor-front-end-engineer-jobs-SRCH_IL.0,12_IC1159016_KO13,31.htm",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-7ebbf56dd3a38e5d",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Good Judgment\u00ae Open | What will be the sales price of a gallon of on-highway diesel in the US for 28 December 2026?",
-   "url": "https://www.gjopen.com/questions/5704-what-will-be-the-sales-price-of-a-gallon-of-on-highway-diesel-in-the-us-for-28-december-2026",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-51cf40894e003327",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "U.S. 3Month Treasury Auction on December Yields Remain Elevated | Gate News",
-   "url": "https://www.gate.com/news/calendar/153693",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-ab557cf94d640993",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "\"DETOX\" without MIRACLES: how to PREPARE YOUR BODY for the new year without falling for CRAZY DIE...",
-   "url": "https://www.youtube.com/watch?v=RV6_10sJ-Jo",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-ba7762daf00b7e0a",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Calendar | Forex Factory",
-   "url": "https://www.forexfactory.com/calendar?range=dec26.2026-dec28.2026",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-86a3df427b09c415",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Earnings Calendar: Upcoming Earnings Report Dates - Dec 28, 2026 | Seeking Alpha",
-   "url": "https://seekingalpha.com/earnings/earnings-calendar/2026-12-28",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-0c4334ba43aa7d31",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "Office Management Jobs in New York City - Dec 2026 | Cake",
-   "url": "https://www.cake.me/jobs/Office%20Management/in-New%20York%20City-New%20York-United%20States?locale=en",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d8cd3b69d700a3a4",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "ISP Jobs in Chicago - Dec 2026 | Cake",
-   "url": "https://www.cake.me/jobs/ISP/in-Chicago-Cook%20County-Illinois-United%20States?locale=en",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9737,6 +9737,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T18:04:02Z",
+   "text": "NEWS SCAN: 81 new items read, 71 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-30T17:21:12Z",
    "text": "NEW BUYS PAUSED 30 min: economic release \"Gold (XAUUSD), Silver & Platinum Forecast: Pullback Ahead of Fed Rate Decision (2026)\". Exits continue as normal."
@@ -10052,10 +10056,6 @@
   {
    "at": "2026-12-22T13:40:09Z",
    "text": "NEWS SCAN: 278 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
-  },
-  {
-   "at": "2026-12-21T19:35:52Z",
-   "text": "NEWS SCAN: 82 new items read, 76 passed screening, 76 judged, 1 above the quality threshold.\n- BIG NEWS: ASTS score 0.85 - AST SpaceMobile Selected as First Strategic Direct-to-Device Satellite Partner by AT&T, T-Mobile, and Verizon  (Alpaca News (Fiscal.Ai))"
   }
  ],
  "sources": {
@@ -18604,56 +18604,61 @@
    "t": "2026-12-30T17:47:33Z",
    "equity": 100904.37,
    "spy": 730.72
+  },
+  {
+   "t": "2026-12-30T18:04:02Z",
+   "equity": 100904.37,
+   "spy": 730.36
   }
  ],
  "errors": [
   {
-   "at": "2026-12-30T17:20:17Z",
+   "at": "2026-12-30T18:03:06Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:20:23Z",
+   "at": "2026-12-30T18:03:12Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:20:30Z",
+   "at": "2026-12-30T18:03:18Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:20:36Z",
+   "at": "2026-12-30T18:03:25Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:20:42Z",
+   "at": "2026-12-30T18:03:31Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:20:48Z",
+   "at": "2026-12-30T18:03:37Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:20:54Z",
+   "at": "2026-12-30T18:03:43Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:21:00Z",
+   "at": "2026-12-30T18:03:49Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:21:06Z",
+   "at": "2026-12-30T18:03:55Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T17:21:12Z",
+   "at": "2026-12-30T18:04:02Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
