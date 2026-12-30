@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:04:54Z",
+ "generated_at": "2026-12-30T17:21:13Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,222 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "PSQL",
+   "reason": "screened out: average daily traded value $6.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/hf-sinclair-q1-earnings-call-highlights-2026-05-01",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "PSQL",
+   "reason": "screened out: average daily traded value $6.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/sonos-sono-to-release-quarterly-earnings-on-monday-2026-04-27",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "PSQL",
+   "reason": "screened out: average daily traded value $6.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/filing-keurig-dr-pepper-inc-kdp-shares-purchased-by-national-pension-service-2026-02-02",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "PSQL",
+   "reason": "screened out: average daily traded value $6.4M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Stock Market Alerts | MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/amicus-therapeutics-fold-expected-to-announce-earnings-on-thursday-2026-04-30",
+   "source": "tavily",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "PRTA",
+   "reason": "screened out: average daily traded value $2.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Insider buying: Scully William P (insider) bought $371,105 of PRTA stock in the open market",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000033/0001045463-26-000033-index.htm",
+   "source": "sec_form4",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "EFOI",
+   "reason": "screened out: price $2.48 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ENERGY FOCUS, INC/DE filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "CHPGR",
+   "reason": "screened out: price $0.10 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "ChampionsGate Acquisition Corp filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026133916/0001213900-26-133916-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "FMBH",
+   "reason": "screened out: average daily traded value $3.2M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "FIRST MID BANCSHARES, INC. filed 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008313/0001171843-26-008313-index.htm",
+   "source": "sec_8k",
+   "category": "regulatory",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "TGS",
+   "reason": "screened out: average daily traded value $4.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "TGS Secures Ocean Bottom Node (OBN) Contract in Latin America",
+   "url": "https://www.marinetechnologynews.com/news/lines-seismic-campaign-latin-668468",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "HAG",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "DZ Bank Raises Price Target for HENSOLDT AG",
+   "url": "https://www.finanzen.ch/analyse/hensoldt-kaufen-1125684",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "SBS",
+   "reason": "screened out: price $4.80 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "S\u00e3o Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
+   "url": "https://noticiasdaspraias.com/2026/12/30/sabesp-realiza-forca-tarefa-24-horas-por-dia-para-evitar-falta-de-agua-no-litoral-norte/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "SBS",
+   "reason": "screened out: price $4.80 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Sabesp Addresses Pipeline Leak Affecting Water Supply in S\u00e3o Paulo Metropolitan Region",
+   "url": "https://jornaldebarueri.com.br/cotidiano/vazamento-adutora-sabesp-barueri-regiao",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "TPRO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Technoprobe S.p.A. Corporate Reorganization and Analyst Rating Confirmation",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-technoprobe-equita-conferma-buy-202612301716013597",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "CCH",
+   "reason": "screened out: average daily traded value $0.0M is below the $10M minimum (too thinly traded)",
+   "score": null,
+   "confidence": null,
+   "headline": "Coca-Cola HBC Unit Completes Bond Buyback and Secures Debt Amendment Approval",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2387021/cocacola-hbc-epanagorazei-omologa-6824-ekat-kai-al.html",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "EBK",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "EnBW Energie Baden-W\u00fcrttemberg AG Instrument Deletion from XETRA",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70492196-xetr-deletion-of-instruments-from-xetra-30-12-2026-029.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "KER",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Kering and Gucci Face Backlash Following Leaked Executive Comments",
+   "url": "https://www.newsmax.com/world/globaltalk/gucci-fashion-backlash-kering/2026/12/30/id/1281113/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "STLA",
+   "reason": "screened out: price $3.03 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Stellantis to Sell 49% Stake in Battery Manufacturing JV to Samsung SDI",
+   "url": "https://www.marketscreener.com/news/stellantis-to-sell-49-stake-in-battery-manufacturing-jv-to-samsung-sdi-ce7959d8df8cf72c",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "ticker": "BAER",
+   "reason": "screened out: price $0.14 is below the $5 minimum",
+   "score": null,
+   "confidence": null,
+   "headline": "Julius Baer Settles Long-Standing Madoff-Related Legal Dispute",
+   "url": "https://www.newsmax.com/finance/streettalk/julius-baer-bernie-madoff-clients/2026/12/30/id/1281135/",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-30T16:37:06Z",
    "ticker": "PCT",
@@ -9233,250 +9449,50 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "ITRK",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for Intertek Group plc",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-intertek-group-plc-1036854275",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T18:08:01Z",
-   "ticker": "DCC",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "The Vanguard Group, Inc. Discloses Interest in DCC plc",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-dcc-plc-1036854276",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "TE",
-   "reason": "screened out: price $0.54 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "What's Going On With T1 Energy Stock Monday?",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64458023/whats-going-on-with-t1-energy-stock-monday-2",
-   "source": "benzinga_rss",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "SPEGR",
-   "reason": "screened out: price $0.07 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Silver Pegasus Acquisition Corp. filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132914/0001213900-26-132914-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "ERG",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Banca Akros Maintains Neutral Rating and Price Target for ERG S.p.A.",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-erg-akros-conferma-tp-e-neutral-202612281628016056",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "CBK",
-   "reason": "screened out: average daily traded value $0.8M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Commerzbank AG: Notification of Major Holdings by Morgan Stanley",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-commerzbank-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854115",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "VWS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Vestas Secures 860 MW of New Wind Turbine Orders in the United States",
-   "url": "https://www.wallstreet-online.de/aktien/branche",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "OMV",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "OMV Plans Second Geothermal Plant by 2030",
-   "url": "https://www.wallstreet-online.de/aktien/branche",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "REP",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Dolphin Drilling's Semi-Submersible Rig Commences Operations for Repsol",
-   "url": "https://www.finanznachrichten.de/nachrichten-branche/oel-gas.htm",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "HOT",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Merger Control Proceeding Regarding HOCHTIEF Ladepartner GmbH and EWE Go GmbH",
-   "url": "https://www.finanznachrichten.de/nachrichten/news.htm",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "SKA.B",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Skanska Secures $70 Million Contract for University of Cincinnati STEM Facility",
-   "url": "https://www.nasdaq.com/articles/skanska-secures-70-mln-contract-build-stem-facility-university-cincinnati",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "LHA",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Lufthansa Cabin Crew Rejects Proposed Labor Agreement",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476767-lufthansa-kabine-tarifabschluss-verfehlt-noetige-zustimmung-in-urabstimmung-015.htm",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "FTK",
-   "reason": "screened out: average daily traded value $3.5M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "flatexDEGIRO SE Reports Weekly Share Buyback Activity",
-   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-1036854613",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "TPE",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Micha\u0142 Or\u0142owski Resigns from TAURON Polska Energia S.A.",
-   "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-602026-rezygnacja-czlonka-zarzadu-tauron-polska-energia-sa",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "SAX",
-   "reason": "screened out: average daily traded value $0.3M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "UBS Group AG Increases Voting Rights in Str\u00f6er SE & Co. KGaA",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-stroeer-se-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854591",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "AMUN",
-   "reason": "screened out: average daily traded value $1.6M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Amundi SA Discloses Change in Voting Rights in Deutsche Bank AG",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-deutsche-bank-ag-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854624",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "KER",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Codacons files complaint against Kering's Gucci over pricing and quality concerns",
-   "url": "https://www.milanofinanza.it/fashion/gucci-il-codacons-presenta-un-esposto-all-antitrust-dopo-le-dichiarazioni-di-francesca-bellettini-sul-202612281429284912",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T17:25:33Z",
-   "ticker": "VEI",
-   "reason": "screened out: average daily traded value $5.2M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Veidekke Secures NOK 287 Million School Renovation Contract in Norway",
-   "url": "https://www.marketscreener.com/news/veidekke-secures-nok287-million-school-renovation-construction-deal-in-norway-ce7959dbde89f625",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1500
+  "Screened out (price / liquidity)": 1518
  },
  "scan_totals": {
-  "scans": 88,
-  "items_read": 10855,
+  "scans": 89,
+  "items_read": 10947,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 8610,
-   "regulatory": 1759,
+   "announcement": 8693,
+   "regulatory": 1768,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 6983,
-   "benzinga_rss": 1109,
+   "alpaca_fiscal.ai": 7048,
+   "benzinga_rss": 1118,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 448,
-   "sec_8k": 1736,
-   "sec_form4": 26,
-   "tavily": 206
+   "prnewswire": 453,
+   "sec_8k": 1744,
+   "sec_form4": 27,
+   "tavily": 210
   }
  },
  "macro": [
+  {
+   "id": "tave-64d8549fcab49e32",
+   "at": "2026-12-30T17:03:56Z",
+   "headline": "Gold (XAUUSD), Silver & Platinum Forecast: Pullback Ahead of Fed Rate Decision (2026)",
+   "url": "https://custommapposter.com/article/gold-xauusd-silver-platinum-forecast-pullback-ahead-of-fed-rate-decision/16361",
+   "source": "tavily_econ",
+   "high": true
+  },
+  {
+   "id": "tave-b249500fce367eab",
+   "at": "2026-12-30T17:03:51Z",
+   "headline": "Fed Rate Hikes 2027: Bond Traders Eye January Inflation & Jobs Data as 10-Year Yields Hit 5% (2026)",
+   "url": "https://custommapposter.com/article/fed-rate-hikes-2027-bond-traders-eye-january-inflation-jobs-data-as-10-year-yields-hit-5/14023",
+   "source": "tavily_econ",
+   "high": true
+  },
   {
    "id": "tave-c112a62794ff8a4a",
    "at": "2026-12-30T12:15:37Z",
@@ -9700,22 +9716,6 @@
    "url": "https://www.cake.me/jobs/ISP/in-Chicago-Cook%20County-Illinois-United%20States?locale=en",
    "source": "tavily_econ",
    "high": false
-  },
-  {
-   "id": "tave-7d342b340f715986",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "US 10Y Treasury yield at 10:45am ET \u00b7 Dallas Fed manufacturing survey Odds & Predictions - Public.com",
-   "url": "https://public.com/prediction-markets/us-10y-treasury-yield-at-10-45am-et-dallas-fed-manufacturing-survey-a2999nh",
-   "source": "tavily_econ",
-   "high": false
-  },
-  {
-   "id": "tave-d851b2beadbe8483",
-   "at": "2026-12-28T00:00:00Z",
-   "headline": "I Checked Every Wall Street Forecast for 2026. They All Missed",
-   "url": "https://www.youtube.com/watch?v=NNuaimoMF3s",
-   "source": "tavily_econ",
-   "high": false
   }
  ],
  "economic_pause_minutes": 30,
@@ -9737,6 +9737,22 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T17:21:12Z",
+   "text": "NEW BUYS PAUSED 30 min: economic release \"Gold (XAUUSD), Silver & Platinum Forecast: Pullback Ahead of Fed Rate Decision (2026)\". Exits continue as normal."
+  },
+  {
+   "at": "2026-12-30T17:21:12Z",
+   "text": "NEWS SCAN: 92 new items read, 74 passed screening, 0 judged, 0 above the quality threshold."
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "text": "ECONOMIC NEWS (high impact): Fed Rate Hikes 2027: Bond Traders Eye January Inflation & Jobs Data as 10-Year Yields Hit 5% (2026) - new buys pause 30 min after release"
+  },
+  {
+   "at": "2026-12-30T17:19:53Z",
+   "text": "ECONOMIC NEWS (high impact): Gold (XAUUSD), Silver & Platinum Forecast: Pullback Ahead of Fed Rate Decision (2026) - new buys pause 30 min after release"
+  },
   {
    "at": "2026-12-30T16:38:32Z",
    "text": "NEWS SCAN: 96 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
@@ -10040,22 +10056,6 @@
   {
    "at": "2026-12-21T19:35:52Z",
    "text": "NEWS SCAN: 82 new items read, 76 passed screening, 76 judged, 1 above the quality threshold.\n- BIG NEWS: ASTS score 0.85 - AST SpaceMobile Selected as First Strategic Direct-to-Device Satellite Partner by AT&T, T-Mobile, and Verizon  (Alpaca News (Fiscal.Ai))"
-  },
-  {
-   "at": "2026-12-21T18:50:47Z",
-   "text": "NEWS SCAN: 3 new items read, 3 passed screening, 3 judged, 0 above the quality threshold."
-  },
-  {
-   "at": "2026-12-21T18:08:11Z",
-   "text": "NEWS SCAN: 40 new items read, 16 passed screening, 16 judged, 1 above the quality threshold.\n- Candidate: MTZ score 0.70 - Why Is MasTec Stock Gaining Monday? (Benzinga (RSS))"
-  },
-  {
-   "at": "2026-12-21T17:25:01Z",
-   "text": "NEWS SCAN: 48 new items read, 16 passed screening, 16 judged, 1 above the quality threshold.\n- BIG NEWS: MLYS score 0.93 - Why Is Mineralys Therapeutics Stock Gaining Monday? (Benzinga (RSS))"
-  },
-  {
-   "at": "2026-12-21T16:42:34Z",
-   "text": "NEWS SCAN: 66 new items read, 31 passed screening, 31 judged, 0 above the quality threshold."
   }
  ],
  "sources": {
@@ -18589,56 +18589,61 @@
    "t": "2026-12-30T17:04:54Z",
    "equity": 100904.37,
    "spy": 731.49
+  },
+  {
+   "t": "2026-12-30T17:21:13Z",
+   "equity": 100904.37,
+   "spy": 731.695
   }
  ],
  "errors": [
   {
-   "at": "2026-12-30T16:37:37Z",
+   "at": "2026-12-30T17:20:17Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:37:43Z",
+   "at": "2026-12-30T17:20:23Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:37:49Z",
+   "at": "2026-12-30T17:20:30Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:37:55Z",
+   "at": "2026-12-30T17:20:36Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:38:01Z",
+   "at": "2026-12-30T17:20:42Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:38:07Z",
+   "at": "2026-12-30T17:20:48Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:38:14Z",
+   "at": "2026-12-30T17:20:54Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:38:20Z",
+   "at": "2026-12-30T17:21:00Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:38:26Z",
+   "at": "2026-12-30T17:21:06Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T16:38:32Z",
+   "at": "2026-12-30T17:21:12Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
