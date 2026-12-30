@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:30:19Z",
+ "generated_at": "2026-12-30T18:46:45Z",
  "pilot": {
   "start_date": "2026-12-14",
   "end_date": "2026-12-30",
@@ -2250,6 +2250,90 @@
   }
  ],
  "decisions": [
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "OCDO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Ocado Group plc Announces Admission of New Shares to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/ocado-group--ocdo/admission-to-trading/9948647",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "TATE",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Tate & Lyle PLC: Rule 8 Disclosure of Dealings",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-tate-&-lyle-plc-1036856421",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "IMB",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Dodge & Cox Files Form 8.3 Disclosure for Imperial Brands PLC",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491755-dodge-cox-dodge-cox-form-8-3-imperial-brands-plc-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "RMV",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Rightmove plc Announces Notification of Major Holdings",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70489675-rightmove-plc-holding-s-in-company-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "SGRO",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "Form 8.3 Public Dealing Disclosure by Invesco Ltd. regarding SEGRO plc",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491671-invesco-ltd-invesco-ltd-form-8-3-segro-plc-public-dealing-disclosure-008.htm",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "BNP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BNP Paribas Launches New Tranche of Enjoy Cash Collect Certificates",
+   "url": "https://www.milanofinanza.it/investimenti-trading/nuova-serie-di-enjoy-cash-collect-da-bnp-202612301714013111",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
+  {
+   "at": "2026-12-30T18:45:23Z",
+   "ticker": "BNP",
+   "reason": "screened out: no price data",
+   "score": null,
+   "confidence": null,
+   "headline": "BNP Paribas SA Discloses Derivative Dealings in DCC Energy plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5a-ept-ri-dcc-energy-plc-bnp-sa/9948327",
+   "source": "alpaca_fiscal.ai",
+   "category": "announcement",
+   "stage": "Screened out (price / liquidity)"
+  },
   {
    "at": "2026-12-30T18:02:47Z",
    "ticker": "BOWL",
@@ -9365,113 +9449,29 @@
    "source": "alpaca_fiscal.ai",
    "category": "announcement",
    "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "PRY",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Prysmian Granted Immunity in Italian Antitrust Copper Cable Cartel Investigation",
-   "url": "https://www.milanofinanza.it/news/cavi-in-rame-antitrust-accerta-intesa-tra-produttori-e-anie-aice-sanzioni-per-218-mln-202612291110386404",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "CAST",
-   "reason": "screened out: price $0.67 is below the $5 minimum",
-   "score": null,
-   "confidence": null,
-   "headline": "Castellum Divests Nine Properties to AP7",
-   "url": "https://se.headtopics.com/news/samhallsfastigheter-s-ldes-for-8-5-miljarder-kronor-91110165",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "SAX",
-   "reason": "screened out: average daily traded value $0.4M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Str\u00f6er SE & Co. KGaA: Release of a Voting Rights Notification",
-   "url": "https://www.finanzen.ch/aktien/stroeer-aktie",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "LAGR.B",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Lagercrantz Group Acquires Niebling Technische B\u00fcrsten",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "VWS",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Vestas Lands 358-MW Wind Turbine Orders in Europe, South Korea",
-   "url": "https://www.marketscreener.com/news/vestas-lands-358-mw-wind-turbine-orders-in-europe-south-korea-ce7959d8db8ef025",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-29T13:39:36Z",
-   "ticker": "AAZ",
-   "reason": "screened out: no price data",
-   "score": null,
-   "confidence": null,
-   "headline": "Anglo Asian Mining COO Purchases Shares",
-   "url": "https://www.investegate.co.uk/announcement/rns/anglo-asian-mining--aaz/pdmr-dealing-/9946342",
-   "source": "alpaca_fiscal.ai",
-   "category": "announcement",
-   "stage": "Screened out (price / liquidity)"
-  },
-  {
-   "at": "2026-12-28T19:33:43Z",
-   "ticker": "HAVAU",
-   "reason": "screened out: average daily traded value $0.1M is below the $10M minimum (too thinly traded)",
-   "score": null,
-   "confidence": null,
-   "headline": "Harvard Ave Acquisition Corp filed 8-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/2042460/000121390026132997/0001213900-26-132997-index.htm",
-   "source": "sec_8k",
-   "category": "regulatory",
-   "stage": "Screened out (price / liquidity)"
   }
  ],
  "decision_counts": {
-  "Screened out (price / liquidity)": 1500
+  "Screened out (price / liquidity)": 1507
  },
  "scan_totals": {
-  "scans": 90,
-  "items_read": 11028,
+  "scans": 91,
+  "items_read": 11113,
   "judged": 1743,
   "above_threshold": 81,
   "traded": 40,
   "by_category": {
-   "announcement": 8771,
-   "regulatory": 1771,
+   "announcement": 8853,
+   "regulatory": 1774,
    "economic": 0
   },
   "by_source": {
-   "alpaca_fiscal.ai": 7113,
-   "benzinga_rss": 1128,
+   "alpaca_fiscal.ai": 7176,
+   "benzinga_rss": 1144,
    "globenewswire": 24,
    "nasdaq_com": 32,
-   "prnewswire": 456,
-   "sec_8k": 1747,
+   "prnewswire": 459,
+   "sec_8k": 1750,
    "sec_form4": 27,
    "tavily": 210
   }
@@ -9737,6 +9737,10 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T18:46:45Z",
+   "text": "NEWS SCAN: 85 new items read, 78 passed screening, 0 judged, 0 above the quality threshold."
+  },
   {
    "at": "2026-12-30T18:04:02Z",
    "text": "NEWS SCAN: 81 new items read, 71 passed screening, 0 judged, 0 above the quality threshold."
@@ -10052,10 +10056,6 @@
   {
    "at": "2026-12-22T13:40:10Z",
    "text": "Daily report emailed: Anchorline pilot 2026-12-22: 8 bought, 1 sold, 0 planned \u2014 value $100,839.57"
-  },
-  {
-   "at": "2026-12-22T13:40:09Z",
-   "text": "NEWS SCAN: 278 new items read, 80 passed screening, 0 judged, 0 above the quality threshold."
   }
  ],
  "sources": {
@@ -18619,56 +18619,61 @@
    "t": "2026-12-30T18:30:19Z",
    "equity": 100904.37,
    "spy": 729.85
+  },
+  {
+   "t": "2026-12-30T18:46:45Z",
+   "equity": 100904.37,
+   "spy": 729.54
   }
  ],
  "errors": [
   {
-   "at": "2026-12-30T18:03:06Z",
+   "at": "2026-12-30T18:45:48Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:12Z",
+   "at": "2026-12-30T18:45:55Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:18Z",
+   "at": "2026-12-30T18:46:01Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:25Z",
+   "at": "2026-12-30T18:46:07Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:31Z",
+   "at": "2026-12-30T18:46:13Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:37Z",
+   "at": "2026-12-30T18:46:20Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:43Z",
+   "at": "2026-12-30T18:46:26Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:49Z",
+   "at": "2026-12-30T18:46:32Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:03:55Z",
+   "at": "2026-12-30T18:46:38Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   },
   {
-   "at": "2026-12-30T18:04:02Z",
+   "at": "2026-12-30T18:46:45Z",
    "where": "llm:signal_scan",
    "error": "signal_scan: gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your billing account has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/billing to manage your billing. Learn more at https://aistudio.google.com/docs/billing#tier-spend-caps. \",\n    \"status\": \"RESOURCE_EXHAUST"
   }
